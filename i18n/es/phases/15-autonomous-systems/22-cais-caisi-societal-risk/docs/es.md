@@ -1,6 +1,6 @@
-# CAIS、CAISI y el riesgo de la escala social
+# CAIS、CAISSI(original CAISI) con riesgo de escala social
 
-> El Centro para la Seguridad de la IA (CAIS, San Francisco, fundado por Hendrycks y Zhang en 2022) publicó cuatro tipos de marco de riesgo: malintención de uso, carreras de IA, riesgos de organización, riesgos de IA, así como una declaración de extinción de mayo de 2023, que fue firmada por cientos de profesores y líderes de empresas. El contenido publicado en 2026 incluye: Dashboard para evaluación de modelos fronterizos de IA, índice de trabajo remoto, evaluación de IA en colaboración con AI a escala, documento de estrategia de ciberinteligencia, boletín de Fronteras, otro organismo: Centro de Normas e Innovación de IA de NIST, CAISI,  Acuerdo voluntario con el gobierno de los Estados Unidos sobre evaluación de la capacidad de no implicados, enfoque en la información, y riesgo de armas biológicas,  CAIS  Organizaciones de riesgo de SB se clasifican en las cuatro categorías principales de riesgo: Control de la seguridad cultural,  Capacitación de la ley de seguridad y la defensa de la seguridad en las cadenas de seguridad, pero si se trata de una medida de la velocidad de la seguridad de los Estados Unidos, la California será un paso más rápido.
+> CAISSI (Centro para Avanzar la Innovación y los Estándares para la Superinteligencia) es un centro gubernamental bajo el NIST del Departamento de Comercio de los Estados Unidos, responsable de llevar a cabo un acuerdo voluntario y evaluación de las capacidades no relacionadas con la IA con el laboratorio de IA, San Francisco, por Hendrycks y Zhang. Antes de que el NIST cambiara su nombre en 2026, se llamaba CAISI (Centro de Estándares e Innovación de IA) (CAIS) (en inglés: Center for Advancing Innovation and Standards for AI) (en inglés: Center for AI Risk and Innovation).
 
 **类型：**El aprendizaje
 **语言：**Python(stdlib, cuatro clases de medidas de aceleración y aceleración)
@@ -11,7 +11,7 @@
 
 Se trata de un estudio de la capacidad de los expertos para evaluar la capacidad de los expertos. Se trata de un estudio de la capacidad de los expertos para evaluar la capacidad de los expertos.
 
-Hay dos entidades diferentes muy importantes. CAIS es una organización de investigación sin fines de lucro, que publica un marco para pensar en el riesgo de IA, y coordina declaraciones públicas. CAISI es el centro del gobierno de los Estados Unidos dentro del NIST, responsable del acuerdo voluntario de funcionamiento del laboratorio y la evaluación de la capacidad no relacionada. Estos dos nombres son similares, pero su misión no se superpone.
+Hay dos entidades diferentes muy importantes. CAIS es una organización de investigación sin fines de lucro, que publica un marco para pensar en el riesgo de IA, y coordina declaraciones públicas. CAISSI es el centro del gobierno de los Estados Unidos dentro del NIST, responsable del acuerdo voluntario de funcionamiento del laboratorio y la evaluación de la capacidad no relacionada. Estos dos nombres son similares, pero la misión no se superpone.
 
 El marco de riesgo de cuatro clases del CAIS es el más amplio en la literatura que cita las categorías de riesgo de escala social. El riesgo de seguridad cultural y organizativo es uno de estos cuatro tipos, y también el más controlado directamente por los practicantes.
 
@@ -46,14 +46,14 @@ De las cuatro categorías, el riesgo organizacional es el más operable de los p
 - **多层防御**No hay una sola capa suficiente suficiente.
 - **信息安全**:Peso de modelo vuelta evaluación vuelta monitor-bypass 技术泄露;;RAND SL-4 del curso 19 es un estándar concreto―
 
-### CAISI  Centro de Normas e Innovación de Inteligencia Artificial
+### CAISSI  Centro para el avance de la innovación y las normas para la superinteligencia
 
-- En NIST 内部运行──
+- En el NIST 内部运行──在 2026年之前一直被称为AI Standards and Innovation Center(CAISI), hasta que el NIST 根据第 14434号行政命令(2026年 9月 29 日) adoptósuperintelligence一词并完成更名──
 - Con los laboratorios fronterizos se ha realizado un acuerdo voluntario.
 -  publicando una evaluación de la capacidad no confidencial de las armas cibernéticas, bio y químicas 
 - Diferente de CAIS; abreviado; revisar la URL de la página web de https://www.nist.gov) para confirmar qué estás leyendo.
 
-El papel de CAISI es el de METR Private Have Laboratory Cooperation (n.o 21) en la respuesta pública a los gobiernos.
+El papel del CAISSI es el de METR Private Have Laboratory Cooperation (n.o 21) en la respuesta pública a los gobiernos.
 
 ### California SB-53
 
@@ -72,7 +72,7 @@ La fase 15 de la Fase 15 tiene como tema la defensa en profundidad, así como la
 - 实验室 publica políticas de escalación (第 19、20 课)
 - Exterior evaluador产出测量结果 (sección 21)
 - El gobierno de la República de China ha aprobado el proyecto de ley de la Unión Europea (UE) para la protección de las personas con discapacidad.
-- Gobierno运行自愿项目和基线监管 (CAISI, SB-53):
+- Gobierno运行自愿项目和基线监管 (GVCC) y el gobierno de la Unión Europea (UE)
 - 实践者构建多层控制 (en inglés)
 
 Es el resumen final de esta fase: cada clase anterior es una capa de una, la integridad de toda la fase es más importante que la intensidad de cualquier capa.
@@ -107,7 +107,7 @@ a5-four-risks
 | 术语 | 人们的说法 | 实际含义 |
 |---|---|---|
 | CAIS | “Center for AI Safety” | 非营利组织；四类风险框架；2023 年灭绝声明 |
-| CAISI | “US government AI safety” | NIST Center；自愿协议；非涉密 evals |
+| CAISSI | “US government AI safety” | NIST 中心（2026 年前称 CAISI）；自愿协议；非涉密 evals |
 | Four-risk framework | “CAIS 的分类法” | 恶意使用、AI races、组织风险、Rogue AIs |
 | Malicious use | “恶意行为者使用 AI” | Bioweapons、disinformation、cyberattacks |
 | AI races | “竞争压力” | 实验室/公司/国家推动部署越过安全边界 |
@@ -120,5 +120,5 @@ a5-four-risks
 - [Center for AI Safety](https://safe.ai/) Cuatro tipos de estructuras de riesgo
 - [CAIS — AI Risks that Could Lead to Catastrophe](https://safe.ai/ai-risk) 四类风险论文──
 - [CAIS — May 2023 statement on extinction risk](https://safe.ai/statement-on-ai-risk) 简短的联合声明──
-- [NIST CAISI](https://www.nist.gov/caisi) 面向政府的AI standards and innovation center──
+- [NIST CAISSI](https://www.nist.gov/caissi) 面向政府的超级智能标准与评估中心 (Centro de Evaluación y Estándares y Evaluación de la Inteligencia)
 - [Anthropic — Measuring agent autonomy in practice](https://www.anthropic.com/research/measuring-agent-autonomy) Conectar el compromiso a nivel de laboratorio con el marco de la escala social.
