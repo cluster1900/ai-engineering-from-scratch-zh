@@ -1,6 +1,6 @@
 # Decompositividade de valores singulares
 
-> O SVD é uma ferramenta de dados de base no número de dados.
+> 奇异值分解 (SVD) pode dividir qualquer矩阵 em três matrizes mais simples: uma rotação ou reflexão, uma não negativa aceleração de cada eixo do estábulo, bem como uma segunda rotação ou reflexão.
 
 **Type:** Build
 **Languages:** Python, Julia
