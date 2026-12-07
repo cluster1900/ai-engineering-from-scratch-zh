@@ -31,7 +31,7 @@ Usted compila este gráfico. Compilación de la topología de la unión, añadir
 
 **Checkpointing.**Cada paso de nodo, se hace un nuevo estado de memoria, producido con Postgres/Redis/SQLite.`thread_id`Re-调用 gráfico 即可恢复──graph 会从暂停的位置继续──
 
-**Interrupts.**¿ Qué ?`interrupt_before=["human_review"]`标记一个节点,执行 会在该节点 运行前停止――状态 会被持久化――tu API向用户 返回等待批准──之后对同一个 `thread_id`¿ Qué pasa ?`Command(resume=...)`La solicitud es la de reanudar la ejecución.
+**Interrupts.**¿ Qué ?`interrupt_before=["human_review"]`标记一个节点,执行 会在该节点 运行前停止――状态 会被持久化――tu API向用户 返回等待批准──之后对同一个 `thread_id`¿ Qué pasa ?`Command(resume=...)`La solicitud es de reanudar la ejecución.`interrupt()`接口,并将内存检查点保存器命名为 `InMemorySaver`;下文使用的 `MemorySaver`Es el mismo tipo de nombre viejo.
 
 **Streaming.** `graph.stream(state, mode="updates")`Las regiones del delta se producen en el estado.`mode="messages"`Los nodos del modelo de flujo de la LLM dentro de los tokens de la LLM.`mode="values"`Le darán instantáneas completas. Puede elegir cual mostrar en la interfaz de usuario.
 
