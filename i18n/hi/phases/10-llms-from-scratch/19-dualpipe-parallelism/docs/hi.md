@@ -3,7 +3,7 @@
 > डीपसेक-वी3 का उपयोग 2,048 张 H800 GPUs  प्रशिक्षण,एमओई विशेषज्ञों को कई नटों पर विभाजित किया गया है। प्रत्येक 1 GPU-घंटे के लिए सभी-से-सभी संचार विशेषज्ञों की गणना 1 GPU-घंटे के संचार की आवश्यकता है। डीपसेक-वी3 का उपयोग करके एक द्वि-तरफा पाइपलाइन है, यह आगे और पीछे की ओर  गणना करेगा। इन सभी से उत्पन्न सभी-से-सभी संचार ओवरलैप होगा। बुलबुले कम हो जाएंगे, संचलन बढ़ेगा, और दो मॉडल-पैरामीटर प्रतियों को बनाए रखेगा।
 
 **Type:** Learn
-**Languages:** Python (stdlib, schedule simulator)
+**Languages:** Python (stdlib, schedule simulator), Rust
 **Prerequisites:** Phase 10 · 05（distributed training、FSDP、DeepSpeed），Phase 10 · 14（open-model architectures 和 MoE）
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > 模型 एक आरेख है  यह आपके द्वारा दिए गए किसी भी डेटा को प्रतिबिंबित करेगा  इसे कचरा दें, यह कचरा को सही प्रवाह में प्रतिबिंबित करेगा
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **Prerequisites:** Phase 10, Lessons 01-02 (Tokenizers, Building a Tokenizer)
 **Time:** ~90 minutes
 

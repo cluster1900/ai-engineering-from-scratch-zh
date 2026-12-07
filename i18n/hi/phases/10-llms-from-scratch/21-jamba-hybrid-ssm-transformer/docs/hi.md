@@ -3,7 +3,7 @@
 > राज्य अंतरिक्ष मॉडल (SSM) 和 ट्रांसफार्मर 想要的东西不同──Transformer 通过注意 换取质量,但代价是二次复杂性──SSM 通过递递推换取线性时间推理和常量内存,但质量落后──AI21 के Jamba(2024年3月) और Jamba 1.5(2024年8月) इन्हें एक ही मॉडल में डालते हैंः प्रत्येक 7 Mamba 层配 1 层 ट्रांसफार्मर, प्रत्येक ब्लॉक का उपयोग करते हुए MoE,并提供可在单张80GB GPU 上运行的 256k विंडो背景下.
 
 **Type:** Learn
-**Languages:** Python (stdlib, layer-mix calculator)
+**Languages:** Python (stdlib, layer-mix calculator), Rust
 **前置要求:**चरण 10 · 14 (खुले मॉडल वास्तुकला), चरण 10 · 17 (स्वदेशी दुर्लभ ध्यान)
 **Time:** ~60 minutes
 
