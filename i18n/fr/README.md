@@ -158,6 +158,8 @@ flowchart TB
   P16 --> P19["Phase 19 — Capstone Projects"]
   P17 --> P19
   P18 --> P19
+  classDef phase fill:#fafaf5,stroke:#3553ff,color:#1a1a1a
+  class P0,P1,P2,P3,P4,P5,P6,P7,P8,P9,P10,P11,P12,P13,P14,P15,P16,P17,P18,P19 phase
 ```
 
 ```text
@@ -188,6 +190,8 @@ flowchart LR
   C --> B["BUILD IT<br/><sub>raw math, no frameworks</sub>"]
   B --> U["USE IT<br/><sub>same thing in PyTorch / sklearn</sub>"]
   U --> S["SHIP IT<br/><sub>prompt · skill · agent · MCP</sub>"]
+  classDef beat fill:#fafaf5,stroke:#3553ff,color:#1a1a1a
+  class M,Pr,C,B,U,S beat
 ```
 
 ## 开始学习
@@ -877,7 +881,7 @@ Phase 14 的每个 workbench 课程（31-42）都附带 `mission.md`，在 agent
 | 19 | [Anthropic Responsible Scaling Policy v3.0](../../phases/15-autonomous-systems/19-anthropic-rsp/) | 学习 | Python |
 | 20 | [OpenAI Preparedness Framework and DeepMind FSF](../../phases/15-autonomous-systems/20-openai-preparedness-deepmind-fsf/) | 学习 | Python |
 | 21 | [METR Time Horizons and External Evaluation](../../phases/15-autonomous-systems/21-metr-external-evaluation/) | 学习 | Python |
-| 22 | [CAIS, CAISI, and Societal-Scale Risk](../../phases/15-autonomous-systems/22-cais-caisi-societal-risk/) | 学习 | Python |
+| 22 | [CAIS, CAISSI (formerly CAISI), and Societal-Scale Risk](../../phases/15-autonomous-systems/22-cais-caisi-societal-risk/) | 学习 | Python |
 
 </details>
 

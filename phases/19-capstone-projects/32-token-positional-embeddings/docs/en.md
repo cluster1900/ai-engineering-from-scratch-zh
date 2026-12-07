@@ -69,7 +69,7 @@ emb[p, 2k]     = sin(angle)
 emb[p, 2k + 1] = cos(angle)
 ```
 
-这个函数没有 parameters。每个 position 都有唯一的 Vector。wavelength 会跨 feature dimensions 按几何方式变化，因此较低 dimensions 编码粗粒度 position，较高 dimensions 编码细粒度 position。
+这个函数没有 parameters。每个 position 都有唯一的 Vector。wavelength 会跨 feature dimensions 按几何方式变化。较低 dimensions 拥有最短的 wavelength，用于编码细粒度 position；较高 dimensions 拥有最长的 wavelength，用于编码粗粒度 position。
 
 由同时选择 `sin` 和 `cos` 得到的性质是，position `p + k` 处的 Vector 是 position `p` 处 Vector 的线性函数。这给 attention layer 提供了一条学习 relative-position offsets 的简单路径。model 不需要单独的 parameter 来表达“向后看五个 tokens”。
 

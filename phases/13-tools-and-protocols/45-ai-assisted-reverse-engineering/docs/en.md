@@ -220,7 +220,7 @@ cd phases/13-tools-and-protocols/45-ai-assisted-reverse-engineering
 python3 code/main.py
 ```
 
-当路径中有 clang 时，演示用样例标志编译每个候选，构建八个差分程序，对每个运行 92 个单元和 256 个语料输入，读取 DWARF，检查每个引用并打印评分卡。没有 clang 时，`grid` 和 `fuzz` 字段为 `unknown`，每个总判定也是如此。
+当路径中有 clang 时，演示用样例标志编译每个候选，构建八个差分程序，对每个运行 92 个单元和 256 个语料输入，读取 DWARF，检查每个引用并打印评分卡。当路径中既没有 clang 也没有 cc 时，`grid` 和 `fuzz` 字段为 `unknown`，每个总判定也是如此。若使用的是不同于 `code/fixtures/build-record.json` 中记录的样例编译器的 clang，则仅字节比较会回退到已提交的目标文件；`grid` 和 `fuzz` 字段仍会用宿主机编译器重新编译每个候选。字节比较只有在相同的编译器与标志下才有意义，而且已提交的目标文件仅在 `code/fixtures/build-record.json` 仍能将其与磁盘上的候选源码匹配时才生效：一旦修改了源码，字节字段就会报告 `unknown`，而不是拿过时的字节做评判。
 
 预期结构：
 
@@ -300,7 +300,7 @@ card = score_candidate(load_candidate("f1_base_64"), Path("/tmp/re45"), run_prog
 card["fields"]["bytes"]["evidence"], card["fields"]["citations"]["evidence"]
 ```
 
-先创建 `/tmp/re45`，或传入 `None` 使用已提交的目标文件。编辑 `fixtures/candidates/f1_base_64.c`，将乘数改为 100，再运行相同两行，观察 `bytes` 变为 `pass`，而 `citations` 仍指出报告中的 64。随后将引用改为 100 再运行。代码和报告都必须修改。
+先创建 `/tmp/re45`，或传入 `None` 使用已提交的目标文件。编辑 `fixtures/candidates/f1_base_64.c`，将乘数改为 100，再运行相同两行，观察 `bytes` 变为 `pass`，而 `citations` 仍指出报告中的 64。使 `bytes` 变为 `pass` 的重建操作只在 `code/fixtures/build-record.json` 指定的编译器下运行；在任何其他 clang 下，或传入 `None` 时，你的修改会让已提交的目标文件落后于源码，`bytes` 会显示为 `unknown`，而不是拿过时的字节做比较。随后将引用改为 100 再运行。代码和报告都必须修改。
 
 ### 实验 C：向分析者发号施令的字符串
 

@@ -1,6 +1,6 @@
 # Self-Hosted Serving 选择 — llama.cpp, Ollama, TGI, vLLM, SGLang
 
-> 2026 年，四个引擎主导自托管 inference。根据硬件、规模和生态系统来选择。**llama.cpp** 在 CPU 上最快 — model 支持最广，对 quantization 和 threading 拥有完全控制。**Ollama** 是开发笔记本上的一条命令安装方案，比 llama.cpp 慢约 15-30%（Go + CGo + HTTP serialization），在类生产负载下 throughput 差距为 3x。**TGI 于 2025 年 12 月 11 日进入维护模式** — 只做 bug fixes，raw throughput 比 vLLM 慢约 10%，但过去在 observability 和 HF 生态系统集成方面通常是顶尖水平。这个维护状态让它成为有风险的长期选择 — 对新项目来说，SGLang 或 vLLM 是更安全的默认选项。**vLLM** 是通用生产默认选择 — v0.15.1（2026 年 2 月）新增 PyTorch 2.10、RTX Blackwell SM120、H200 optimization。**SGLang** 是 agentic 多轮 / prefix-heavy 专家 — 生产中有 400,000+ GPUs（xAI、LinkedIn、Cursor、Oracle、GCP、Azure、AWS）。硬件约束：仅 CPU → 只能用 llama.cpp。AMD / 非 NVIDIA → 只能用 vLLM（TRT-LLM 被 NVIDIA 锁定）。2026 pipeline 模式：dev = Ollama，staging = llama.cpp，prod = vLLM 或 SGLang。全程使用相同的 GGUF/HF weights。
+> 引擎选择取决于硬件、规模与生态系统，而非榜单排名。2026 年，四个引擎主导自托管 inference：llama.cpp、Ollama、vLLM、SGLang，而 TGI 则处于维护模式。**llama.cpp** 在 CPU 上最快 — model 支持最广，对 quantization 和 threading 拥有完全控制。**Ollama** 是开发笔记本上的一条命令安装方案；在投入类生产负载前，请先在自己的硬件上对比实测它与 llama.cpp、vLLM 的表现。**TGI 于 2025 年 12 月 11 日进入维护模式** — 只做 bug fixes，raw throughput 比 vLLM 慢约 10%，但过去在 observability 和 HF 生态系统集成方面通常是顶尖水平。这个维护状态让它成为有风险的长期选择 — 对新项目来说，SGLang 或 vLLM 是更安全的默认选项。**vLLM** 是通用生产默认选择 — 版本迭代频繁：v0.15.1（2026 年 2 月）是包含 RTX Blackwell（SM120）修复的补丁版本，随后于 2026 年 11 月发布了 v0.34.0。**SGLang** 是 agentic 多轮 / prefix-heavy 专家 — 生产中有 400,000+ GPUs（xAI、LinkedIn、Cursor、Oracle、GCP、Azure、AWS）。硬件约束：仅 CPU → llama.cpp。AMD / 非 NVIDIA → vLLM 是支持最强的路径（TRT-LLM 被 NVIDIA 锁定）。2026 pipeline 模式：dev = Ollama，staging = llama.cpp，prod = vLLM 或 SGLang。不同引擎使用不同权重格式（llama.cpp 家族用 GGUF，GPU 引擎用 HF safetensors），因此阶段间可能需要格式转换。
 
 **Type:** Learn
 **Languages:** Python (stdlib, engine-decision tree walker)
@@ -24,9 +24,9 @@
 | Engine | Best for | Notes |
 |--------|----------|-------|
 | **llama.cpp** | CPU / edge / minimal deps / 最广 model 支持 | CPU 上最快，完全控制 |
-| **Ollama** | Dev laptops、单用户、一条命令安装 | 比 llama.cpp 慢 15-30%；生产 throughput 差距 3x |
+| **Ollama** | Dev laptops、单用户、一条命令安装 | 面向单机设计；投入类生产负载前请先实测基准 |
 | **TGI** | HF ecosystem、regulated industries | **2025 年 12 月 11 日维护模式** |
-| **vLLM** | 通用生产、100+ 用户 | 广泛的生产默认选择；v0.15.1 2026 年 2 月 |
+| **vLLM** | 通用生产、100+ 用户 | 广泛的生产默认选择；v0.34.0（2026 年 11 月） |
 | **SGLang** | Agentic 多轮、prefix-heavy workloads | 生产中有 400,000+ GPUs |
 
 ### 硬件优先决策
@@ -39,7 +39,7 @@
 
 **NVIDIA Blackwell (B200 / GB200)** → TRT-LLM 是 throughput 领先者（Phase 17 · 07）。vLLM 和 SGLang 紧随其后。
 
-**Apple Silicon (M-series)** → llama.cpp（Metal）。Ollama 对它进行了封装。
+**Apple Silicon (M-series)** → llama.cpp（Metal）。Ollama 对它进行了封装。vLLM 快速入门中也列出了通过 vLLM-Metal 运行的 macOS 路径。
 
 ### 规模其次决策
 
@@ -84,9 +84,9 @@ Phase 17 · 01（managed hyperscalers）、· 02（inference platforms）覆盖 
 ### 你应该记住的数字
 
 - TGI 维护模式：2025 年 12 月 11 日。
-- vLLM v0.15.1：2026 年 2 月；PyTorch 2.10；Blackwell SM120 支持。
+- vLLM v0.15.1：2026 年 2 月，包含 RTX Blackwell（SM120）修复；v0.34.0：2026 年 11 月。
 - SGLang 生产足迹：400,000+ GPUs。
-- Ollama throughput 相对 llama.cpp 的差距：慢 15-30%；生产负载下 3x。
+- Ollama 相对 llama.cpp 或 vLLM 的吞吐差距：没有统一的一手基准数字，请在自己的硬件上实测。
 
 
 ```figure
