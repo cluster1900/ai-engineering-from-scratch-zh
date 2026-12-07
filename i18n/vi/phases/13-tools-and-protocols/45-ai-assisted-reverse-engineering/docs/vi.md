@@ -220,7 +220,7 @@ cd phases/13-tools-and-protocols/45-ai-assisted-reverse-engineering
 python3 code/main.py
 ```
 
-Khi có clang trong đường, trình bày sử dụng ví dụ ký hiệu biên dịch mỗi ứng cử viên, xây dựng tám phần khác biệt, cho mỗi vận hành 92 đơn vị và 256 mục nhập, đọc DWARF, kiểm tra mỗi trích dẫn và in đánh giá. Không có clang,`grid`和 `fuzz`字段为 `unknown`, mọi người đều quyết định như vậy.
+Khi có clang trong đường, biểu diễn bằng ví dụ ký hiệu biên dịch mỗi ứng cử viên, xây dựng tám phần khác biệt, cho mỗi hành trình 92 đơn vị và 256 mục nhập, đọc DWARF, kiểm tra mỗi trích dẫn và in đánh giá.`grid`和 `fuzz`字段为 `unknown`, mỗi định nghĩa cũng vậy. Nếu sử dụng khác nhau.`code/fixtures/build-record.json`Trong ghi chép của các ví dụ biên dịch viên của clang, chỉ các chữ cái so sánh sẽ trở lại các mục tiêu đã gửi;`grid`和 `fuzz`字段 vẫn sẽ được sử dụng máy biên dịch chủ để biên dịch lại mỗi ứng cử viên. 字节 chỉ có ý nghĩa trong cùng một biên dịch viên và nhãn hiệu, và các tài liệu mục tiêu đã được gửi chỉ có trong 字节.`code/fixtures/build-record.json` vẫn có thể kết hợp nó với mã nguồn ứng cử trên đĩa chỉ có hiệu lực khi: một khi sửa đổi mã nguồn, 字节字段就会报告 `unknown`, thay vì có quá khứ của các chữ để đánh giá.
 
 预期结构:
 
@@ -300,7 +300,7 @@ card = score_candidate(load_candidate("f1_base_64"), Path("/tmp/re45"), run_prog
 card["fields"]["bytes"]["evidence"], card["fields"]["citations"]["evidence"]
 ```
 
-Trước tạo ra`/tmp/re45`, hoặc truyền vào`None`Sử dụng đã gửi mục tiêu文件──编辑 `fixtures/candidates/f1_base_64.c`, sẽ được số nhân đổi thành 100, tái vận hành cùng hai đường, quan sát `bytes`变为 `pass`, và `citations` vẫn cho thấy trong báo cáo 64  sau đó sẽ được trích dẫn đổi thành 100  tái vận hành  mã và báo cáo đều phải được sửa đổi
+Trước tạo ra`/tmp/re45`, hoặc truyền vào`None`Sử dụng đã gửi mục tiêu文件──编辑 `fixtures/candidates/f1_base_64.c`, sẽ được số nhân đổi thành 100, tái vận hành cùng hai đường, quan sát `bytes`变为 `pass`, và `citations`仍指出报告中的64──使 `bytes`变为 `pass`Việc xây dựng lại chỉ còn trong`code/fixtures/build-record.json`Chỉ định biên dịch viên dưới hành trình; trong bất kỳ clang khác dưới, hoặc truyền vào `None`Khi, sửa đổi của bạn sẽ khiến các mục tiêu đã gửi được lưu trữ sau nguồn,`bytes`会显示为 `unknown`, thay vì so sánh các chữ cái đã qua thời gian. Sau đó sẽ được chuyển đổi thành 100 lần nữa.
 
 ### 实验 C:向分析者发号施令的字符串
 
