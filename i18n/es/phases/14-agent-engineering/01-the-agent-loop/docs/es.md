@@ -1,6 +1,6 @@
 # Agente Loop: Observa, Piensa y Actúa
 
-> Cada agente de 2026  Claude Code、Cursor、Devin、Operador  都是2022 ReAct loop                                                                                                                                                                                                                                                
+> El agente de bucle es el ciclo central de cada agente de IA que opera: modelo read read current on below, decide next step movimiento,调用工具, observe return result,并不断重复直至触发停止条件―― cada agente de 2026 años (incluido Claude Code、Cursor、Devin、Operator) son variaciones del bucle de ReAct de 2022 años. Antes de contactar con cualquier marco, primero use Python 标准库亲手实现它──
 
 **类型：**Construcción
 **语言：**Python (stdlib)
