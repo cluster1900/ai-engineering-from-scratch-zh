@@ -3,7 +3,7 @@
 > नमूनाकरण एक ऐसा तरीका है जो एआई द्वारा संभावनाओं की खोज करने के लिए किया जा सकता है।
 
 **Type:** Build
-**Language:**पायथन
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 06-07 (Probability, Bayes' Theorem)
 **Time:** ~120 minutes
 

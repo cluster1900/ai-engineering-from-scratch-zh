@@ -3,7 +3,7 @@
 > सूचना सिद्धांत चकित को मापने हेतु  हानि कार्य 建立在之上──
 
 **Type:** Learn
-**Language:**पायथन
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lesson 06 (Probability)
 **Time:** ~60 分钟
 

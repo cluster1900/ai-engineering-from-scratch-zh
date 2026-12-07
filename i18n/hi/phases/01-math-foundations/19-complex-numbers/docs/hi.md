@@ -3,7 +3,7 @@
 > -1 की वर्गमूल खोट नहीं है। यह घूर्णन, आवृत्ति तथा अर्धसिनल प्रसंस्करण क्षेत्र की कुंजी है।
 
 **Type:** Learn
-**Language:**पायथन
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04（linear algebra, calculus）
 **Time:** ~60 分钟
 

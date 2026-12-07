@@ -3,7 +3,7 @@
 > फ्लोटिंग प्वाइंट एक लीक का सार है। यह प्रशिक्षण के दौरान आपको एक छेद में काट देगा, और आप इसे पहले से नहीं देख पाएंगे।
 
 **Type:** Build
-**Language:**पायथन
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04
 **Time:** ~120 分钟
 

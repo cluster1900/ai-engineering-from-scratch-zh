@@ -3,7 +3,7 @@
 > प्रत्येक संकेत सिनेस तरंगों का एक संयोजन है।
 
 **Type:** Build
-**Language:**पायथन
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04, 19 (complex numbers)
 **Time:** ~90 分钟
 
