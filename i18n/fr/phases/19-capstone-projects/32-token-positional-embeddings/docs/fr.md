@@ -69,7 +69,7 @@ emb[p, 2k]     = sin(angle)
 emb[p, 2k + 1] = cos(angle)
 ```
 
-Cette fonction n'a pas de paramètres. Chaque position a un vecteur unique. La longueur d'onde traverse les dimensions des caractéristiques.
+Cette fonction n'a pas de paramètres. Chaque position a une longueur d'onde unique.
 
  由同时选择 `sin`et `cos`La nature de ce que tu as, la position.`p + k`处的矢量是 position `p`处 Vector's lineary function── ceci donne une couche d'attention  fournit un chemin simple d'apprentissage des compensations de position relative── modèle n'a pas besoin d'un paramètre unique pour exprimer vers le passé voir les cinq jetons──
 

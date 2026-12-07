@@ -47,7 +47,7 @@ La perplexité est`exp(mean negative log-likelihood per token)` réalisation de 
 - Le nombre de jetons de coupe doit être exclu du dénominateur, sinon la perplexité va paraître meilleure que la vraie.
 - modèle 预测下一个 Token,所以位置 `i`预测位置 `i+1`Les étoiles sont toujours en train de se former, mais les métriques deviennent inutiles.
 
-La évaluation sera effectuée par lot  calculer les positions non-paddées `-log p(token)`总和与Token count,最后再相除── This is compared to average per-batch perplexities 更数值安全(后者会低估短序列的权重),并且符合教科书的定义──
+La évaluation sera effectuée par lot  calculer les positions non-paddées `-log p(token)`总和与Token count,最后再相除── ceci par rapport à la moyenne par lot de perplexités 更数值安全((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((
 
 ## Parallèle exacte, avec normalisation
 

@@ -54,7 +54,7 @@ L'utilisation de 10 bidons et 100 prévisions vous empêche de distinguer entre 
 
 ## Brier 分数是 ECE 没有的
 
-L'ECE ne se préoccupe que de la différence moyenne. Si le modèle est trop confiant envers la moitié des données, et manque de confiance envers l'autre moitié des données, son ECE peut être plus faible, mais son calibrage local est également très faible.
+L'ECE ne se préoccupe que de la différence moyenne de chaque boîte de répartition. Comme elle prend une différence absolue de chaque boîte, les différences entre les différentes boîtes ne se résistent pas les unes aux autres. Mais à l'intérieur d'une seule boîte de répartition, elles se résistent: si une partie de la même boîte de répartition prévoit une trop grande confiance, une autre partie prévoit une insuffisance de confiance, la valeur moyenne de la boîte peut correspondre à la même chose, ce qui ne fait pas presque partie de la différence de contribution de l'ECE, mais la mise en place de chaque section de la prévision elle-même est très différente.
 
 Pour les résultats, Brier est`mean((p_i - y_i)^2)` Il se décompose en fiabilité, résolution et incertitude.
 

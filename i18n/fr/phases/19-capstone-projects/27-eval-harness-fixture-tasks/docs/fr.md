@@ -47,7 +47,7 @@ La deuxième est:`regex_match`
 
 La troisième est:`shell_exit_zero` Harness 运行一个 shell command (en passant par la leçon 26 de sandbox), seulement lorsque l'ordre est à zéro 退出时才让任务通过──
 
-Harness va chaque tâche fonctionner `k`Il y a une autre chose.`1 - (1 - p)^k`, dont p est le taux de réussite de l'expérience;harness également rapport des nombres bruts, facilité pour vous de trouver la variance;;la latence est le mur-horloge de chaque échantillon;;Cost est l'agent
+Harness va chaque tâche fonctionner `k`Il y a une autre chose.`1 - (1 - p)^k`, dont p est le taux de réussite de l'expérience;harness également rapport des calculs bruts, facilité pour vous de trouver la variance.`1 - C(n - c, k) / C(n, k)`(共 `n`个样本, parmi eux `c`Suivant:                                                                                                                                                                                                                                                              `n = k`(即本 Harness 的设定) 时, sans préjugé estimation quant à une seule fois de passage est 1 完全失败是 0, de sorte que seulement voir si au moins une fois de passage est possible `n > k`Il est également possible de calculer les coûts de chaque échantillon en utilisant la quantité de données de chaque échantillon.
 
 ```figure
 pass-at-k
