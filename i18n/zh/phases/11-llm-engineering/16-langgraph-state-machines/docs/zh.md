@@ -31,7 +31,7 @@
 
 **Checkpointing.**每次节点转换都会把新的状态写入商店测试用在内存,产品用 Postgres/Redis/SQLite) ⋅用同一个 `thread_id`再调用图 即可恢复图 会从暂停位置继续
 
-**Interrupts.**用`interrupt_before=["human_review"]`标记一个节点,执行会在该节点运行前停止――状态会被持久化――你的API向用户返回 等待批准――之后对同一个`thread_id`发起带有`Command(resume=...)`要求即可恢复执行.
+**Interrupts.**用`interrupt_before=["human_review"]`标记一个节点,执行会在该节点运行前停止――状态会被持久化――你的API向用户返回 等待批准――之后对同一个`thread_id`发起带有`Command(resume=...)`现在的LangGraph文档也提供了在节点内部调用动态.`interrupt()`接口,并将内存检查点保存器命名为`InMemorySaver`下文使用的`MemorySaver`是同一个类型的旧名称.
 
 **Streaming.** `graph.stream(state, mode="updates")`它们在州的海域发生时产生.`mode="messages"`会流模型节点 内部的LLM代币――`mode="values"`您可以选择在UI中显示哪种.
 
