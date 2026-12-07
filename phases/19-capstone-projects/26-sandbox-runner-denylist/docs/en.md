@@ -3,7 +3,7 @@
 > verification gate 决定一次 tool call 是否应该运行。sandbox 决定它运行时会发生什么。本课提供一个 subprocess runner，它会拒绝危险的 executables，拒绝危险的 argv shapes，将每个 file path 限制在 project root 内，截断超大输出，并在 wall-clock timeout 时杀死 runaway processes。它是位于模型和 operating system 之间的两个层中的第二层。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 25（verification gates and observation budget），Phase 14 · 33（instructions as constraints），Phase 14 · 38（verification gates）
 **Time:** ~90 minutes
 

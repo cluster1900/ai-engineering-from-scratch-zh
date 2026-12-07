@@ -3,7 +3,7 @@
 > Grammar 一度不太流行。后来每条 LLM pipeline 都需要验证结构化抽取，它又回来了。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：** Phase 5 · 01 (文本处理), Phase 2 · 14 (Naive Bayes)
 **Time:** ~45 minutes
 

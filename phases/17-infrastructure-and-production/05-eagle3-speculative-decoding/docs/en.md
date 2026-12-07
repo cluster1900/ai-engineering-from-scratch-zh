@@ -3,7 +3,7 @@
 > Speculative decoding 将一个快速 draft model 与 target model 配对。draft 提出 K 个 Token；target 在一次 forward 中验证；被接受的 Token 是免费的。到 2026 年，EAGLE-3 是生产级变体，它在 target model 的 hidden states 上训练 draft head，而不是在原始 Token 上训练，从而在通用聊天中把 acceptance rate alpha 推到 0.6-0.8 区间。正确的问题不是“draft 有多快”，而是“我的流量上的 alpha 是多少？”如果 alpha 低于约 0.55，在高并发下 speculative decoding 会变成净负收益，因为每个被拒绝的 draft 都会消耗第二次 target forward pass。本课教你先测量 alpha，再打开开关。
 
 **类型：** 学习
-**语言：** Python（stdlib，玩具 acceptance-rate simulator）
+**语言：** Python（stdlib，玩具 acceptance-rate simulator）, TypeScript
 **先修要求：** Phase 17 · 04（vLLM Serving Internals），Phase 10 · 18（Multi-Token Prediction）
 **时间：** 约 60 分钟
 

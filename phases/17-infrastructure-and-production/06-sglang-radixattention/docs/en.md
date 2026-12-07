@@ -3,7 +3,7 @@
 > SGLang 将 KV cache 视为一等、可复用资源，并存储在 radix tree 中。vLLM 按 FCFS（first-come, first-served）调度请求，而 SGLang 的 cache-aware scheduler 会优先处理具有更长 shared prefixes 的请求，本质上是 depth-first radix traversal，让 hot branches 保持驻留在 HBM 中。在 Llama 3.1 8B 搭配 ShareGPT-like 1K prompts 的场景下，SGLang 达到约 16,200 tok/s，而 vLLM 约为 12,500，优势约 29%。在 prefix-heavy RAG workloads 上，这一优势可达 6.4x。在 voice-cloning-shaped workloads 上，cache hit rate 超过 86%。2026 年已部署在 xAI、LinkedIn、Cursor、Oracle、GCP、Azure、AWS 的 400,000+ GPUs 上。陷阱在于，当 prefix ordering 不一致时，6.4x 这个数字会消失，ordering 是工程师的杠杆。
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy radix-tree cache + cache-aware scheduler)
+**Languages:** Python (stdlib, toy radix-tree cache + cache-aware scheduler), TypeScript
 **前置要求：** Phase 17 · 04 (vLLM Serving Internals), Phase 14 (Agentic RAG)
 **Time:** ~75 minutes
 

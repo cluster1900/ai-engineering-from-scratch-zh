@@ -3,7 +3,7 @@
 > Schluntz 和 Zhang（Anthropic，2024 年 12 月）区分了 workflows（预定义路径）和 agents（动态工具使用）。五种 workflow patterns 覆盖大多数情况。从直接 API calls 开始。只有当步骤无法预测时，才添加 agents。
 
 **类型：** 学习 + 构建
-**语言：** Python (stdlib)
+**语言：** Python (stdlib), TypeScript
 **先修要求：** Phase 14 · 01 (Agent Loop)
 **时间：** 约 60 分钟
 

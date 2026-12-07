@@ -3,7 +3,7 @@
 > 把 lessons 01-11 的所有内容串起来。构建一个会听、会推理、会回应的语音助手。在 2026 年，这已经是一个成熟的工程问题，而不是研究问题，但集成细节决定它能否真正上线。
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求:** Phase 6 · 04, 05, 06, 07, 11; Phase 11 · 09 (Function Calling); Phase 14 · 01 (Agent Loop)
 **Time:** ~120 分钟
 

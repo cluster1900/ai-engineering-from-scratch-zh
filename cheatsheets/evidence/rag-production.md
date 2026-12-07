@@ -33,11 +33,11 @@ Abbreviations: L02 = phases/19-capstone-projects/02-rag-over-codebase, L08 = pha
 - hit_rate hits / total: L08/c:145-147
 
 ## 代码库混合检索 (annotated-code, 8 lines)
-- field weights symbol x4, summary x2, body x1: L02/c:114-117
-- dense.search k=10, bm25.search k=10: L02/c:184-185
-- rrf, k_rrf: int = 60: L02/c:149-150, 186
-- rerank top_k=5, 0.3 symbol, 0.1 summary: L02/c:167-174, 187
-- citations anchor repo/path:start-end: L02/c:35-36, 188
+- field weights symbol x4, summary x2, body x1: L02/c:115-118
+- dense.search k=10, bm25.search k=10: L02/c:185-186
+- rrf, k_rrf: int = 60: L02/c:150-151, 187
+- rerank top_k=5, 0.3 symbol, 0.1 summary: L02/c:168-175, 188
+- citations anchor repo/path:start-end: L02/c:36-37, 189
 
 ## 项目函数 (task-table, 8)
 - load_documents(root), sha256: DQ/API.md:23, DQ/s/documents.py:12-29

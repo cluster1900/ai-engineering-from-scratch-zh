@@ -3,7 +3,7 @@
 > 一个 coding agent 的水平，取决于你用来衡量它的任务套件。本课会构建一个 evaluation harness：它接收一个 fixture tasks 文件夹，让候选 agent 逐个运行这些任务，通过确定性的 verifier 评定 pass 或 fail，并把结果聚合为 pass@1、pass@k、平均 latency 和平均 cost。harness 是事实来源，让你能区分 regression 和 refactor。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 25 (verification gates), Phase 19 · 26 (sandbox runner), Phase 14 · 30 (eval-driven agent development), Phase 14 · 19 (SWE-bench and GAIA benchmarks)
 **Time:** ~90 minutes
 

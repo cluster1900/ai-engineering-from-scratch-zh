@@ -3,7 +3,7 @@
 > Gallegos, Rossi, Barrow, Tanjim, Kim, Dernoncourt, Yu, Zhang, Ahmed (Computational Linguistics 2024, arXiv:2309.00770)。2024 年的基础性综述，将表征性伤害（刻板印象、抹除）与分配性伤害（资源分配不平等）区分开，并将评估指标归类为基于 Embedding、基于概率或基于生成文本。2024-2025 实证研究：An et al. (PNAS Nexus, March 2025) 在 20 个入门级岗位的自动简历评估中，衡量 GPT-3.5 Turbo、GPT-4o、Gemini 1.5 Flash、Claude 3.5 Sonnet、Llama 3-70B 上的交叉性 gender x race 偏见。WinoIdentity (COLM 2025, arXiv:2508.07111) 引入了基于不确定性的交叉身份公平性评估。Yu & Ananiadou 2025 识别 MLP 层中的 gender neurons；Ahsan & Wallace 2025 使用 SAEs 揭示临床场景中的种族偏见；Zhou et al. 2024 (UniBias) 通过操纵 attention heads 进行去偏。元批判 (arXiv:2508.11067)：10 年文献过度聚焦于二元性别偏见。
 
 **类型：** 构建
-**语言：** Python (stdlib, toy embedding-based bias probe)
+**语言：** Python (stdlib, toy embedding-based bias probe), TypeScript
 **先修要求：** Phase 05 (word embeddings), Phase 18 · 01 (instruction following)
 **时间：** ~60 分钟
 

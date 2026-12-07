@@ -3,7 +3,7 @@
 > Llama Guard 3（Meta，Llama-3.1-8B base，针对内容安全 fine-tuned）会根据 MLCommons 13-hazard taxonomy，对 8 种语言中的 LLM 输入和输出进行分类。一个 1B-INT4 quantized variant 可以在 mobile CPUs 上以超过 30 tokens/sec 的速度运行。Llama Guard 4 是 Multimodal（image + text），扩展到 S1–S14 category set（包括 S14 Code Interpreter Abuse），并且是 Llama Guard 3 8B/11B 的 drop-in replacement。NVIDIA NeMo Guardrails v0.20.0（January 2026）在 input 和 output rails 之上加入了 Colang dialog-flow rails。坦白说："Bypassing Prompt Injection and Jailbreak Detection in LLM Guardrails"（Huang et al., arXiv:2504.11168）显示 Emoji Smuggling 在六个知名 guard systems 上达到了 100% attack success rate；NeMo Guard Detect 在 jailbreaks 上记录了 72.54% ASR。Classifiers 是一层防护，不是完整解决方案。
 
 **Type:** Learn
-**Languages:** Python (stdlib, category-tagged classifier simulator)
+**Languages:** Python (stdlib, category-tagged classifier simulator), TypeScript
 **前置要求：** Phase 15 · 10 (权限模式), Phase 15 · 17 (Constitution)
 **Time:** ~45 minutes
 

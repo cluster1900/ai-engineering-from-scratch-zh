@@ -3,7 +3,7 @@
 > 最小可用的 workbench 只有三个文件：一个根 instructions router、一个 state file，以及一个 task board。其他所有东西都叠加在它们之上。如果一个 repo 承载不了这三者，就没有哪个模型能拯救它。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 31（为什么强大的模型仍然失败）
 **Time:** ~45 分钟
 

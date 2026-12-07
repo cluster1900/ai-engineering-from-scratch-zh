@@ -3,7 +3,7 @@
 > 你已经构建过 prompts、Embeddings、RAG pipelines、function calling、caching layers 和 guardrails。但它们都是分开的、孤立的。就像一直练吉他音阶，却从未真正弹过一首歌。本课就是那首歌。你将把 Lessons 01-12 中的每个组件接入一个生产就绪的服务中。不是玩具。不是 demo。而是一个能处理真实流量、优雅失败、流式传输 Tokens、跟踪成本，并能扛过前 10,000 个用户的系统。
 
 **类型：** 构建（Capstone）
-**语言：** Python
+**语言：** Python, TypeScript
 **前置要求：** Phase 11 Lessons 01-15
 **时间：** 约 120 分钟
 **相关：** Phase 11 · 14（MCP），用于用共享协议替代自定义 tool schemas；Phase 11 · 15（Prompt Caching），用于在稳定前缀上降低 50-90% 成本。二者都是 2026 年每个严肃生产级技术栈中的预期组成部分。

@@ -3,7 +3,7 @@
 > 之后每个对 RLHF 的 critique 都是在反对这条 pipeline。在你研究 optimization pressure 如何扭曲一个 proxy 之前，必须先看清这个 proxy。InstructGPT（Ouyang et al., 2022）定义了 reference architecture：在 instruction-response pairs 上做 supervised fine-tuning；在 pairwise preference rankings 上训练 reward model；然后用带有 KL penalty 的 PPO 对 reward model 优化，并约束到 SFT policy。一个 1.3B InstructGPT 被偏好胜过 175B GPT-3。这个单一结果，就是 2026 年每个 frontier lab 仍然交付 RLHF-shaped post-training pipeline 的原因。
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy three-stage pipeline)
+**Languages:** Python (stdlib, toy three-stage pipeline), TypeScript
 **Prerequisites:** Phase 10 · 06 (SFT), Phase 10 · 07 (RLHF), Phase 10 · 08 (DPO)
 **Time:** ~45 分钟
 

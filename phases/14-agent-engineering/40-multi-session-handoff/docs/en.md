@@ -3,7 +3,7 @@
 > Session 要结束了。工作还没有结束。handoff packet 是一种 artifact，它把“Agent 工作了一个小时”转化为“下一个 session 在第一分钟就能产出”。要有意设计它，而不是事后补救。
 
 **类型:** Build
-**语言:** Python (stdlib)
+**语言:** Python (stdlib), TypeScript
 **先修:** Phase 14 · 34 (Repo Memory), Phase 14 · 38 (Verification), Phase 14 · 39 (Reviewer)
 **时间:** ~50 分钟
 

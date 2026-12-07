@@ -3,7 +3,7 @@
 > 3D 是 2D-to-3D 借力最强的 modality。2023 年的突破是 3D Gaussian Splatting。2024-2026 年的生成式推进，是在其上叠加 multi-view diffusion + 3D reconstruction，从单个 prompt 或照片生成物体和场景。
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求:** Phase 4 (Vision), Phase 8 · 07 (Latent Diffusion)
 **Time:** ~45 minutes
 

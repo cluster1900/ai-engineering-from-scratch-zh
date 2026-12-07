@@ -3,7 +3,7 @@
 > Track A 的成果。本课程把 gate chain、sandbox、eval harness 和 OTel spans 串接成一个可工作的 Coding Agent，用来修复一个多文件 Python project 中真实的（小型 fixture 规模）bug。这个 agent 是 deterministic policy，不是 LLM；这个替换让课程可复现，并说明 harness 才始终是最关键的部分。contract 完全相同：真实模型可以插入 policy seam。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 25 (verification gates), Phase 19 · 26 (sandbox), Phase 19 · 27 (eval harness), Phase 19 · 28 (observability), Phase 14 · 38 (verification gates), Phase 14 · 41 (workbench for real repos), Phase 14 · 42 (agent workbench capstone)
 **Time:** ~90 minutes
 

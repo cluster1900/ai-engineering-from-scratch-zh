@@ -3,7 +3,7 @@
 > 一个神经元画出一条线。把它们堆叠起来，你就能画出任何东西。
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 01（Math Foundations），Lesson 03.01（The Perceptron）
 **Time:** 约 90 分钟
 

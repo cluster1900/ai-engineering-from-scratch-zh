@@ -3,7 +3,7 @@
 > Voice agents 是 2026 年的一类一等生产级类别。Pipecat 提供基于 Python frame 的 pipeline（VAD → STT → LLM → TTS → transport）。LiveKit Agents 通过 WebRTC 将 AI models 连接到用户。高级技术栈的生产延迟目标会落在端到端 450–600ms。
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 12 (Workflow Patterns)
 **Time:** ~60 minutes
 

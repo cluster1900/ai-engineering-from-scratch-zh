@@ -3,7 +3,7 @@
 > 最小的自我改进循环就位于 rationale 内部。模型生成一段 chain of thought，保留那些得到正确答案的结果，并在这些结果上 fine-tune。这就是 STaR。V-STaR 加入 verifier，让 inference-time selection 更好。Quiet-STaR 把 rationale 下沉到每个 Token。三者都有效。它们都不是魔法：这个循环会保留任何恰好得到正确答案的捷径。
 
 **Type:** 学习
-**Languages:** Python (stdlib, bootstrap-loop 模拟器)
+**Languages:** Python (stdlib, bootstrap-loop 模拟器), TypeScript
 **Prerequisites:** Phase 13 · 01-03 (Reasoning and CoT), Phase 15 · 01 (long-horizon 框架)
 **Time:** ~60 分钟
 

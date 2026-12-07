@@ -3,7 +3,7 @@
 > 有价值的规范应当固定不变量与验证证据，同时对可逆的实现选择保持开放。它是决策的边界契约，而不是按部就班的剧本。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 50
 **Time:** ~75 minutes
 

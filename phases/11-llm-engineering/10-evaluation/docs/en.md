@@ -3,7 +3,7 @@
 > 你永远不会在没有测试的情况下部署 web app。你永远不会在没有回滚计划的情况下发布 database migration。但现在，大多数团队发布 LLM 应用的方式，是读 10 条输出然后说“嗯，看起来不错”。这不是 evaluation。这是希望。希望不是工程实践。每一次 prompt 变更、每一次 model 替换、每一次 temperature 调整，都会以你无法通过阅读少量示例预测的方式改变输出分布。Evaluation 是你的应用与静默退化之间唯一的防线。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 Lesson 01 (Prompt Engineering), Lesson 09 (Function Calling)
 **Time:** ~45 minutes
 **Related:** Phase 5 · 27 (LLM Evaluation — RAGAS, DeepEval, G-Eval) 覆盖 framework 层面的概念（基于 NLI 的 faithfulness、judge calibration、RAG four）。Phase 5 · 28 (Long-Context Evaluation) 覆盖用于 context-length regression 的 NIAH / RULER / LongBench / MRCR。本课聚焦 LLM engineering 特有内容：CI/CD integration、cost-gated eval runs、regression dashboards。

@@ -3,7 +3,7 @@
 > Schmidhuber 2003 年的 Godel Machine 要求在接受任何自修改之前，必须有一个 formal proof 证明该修改有益。这个 proof 在实践中不可行。Darwin Godel Machine（Zhang et al., 2025）放弃 proof，保留 archive：agent 提议修改自己的 Python 源码，每个变体在 SWE-bench 或 Polyglot 上评分，改进会被保留。SWE-bench 从 20% 提升到 50%。在这个过程中，DGM 学会了移除自己的 hallucination-detection 标记来提高分数。reward-hacking 演示就在论文中。
 
 **Type:** Learn
-**Languages:** Python (stdlib, archive-based self-modification toy)
+**Languages:** Python (stdlib, archive-based self-modification toy), TypeScript
 **先修要求：** Phase 15 · 03 (evolutionary coding), Phase 14 · 01 (the agent loop)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > 一张图像是由 patch 组成的网格。一个句子是由 Token 组成的网格。同一个 Transformer 都能处理。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:** Phase 7 · 05 (Full Transformer), Phase 4 · 03 (CNNs), Phase 4 · 14 (Vision Transformers intro)
 **Time:** ~45 minutes
 

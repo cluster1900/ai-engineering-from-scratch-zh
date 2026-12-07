@@ -3,7 +3,7 @@
 > 文档不是照片。PDF、科学论文、发票或手写表单包含 layout、表格、图表、脚注、页眉和语义结构，这些是普通图像理解无法捕获的。VLM 之前的 stack 是一个 pipeline：Tesseract OCR + LayoutLMv3 + 表格抽取 heuristics。VLM 浪潮用 OCR-free models 取代了它——Donut (2022)、Nougat (2023)、DocLLM (2023)——这些 models 能直接输出结构化 markup。到 2026 年，前沿做法已经只是“把 page image 以 2576px native 输入 Claude Opus 4.7”，结构化 markup 输出会自然得到。本课梳理 document AI 的三个时代弧线。
 
 **Type:** Build
-**Languages:** Python (stdlib, layout-aware document parser skeleton)
+**Languages:** Python (stdlib, layout-aware document parser skeleton), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA), Phase 5 (NLP)
 **Time:** ~180 minutes
 

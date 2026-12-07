@@ -3,7 +3,7 @@
 > 在 MCP 之前，在 A2A 之前，有 FIPA-ACL。2000 年，Foundation for Intelligent Physical Agents（FIPA，2005 年成为 IEEE Computer Society 的标准委员会）批准了一种 agent communication language，其中包含二十个 performatives、两种 content languages，以及一组 interaction protocols：contract net、subscribe/notify、request-when。它之所以从工业界淡出，是因为 ontology 开销对 web 来说过于沉重，但 LLM 推动的 multi-agent systems 复兴，正在悄悄地重新实现同样的思想，只是没有 formal semantics：JSON contracts 取代 performatives，natural language 取代 ontologies。本课会认真解读 FIPA-ACL，让你看清 2026 年的 protocol 决策中，哪些是重新发明，哪些是真正的新东西，以及当前浪潮将在哪里重新发现 2000 年代已经解决过的问题。
 
 **Type:** 学习
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 01（Why Multi-Agent）
 **Time:** ~60 分钟
 

@@ -3,7 +3,7 @@
 > 你已经构建过 neurons、layers、networks、backprop、activations、Loss Function、Optimizers、regularization、initialization 和 LR schedules。它们都是分散的独立部件。现在把它们连接成一个 framework。不是 PyTorch。不是 TensorFlow。是你自己的。
 
 **类型:** 构建
-**语言:** Python
+**语言:** Python, TypeScript
 **前置知识:** Phase 03 全部内容（Lessons 01-09）
 **时间:** ~120 分钟
 

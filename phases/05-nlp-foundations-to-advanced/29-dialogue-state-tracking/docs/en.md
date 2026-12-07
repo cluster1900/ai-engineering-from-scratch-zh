@@ -3,7 +3,7 @@
 > “我想要一家北边的便宜餐厅……其实改成中等价位……再加上 Italian。” 三轮对话，三次状态更新。DST 会让 slot-value dict 保持同步，这样预订才能正确执行。
 
 **类型：** Build
-**语言：** Python
+**语言：** Python, TypeScript
 **先修要求：** Phase 5 · 17 (Chatbots), Phase 5 · 20 (Structured Outputs)
 **时间：** 约 75 分钟
 

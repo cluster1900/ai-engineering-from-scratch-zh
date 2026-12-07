@@ -3,7 +3,7 @@
 > Decoder 不再盯着一个压缩摘要费力辨认，而是开始查看整个 source。此后的一切都是 attention 加 engineering。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：** Phase 5 · 09（Sequence-to-Sequence Models）
 **Time:** ~45 分钟
 

@@ -3,7 +3,7 @@
 > 每个生成式模型排行榜都会引用 FID、CLIP score，以及来自人类偏好竞技场的胜率。每个数字都有一种会被有心研究者利用的失效模式。如果你不了解这些失效模式，就无法区分真正的改进和刷分运行。
 
 **类型:** Build
-**语言:** Python
+**语言:** Python, TypeScript
 **先修:** Phase 8 · 01 (Taxonomy), Phase 2 · 04 (Evaluation Metrics)
 **时间:** ~45 minutes
 

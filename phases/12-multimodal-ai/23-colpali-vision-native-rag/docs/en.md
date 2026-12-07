@@ -3,7 +3,7 @@
 > 传统 RAG 会把 PDFs 解析成文本，切成 chunks，Embedding chunks，并存储 Vectors。每一步都会丢失信号：OCR 会丢掉 chart data，chunking 会打断 table rows，text embeddings 会忽略 figures。ColPali（Faysse et al., July 2024）提出了一个更简单的问题：为什么一定要提取文本？直接通过 PaliGemma 对 page image 做 Embedding，使用 ColBERT-style late interaction 做 retrieval，并保留文档携带的所有 layout、figures、fonts 和 formatting signal。已发布 benchmarks 显示：在 visually-rich documents 上，end-to-end accuracy 比 text-RAG 高 20-40%。ColQwen2、ColSmol 和 VisRAG 扩展了这一模式。本课会阅读 vision-native RAG thesis，并构建一个微型 ColPali-like indexer。
 
 **Type:** Build
-**Languages:** Python (stdlib, multi-vector indexer + MaxSim scorer)
+**Languages:** Python (stdlib, multi-vector indexer + MaxSim scorer), TypeScript
 **先修要求：** Phase 11 (LLM Engineering — RAG 基础), Phase 12 · 05 (LLaVA)
 **Time:** ~180 minutes
 

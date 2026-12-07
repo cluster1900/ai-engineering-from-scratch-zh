@@ -3,7 +3,7 @@
 > Voice cloning 会用别人的声音读出你的文本。Voice conversion 会在保留你所说内容的同时，把你的声音改写成别人的声音。两者都依赖同一个分解：把 speaker identity 与 content 分离。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 06 (Speaker Recognition), Phase 6 · 07 (TTS)
 **Time:** ~75 分钟
 

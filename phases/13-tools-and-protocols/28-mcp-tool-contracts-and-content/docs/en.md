@@ -3,7 +3,7 @@
 > 只有当发现、参数、结果、分页以及传输元数据达成统一契约时，工具才能安全地实现自动化。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13, Lessons 07, 09, and 10
 **Time:** ~120 minutes
 

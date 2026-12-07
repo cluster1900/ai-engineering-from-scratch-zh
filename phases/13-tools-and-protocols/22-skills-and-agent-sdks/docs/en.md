@@ -3,7 +3,7 @@
 > Skill 绝非仅仅是换了个更好文件名的长 prompt。它是一个包含了指令、资源和可执行辅助工具的可发现程序包，依照明确的运行时契约载入 agent 的上下文。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 13 · 01 (The Tool Interface), Phase 13 · 05 (Tool Schema Design)
 **Time:** ~90 minutes
 

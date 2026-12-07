@@ -61,7 +61,7 @@ Abbreviations: L17 = phases/12-multimodal-ai/17-video-language-temporal-groundin
 - sample_uniform(num_frames_total, T): CV12/c:7
 - sample_dense(num_frames_total, T, rng=None): CV12/c:16
 - inflate_2d_to_3d(conv2d, time_kernel=3): CV12/c:42
-- multi_vector_search(query, scenes, k=5): C12/c:91
+- multi_vector_search(query, scenes, k=5): C12/c:92
 
 ## 采样、定位、膨胀 (annotated-code, 7 lines)
 - uni = uniform_sample(duration, 8), step * (i + 0.5): L17/c:80, 21-22
@@ -73,7 +73,7 @@ Abbreviations: L17 = phases/12-multimodal-ai/17-video-language-temporal-groundin
 - Conv2Plus1D(3, 16), spatial, bn, act, temporal: CV12/c:106, 80
 
 ## 运行毕业项目 (command-table, 8)
-- python main.py: C12/c:9, 153-162
+- python main.py: C12/c:9, 154-163
 - npm run typecheck: C12/ts/README.md:26
 - npm test: C12/ts/README.md:27, C12/ts/tests/stages.test.ts
 - npm start, self-terminating demo: C12/ts/README.md:28
@@ -87,8 +87,8 @@ Abbreviations: L17 = phases/12-multimodal-ai/17-video-language-temporal-groundin
 - total_budget 32: L17/c:26
 - tol_iou 0.3: L17/c:57
 - time_kernel 3: CV12/c:42
-- RRF 1.0 / (60 + rank + 1): C12/c:104
-- k 5 in multi_vector_search: C12/c:91
+- RRF 1.0 / (60 + rank + 1): C12/c:105
+- k 5 in multi_vector_search: C12/c:92
 - T 8, also 16, 32 or 64: CV12/d:103, CV12/c:86
 
 ## 故障排查 (troubleshooting, 8)

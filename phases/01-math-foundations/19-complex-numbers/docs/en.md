@@ -3,7 +3,7 @@
 > -1 的平方根并不“虚”。它是旋转、频率以及半个信号处理领域的关键。
 
 **Type:** Learn
-**Language:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04（linear algebra, calculus）
 **Time:** ~60 分钟
 

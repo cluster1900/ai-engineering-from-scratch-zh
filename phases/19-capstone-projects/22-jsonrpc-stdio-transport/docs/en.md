@@ -3,7 +3,7 @@
 > model client 与 tool server 之间的 transport 是基于 stdio 的 JSON-RPC。手写一次它，会让你理解每一层 framing 都在付出什么成本。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 lessons 01-07, Phase 14 lesson 01
 **Time:** ~90 minutes
 

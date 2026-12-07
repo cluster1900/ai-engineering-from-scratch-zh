@@ -3,7 +3,7 @@
 > 普通 Autoencoder 先压缩再重构。它会记忆。它不会生成。加入一个技巧 — 强制 code 看起来像 Gaussian — 你就得到一个 sampler。这个单一技巧，也就是 $z = \mu + \sigma \cdot \epsilon$ 的 reparameterization，正是为什么你在 2026 年使用的每个 latent-diffusion 和 flow-matching image model 都在输入端有一个 VAE。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 3 · 07 (CNNs), Phase 8 · 01 (Taxonomy)
 **Time:** ~75 分钟
 

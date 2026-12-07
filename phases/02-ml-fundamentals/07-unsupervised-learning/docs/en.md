@@ -3,7 +3,7 @@
 > 没有标签，没有老师。算法自行发现结构。
 
 **类型:** 构建
-**语言:** Python
+**语言:** Python, TypeScript
 **前置条件:** Phase 1（Norms & Distances、Probability & Distributions）、Phase 2 Lessons 1-6
 **时间:** ~90 分钟
 

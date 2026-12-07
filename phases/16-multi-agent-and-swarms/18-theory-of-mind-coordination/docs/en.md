@@ -3,7 +3,7 @@
 > Li et al. (arXiv:2310.10701) 表明，合作型文本游戏中的 LLM agents 会表现出**涌现式高阶 Theory of Mind** (ToM) —— 推理另一个 agent 对第三个 agent 信念的信念 —— 但由于上下文管理和 hallucination，在长程规划上会失败。Riedl (arXiv:2510.05174) 测量了一个群体中的高阶协同，并发现**只有** ToM-prompt 条件会产生与身份关联的分化和目标导向的互补性；低能力 LLMs 只表现出伪涌现。也就是说，协调涌现依赖 prompt 条件和模型，并不是免费得到的。本课实现一个最小 ToM-aware agent，在有无 ToM prompting 的情况下运行一个合作任务，并按 Riedl 2025 protocol 测量协调差异。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：** Phase 16 · 07 (Society of Mind and Debate), Phase 16 · 17 (Generative Agents)
 **Time:** ~75 minutes
 

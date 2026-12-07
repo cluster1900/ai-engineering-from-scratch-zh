@@ -3,7 +3,7 @@
 > Center for AI Safety（CAIS，San Francisco，由 Hendrycks 和 Zhang 于 2022 年创立）发布了四类风险框架：恶意使用、AI races、组织风险、Rogue AIs，以及 2023 年 5 月关于灭绝风险的声明，该声明由数百名教授和公司领导者签署。CAIS 在 2026 年发布的内容包括：用于 frontier-model 评估的 AI Dashboard、Remote Labor Index（与 Scale AI 合作）、Superintelligence Strategy Paper、AI Frontiers newsletter。另一个不同实体：NIST Center for AI Standards and Innovation（CAISI）—— 面向 US government 的自愿协议与非涉密能力评估，重点关注 cyber、bio 和 chemical-weapons 风险。CAIS 将组织风险列为四类顶层风险之一：安全文化、严格审计、多层防御和信息安全是基础，但经常会为了部署速度而被权衡牺牲。California SB-53 如果签署，将成为 US 第一个州级灾难性风险监管法规。
 
 **类型：** 学习
-**语言：** Python（stdlib，四类风险清单与缓解措施匹配器）
+**语言：** Python（stdlib，四类风险清单与缓解措施匹配器）, TypeScript
 **先修要求：** Phase 15 · 19（RSP），Phase 15 · 20（PF + FSF）
 **时间：** 约 45 分钟
 

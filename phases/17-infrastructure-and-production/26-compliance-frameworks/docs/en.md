@@ -3,7 +3,7 @@
 > 对 2026 年 enterprise deals 来说，multi-framework 覆盖是基本门槛。**EU AI Act**：自 2024 年 8 月 1 日起生效。大多数 high-risk 要求自 2026 年 8 月 2 日起执行。high-risk-system obligations 的罚款最高为 €15M 或全球年营业额的 3%（Art. 99(4)）；prohibited AI practices 的罚款最高为 €35M 或 7%（Art. 99(3)）。如果服务 EU users，则全球适用。**Colorado AI Act**：2026 年 6 月 30 日生效（由 SB25B-004 从 2026 年 2 月延期）— 对 high-risk systems 进行 impact assessments，并赋予申诉 AI decisions 的权利。Virginia 在 credit/employment/housing/education 方面类似。**SOC 2 Type II**：事实上的 B2B AI 要求（fintech 需要 Type II，而不是 Type I）。**GDPR**：已记录的最大 AI-specific fine 是 Dutch DPA 于 2024 年 9 月对 Clearview AI 处以的 €30.5M；Italy 的 Garante 于 2024 年 12 月对 OpenAI 处以 €15M（后来在 2026 年 3 月上诉中被推翻）。推理时的实时 PII redaction 是可辩护标准；post-processing cleanup 不够。**HIPAA**：受医疗保健约束 — 没有 BAA，不能将 PHI 发送给外部 AI services。**PCI-DSS**：AI-interaction-layer 覆盖需要配置 + 合同协议，不会自动满足。**ISO 42001**：新兴 AI governance 标准，正与 ISO 27001 一起成为越来越常见的采购要求。参考 profile：OpenAI 维持 SOC 2 Type 2、ISO/IEC 27001:2022、ISO/IEC 27701:2019、GDPR/CCPA/HIPAA (BAA)/FERPA，以及 ChatGPT payment components 的 PCI-DSS。Cross-framework mapping 可减少 audit fatigue：access controls 映射到 ISO 27001 A.5.15-5.18、GDPR Art. 32、HIPAA §164.312(a)。
 
 **类型：** 学习
-**语言：**（Python 可选 — compliance 是 policy + process，不是 code）
+**语言：**（Python 可选 — compliance 是 policy + process，不是 code）, TypeScript
 **前置要求：** Phase 17 · 25（Security），Phase 17 · 13（Observability）
 **时间：**约 60 分钟
 

@@ -3,7 +3,7 @@
 > Autoregressive decoding 是串行的。每个 Token 都要等待前一个 Token。Speculative Decoding 打破了这条链：一个便宜的模型先 draft N 个 Token，昂贵模型在一次 forward pass 中 verify 全部 N 个 Token。当 draft 正确时，你用一次大的 forward 就完成了 N 次生成。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:** Phase 7 · 07 (GPT Causal LM), Phase 7 · 12 (KV Cache & Flash Attention)
 **Time:** ~60 minutes
 

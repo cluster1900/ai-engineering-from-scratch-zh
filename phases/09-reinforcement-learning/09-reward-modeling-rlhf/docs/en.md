@@ -3,7 +3,7 @@
 > 人类无法为“好的 assistant response”手写 reward function，但他们可以比较两个 responses，并选出更好的那个。把 reward model 拟合到这些比较上，然后用 RL 让 language model 对它优化。Christiano 2017。InstructGPT 2022。这套配方把 GPT-3 变成了 ChatGPT。到 2026 年，它大多正在被 DPO 取代 —— 但 mental model 仍然保留。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 05 (Sentiment), Phase 9 · 08 (PPO)
 **Time:** ~45 分钟
 

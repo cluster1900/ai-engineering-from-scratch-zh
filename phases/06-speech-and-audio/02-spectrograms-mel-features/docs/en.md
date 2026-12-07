@@ -3,7 +3,7 @@
 > Neural Network 不太适合直接消费 raw waveform。它们消费 spectrogram。它们消费 mel spectrogram 的效果更好。2026 年的每个 ASR、TTS 和 audio classifier，成败都取决于这个单一的 preprocessing 选择。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 01 (Audio Fundamentals)
 **Time:** ~45 分钟
 

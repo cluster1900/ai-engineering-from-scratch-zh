@@ -3,7 +3,7 @@
 > Prefill 是 compute-bound；decode 是 memory-bound。在同一块 GPU 上同时运行两者会浪费其中一种资源。Disaggregation 会把它们拆分到独立的资源池，并通过 NIXL（RDMA/InfiniBand 或 TCP fallback）在它们之间传输 KV cache。NVIDIA Dynamo（GTC 2025 发布，1.0 GA）位于 vLLM/SGLang/TRT-LLM 之上，它的 Planner Profiler + SLA Planner 会自动按速率匹配 prefill:decode 比例以满足 SLO。NVIDIA 发布的吞吐提升大致在这个范围内：developer.nvidia.com（2025-06）展示了在 GB200 NVL72 + Dynamo 上，DeepSeek-R1 MoE 在中等延迟区间约 6x 的提升；Dynamo 产品页（developer.nvidia.com，未注明日期）宣称在 GB300 NVL72 + Dynamo 上，相比 Hopper，MoE 吞吐最高可达 50x。“30x”数字是社区对 full-stack Blackwell + Dynamo + DeepSeek-R1 报告的聚合；我们没有找到单一 primary source 明确写着 exactly 30x，所以应把它视为方向性说法。llm-d（Red Hat + AWS）是 Kubernetes-native：prefill / decode / router 作为独立 Services，并针对每个角色使用 HPA。llm-d 0.5 增加了 hierarchical KV offloading、cache-aware LoRA routing、UCCL networking、scale-to-zero。经济性：对多份客户披露的内部汇总表明，在保持 SLA 不变时，从 colocated serving 切换到 Dynamo 的 disaggregated serving，可在 $2M 级别推理支出上节省 30–40%（即 $600-800K/年）；这个具体的 $2M→$600-800K 数字是内部 composite，不是单个已发布 case study，应把它作为数量级锚点，而不是引用参考。短 prompts（<512 tokens，短输出）不足以抵消传输成本。
 
 **Type:** 学习
-**Languages:** Python（stdlib，玩具级 disaggregated-vs-colocated simulator）
+**Languages:** Python（stdlib，玩具级 disaggregated-vs-colocated simulator）, TypeScript
 **Prerequisites:** Phase 17 · 04（vLLM Serving Internals），Phase 17 · 08（Inference Metrics）
 **Time:** ~75 分钟
 

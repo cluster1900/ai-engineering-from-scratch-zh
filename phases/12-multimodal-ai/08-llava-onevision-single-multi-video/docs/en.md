@@ -3,7 +3,7 @@
 > 在 LLaVA-OneVision（Li et al., 2024 年 8 月）之前，开放 VLM 世界有着彼此分离的谱系：用于单图像的 LLaVA-1.5，像 Mantis 和 VILA 这样的多图像模型，以及像 Video-LLaVA 和 Video-LLaMA 这样的视频模型。每一种都赢得了自己的 benchmark，却在其他场景上失败。LLaVA-OneVision 主张，一个单一 curriculum 可以训练一个模型同时主导这三种场景，并且 emergent task-transfer 效应（单图像技能迁移到视频，多图像推理迁移到单图像）胜过多个专家模型之和。这个配方看起来简单得有些迷惑性：一个在不同场景之间保持均衡的视觉 Token 预算，加上一个明确的 curriculum，从单图像推进到 OneVision（多图像）再到视频。本课会解读这个预算、curriculum，以及 emergent behaviors。
 
 **Type:** Build
-**Languages:** Python (stdlib, token budget solver + curriculum planner)
+**Languages:** Python (stdlib, token budget solver + curriculum planner), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA), Phase 12 · 06 (any-resolution)
 **Time:** ~180 minutes
 

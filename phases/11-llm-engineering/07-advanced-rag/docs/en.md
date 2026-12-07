@@ -3,7 +3,7 @@
 > Basic RAG 会检索最相似的 top-k chunk。这对简单问题有效。但面对 multi-hop reasoning、模糊 query 和大规模 corpus 时就会失效。Advanced RAG 是能在 10 个文档上运行的 demo 与能在 1000 万个文档上运行的系统之间的差别。
 
 **类型：** 构建
-**语言：** Python
+**语言：** Python, TypeScript
 **前置要求：** Phase 11, Lesson 06 (RAG)
 **时间：** ~90 分钟
 **相关：** Phase 5 · 23 (Chunking Strategies for RAG) 覆盖了全部六种 chunking 算法：recursive、semantic、sentence、parent-document、late chunking、contextual retrieval，并包含 Vectara/Anthropic benchmark。本课在此基础上继续：hybrid search、reranking、query transformation。

@@ -3,7 +3,7 @@
 > 第一次就返回 "looks good" 的 critic 是坏的。永远返回 "needs work" 的 critic 也是坏的。有意思的 critic 是会收敛的那个，而你必须工程化地实现这种收敛。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 50-53
 **Time:** ~90 minutes
 

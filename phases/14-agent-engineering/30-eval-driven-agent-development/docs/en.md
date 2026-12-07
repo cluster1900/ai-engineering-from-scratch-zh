@@ -3,7 +3,7 @@
 > Anthropic 的指导：“从简单 prompt 开始，用全面评估优化它们，并且只在需要时才添加多步 agentic 系统。”评估不是最后一步。它是驱动 Phase 14 中其他所有选择的外层循环。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 全部内容。
 **Time:** ~60 分钟
 

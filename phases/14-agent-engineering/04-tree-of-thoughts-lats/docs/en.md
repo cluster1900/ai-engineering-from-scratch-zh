@@ -3,7 +3,7 @@
 > 单条 chain-of-thought trajectory 没有回溯空间。ToT（Yao et al., 2023）将 reasoning 变成一棵树，并在每个 node 上进行 self-evaluation。LATS（Zhou et al., 2024）在 Monte Carlo Tree Search 下统一了 ToT、ReAct 和 Reflexion。Game of 24 从 4%（CoT）提升到 74%（ToT）；LATS 在 HumanEval 上达到 92.7% pass@1。
 
 **类型：** Build
-**语言：** Python (stdlib)
+**语言：** Python (stdlib), TypeScript
 **先修：** Phase 14 · 01 (Agent Loop), Phase 14 · 03 (Reflexion)
 **时间：** ~75 分钟
 

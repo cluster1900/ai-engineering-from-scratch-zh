@@ -3,7 +3,7 @@
 > MemGPT 在 2024 年成为 Letta。2026 年的演进加入了两个想法：模型可以直接编辑的离散功能性 memory blocks，以及在 primary agent 空闲时异步整合记忆的 sleep-time agent。这就是将记忆扩展到单次对话之外的方法。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 07 (MemGPT)
 **Time:** ~75 minutes
 

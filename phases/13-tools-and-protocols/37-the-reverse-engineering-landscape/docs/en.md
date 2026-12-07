@@ -3,7 +3,7 @@
 > 五种工具读取同一个目标文件，却给出四种地址、三种基本块计数，以及同一个 switch 的两种答案。本课将构建一套对比框架，厘清这些结果各自的含义。
 
 **Type:** Build
-**Languages:** Python, C, x86-64 汇编, Java（一个 Ghidra 脚本）
+**Languages:** Python, C, x86-64 汇编, Java（一个 Ghidra 脚本）, TypeScript
 **Prerequisites:** Phase 13 · 32（从零构建 ELF）, Phase 13 · 33（反汇编与控制流）, Phase 13 · 34（提升为伪代码）
 **Time:** ~150 分钟
 

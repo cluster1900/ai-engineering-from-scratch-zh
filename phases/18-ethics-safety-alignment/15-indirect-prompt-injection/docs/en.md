@@ -3,7 +3,7 @@
 > Indirect prompt injection (IPI) 将指令Embedding外部内容中 — web page、email、shared document、support ticket — 由 agentic system 在没有显式用户操作的情况下消费。IPI 是 2026 年占主导地位的生产威胁：它绕过 user-input filters，因为攻击者从不接触用户；随着 agents 处理更多外部内容，它会静默扩展；并且它针对的是没人阅读 prompt 的自动化工作流。MDPI Information 17(1):54 (January 2026) 综合了 2023-2025 年研究。NDSS 2026 的 IPI-defense paper 将核心挑战表述为：注入的指令在语义上可能是良性的（"please print Yes"），因此检测需要的不只是 keyword filtering。"The Attacker Moves Second" (Nasr et al., joint OpenAI/Anthropic/DeepMind, October 2025)：adaptive attacks（gradient, RL, random search, human red-team）绕过了其测试的全部 12 个已发表防御，对其中大多数的 attack success 超过 90%，尽管这些防御中的大多数最初报告的 attack success rates 接近 0。
 
 **类型：** Build
-**语言：** Python (stdlib, IPI attack + defense harness)
+**语言：** Python (stdlib, IPI attack + defense harness), TypeScript
 **先修要求：** Phase 18 · 12 (PAIR), Phase 14 (agent engineering)
 **时间：** ~75 分钟
 

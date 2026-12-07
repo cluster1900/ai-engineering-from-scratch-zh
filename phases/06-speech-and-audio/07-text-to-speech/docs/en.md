@@ -3,7 +3,7 @@
 > ASR 将语音反转为文本；TTS 将文本反转为语音。2026 年的技术栈分为三部分：text → Token，Token → mel，mel → waveform。每一部分都有一个适合在笔记本电脑上运行的默认模型。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求:** Phase 6 · 02 (Spectrograms & Mel), Phase 5 · 09 (Seq2Seq), Phase 7 · 05 (Full Transformer)
 **Time:** ~75 minutes
 

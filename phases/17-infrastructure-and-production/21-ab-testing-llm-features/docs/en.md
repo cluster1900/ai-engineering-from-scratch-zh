@@ -3,7 +3,7 @@
 > 传统 A/B Testing 并不是为非确定性的 LLM 构建的。关键区别：evals 回答“模型能完成这项工作吗？”A/B tests 回答“用户在意吗？”两者都必不可少；靠 vibe checks 发布已经结束了。2026 年应该测试什么：prompt engineering（措辞）、model selection（GPT-4 vs GPT-3.5 vs OSS；准确率 vs 成本 vs 延迟）、generation parameters（temperature、top-p）。真实案例：一个 chatbot reward-model 变体带来了 +70% 对话长度和 +30% 留存；Nextdoor AI subject-line 实验在 reward-function 优化后带来了 +1% CTR；Khan Academy Khanmigo 围绕延迟与数学准确率的轴线持续迭代。平台拆分：**Statsig**（2025 年 9 月被 OpenAI 以 $1.1B 收购）—— sequential testing、CUPED、一体化。**GrowthBook** —— open-source、warehouse-native、Bayesian + Frequentist + Sequential 引擎、CUPED、SRM 检查、Benjamini-Hochberg + Bonferroni 校正。你的选择取决于是否偏好 warehouse-SQL，以及“被 OpenAI 收购”对你的组织是否重要。
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy sequential test simulator)
+**Languages:** Python (stdlib, toy sequential test simulator), TypeScript
 **Prerequisites:** Phase 17 · 13 (Observability), Phase 17 · 20 (Progressive Deployment)
 **Time:** ~60 minutes
 

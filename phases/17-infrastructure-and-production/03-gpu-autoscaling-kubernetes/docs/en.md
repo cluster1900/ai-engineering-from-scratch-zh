@@ -3,7 +3,7 @@
 > 是三层，不是一层。Karpenter 动态供给节点（不到一分钟，比 Cluster Autoscaler 快 40%）。KAI Scheduler 处理 gang scheduling、拓扑感知和分层队列 —— 它能避免 7-of-8 的部分分配陷阱：七个节点因为缺一个 GPU 而等待并烧钱。应用层 autoscaler（NVIDIA Dynamo Planner, llm-d Workload Variant Autoscaler）基于推理专用信号扩缩容 —— 队列深度、KV cache 利用率 —— 而不是 CPU/DCGM duty cycle。经典 HPA 陷阱在于 `DCGM_FI_DEV_GPU_UTIL` 是 duty-cycle 测量：100% 可能是 10 个请求，也可能是 100 个。vLLM 会预分配 KV cache memory，所以 memory 永远不会触发 scale-down。本课会教你组合这三层，并避开默认的 Karpenter `WhenEmptyOrUnderutilized` 策略，因为它会在推理过程中终止正在运行的 GPU job。
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy queue-depth autoscaler simulator)
+**Languages:** Python (stdlib, toy queue-depth autoscaler simulator), TypeScript
 **前置要求：** Phase 17 · 02 (Inference Platform Economics), Phase 17 · 04 (vLLM Serving Internals)
 **Time:** ~75 minutes
 

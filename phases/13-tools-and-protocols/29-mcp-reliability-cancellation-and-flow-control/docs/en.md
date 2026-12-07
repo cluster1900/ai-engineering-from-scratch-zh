@@ -3,7 +3,7 @@
 > 请求 ID 只能关联消息。它不能让副作用变得安全，不能让后台工作进程停下来，也不能保护数据流免受慢消费者的拖垮。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13, Lessons 09 and 13
 **Time:** ~120 minutes
 

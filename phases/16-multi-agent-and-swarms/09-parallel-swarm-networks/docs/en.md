@@ -3,7 +3,7 @@
 > 与 supervisor 对比：没有中央 decider。Agents 读取共享 event bus，异步领取工作，并写回结果。LangGraph 明确支持面向去中心化、动态环境的 "Swarm Architecture"。Matrix (arXiv:2511.21686) 将 control flow 和 data flow 都表示为通过 distributed queues 传递的 serialized messages，以消除 orchestrator 瓶颈。权衡很明确：用 determinism 和 traceability 换 scalability。Swarm 适合包含许多独立子问题的任务；不适合需要单一连贯计划的任务。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `threading`, `queue`)
+**Languages:** Python (stdlib, `threading`, `queue`), TypeScript
 **前置要求：** Phase 16 · 05 (Supervisor Pattern), Phase 16 · 04 (Primitive Model)
 **Time:** ~75 minutes
 

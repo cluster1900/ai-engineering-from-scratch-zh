@@ -3,7 +3,7 @@
 > “好好要求模型返回 JSON”即使在前沿模型上，也有 5% 到 15% 的时间会失败。结构化输出通过 Constrained Decoding 缩小了这个差距：模型实际上会被阻止生成任何违反 schema 的 Token。OpenAI 的 strict mode、Anthropic 的 schema-typed tool use、Gemini 的 `responseSchema`、Pydantic AI 的 `output_type`，以及 Zod 的 `.parse`，都是同一个理念的五种表层形式。本课将构建 schema validator 和 strict-mode contract，学习者会在每条生产级 extraction pipeline 中使用它们。
 
 **类型：** 构建
-**语言：** Python（stdlib，JSON Schema 2020-12 子集）
+**语言：** Python（stdlib，JSON Schema 2020-12 子集）, TypeScript
 **前置要求：** Phase 13 · 02（function calling deep dive）
 **时间：** 约 75 分钟
 

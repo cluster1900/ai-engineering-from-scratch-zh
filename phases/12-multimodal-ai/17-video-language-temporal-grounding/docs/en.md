@@ -3,7 +3,7 @@
 > Video 不是一叠照片。一个 5 秒 clip 有因果顺序、动作动词和事件时序，这些是 image model 无法表示的。Video-LLaMA（Zhang et al., June 2023）发布了第一个具备 audio-visual grounding 的开放 video-LLM。VideoChat 和 Video-LLaVA 扩展了这一模式。到 2025 年，Qwen2.5-VL 的 time-aligned M-RoPE 缩小了与 frontier proprietary models 的差距。每个系统都以不同方式解决 temporal tokens：Q-former per clip、concat-pool per frame、time-aligned M-RoPE per token。本课会解读这些模式，构建 uniform-vs-dynamic frame sampler，并在 temporal grounding tasks 上评估。
 
 **Type:** Build
-**Languages:** Python (stdlib, frame sampler + temporal-grounding evaluator)
+**Languages:** Python (stdlib, frame sampler + temporal-grounding evaluator), TypeScript
 **Prerequisites:** Phase 12 · 08 (LLaVA-OneVision)
 **Time:** ~180 minutes
 

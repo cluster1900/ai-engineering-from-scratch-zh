@@ -3,7 +3,7 @@
 > 一个在 simulator 中训练、却在硬件上失败的 policy，本质上是记住了 simulator。Domain randomization、domain adaptation 和 system identification，是让 learned controllers 跨越 reality gap 的三种工具。
 
 **Type:** 学习
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 08 (PPO), Phase 2 · 10 (Bias/Variance)
 **Time:** ~45 分钟
 

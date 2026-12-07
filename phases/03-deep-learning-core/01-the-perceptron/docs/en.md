@@ -3,7 +3,7 @@
 > Perceptron 是 Neural Network 的原子。把它拆开，你会看到 weights、一个 bias，以及一次 decision。
 
 **类型：** 构建
-**语言：** Python
+**语言：** Python, Rust, Julia
 **先修要求：** Phase 1（Linear Algebra 直觉）
 **时间：** ~60 分钟
 

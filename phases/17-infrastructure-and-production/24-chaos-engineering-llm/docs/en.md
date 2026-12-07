@@ -3,7 +3,7 @@
 > 到 2026 年，面向 LLMs 的 Chaos Engineering 已经成为一门独立实践。在 Production 中运行实验前的前置条件：已定义的 SLI/SLO、trace+metric+log observability、automated rollback、runbooks、on-call。Architecture 有四个 planes：control（experiment scheduler）、target（services、infra、data stores）、safety（guards + abort + traffic filters）、observability（metrics + traces + logs）、feedback（进入 SLO adjustments）。Guardrails 是强制要求：如果 daily error-budget burn > 预期的 2x，burn-rate alerts 会暂停实验；suppression windows + trace-ID correlation 会对 alert noise 去重。Cadence：每周小型 canary + SLO review；每月 game day + postmortem；每季度 cross-team resilience audit + dependency mapping。LLM-specific experiments：memory overload、network failures、provider outages、malformed prompts、KV cache eviction storms。Tooling：Harness Chaos Engineering（LLM-derived recommendations、blast-radius downscaling、MCP tool integration）；LitmusChaos（CNCF）；Chaos Mesh（CNCF Kubernetes-native）。
 
 **类型：** 学习
-**语言：** Python（stdlib，toy chaos experiment runner）
+**语言：** Python（stdlib，toy chaos experiment runner）, TypeScript
 **前置条件：** Phase 17 · 23（SRE for AI），Phase 17 · 13（Observability）
 **时间：** 约 60 分钟
 

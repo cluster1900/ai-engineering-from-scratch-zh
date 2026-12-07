@@ -3,7 +3,7 @@
 > Anthropic 的 Constitutional Classifiers、Meta 的 Llama Guard 4、Google 的 ShieldGemma-2、NVIDIA 的 Nemotron 3 Content Safety，以及用于 Multilingual 覆盖的 X-Guard，共同定义了 2026 年的 safety-classifier stack。garak、PyRIT、NVIDIA Aegis 和 promptfoo 成为标准的 adversarial evaluation 工具。NeMo Guardrails v0.12 将它们接入 production pipeline。这个 capstone 会把所有内容连接起来：围绕目标 app 构建 layered safety harness，运行覆盖 6+ 攻击家族的 autonomous red-team agent，并执行一次 constitutional self-critique run，产出可衡量的 harmlessness delta。
 
 **类型：** Capstone
-**语言：** Python（safety pipeline、red team）、YAML（policy configs）
+**语言：** Python（safety pipeline、red team）、YAML（policy configs）, TypeScript
 **先修要求：** Phase 10（从零构建 LLMs）、Phase 11（LLM engineering）、Phase 13（tools）、Phase 14（agents）、Phase 18（ethics、safety、alignment）
 **涉及阶段：** P10 · P11 · P13 · P14 · P18
 **时间：** 25 小时

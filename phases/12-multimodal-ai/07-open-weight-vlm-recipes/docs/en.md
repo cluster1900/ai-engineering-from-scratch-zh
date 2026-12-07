@@ -3,7 +3,7 @@
 > 2024-2026 年的 open-weight VLM 文献是一片 ablation tables 的森林。Apple 的 MM1 测试了 13 种 image encoder、connector 和 data mix 的组合。Allen AI 的 Molmo 证明，详细的人类 captions 胜过 GPT-4V distillation。Cambrian-1 做了 20+ 项 encoder 对比。Idefics2 将五轴 design space 形式化。Prismatic VLMs 在受控 benchmark 上比较了 27 种 training recipes。在这些噪声之中，有一小组结果跨 papers 都成立：image encoder 比 connector architecture 更重要，data mixture 比二者都更重要，而详细的人类 captions 胜过 distilled synthetic data。本课替你读完这些表格。
 
 **Type:** Learn + lab
-**Languages:** Python (stdlib, ablation table parser + recipe picker)
+**Languages:** Python (stdlib, ablation table parser + recipe picker), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA baseline)
 **Time:** ~180 分钟
 

@@ -3,7 +3,7 @@
 > Logistic regression 将一条直线弯成 S-curve，用概率回答是或否的问题。
 
 **类型：** Build
-**语言：** Python
+**语言：** Python, Rust, Julia
 **先修要求：** Phase 2 Lesson 1-2 (What Is ML, Linear Regression)
 **时间：** 约 90 分钟
 

@@ -3,7 +3,7 @@
 > 传统 load testers 并不是为 streaming responses、可变 output lengths、Token 级 metrics 或 GPU 饱和而设计的。大多数团队会被两个陷阱咬住。GIL 陷阱：Locust 的 Token 级测量在 Python GIL 下运行 tokenization，在高并发时会与 request generation 竞争；tokenization backlog 随后会抬高报告的 inter-token latency —— 瓶颈在你的 client，而不是 server。prompt-uniformity 陷阱：循环中的相同 prompts 只测试 Token distribution 上的一个点；真实流量有可变长度和多样的 prefix matches。LLMPerf 用 `--mean-input-tokens` + `--stddev-input-tokens` 修复这一点。2026 年工具映射：LLM 专用工具（GenAI-Perf、LLMPerf、LLM-Locust、guidellm）用于 Token 级准确性；**k6 v2026.1.0** + **k6 Operator 1.0 GA（2025 年 9 月）** —— streaming-aware、Kubernetes-native，通过 TestRun/PrivateLoadZone CRDs 做 distributed 测试，最适合 CI/CD gates；Vegeta 用于 Go constant-rate saturation；Locust 2.43.3 只有配合 LLM-Locust extension 才适用于 streaming。负载模式：steady-state、ramp、spike（autoscaling test）、soak（memory leaks）。
 
 **Type:** Build
-**Languages:** Python (stdlib, toy realistic-prompt generator + latency collector)
+**Languages:** Python (stdlib, toy realistic-prompt generator + latency collector), TypeScript
 **前置要求：** Phase 17 · 08 (Inference Metrics), Phase 17 · 03 (GPU Autoscaling)
 **Time:** ~75 minutes
 

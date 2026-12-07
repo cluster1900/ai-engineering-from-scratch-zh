@@ -3,7 +3,7 @@
 > 2020 年 Kaplan 论文说：模型越大，Loss 越低。2022 年 Hoffmann 论文说：你们训练不足。Compute 会进入两个桶：参数和 Token，而两者的分配并不显然。
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:** Phase 7 · 05 (Full Transformer), Phase 7 · 07 (GPT)
 **Time:** ~45 分钟
 

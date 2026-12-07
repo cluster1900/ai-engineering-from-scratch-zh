@@ -3,7 +3,7 @@
 > 模型的重建结果是附带报告的结论。本课构建评测驱动器，依据你拥有的字节、运行结果和 DWARF，同时为重建与报告评分。
 
 **Type:** Build
-**Languages:** Python, C
+**Languages:** Python, C, TypeScript
 **Prerequisites:** Phase 13 · 35（证据、置信度与未知项）、Phase 13 · 36（重建并证明等价）
 **Time:** ~140 分钟
 

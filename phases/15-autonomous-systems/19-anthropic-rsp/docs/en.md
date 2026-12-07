@@ -3,7 +3,7 @@
 > RSP v3.0 于 2026 年 2 月 24 日生效，取代了 2023 年政策。双层缓解措施：Anthropic 会单方面采取什么行动，以及哪些内容被表述为行业范围建议（包括 RAND SL-4 安全标准）。新增 Frontier Safety Roadmaps 和 Risk Reports，作为常设文档，而不是一次性交付物。删除了 2023 年的暂停承诺。引入 AI R&D-4 阈值：一旦越过该阈值，Anthropic 必须发布一份正面论证，识别未对齐风险和缓解措施。Claude Opus 4.6 未越过该阈值。Anthropic 在 v3.0 公告中表示，“有把握地排除这种情况正变得困难。”SaferAI 将 2023 RSP 评为 2.2；他们将 v3.0 下调至 1.9，使 Anthropic 与 OpenAI 和 DeepMind 一起进入“弱”RSP 类别。定性阈值取代了 2023 年的定量承诺；删除暂停条款是最明显的倒退。
 
 **类型：** 学习
-**语言：** Python（stdlib，RSP 阈值决策引擎）
+**语言：** Python（stdlib，RSP 阈值决策引擎）, TypeScript
 **先修：** Phase 15 · 06（AAR），Phase 15 · 07（RSI）
 **时间：** ~45 分钟
 

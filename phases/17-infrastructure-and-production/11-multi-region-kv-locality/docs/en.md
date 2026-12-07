@@ -3,7 +3,7 @@
 > 对缓存式 LLM inference 来说，round-robin load balancing 是有害的。一个请求如果没有落到持有其 prefix 的节点上，就要支付完整 prefill 成本：长 prompt 上 P50 约 800 ms，而 cache hit 时约 80 ms。到 2026 年，生产模式是 cache-aware router（Rust 写的 vLLM Router、llm-d router），它消费 KV-cache 事件，并基于 prefix-hash 匹配进行路由。近期研究（GORGO）把跨区域网络延迟作为 routing objective 中的显式项。商业化的 "cross-region inference" 产品（Bedrock cross-region inference、GKE multi-cluster gateways）把 inference 当作黑盒处理：它们处理可用性，不处理 TTFT。JPMorgan 和 Mayo Clinic 在 2024 年 11 月进行了 us-east-1 failover，约 22 分钟完成。DR 现实是：32% 的 LLM DR 失败，是因为团队备份了 weights，却忘了 Tokenizer 文件或 quantization configs。
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy prefix-cache-aware router simulator)
+**Languages:** Python (stdlib, toy prefix-cache-aware router simulator), TypeScript
 **Prerequisites:** Phase 17 · 04 (vLLM Serving), Phase 17 · 06 (SGLang RadixAttention)
 **Time:** ~60 minutes
 

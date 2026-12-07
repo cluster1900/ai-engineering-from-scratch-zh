@@ -3,7 +3,7 @@
 > 分块决定了检索器能看到什么。边界一旦错了，没有嵌入模型、重排器或 LLM 能在下游修好损坏。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第 11 阶段课程 04（嵌入）、06（RAG）、07（高级 RAG）；第 19 阶段 B 轨基础（第 20-29 课）
 **Time:** ~90 分钟
 

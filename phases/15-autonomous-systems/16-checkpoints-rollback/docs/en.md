@@ -3,7 +3,7 @@
 > 每一次 graph-state 转换都会持久化。当 worker 崩溃时，它的 lease 会过期，另一个 worker 会从最新的 checkpoint 接手。Cloudflare Durable Objects 会跨数小时或数周保存状态。Propose-then-commit（Lesson 15）为每个动作定义 rollback 计划。动作后验证会闭合这个循环。EU AI Act Article 14 要求高风险系统必须具备有效的人类监督，实践中这意味着 checkpoint 必须可查询，rollback 必须经过演练，audit trail 必须能在 deploy 后继续存在。尖锐的失效模式是：如果没有 idempotency key 和 precondition check，一次 transient failure 之后的 retry 可能会把已经批准的动作重复执行两次。动作后验证正是用来捕获这种情况的。
 
 **Type:** 学习
-**Languages:** Python（stdlib，checkpoint 与 rollback state machine）
+**Languages:** Python（stdlib，checkpoint 与 rollback state machine）, TypeScript
 **Prerequisites:** Phase 15 · 12（Durable execution），Phase 15 · 15（Propose-then-commit）
 **Time:** ~60 分钟
 

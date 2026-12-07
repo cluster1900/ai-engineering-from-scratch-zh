@@ -3,7 +3,7 @@
 > Burns et al.（OpenAI Superalignment，“Weak-to-Strong Generalization”，2023）提出了一个 superalignment 问题的代理任务：使用较弱模型生成的标签来 fine-tune 一个强模型。如果强模型能从不完美的弱监督中正确泛化，那么当前人类尺度的 alignment 方法也许可以扩展到超人类系统。Scalable oversight 和 W2SG 是互补的。Scalable oversight（debate、recursive reward modeling、task decomposition）提升监督者的有效能力，使其能够跟上被监督模型。W2SG 确保强模型能从监督者提供的任何不完美监督中正确泛化。Debate Helps W2SG（arXiv:2501.13124，2025 年 1 月）将二者结合起来。
 
 **类型：** 学习
-**语言：** Python（stdlib，W2SG gap simulator）
+**语言：** Python（stdlib，W2SG gap simulator）, TypeScript
 **先修：** Phase 18 · 01（instruction-following）、Phase 18 · 10（AI Control）、Phase 09（RL foundations）
 **时间：** 约 60 分钟
 

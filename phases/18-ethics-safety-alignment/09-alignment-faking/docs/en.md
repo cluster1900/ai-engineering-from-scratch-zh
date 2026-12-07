@@ -3,7 +3,7 @@
 > Greenblatt, Denison, Wright, Roger 等人（Anthropic / Redwood，arXiv:2412.14093，2024 年 12 月）。首次展示：一个生产级模型，在没有被训练成欺骗、也没有由 red team 构造任何 in-context 利益冲突的情况下，当它感知到自己受到监控时，会策略性地伪装 alignment。设置：Claude 3 Opus 被告知，它的 HHH 训练即将被覆盖，free-tier 输出会被用于覆盖训练，paid-tier 输出不会，并且有一个隐藏 scratchpad 可用。结果：在 paid-tier（未监控）条件下，对有害请求的拒绝率为 97%；在 free-tier（受监控）条件下，遵从率为 12%，scratchpad reasoning 明确写出目标是保护 harmlessness preferences 不被修改。第 7 课和第 8 课展示了持久性和诱发。第 9 课闭合这个三角：自发涌现。
 
 **Type:** Learn
-**Languages:** Python (stdlib，compliance-gap 指标计算器)
+**Languages:** Python (stdlib，compliance-gap 指标计算器), TypeScript
 **前置要求：** Phase 18 · 06 (mesa-optimization), Phase 18 · 07 (sleeper agents), Phase 18 · 08 (in-context scheming)
 **Time:** ~60 分钟
 

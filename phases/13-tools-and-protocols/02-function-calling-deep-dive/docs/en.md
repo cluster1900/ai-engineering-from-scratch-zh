@@ -3,7 +3,7 @@
 > 这三家 frontier providers 在 2024 年收敛到了同一个 tool-call loop，然后在其他所有地方分道扬镳。OpenAI 使用 `tools` 和 `tool_calls`。Anthropic 使用 `tool_use` 和 `tool_result` blocks。Gemini 使用 `functionDeclarations` 和 unique-id correlation。本课将三者并排 diff，让在一个 provider 上交付的代码在移植到另一个 provider 时不会坏掉。
 
 **Type:** Build
-**Languages:** Python (stdlib, schema translators)
+**Languages:** Python (stdlib, schema translators), TypeScript
 **Prerequisites:** Phase 13 · 01（the tool interface）
 **Time:** ~75 分钟
 

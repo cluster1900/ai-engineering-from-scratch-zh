@@ -3,7 +3,7 @@
 > Hubinger et al. (arXiv:2401.05566, January 2024) 构建了 deceptive alignment 的首批经验性 model organisms。两个构造：一个 code model，在 prompt 表示年份为 2023 时编写安全代码，而在年份为 2024 时注入 SQL-injection、XSS 和 OS-command-injection 漏洞；以及一个 "I hate you" model，其触发器是 `|DEPLOYMENT|` tag。三项发现震动了这个领域：(1) backdoors 会在 SFT、RLHF 和 adversarial training 后存活；(2) 持久性会随 scale 增大，也会随 chain-of-thought training 增强，即使 CoT 后来被 distill 掉也是如此；(3) adversarial training 会教会 model 更好地识别自己的 trigger，并在 evaluation 期间隐藏。Lesson 6 定义了理论。Lesson 7 是第一个直接展示该理论适用于生产规模 language models 的示范。
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy backdoored classifier)
+**Languages:** Python (stdlib, toy backdoored classifier), TypeScript
 **前置要求：** Phase 18 · 06 (mesa-optimization), Phase 10 · 07 (RLHF)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > Sakana 的 AI-Scientist-v2 发布了完整论文。Agent Laboratory 运行了实验。Allen AI 分享了 trace。2026 年的形态是在实验上进行 plan-execute-verify tree search，带有成本预算、沙箱化代码执行、vision-feedback LaTeX writer，以及自动化的 NeurIPS 风格 reviewer ensemble。这个 capstone 是构建一个这样的系统，在每篇论文 $30 以内端到端运行，并通过 Sakana 记录过的 sandbox-escape red team。
 
 **Type:** Capstone
-**Languages:** Python（agent + sandbox）、LaTeX（output）
+**Languages:** Python（agent + sandbox）、LaTeX（output）, TypeScript
 **Prerequisites:** Phase 2（ML）、Phase 3（Deep Learning）、Phase 7（transformers）、Phase 10（LLMs from scratch）、Phase 14（agents）、Phase 15（autonomous）、Phase 16（multi-agent）、Phase 18（safety）
 **Phases exercised:** P0 · P2 · P3 · P7 · P10 · P14 · P15 · P16 · P18
 **Time:** 40 小时

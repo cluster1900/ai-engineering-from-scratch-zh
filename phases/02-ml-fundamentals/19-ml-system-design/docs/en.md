@@ -3,7 +3,7 @@
 > 模型只是系统的一部分。设计决定模型预测什么、谁根据预测采取行动、代价是多少，以及失败时如何处理。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 阶段 2，第 09 课（模型评估）和第 13 课（ML 流水线）
 **Time:** 约 110 分钟
 

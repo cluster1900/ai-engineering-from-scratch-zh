@@ -3,7 +3,7 @@
 > Agent 会协商资源、价格、任务分配和条款。2026 年的 benchmark 集合已经很明确：NegotiationArena (arXiv:2402.05863) 显示，LLMs 可以通过 persona manipulation（“desperation”）将收益提升约 20%；"Measuring Bargaining Abilities" (arXiv:2402.15813) 显示，buyer 比 seller 更难，scale 并不能带来帮助；他们的 **OG-Narrator**（deterministic offer generator + LLM narrator）将成交率从 26.67% 提升到 88.88%；Large-Scale Autonomous Negotiation Competition (arXiv:2503.06416) 进行了约 180k 次协商，发现 **chain-of-thought-concealing** agents 通过向对手隐藏推理而获胜；Bhattacharya et al. 2025 基于 Harvard Negotiation Project 指标进行排名，Llama-3 最有效，Claude-3 进攻性最强，GPT-4 最公平。本课实现 Contract Net Protocol（FIPA 的前身，Lesson 02），连接一个 LLM 风格的 buyer/seller，运行 OG-Narrator 风格的分解，并衡量每一种结构选择如何改变成交率。
 
 **类型：** 学习 + 构建
-**语言：** Python (stdlib)
+**语言：** Python (stdlib), TypeScript
 **前置要求：** Phase 16 · 02 (FIPA-ACL Heritage), Phase 16 · 09 (Parallel Swarm Networks)
 **时间：** 约 75 分钟
 

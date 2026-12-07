@@ -3,7 +3,7 @@
 > 仅停留在聊天记录里的纠偏只能修好当前这一次运行。而沉淀进测试、边界策略、示例或工具中的控制机制，则能让每一次后续运行都变得更好。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 37 至 41 课
 **Time:** ~65 分钟
 

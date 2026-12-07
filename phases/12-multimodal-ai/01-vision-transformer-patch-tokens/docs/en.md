@@ -3,7 +3,7 @@
 > 在任何 Multimodal 处理之前，图像都必须变成 Transformer 可以处理的 Token 序列。2020 年的 ViT 论文用 16x16 像素 patch、线性投影和位置 Embedding 回答了这个问题。五年后，每一个 2026 年 frontier model（Claude Opus 4.7 原生 2576px、Gemini 3.1 Pro、Qwen3.5-Omni）仍然从这里开始 — encoder 从 ViT 变成 DINOv2 再到 SigLIP 2，加入了 register tokens，位置方案变成了 2D-RoPE，但这个原语保留了下来。本课会端到端阅读 patch-token pipeline，并用 stdlib Python 构建它，让 Phase 12 后续内容对“visual Token”有一个具体的心智模型。
 
 **Type:** Learn
-**Languages:** Python (stdlib, patch tokenizer + geometry calculator)
+**Languages:** Python (stdlib, patch tokenizer + geometry calculator), TypeScript
 **Prerequisites:** Phase 7 (Transformers), Phase 4 (Computer Vision)
 **Time:** ~120 分钟
 

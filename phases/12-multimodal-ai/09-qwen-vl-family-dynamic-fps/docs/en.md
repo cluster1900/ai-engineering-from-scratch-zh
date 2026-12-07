@@ -3,7 +3,7 @@
 > Qwen-VL family — Qwen-VL (2023)、Qwen2-VL (2024)、Qwen2.5-VL (2025)、Qwen3-VL (2025) — 是 2026 年最有影响力的开放 vision-language model 谱系。每一代都做出了一个决定性的架构押注，并在十二个月内被开放生态的其他项目复制：通过 M-RoPE 实现原生动态分辨率、带绝对时间对齐的 dynamic-FPS sampling、ViT 中的 window attention，以及结构化 agent 输出格式。到 Qwen3-VL 时，这套配方已经稳定下来：一个支持原生宽高比输入的 2D-RoPE-ViT encoder，一个将其接入大型 Qwen3 language base 的 MLP projector，以及把 OCR、grounding 和 agent 行为作为一等目标的训练阶段。本课按时间顺序阅读这个 family，让你理解每个旋钮为什么在那里。
 
 **Type:** Learn
-**Languages:** Python (stdlib, M-RoPE encoder + dynamic-FPS sampler)
+**Languages:** Python (stdlib, M-RoPE encoder + dynamic-FPS sampler), TypeScript
 **Prerequisites:** Phase 12 · 06 (patch-n'-pack)
 **Time:** ~120 minutes
 

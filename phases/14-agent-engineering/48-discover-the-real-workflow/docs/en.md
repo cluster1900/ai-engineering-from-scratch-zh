@@ -3,7 +3,7 @@
 > 真实的需求从来不会老老实实坐在会议室里等你来“收集”。它们零散散落于人们的实际动作、变通手段、历史记录以及各种分歧之中。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 47 课
 **Time:** ~70 分钟
 

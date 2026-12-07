@@ -3,7 +3,7 @@
 > 如果您无法同时对检索和答案进行评分，则无法运送系统。两者不是相同的指标，并且相同的提示在不同的轴上失败。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第11期第06课（RAG）、10（评估）；第 19 阶段 Track B 基础（第 20-29 课）；第 19 阶段课程 64, 65, 66, 67
 **Time:** ~90 分钟
 

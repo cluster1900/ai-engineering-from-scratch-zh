@@ -3,7 +3,7 @@
 > 看不到真实 command output 的 Agent 只能猜。feedback runner 会把 stdout、stderr、exit code 和 timing 捕获为结构化记录，供下一轮读取。这样 Agent 就能根据事实反应，而不是根据自己对事实的预测反应。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：** Phase 14 · 32 (Minimal Workbench), Phase 14 · 35 (Init Script)
 **Time:** ~50 minutes
 

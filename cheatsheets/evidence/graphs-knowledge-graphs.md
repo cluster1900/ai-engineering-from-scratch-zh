@@ -17,9 +17,9 @@ Abbreviations: G = phases/01-math-foundations/21-graph-theory, EL = phases/05-nl
 - add_edge(u, v, weight=1.0): Gc:11
 - bfs(graph, start) returns order, distances: Gc:56, G/d:292-306
 - connected_components(graph): Gc:89
-- spectral_clustering(graph, k=2): Gc:100
-- message_passing(graph, features, weight_matrix): Gc:142
-- pagerank(graph, damping=0.85, max_iter=100, tol=1e-6): Gc:153
+- spectral_clustering(graph, k=2): Gc:102
+- message_passing(graph, features, weight_matrix): Gc:152
+- pagerank(graph, damping=0.85, max_iter=100, tol=1e-6): Gc:163
 - np.linalg.eigvalsh(L), ascending: G/d:344, 348
 
 ## 用 numpy 做谱划分 (annotated-code)

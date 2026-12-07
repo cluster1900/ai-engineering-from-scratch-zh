@@ -3,7 +3,7 @@
 > Waveforms 是 raw signal。Spectrograms 是表示形式。Mel features 是适合 ML 的形式。每个现代 ASR 和 TTS pipeline 都会走过这层阶梯，而第一阶就是理解 sampling 和 Fourier。
 
 **类型：** 学习
-**语言：** Python
+**语言：** Python, TypeScript
 **前置要求：** Phase 1 · 06 (Vectors & Matrices), Phase 1 · 14 (概率分布)
 **时间：** ~45 分钟
 

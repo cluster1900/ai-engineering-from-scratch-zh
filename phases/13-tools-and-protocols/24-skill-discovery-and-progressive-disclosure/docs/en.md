@@ -3,7 +3,7 @@
 > 一个 skill 在其正文被加载之前就已经发挥作用了。它的名称和描述在目录中赢得一席之地；而其更深层次的文件只有在任务实际触及它们时，才有资格进入上下文。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 13 · 22 (Agent Skills: Portable Contract and Runtime Boundary)
 **Time:** ~105 minutes
 

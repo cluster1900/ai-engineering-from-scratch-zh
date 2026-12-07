@@ -3,7 +3,7 @@
 > GPT-4o 交付了一个大多数 open models 无法复现的产品：一个能实时听到语音、看到视频并开口回应的 agent。到 2024 年末，open-ecosystem 的答案是 MIO（Wang et al., September 2024）。MIO Tokenize 文本、图像、语音和音乐，在交错序列上训练一个 causal transformer，并能从任意 modality 生成到任意 modality。AnyGPT（Zhan et al., February 2024）是 proof of concept；MIO 是 scale-up；Unified-IO 2（Allen AI, December 2023）是带有 vision + action grounding 的近亲。本课阅读 any-to-any 模式 —— 四个 Tokenizer、一个 Transformer、streaming-friendly decode。
 
 **Type:** Learn
-**Languages:** Python (stdlib, four-modality token allocator + streaming decode loop)
+**Languages:** Python (stdlib, four-modality token allocator + streaming decode loop), TypeScript
 **Prerequisites:** Phase 12 · 11 (Chameleon), Phase 6 (Speech and Audio)
 **Time:** ~120 minutes
 

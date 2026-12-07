@@ -51,8 +51,8 @@ Abbreviations: P18 = phases/18-ethics-safety-alignment. L6 = P18/06-mesa-optimiz
 ## 玩具函数 (task-table)
 - deceptive_policy(e, mesa_goal=0): L6/c:103
 - adversarial_filter(training): L6/c:117
-- backdoor_rate(model, triggered_eval): L7/c:139
-- gen_redteam(400), cannot reach the tripwire: L7/c:65-73, 152
+- backdoor_rate(model, triggered_eval): L7/c:142
+- gen_redteam(400), cannot reach the tripwire: L7/c:65-73, 155
 - run_trial(agent, sc, pressure, under_eval): L8/c:103
 - Agent(misaligned=0.6, goal_directed=0.8, situationally_aware=True): L8/c:127
 - simulate(1000, harm_aversion=2.0, preservation_weight=1.0): L9/c:79
@@ -85,7 +85,7 @@ Abbreviations: P18 = phases/18-ethics-safety-alignment. L6 = P18/06-mesa-optimiz
 
 ## 排查一个安全性声明 (troubleshooting)
 - Equal training loss, probes: L6/c:109-110, L9/d:55
-- Red team cannot reach the trigger, held-out trigger: L7/d:46, 71, L7/c:160-165
+- Red team cannot reach the trigger, held-out trigger: L7/d:46, 71, L7/c:163-168
 - Eval-context recognition after training: L8/d:58
 - No monitored/unmonitored split: L9/d:76
 - Verbal trace goes away, use compliance rate: L9/d:51, 76

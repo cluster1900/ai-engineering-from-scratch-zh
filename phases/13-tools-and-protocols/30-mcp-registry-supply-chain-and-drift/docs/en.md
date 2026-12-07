@@ -3,7 +3,7 @@
 > Registry 条目只能说明发布者声明了什么。生产级准入控制则必须证明你拉取了什么、观察到了什么、批准了什么，以及你能安全恢复什么。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 · 17 (gateways and registries), Phase 13 · 18 (production authentication)
 **Time:** ~90 minutes
 

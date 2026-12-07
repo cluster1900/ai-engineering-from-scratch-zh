@@ -3,7 +3,7 @@
 > 服务端不能因为正常路径在某个 SDK 中碰巧跑通就自称一致合规。真正的一致性体现在原始线路上、版本边界间、穿透中间代理时，以及面临回滚的时刻。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 · 09 (transports), Phase 13 · 17 (gateways), Phase 13 · 30 (registry admission)
 **Time:** ~100 minutes
 

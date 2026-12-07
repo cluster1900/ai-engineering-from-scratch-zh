@@ -3,7 +3,7 @@
 > 编码智能体（Coding Agent）能极其迅速地实现一个清晰的任务。它同样能极其迅速地实现一个模糊的任务。两者的速度完全一样，但代价却天差地别。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 31 课与第 36 课
 **Time:** ~60 分钟
 

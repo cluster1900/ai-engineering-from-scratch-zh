@@ -3,7 +3,7 @@
 > 一个 skill 可以提出一项操作建议。但只有宿主能够授权它，只有隔离边界能够约束它，且只有验证机制能够判断它是否真正起效。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 13 · 25 (Skill Invocation and Routing), Phase 13 · 15 (MCP Security I)
 **Time:** ~120 minutes
 

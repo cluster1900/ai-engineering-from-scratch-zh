@@ -3,7 +3,7 @@
 > 通过集中式 vault（HashiCorp Vault、AWS Secrets Manager、Azure Key Vault）消除 Secrets 蔓延。绝不要把凭证存放在 config files、VCS 中的 env files、spreadsheets 里。优先使用 IAM roles，而不是 static keys；CI/CD 使用 OIDC。AI-gateway pattern 是 2026 年的解决方案：apps → gateway → model provider，gateway 在运行时从 vault 拉取凭证。在 vault 中轮换后，所有 apps 会在几分钟内获取更新，不需要 redeploy，也不需要在 Slack 里问“谁有新 key”。Rotation policy ≤90 days；每次 commit 都用 TruffleHog / GitGuardian / Gitleaks 扫描。Zero-trust：MFA、SSO、RBAC/ABAC、short-lived tokens、device posture。PII scrubbing 使用 entity recognition，在转发前屏蔽 PHI/PII；consistent tokenization（Mesh approach）把敏感值映射到稳定 placeholder，让 LLM 保留代码/关系语义。Network egress：LLM services 位于专用 VPC/VNet subnet，只 whitelist `api.openai.com`、`api.anthropic.com` 等；阻止所有其他 outbound。2026 年的事故驱动因素：Vercel supply-chain attack，通过被攻破的 CI/CD credentials 泄露了数千个 customer deployments 的 env vars。
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy PII-scrubber + audit-log writer)
+**Languages:** Python (stdlib, toy PII-scrubber + audit-log writer), TypeScript
 **Prerequisites:** Phase 17 · 19 (AI Gateways), Phase 17 · 13 (Observability)
 **Time:** ~60 minutes
 

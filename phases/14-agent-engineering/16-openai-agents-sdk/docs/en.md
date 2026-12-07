@@ -3,7 +3,7 @@
 > OpenAI Agents SDK 是基于 Responses API 构建的轻量级 multi-agent framework。五个 primitives：Agent、Handoff、Guardrail、Session、Tracing。Handoff 是名为 `transfer_to_<agent>` 的 tools。Guardrail 会在 input 或 output 上触发。Tracing 默认开启。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 06 (Tool Use)
 **Time:** ~75 minutes
 

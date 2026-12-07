@@ -3,7 +3,7 @@
 > Floating point 是一个有泄漏的抽象。它会在训练过程中咬你一口，而且你不会提前察觉。
 
 **Type:** Build
-**Language:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04
 **Time:** ~120 分钟
 

@@ -3,7 +3,7 @@
 > 将一个 frontier coding model 与演化循环和可机器检查的 evaluator 配对。让循环运行足够久。它会发现一种 4x4 复数 Matrix 乘法过程，只使用 48 次标量乘法，这是 56 年来首次超越 Strassen。它还找到了一种 Google 范围内的 Borg 调度 heuristic，在生产环境中恢复了约 0.7% 的集群计算资源。这个架构刻意保持朴素。收益来自 evaluator 的严谨性。
 
 **Type:** Learn
-**Languages:** Python (stdlib, evolutionary-loop toy)
+**Languages:** Python (stdlib, evolutionary-loop toy), TypeScript
 **Prerequisites:** Phase 15 · 01（长周期 framing），Phase 15 · 02（self-taught reasoning）
 **Time:** 约 60 分钟
 

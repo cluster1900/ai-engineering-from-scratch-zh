@@ -3,7 +3,7 @@
 > Full Attention 是一个圆。每个 Token 都能看到每个 Token，而内存为此付出代价。三种变体改变这个圆的形状，并收回一半成本。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:** Phase 7 · 02 (Self-Attention), Phase 7 · 03 (Multi-Head), Phase 7 · 12 (KV Cache / Flash Attention)
 **Time:** ~60 minutes
 

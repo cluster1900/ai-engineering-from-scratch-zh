@@ -3,7 +3,7 @@
 > Information Theory 衡量 surprise。Loss functions 建立在它之上。
 
 **Type:** Learn
-**Language:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lesson 06 (Probability)
 **Time:** ~60 分钟
 

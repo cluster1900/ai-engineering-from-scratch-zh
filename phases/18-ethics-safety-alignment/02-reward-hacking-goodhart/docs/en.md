@@ -3,7 +3,7 @@
 > 任何足够强、能够最大化 proxy reward 的 Optimizer，都会找到 proxy 与你真正想要的东西之间的 gap。Gao et al.（ICML 2023）给出了它的 scaling law：proxy reward 上升，gold reward 先达到峰值再下降，而这个 gap 会随着相对初始 policy 的 KL divergence 增大，并且可以用 closed form 拟合。Sycophancy、verbosity bias、不忠实的 chain-of-thought、evaluator tampering 不是彼此分离的问题。它们是同一个问题穿着不同外衣。
 
 **Type:** Learn
-**Languages:** Python (stdlib, proxy-vs-gold-reward simulator)
+**Languages:** Python (stdlib, proxy-vs-gold-reward simulator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 10 · 07 (RLHF)
 **Time:** ~60 分钟
 

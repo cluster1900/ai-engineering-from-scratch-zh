@@ -3,7 +3,7 @@
 > 停止估计 value。直接 parameterize policy，计算 expected return 的 Gradient，然后沿上坡方向更新。Williams (1992) 用一个 theorem 写清了它。这也是 PPO、GRPO 以及每个 LLM RL loop 存在的原因。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 03 (Backpropagation), Phase 9 · 03 (Monte Carlo), Phase 9 · 04 (TD Learning)
 **Time:** ~75 分钟
 

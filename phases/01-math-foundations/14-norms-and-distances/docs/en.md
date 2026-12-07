@@ -3,7 +3,7 @@
 > 你的距离函数定义了什么叫“相似”。选错了，下游的一切都会出问题。
 
 **Type:** Build
-**Language:** Python
+**Languages:** Python, TypeScript
 **前置要求：** Phase 1，Lessons 01 (Linear Algebra Intuition)，02 (Vectors, Matrices & Operations)
 **Time:** ~90 分钟
 

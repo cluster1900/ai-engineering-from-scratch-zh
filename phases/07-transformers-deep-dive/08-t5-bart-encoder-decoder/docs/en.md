@@ -3,7 +3,7 @@
 > Encoder 负责理解。Decoder 负责生成。把它们重新组合在一起，就得到一个专为 input → output 任务构建的模型：翻译、总结、改写、转录。
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:** Phase 7 · 05 (Full Transformer), Phase 7 · 06 (BERT), Phase 7 · 07 (GPT)
 **Time:** ~45 minutes
 

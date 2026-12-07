@@ -3,7 +3,7 @@
 > 一个 dense 70B Transformer 会为每个 Token 激活所有参数。一个 671B MoE 每个 Token 只激活 37B 参数，却在所有 benchmark 上胜过它。稀疏性是这个十年最重要的 scaling 思想。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:** Phase 7 · 05 (Full Transformer), Phase 7 · 07 (GPT)
 **Time:** ~45 minutes
 

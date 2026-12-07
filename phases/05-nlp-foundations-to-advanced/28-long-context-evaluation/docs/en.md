@@ -3,7 +3,7 @@
 > Gemini 3 Pro 宣称拥有 10M tokens 的 context。在 1M tokens 下，8-needle MRCR 降到 26.3%。宣称 ≠ 可用。Long-context evaluation 会告诉你正在上线的 model 的实际容量。
 
 **类型：** 学习
-**语言：** Python
+**语言：** Python, TypeScript
 **先修要求：** Phase 5 · 13（Question Answering）、Phase 5 · 23（Chunking Strategies）
 **时间：** 约 60 分钟
 
