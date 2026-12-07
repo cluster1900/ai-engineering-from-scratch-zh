@@ -3,7 +3,7 @@
 > 在本课程中,你将解开其视觉代币 预算与训练课程. 在本课程中,你将亲自构建代币 预算求解器和课程规划器,了解为什么单图技术能够迁移到视频. 在LLaVA-OneVision等2024年8月之前,将VLM世界在单图中处理单图像,多图像和视频任务.
 
 **Type:** Build
-**Languages:** Python (stdlib, token budget solver + curriculum planner)
+**Languages:** Python (stdlib, token budget solver + curriculum planner), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA), Phase 12 · 06 (any-resolution)
 **Time:** ~180 minutes
 

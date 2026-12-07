@@ -3,7 +3,7 @@
 > 2026年的边界产品是多模特代理:它能读取截图,点击按,浏览网页UI,填写表格,并端到端完成工作流程.SeeClick 和 CogAgent(2024) 证明了GUI基准的原始性.Ferret-UI 增加了移动性.ChartAgent 引入用于图表的视觉工具使用.VisualWebArena 和 AgentVista(2026) 是边界的基准,即使是Gemini 3 Pro 和 Claude Opus 4.7 在AgentVista的艰难任务上也只有约30%分数.本石汇总的第12期的主线:高分辨率VLM) 推理带领取工具的使用.LLM) ️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️
 
 **Type:** Capstone
-**语言：**字符串 (stdlib、行动方案+代理循环骨架)
+**语言：**字符串 (Python) 类型:
 **Prerequisites:** Phase 12 · 05（LLaVA）、Phase 12 · 09（Qwen-VL JSON）、Phase 14（Agent Engineering）
 **Time:** 约 240 分钟
 

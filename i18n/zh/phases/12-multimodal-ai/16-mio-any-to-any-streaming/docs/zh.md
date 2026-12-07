@@ -3,7 +3,7 @@
 > 交付了大多数开放模型 无法复制的产品:一个能实时听到语音、看视频并开口回应的代理──到2024年底,开放生态系统的答案是MIO(Wang等等,2024年9月) ・MIO 代币化文本、图像、语音和音乐,在交错序列上训练一个因果变革器,并能从任意模式生长到任意模式──任何GPT等,Zhan等,2024年2月) 是概念的证明;MIO 是扩展;统一的IO 2(Allen AI,2023年12月) 是带有视觉+行动的近亲. 本课阅读任何模式  四个代币化器、一个变革式友好的编码.
 
 **Type:** Learn
-**Languages:** Python (stdlib, four-modality token allocator + streaming decode loop)
+**Languages:** Python (stdlib, four-modality token allocator + streaming decode loop), TypeScript
 **Prerequisites:** Phase 12 · 11 (Chameleon), Phase 6 (Speech and Audio)
 **Time:** ~120 minutes
 

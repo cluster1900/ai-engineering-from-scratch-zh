@@ -3,7 +3,7 @@
 > 2024-2026年开放权重VLM文献是一张废除表的森林──果的MM1测试了13种图像编码器、连接器和数据组合──艾伦AI的Molmo证明,详细的人类标题 胜过GPT-4V蒸──Cambrian-1做了20多项编码器对五比──Idefics2将轴设计空间 形式化──普利斯马टिकVLM在受控基准上比较27种培训食谱──在这些噪音中,有一小组跨论文都成立:图像编码器比连接器架构更重要,课程数据组合比二者更重要,而详细的人类标题 胜过蒸的合成数据──这些你替换的数据表都读完毕──
 
 **Type:** Learn + lab
-**Languages:** Python (stdlib, ablation table parser + recipe picker)
+**Languages:** Python (stdlib, ablation table parser + recipe picker), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA baseline)
 **Time:** ~180 分钟
 

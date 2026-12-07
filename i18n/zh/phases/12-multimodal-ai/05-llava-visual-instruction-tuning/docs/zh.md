@@ -3,7 +3,7 @@
 > LLaVA(2023年4月) 是地球上最多复制的多元架构. 它使用2层MLP取代BLIP-2的Q-Former,使用简单的代币连接,取代了Flamingo的关闭交叉关注,并通过158k条视觉指导转换上练习,这些数据由GPT-4从纯文本标题中生成.
 
 **类型：**构建
-**语言：**编程程序:
+**语言：**编程:Python,TypeScript,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Python,Py
 **先修：**阶段12 · 02(CLIP),阶段11(LLM工程 教学调整)
 **时间：**时间: 180 分钟
 

@@ -3,7 +3,7 @@
 > 梅伦 和 Emu3 把全部筹码押在离散代币上.它们能工作,但量化瓶很明显:图像质量将在低于连续空间扩散 模型的位置进入平台期.转移.Meta,Zhou等.2024年8月) 押相反的方向:保持图像连续,完全消除VQ-VAE,并使用两个损失 训练一个变压器.文本代币使用下一个代币预测.图像补丁使用流量匹配 /扩散损失.
 
 **Type:** Build
-**Languages:** Python（stdlib，MNIST-scale 玩具双 loss trainer）
+**Languages:** Python（stdlib，MNIST-scale 玩具双 loss trainer）, TypeScript
 **Prerequisites:** Phase 12 · 11（Chameleon），Phase 8（Generative AI）
 **Time:** ~180 minutes
 

@@ -3,7 +3,7 @@
 > 根据"深心的弗拉明戈"的描述,模型就能在没有任何渐进步骤的情况下生成新图像的标题. 它是:插入到结的跨层之间的跨层注意力,并带着学习的门,从零开始,因此LLM文本能力在初始化时可以保留.
 
 **Type:** Learn
-**Languages:** Python (stdlib, gated cross-attention + Perceiver resampler demo)
+**Languages:** Python (stdlib, gated cross-attention + Perceiver resampler demo), TypeScript
 **Prerequisites:** Phase 12 · 03 (BLIP-2 Q-Former)
 **Time:** ~120 minutes
 

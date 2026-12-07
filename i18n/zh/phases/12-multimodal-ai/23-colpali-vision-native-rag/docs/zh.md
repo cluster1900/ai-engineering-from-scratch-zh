@@ -3,7 +3,7 @@
 > 传统RAG会把PDF解析成文本,切成块,嵌入块,并存储矢量──每一步都会丢失信号:OCR会丢失图表数据,切断表列,文字嵌入会忽略数字──ColPali(Faysse等,2024年7月) 提出了一个更简单的问题:为什么必须提取文本?直接通过PaliGemma对页面图像做嵌入,使用ColBERT式的晚交互做取,并保留档案带来的所有布局,图像,字体和格式化信号──发布已有的标志显示:在视觉丰富的文档上,结尾准确度比高高RAG高20%-40%──ColQwenS 和ColRAG 展现这一模式──阅读本书阅读,构建一个微型文档,并构建一个微型文档的视觉.
 
 **Type:** Build
-**Languages:** Python (stdlib, multi-vector indexer + MaxSim scorer)
+**Languages:** Python (stdlib, multi-vector indexer + MaxSim scorer), TypeScript
 **先修要求：**第十一阶段 (LLM工程  RAG 基础),第十二阶段 · 05 (LLaVA)
 **Time:** ~180 minutes
 

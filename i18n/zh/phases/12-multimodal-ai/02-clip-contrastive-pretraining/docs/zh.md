@@ -3,7 +3,7 @@
 > 开放AI的CLIP(2021) 证明了足以驱动接下来的五年核心思想:只使用杂的Web图像标题对和一个反驳损失,把图像编码器和文本编码器与同一个矢量空间相齐.零监督标签.
 
 **Type:** Build
-**Languages:** Python（stdlib，InfoNCE + sigmoid loss 实现）
+**Languages:** Python（stdlib，InfoNCE + sigmoid loss 实现）, TypeScript
 **Prerequisites:** Phase 12 · 01（ViT patches），Phase 7（Transformers）
 **Time:** ~180 分钟
 

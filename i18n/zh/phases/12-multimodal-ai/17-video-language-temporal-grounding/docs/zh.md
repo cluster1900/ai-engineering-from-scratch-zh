@@ -3,7 +3,7 @@
 > 视频不是一叠照片――一个5秒片 有因果序列、动作动词和事件时序,这些是图像模型 无法表示的――视频-LLaMA(等,2023年6月) 发布了第一个具有音频视觉基层的开放视频-LLM――视频聊天和视频-LLaVA 扩大了这一模式――到2025年,Qwen2.5VL的时间一致 M-RoPE 缩小了与边境专有模型的差距――每个系统都以不同的方式解决时间代币:Q-former per clip、concat-pool per clip、时间一致 M-RoPE per token──本课程将解读这些模式,构建反动态模样器,并评估时间基层上的工作.
 
 **Type:** Build
-**Languages:** Python (stdlib, frame sampler + temporal-grounding evaluator)
+**Languages:** Python (stdlib, frame sampler + temporal-grounding evaluator), TypeScript
 **Prerequisites:** Phase 12 · 08 (LLaVA-OneVision)
 **Time:** ~180 minutes
 

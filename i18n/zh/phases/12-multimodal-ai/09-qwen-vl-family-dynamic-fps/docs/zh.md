@@ -3,7 +3,7 @@
 > 文-VL家族 文-VL (2023)、Qwen2-VL (2024)、Qwen2.5-VL (2025)、Qwen3-VL (2025) 是2026年最具影响力的开放视觉语言模型谱系系──每一代人做出了决定性的结构押注,并在12个月内复制了开放生态的其他项目:通过M-RoPE实现原生态态分辨率、带绝对完整的动态FPS样本测试、ViT中关注窗口,以及输出形式化代理.到Qwen3-VL课时,这个配方已经稳定:一个支持生态宽度高输入的2D-ViT编码器,将其连接到大型M-RoPE语言的MLP中,以及让您理解这个过程中的每个阶段的行为,以及如何进行训练.
 
 **Type:** Learn
-**Languages:** Python (stdlib, M-RoPE encoder + dynamic-FPS sampler)
+**Languages:** Python (stdlib, M-RoPE encoder + dynamic-FPS sampler), TypeScript
 **Prerequisites:** Phase 12 · 06 (patch-n'-pack)
 **Time:** ~120 minutes
 

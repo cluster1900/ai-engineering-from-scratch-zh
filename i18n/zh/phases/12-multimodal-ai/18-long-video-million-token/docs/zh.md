@@ -3,7 +3,7 @@
 > 一个1小时的4K视频,24FPS,通过补丁和嵌入后,将产生约6000万个代币. 一个转录后的2小时播客单集是30,000个代币. 一部长篇蓝光电影,即使使用激进的聚合压缩,也会有数亿个代币.Google的双胞胎1.5月 (三月2024年) 启动了这个时代,能够在小时级视频中可靠地完成针头在堆中召回.LWM (Liu et al.,2024年2月) 展示了环球关注的扩展路径.
 
 **Type:** Build
-**Languages:** Python (stdlib, needle-in-haystack simulator + agentic-retrieval router)
+**Languages:** Python (stdlib, needle-in-haystack simulator + agentic-retrieval router), TypeScript
 **Prerequisites:** Phase 12 · 17 (video temporal tokens)
 **Time:** ~180 minutes
 

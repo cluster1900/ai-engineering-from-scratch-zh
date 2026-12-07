@@ -3,7 +3,7 @@
 > 在任何多模拟处理之前,图像都必须变成变压器可处理的代币序列.2020年ViT论文使用16x16像素补丁,线性投影和位置嵌入 回答了这个问题.五年后,每一个2026年边境模型都用了Claude Opus 4.7 原生 2576px,Gemini 3.1 Pro,Qwen3.5-Omni) 仍然从这里开始编码器从ViT 变成DINOv2 再 SigLIP 2,加入注册代币,位置变成2D-RoPE,但这个原始语言保留下来.本课程到端阅读补丁管道,并使用Stdlib Python 构建它,让第12期 后续内容对视觉代币有一个具体的心智模型.
 
 **Type:** Learn
-**Languages:** Python (stdlib, patch tokenizer + geometry calculator)
+**Languages:** Python (stdlib, patch tokenizer + geometry calculator), TypeScript
 **Prerequisites:** Phase 7 (Transformers), Phase 4 (Computer Vision)
 **Time:** ~120 分钟
 

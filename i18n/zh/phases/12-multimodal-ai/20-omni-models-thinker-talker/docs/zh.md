@@ -3,7 +3,7 @@
 > GPT-4o在2024年5月的产品演示之所以具有冲击力,不是因为底层模型,而是因为产品形态:一个语音界面,你说话,模型看到摄像头看到的内容,并在250ms内使用语音回应.
 
 **Type:** Build
-**Languages:** Python（stdlib，streaming pipeline 延迟模拟器 + VAD 循环）
+**Languages:** Python（stdlib，streaming pipeline 延迟模拟器 + VAD 循环）, TypeScript
 **Prerequisites:** Phase 12 · 19（audio-LLMs），Phase 12 · 16（any-to-any）
 **Time:** ~180 分钟
 

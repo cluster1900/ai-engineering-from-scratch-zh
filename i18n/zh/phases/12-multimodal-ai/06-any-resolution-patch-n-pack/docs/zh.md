@@ -3,7 +3,7 @@
 > 真实图像不是224x224的正方形.收据是 1:3,图表是16:9,医学扫描可能是4096x4096,手机截图是9:19:5。2024年前的VLM 答案把所有内容的尺寸变化成固定正方形丢失让OCR、文档理解和高分辨率场景解析真正可用的信号──NaViT(Google,2023) 展示了可用区块横角掩盖将可变分辨率补丁包装成单个变压器批量──Qwen2-VL的M-RoPE(2024) 完全取消绝对位置表.
 
 **Type:** Build
-**Languages:** Python (stdlib, patch packer + block-diagonal mask)
+**Languages:** Python (stdlib, patch packer + block-diagonal mask), TypeScript
 **Prerequisites:** Phase 12 · 01 (ViT patches), Phase 12 · 05 (LLaVA)
 **Time:** ~120 minutes
 

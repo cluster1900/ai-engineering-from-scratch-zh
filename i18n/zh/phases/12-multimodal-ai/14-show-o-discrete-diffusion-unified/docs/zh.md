@@ -3,7 +3,7 @@
 > 转移混合连续和离散表示──显示-o(Xie等, 2024 年 8 月)走的是另一条路:文字代币 使用因果下代币预测,图像代币 使用 MaskGIT 思路下面罩式离散传播──二者都位于一个带混合注意力面具的变压器中──结果是一个背骨、每种模式 一个代币化器、一个损失式配方(下一个代币扩展到面罩式预测) 上统一 VQA、文字到图像、涂料和混合模式生成──本课讲解 展示-o 设计:为什么面罩式离散传播是一种并行、和少数步的图像,并将其与转移式 E3 相比较.
 
 **Type:** Learn
-**Languages:** Python (stdlib, masked-discrete-diffusion sampler)
+**Languages:** Python (stdlib, masked-discrete-diffusion sampler), TypeScript
 **Prerequisites:** Phase 12 · 13 (Transfusion)
 **Time:** ~120 minutes
 

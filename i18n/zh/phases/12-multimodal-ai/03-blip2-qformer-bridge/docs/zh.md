@@ -3,7 +3,7 @@
 > 通过跨度关注冷的ViT特性,然后直接插入冷的LLM的输入流程. 188M 参数的桥接将ViT-g/14 连接到最大11B的Flan-T5-XXL的冷的LLM. 到2026年,每个基于适配器的VLM  MiniGPT-4 BLIPL•LaVA的近亲都是其后代.
 
 **Type:** Build
-**Languages:** Python (stdlib, cross-attention + learnable-query demo)
+**Languages:** Python (stdlib, cross-attention + learnable-query demo), TypeScript
 **前置要求:**转换器 (转换器)
 **Time:** ~180 minutes
 

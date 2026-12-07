@@ -3,7 +3,7 @@
 > 在InternVL3之前,每个开源VLM都遵循相同的三步配方:拿一个在数亿文字代币上训练的文本LLM,接上一个视觉编码器,然后细节调整接处.这能工作,但会产生调整债务:文本LLM已经把完整的预训预算花在纯文本上,没有原生理解视觉代币.当你加入视觉时,把LLM必须重新学习如何视觉输入和自己的文本推理 关联,同时也不能忘记文本能力.
 
 **Type:** Learn
-**Languages:** Python (stdlib, training-corpus mixer)
+**Languages:** Python (stdlib, training-corpus mixer), TypeScript
 **Prerequisites:** Phase 12 · 05, Phase 12 · 07 (recipes)
 **Time:** ~120 minutes
 
