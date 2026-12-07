@@ -1,6 +1,6 @@
 # Servidores autogestidos 选择  llama.cpp, Ollama, TGI, vLLM, SGLang
 
-> 2026 ano, quatro motores orientados para a inferência de autotúdio.**llama.cpp**Em CPU  modelo 支持最广,对量化和 threading 拥有完全控制──**Ollama**É um programa de instalação de comando desenvolvido em blocos de computadores, em comparação com llama.cpp 慢约15-30% ((Go + CGo + HTTP serialization), em classe de produção 差 3x **TGI 于 2025 年 12 月 11 日进入维护模式** Apenas se fazem correções de bugs, o rendimento bruto é de cerca de 10% mais lento que o vLLM, mas no passado, em termos de observabilidade e integração do ecossistema HF, geralmente é o nível de topo.**vLLM**É uma versão de um novo PyTorch 2.10  RTX Blackwell SM120  H200 otimização.**SGLang**É muito mais rápido que o computador, mas não é muito mais fácil de usar. É muito mais fácil de usar. É muito mais fácil de usar.
+> O motor de seleção depende do hardware, da dimensão e do ecossistema, e não da lista de classificação.**llama.cpp**Em CPU  modelo 支持最广,对量化和 threading 拥有完全控制──**Ollama**É um programa de instalação de ordem no bloco de desenvolvimento; antes de entrar em produção, por favor, primeiro compareça-o em seu próprio hardware com o desempenho do llama.cpp、vLLM.**TGI 于 2025 年 12 月 11 日进入维护模式** Apenas se fazem correções de bugs, o rendimento bruto é de cerca de 10% mais lento que o vLLM, mas no passado, em termos de observabilidade e integração do ecossistema HF, geralmente é o nível de topo.**vLLM** 版本代频繁:v0.15.1(2026 年 2 月) é um edição de correção de RTX Blackwell(SM120) revisada, posteriormente lançada em 2026  11 月 v0.34.0。**SGLang**É um dos principais recursos para o desenvolvimento de um sistema de processamento de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computadores de computador de computador de computador de computador de computador de computador de computador de (CPC) (CPC.
 
 **Type:** Learn
 **Languages:** Python (stdlib, engine-decision tree walker)
@@ -24,9 +24,9 @@ Em 2026, a seleção de árvores é importante: primeiro ver hardware, depois ve
 | Engine | Best for | Notes |
 |--------|----------|-------|
 | **llama.cpp** | CPU / edge / minimal deps / 最广 model 支持 | CPU 上最快，完全控制 |
-| **Ollama** | Dev laptops、单用户、一条命令安装 | 比 llama.cpp 慢 15-30%；生产 throughput 差距 3x |
+| **Ollama** | Dev laptops、单用户、一条命令安装 | 面向单机设计；投入类生产负载前请先实测基准 |
 | **TGI** | HF ecosystem、regulated industries | **2025 年 12 月 11 日维护模式** |
-| **vLLM** | 通用生产、100+ 用户 | 广泛的生产默认选择；v0.15.1 2026 年 2 月 |
+| **vLLM** | 通用生产、100+ 用户 | 广泛的生产默认选择；v0.34.0（2026 年 11 月） |
 | **SGLang** | Agentic 多轮、prefix-heavy workloads | 生产中有 400,000+ GPUs |
 
 ### 硬件 decisão prioritária
@@ -39,7 +39,7 @@ Em 2026, a seleção de árvores é importante: primeiro ver hardware, depois ve
 
 **NVIDIA Blackwell (B200 / GB200)**→ TRT-LLM é o líder de produção (Fase 17 · 07)。vLLM 和 SGLang 紧随其后。
 
-**Apple Silicon (M-series)**→ llama.cpp(Metal) ・ Ollama foi fechado em relação a ele
+**Apple Silicon (M-series)**→ llama.cpp(Metal) ・ Ollama foi fechado em seu embutido.
 
 ###  规模其次决策
 
@@ -84,9 +84,9 @@ Fase 17 · 01(hiperscalers gerenciados) 、· 02(plataformas de inferência) 覆
 ### Você deve lembrar-se de números
 
 - TGI 维护模式:2025 年 12 月 11 日。
-- VLLM v0.15.1:2026 年 2 月;PyTorch 2.10;Blackwell SM120 支持──
+- VLLM v0.15.1:2026 年 2 月,包含 RTX Blackwell(SM120)修复;v0.34.0:2026 年 11 月。
 - SGLang 生产足迹: 400.000+ GPUs
-- O rendimento de Ollama é de 15-30% lento, a produção é de 3x.
+- Ollama 相对 llama.cpp ou vLLM: não há um único número de base base, por favor, teste em seu próprio hardware.
 
 
 ```figure

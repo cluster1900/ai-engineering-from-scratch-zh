@@ -1,6 +1,6 @@
-# 面向 Prefix-Heavy Workloads 的 SGLang 与 RadixAttention
+# Prefixo-Cache Servindo  RadixAttention 与 KV 复用
 
-> SGLang vai armazenar o cache KV como um mesmo, recursos utilizáveis, e armazenar em árvore de radix. Em Llama 3.1 8B, com GPUs de 1K com GPT, o vLLang alcança cerca de 16.200 tok/s, enquanto o vLLM alcança cerca de 12.500, vantagem de cerca de 29%. Em prefixos RAG pesados, essa vantagem pode chegar a 6.4x, em caixas de clonagem de voz, em alta taxa de carga de trabalho superior a 86% da taxa de lançamento de projetos de tecnologia do LinkedIn, já está em risco de desaparecer em 400.000 de horas.
+> Para usar o cache KV como armazenamento em árvore de radix, um recurso de repetição, o modo de regularização também irá mudar com a mudança: diferente do FCFS vLLM 默认的FCFS(first-come, first-served) estratégia, cronista consciente de cache 会优先处理有更长共享预先的请求本质上是深度第一 radix traversal,让热分支保持留在HBM中.`fcfs`, para activar a maior anterior  regulação de correspondência precisa ser claramente especificada `--schedule-policy lpm`(segundo SGLang v1.0.0 验证,2026年12月) ⋅ seu artigo em várias missões de base base em relação a 2023 ⋅ base line sistemas alcançaram um aumento máximo de 6,4x de throughput, taxa de cachação de entre 50% a 99% ⋅ de acordo com SGLang 官方文档, sua operação em mais de 400.000 blocos de GPU ⋅ emperada em, quando prefixo de encomenda não coincide, o lucro em em encomendas é o de engenheiros ⋅杆──
 
 **Type:** Learn
 **Languages:** Python (stdlib, toy radix-tree cache + cache-aware scheduler)
@@ -14,7 +14,7 @@
 - Dizer que 6.4x esse número é real, e não uma disciplina de ordens rápidas.
 
 ## 问题
-经典服务 会将每个请求的提示 当作不透明──即使5000 RAG 请求都以同一个2000-Token系统提示加同一个检索序言 开头,vLLM也会对这个2000-Token预写填5000次──GPU 一次又一次地做同样工作──
+ sem prefixo cache  motor de serviço vai colocar cada pedido de prompt quando não é transparente inteiro. Até mesmo 5.000 RAG solicitações são feitas com o mesmo 2.000-Token sistema de prompt, com um preâmbulo de recuperação  abre, ele também vai preencher este prefixo de 2.000-Token 5.000 vezes, deixando GPU uma e outra vez fazer o mesmo trabalho.
 
  observar conclusão é:agentic 和 RAG workloads 几乎总是共享长的预写.
 
@@ -27,7 +27,7 @@ O desafio está na programação. Se dois pedidos compartilham o prefixo de 2000
 
 árvore de radix(trie compacto) armazenamento Sequências de Tokens。 cada nó ▌tem um intervalo de Tokens, bem como blocos KV calculados para esse intervalo。
 
-```
+```text
 root
  |- "You are a helpful assistant..."  (2,000 tokens, 124 KV blocks)
       |- "Context: <doc A>..."        (500 tokens, 31 blocks)
@@ -49,19 +49,23 @@ FCFS  violaram estes dois pontos ⋅ Compartilhar 2.000 Token requisites ⋅ Em 
 
 ### Você deve lembrar-se de referência números
 
-- Llama 3.1 8B、H100、ShareGPT 1K Instruções:SGLang ~ 16.200 tok/s, em relação a vLLM ~ 12.500(cerca de 29% 优势) ⋅
-- Prefixo RAG-pesado ((seme sistema + 相同doc, variação de questão):SGLang 上最高可达 6.4x。
-- Cargas de trabalho de clonagem de voz: 86,4% taxa de acessos de prefixos-cache.
-- As taxas de produção de clientes SGLang: depende da disciplina imediata, para 50-99%.
-- 2026 já está implantado em mais de 400.000 GPUs.
+Além da última, os dados seguintes são de SGLang 论文 ((arXiv:2312.07104), que foram testados em relação aos resultados comparativos do sistema de linha de base de 2023:
+
+- Em um trabalho que cobre as tarefas de agente (control, logical, logical, few-shot, JSON, code, RAG, waterline, and many rounds of dialogue) a máxima realização é de 6,4x.
+- A taxa de hits de cache nessas tarefas base é de 50% a 99%. A agendamento de cache-consciente pode atingir em média 96% da taxa de melhores resultados teóricos.
+- Em Chatbot Arena por um mês em linha de serviço: LLaVA-NeXT-34B A taxa de vida de vida de Vicuna-33B chegou a 52,4%, Vicuna-33B a 74,1%, fazendo com que o primeiro Token de Vicuna-33B 延迟平均下降 1.7x.
+- Em comparação com a versão atual do VLLM, não há um número de base de dados de uma mão digno de ser lembrado.
+- Segundo o SGLang 文档(2026年 12月查阅), já existem mais de 400.000 blocos de GPUs 运行 SGLang。
 
 ### Ordenar 陷
 
-6.4x Este número depende da ordem de modelo de pedido de pedido. Se o seu cliente em certas solicitações forçar a criação de um pedido de pedido.`[system, tools, context, history, question]`, entre outros pedidos ,`[system, context, tools, history, question]`, árvore não consegue encontrar prefixo compartilhado. Para humanos parece-se com algo compartilhado. Para árvore radix, são duas sequências diferentes.
+Para obter os benefícios desta quantidade, a condição é manter um pedido de modelo de pedido de pedido de pedido.`[system, tools, context, history, question]`, entre outros pedidos ,`[system, context, tools, history, question]`, árvore não consegue encontrar prefixo compartilhado. Para humanos parece-se com algo compartilhado. Para árvore radix, são duas sequências diferentes.
 
 工程师的杆: Seu modelo de prompt é o cache key. Fixação de ordem. Coloque todos os imutáveis conteúdos.
 
-O caso real do estudo: mover conteúdo dinâmico  mover prefixo cachéable, fazer uma vez a taxa de impacto de cache de implementação  através de uma mudança de 7%  aumentar para 74% 
+O experimento de dissi­mimento no artigo explica as razões: uma taxa de hits de cache mais elevada traz maior tamanho de lote válido, maior pronóstico e menor atraso.
+
+Um exemplo público: ProjectDiscovery 发文称, apenas através da mudança de transferência de conteúdo em movimento para armazenamento, assim que a taxa de hit de cache de sua implantação aumentou de 7% para 74%.
 
 ### RadixAttention Win Where,输 Where
 
@@ -71,17 +75,17 @@ Ganhos:
 - 带长系统提示 的聊天──
 - 具有重复 preámbulos de voz / visão cargas de trabalho。
 
-Perde ((voltar para o nível de VLLM de rendimento):
+Perde ((no cópico de uso comum):
 - Use unique prompts of single-shot generation ((completamento de código、 não há sistema de prompts de chat aberto)。
 - Cada pedido dá um conteúdo único 交错插入 prefixo de pedidos dinâmicos。
 
 ### Por que é um cronograma  problema, não apenas kernel  problema
 
-Você pode fazer reutilização de KV  implementar em um truque de kernel. SGLang's insight is, only when the regulator lets hot branch  keep resident 时,reuse 才会有收益.
+Você pode fazer reutilização de KV  implementar em um truque de kernel. SGLang 洞见是, apenas quando o ajustador deixar o ramo quente 保持 resident 时,reuse 才会有收益.
 
 ### Interações com o VLLM
 
-Estes dois sistemas não são uma competição rigorosa.`--enable-prefix-caching`O diferencial se reduziu, mas não desapareceu completamente, toda a pilha de SGLang é radix-primeira; o VLLM é posteriormente conectado para cima de onde vai.
+Estes dois sistemas não são uma concorrência rigorosa, e ambos apoiam o pre缓存.`--enable-prefix-caching`Introduziu o Caching Automático de Prefixos; em versões anteriores, apenas se o modelo for suportado em modo emérito em v0.34.0 验证,2026 年 11 月;`--no-enable-prefix-caching`Pode ser fechado) ―― Diferente entre os dois: vLLM irá colocar cada bloco KV com todo o conteúdo de sua frente em cadeia hash, repete o prompt 开头最长的一段完整块; seu调度器默认为先来先服务 (FCFS) ・SGLang 则使用基杆树索引缓存;它默认的`--schedule-policy`É o mesmo.`fcfs`(conforme v1.0.0 验证,2026 年 12 月), enquanto `--schedule-policy lpm`O uso de pré-fixos reutiliza-los, por exemplo, para a utilização de pré-fixos.`--schedule-policy lpm`测试 SGLang; para não haver padrões de prefixos fortes, o VLLM é normalmente uma escolha comum.
 
 
 ```figure
@@ -89,7 +93,7 @@ roofline
 ```
 
 ## Use-o
-`code/main.py` implementar um cache KV de brinquedo radix-tree, bem como um com duas estratégias de cronograma:FCFS e cache-consciente.
+`code/main.py` implementar um cache KV de brinquedo radix-tree, bem como um cronista com duas estratégias:FCFS e cache-aware── permite que a mesma carga de trabalho seja separada através de ambos os operadores, relatar a taxa de acidente do prefixo-cache e o delta de rendimento──, para depois executar uma ordem de carga de trabalho, demonstrando como o pre duplo uso de receita se desmorona──
 
 O [Inside an LLM Serving GPU](https://aiengineeringfromscratch.com/inside-an-llm-serving-gpu?workload=shared&shared=4096)A máquina mostrou o cache do radix em uma única verdadeira operação L4 ⋅ apresentação. Quatro grupos cada um tem um prompt de sistema de 4,096 tokens. O primeiro pedido de um grupo calcula o seu prompt.
 
@@ -120,4 +124,4 @@ O [Inside an LLM Serving GPU](https://aiengineeringfromscratch.com/inside-an-llm
 - [SGLang documentation](https://sgl-project.github.io/) RadixAttention 和 agendamento 细节──
 - [SGLang paper — 高效编程 Large Language Models (arXiv:2312.07104)](https://arxiv.org/abs/2312.07104) design referência。
 - [LMSYS blog — SGLang with RadixAttention](https://www.lmsys.org/blog/2024-01-17-sglang/) referência numeral e racionalização do agendador。
-- [vLLM — Prefix Caching](https://docs.vllm.ai/en/latest/features/prefix_caching.html) vLLM  própria realização de radix-like, para comparar
+- [vLLM — Automatic Prefix Caching](https://docs.vllm.ai/en/latest/features/automatic_prefix_caching/) vLLM 基于哈希的前缓存实现(cada bloco KV 生成一个与其前链式关联的哈希), para comparar。

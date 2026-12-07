@@ -81,7 +81,7 @@ Canary gates Cada 5-15 minutos de inspeção uma vez, depende especificamente do
 
 ### A/B 步骤是可选的
 
-Se o novo modelo 明显不同( diferentes comportamentos、 diferentes curvas de custo、 diferentes tomes), em canary 通過後以 50% fazer teste A/B──
+Se o novo modelo 明显不同( diferentes comportamentos、 diferentes curvas de custos、 diferentes tomes), em canário 通過后以 50% fazer A/B test。 Se é apenas uma versão melhorada do mesmo comportamento, quando canário gates 通過后可直接推进到 100%。
 
 ### Você deve lembrar-se de números
 

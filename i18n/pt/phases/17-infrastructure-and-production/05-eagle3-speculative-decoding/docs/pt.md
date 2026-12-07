@@ -34,7 +34,7 @@ A descodificação especulativa aproveitou essa diferença. Usou um modelo de pr
 
 Os tokens rejeitados não desaparecerão, eles forçarão o primeiro token rejeitado a realizar o segundo alvo em frente. Em alfa  reduzir para 0,4 de carga de trabalho, você deve pagar o custo de revisão, bem como re-rollar.
 
-Alpha 会随着工作负载变化. Em ShareGPT 风格的通用聊天天, com o treinamento ShareGPT 训练的EAGLE-3 能达到0.6-0.8──在域特定流量中,在通用数据训练的草案头会降至0.4-0.6──训练域特定草案头可以恢复 alfa;相比于目标细节调整,这是一个轻量、快速的训练任务──
+Alpha 会随着工作负载变化──在 ShareGPT 风格的通用聊天天,使用 ShareGPT 训练的EAGLE-3 能达到0.6-0.8──在域特定流量中,使用通用数据训练的草案头会降至0.4-0.6──训练域特定草案头可以恢复 alpha;与目标细节调整相比,这是一个轻量、快速的训练任务──Phase 7 · 16 和Phase 10 · 15 及以上)  0.85 及以上)                                                                                                                                                                                                  
 
 ### A ÁGuila 代际一览
 
