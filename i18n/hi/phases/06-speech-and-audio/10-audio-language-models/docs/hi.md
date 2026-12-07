@@ -3,7 +3,7 @@
 > 2026 के ऑडियो-भाषा मॉडल में ध्वनि + पर्यावरण ध्वनि + संगीत पर विचार किया जा सकता है। Qwen2.5-Omni-7B MMAU-Pro में GPT-4o Audio 水平 पर पहुंचता है।
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 04 (ASR), Phase 12 · 03 (Vision-Language Models), Phase 7 · 10 (Audio Transformers)
 **Time:** ~45 分钟
 

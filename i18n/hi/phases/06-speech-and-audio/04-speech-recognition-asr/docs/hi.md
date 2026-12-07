@@ -3,7 +3,7 @@
 > 语音识别 प्रत्येक समय चरण में ध्वनि वर्गीकरण का आयोजन करता है, फिर एक समझदार अंग्रेजी और静音 के क्रम मॉडल द्वारा उन्हें एक साथ जोड़ता है।
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 02 (Spectrograms & Mel), Phase 5 · 08 (用于文本的 CNNs & RNNs), Phase 5 · 10 (Attention)
 **Time:** ~45 分钟
 

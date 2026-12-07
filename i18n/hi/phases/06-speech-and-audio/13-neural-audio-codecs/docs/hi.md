@@ -3,7 +3,7 @@
 > 2026 के साल के ध्वनिका उत्पादन लगभग सभी टोकन हैं। EnCodec、SNAC、Mimi 和 DAC 会将连续波形转换为变体 可以预测的离散序列──语义-विरोध- ध्वनिका टोकन 拆分, यानी पहला कोडबुक 作为语义, शेष作为 ध्वनिका,是自变体自来音频领域最重要的结构转变──
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 02 (Spectrograms), Phase 10 · 11 (Quantization), Phase 5 · 19 (Subword Tokenization)
 **Time:** ~60 minutes
 

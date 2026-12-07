@@ -3,7 +3,7 @@
 > 2024-2026 साल में फिर से परिभाषित किया गया语音 AI。मोशी  एक एकल मॉडल जारी किया गया है, जिसे 200 ms के साथ 延迟同时听和说。Hibiki 逐块完成 भाषण-भाषा 翻译。两者都放弃了ASR → LLM → TTS पाइपलाइन,转向基于Mimi Codec Token的统一全双重架构──这是新的参考设计──
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 13 (Neural Audio Codecs), Phase 6 · 11 (Real-Time Audio), Phase 7 · 05 (Full Transformer)
 **Time:** ~75 分钟
 

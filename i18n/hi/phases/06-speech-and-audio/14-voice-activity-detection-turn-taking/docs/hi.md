@@ -3,7 +3,7 @@
 > प्रत्येक आवाज एजेंट की सफलता दो निर्णयों पर निर्भर करती हैः उपयोगकर्ता अभी बोल रहा है या नहीं, तथा वे क्या बोल चुके हैं?
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 11（Real-Time Audio），Phase 6 · 12（Voice Assistant）
 **Time:** ~45 分钟
 

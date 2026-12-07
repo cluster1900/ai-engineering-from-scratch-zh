@@ -3,7 +3,7 @@
 > 无法衡量东西,就无法发布──本课为每种音频任务命名 2026年的指标:ASR(WER、CER、RTFx)、TTS(MOS、UTMOS、SECS、WER-on-ASR-round-trip)、ऑडियो-भाषा(MMAU、LongAudioBench)、音乐(FAD、CLAP)以及说话人(EER)──也包括用于对比的排行列──
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 04, 06, 07, 09, 10; Phase 2 · 09 (Model Evaluation)
 **Time:** ~60 minutes
 
