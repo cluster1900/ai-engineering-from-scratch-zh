@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 工程生态全景图 - 从零开始的 AI 工程</title>
+  <meta name="description" content="一份开放的 AI 工程工具生态地图，涵盖开源与闭源工具，按职责分类并关联对应免费课程。提交一个 Pull Request 即可收录你的工具。">
+  <link rel="canonical" href="https://aiengineeringfromscratch.com/landscape.html">
+  <link rel="alternate" type="text/markdown" href="https://aiengineeringfromscratch.com/llms.txt">
+  <meta property="og:title" content="AI 工程生态全景图 · 从零开始的 AI 工程">
+  <meta property="og:description" content="开放的 AI 工程工具生态地图，涵盖开源与闭源工具，提交一个 PR 即可收录。">
+  <meta property="og:image" content="https://aiengineeringfromscratch.com/og/page/landscape.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AI 工程生态全景图 - 从零开始的 AI 工程">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aiengineeringfromscratch.com/og/page/landscape.png">
+  <meta name="twitter:image:alt" content="AI 工程生态全景图 - 从零开始的 AI 工程">
+  <meta property="og:url" content="https://aiengineeringfromscratch.com/landscape.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:title" content="AI 工程生态全景图 · 从零开始的 AI 工程">
+  <meta name="twitter:description" content="开放的 AI 工程工具生态地图，涵盖开源与闭源工具，提交一个 PR 即可收录。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20260824a">
+  <link rel="stylesheet" href="landscape.css">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body class="ls-body">
+  <a href="#main" class="skip-link">跳到正文</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon" aria-hidden="true"></span> AI / FROM SCRATCH
+      </a>
+      <nav class="header-nav">
+        <a href="index.html#contents">目录</a>
+        <a href="catalog.html">课程目录</a>
+        <a href="roadmap.html">学习路线</a>
+        <a href="glossary.html">术语表</a>
+        <a href="about.html">关于</a>
+        <a href="https://github.com/cluster1900/ai-engineering-from-scratch-zh" target="_blank" rel="noopener" class="header-github">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.4 3-.405 1.02.005 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          <span class="star-count" data-loading="true" aria-label="GitHub 星标">…</span>
+        </a>
+      </nav>
+      <button class="search-toggle" type="button" data-cmd-palette
+        aria-label="搜索 (⌘K)" title="搜索 (⌘K)">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+      </button>
+      <button class="theme-toggle" id="themeToggle" aria-label="切换主题" type="button">
+        <span class="theme-icon" id="themeIcon">N</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="ls-main" id="main">
+    <article class="ls-page">
+      <div class="ls-hero">
+        <div class="ls-hero-top">
+          <div class="ls-hero-copy">
+            <div class="ls-eyebrow">生态全景 · 开放数据位于 <a href="https://github.com/cluster1900/ai-engineering-from-scratch-zh/tree/main/landscape" target="_blank" rel="noopener">landscape/</a></div>
+            <h1>AI 工程生态全景图</h1>
+            <p class="ls-lede">AI 工程师常用的开源与闭源工具全景地图，按职责分组，并关联讲解其底层原理的免费课程。点击任意工具查看详情。</p>
+          </div>
+          <div class="ls-actions">
+            <a class="ls-button ls-button-primary" href="#add">提交你的工具</a>
+            <a class="ls-button" href="#rules">收录规则</a>
+          </div>
+        </div>
+        <div class="ls-band">
+          <dl class="ls-stat" id="landscapeStat"></dl>
+          <aside class="ls-promo" aria-labelledby="promoTitle">
+            <div class="ls-promo-copy">
+              <div class="ls-promo-eyebrow">免费开放生态图谱，维护自</div>
+              <h2 id="promoTitle">AI Engineering from Scratch 中文版</h2>
+              <p>带你亲手从零实现这张地图上各类工具的开源课程。<strong><span id="promoLessons">500+</span> 节课</strong>、<strong><span id="promoPhases">20</span> 个阶段</strong>，完全免费。</p>
+            </div>
+            <div class="ls-promo-actions">
+              <a class="ls-button ls-button-star" href="https://github.com/cluster1900/ai-engineering-from-scratch-zh" target="_blank" rel="noopener">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
+                GitHub 点赞
+                <span class="ls-star-count" data-gh-stars="cluster1900/ai-engineering-from-scratch-zh" data-loading="true"></span>
+              </a>
+              <a class="ls-button" href="catalog.html">开始学习课程</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="ls-toolbar">
+        <input class="ls-search" id="landscapeSearch" type="search" placeholder="搜索工具名称或描述" aria-label="搜索工具">
+        <div class="ls-chips" id="landscapeCategories"></div>
+        <div class="ls-segment" role="group" aria-label="开源类型">
+          <button type="button" data-license="all" aria-pressed="true">全部</button>
+          <button type="button" data-license="open" aria-pressed="false">开源</button>
+          <button type="button" data-license="closed" aria-pressed="false">闭源</button>
+        </div>
+        <div class="ls-segment" role="group" aria-label="视图">
+          <button type="button" data-view="grid" aria-pressed="true">网格</button>
+          <button type="button" data-view="card" aria-pressed="false">卡片</button>
+        </div>
+        <div class="ls-segment ls-zoom" role="group" aria-label="缩放">
+          <button type="button" id="zoomOut" aria-label="缩小图块">&minus;</button>
+          <button type="button" id="zoomIn" aria-label="放大图块">+</button>
+        </div>
+        <span class="ls-count" id="landscapeCount" aria-live="polite"></span>
+      </div>
+      <div class="ls-grid" id="landscapeGrid" data-view="grid"></div>
+
+      <section class="ls-add" id="add">
+        <h2>提交你的工具</h2>
+        <p>收录完全免费。填写下方表单后，GitHub 将直接打开预填好的新文件页面供你提交 Pull Request，无需克隆仓库或手写 JSON。</p>
+        <div class="ls-add-layout">
+          <form id="addForm" novalidate>
+            <div class="ls-row">
+              <div class="ls-field">
+                <label for="addName">工具名称</label>
+                <input id="addName" type="text" maxlength="60" autocomplete="off" placeholder="Acme Evals">
+              </div>
+              <div class="ls-field">
+                <label for="addUrl">官网地址</label>
+                <input id="addUrl" type="url" inputmode="url" autocomplete="off" placeholder="https://acme.dev">
+              </div>
+            </div>
+            <div class="ls-field">
+              <label for="addCategory">所属分类</label>
+              <select id="addCategory"></select>
+            </div>
+            <div class="ls-field">
+              <label for="addDescription">一句话说明用途</label>
+              <textarea id="addDescription" rows="2" maxlength="200" placeholder="Runs evaluation suites against model outputs and reports regressions."></textarea>
+              <span class="ls-hint"><span id="addCounter">0 / 200</span> · 客观平实的单句描述，以句号结尾</span>
+            </div>
+            <div class="ls-field ls-check">
+              <input id="addOpenSource" type="checkbox">
+              <label for="addOpenSource">这是开源工具</label>
+            </div>
+            <div class="ls-field" id="addRepoRow" hidden>
+              <label for="addRepo">源码仓库地址</label>
+              <input id="addRepo" type="url" autocomplete="off" placeholder="https://github.com/acme/evals">
+            </div>
+            <div class="ls-row">
+              <div class="ls-field">
+                <label for="addLogoUrl">Logo 链接（SVG 或 PNG）</label>
+                <input id="addLogoUrl" type="url" inputmode="url" autocomplete="off" placeholder="https://acme.dev/logo.svg">
+                <span class="ls-hint">合并后会自动拷贝到仓库中，无需手动上传。</span>
+              </div>
+              <div class="ls-field">
+                <label for="addX">X 账号（可选）</label>
+                <input id="addX" type="text" maxlength="60" autocomplete="off" autocapitalize="off" placeholder="@acme">
+              </div>
+            </div>
+            <ul class="ls-errors" id="addErrors" aria-live="polite"></ul>
+            <a class="ls-button ls-button-primary" id="addSubmit" href="#add" target="_blank" rel="noopener" aria-disabled="true">在 GitHub 上打开 Pull Request</a>
+            <p class="ls-hint" id="addStatus" aria-live="polite"></p>
+          </form>
+          <div>
+            <div class="ls-field-label">生成的条目</div>
+            <div class="ls-preview-path" id="addPath"></div>
+            <pre class="ls-preview" id="addPreview"></pre>
+            <div class="ls-actions">
+              <button class="ls-button" id="addCopy" type="button">复制 JSON</button>
+              <button class="ls-button" id="addPrompt" type="button">复制给 Coding Agent 的提示词</button>
+            </div>
+            <p class="ls-hint">在使用编程 Agent？复制提示词粘贴给 Agent，即可自动添加条目并提交 Pull Request。</p>
+            <ol class="ls-steps">
+              <li>点击 <strong>在 GitHub 上打开 Pull Request</strong>，GitHub 会自动打开预填好内容的新文件页。</li>
+              <li>点击 <strong>Commit changes</strong>，然后点击 <strong>Create pull request</strong>，GitHub 会自动为你创建 Fork。</li>
+              <li>自动化检查会校验条目并用直白的语言报告问题；合规条目将在 7 天内由维护者合并。</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="ls-rules" id="rules">
+        <h2>收录规则</h2>
+        <ul>
+          <li>开源工具需要拥有公开仓库且星标数达到 2,500 及以上；闭源工具需要拥有独立域名的可用产品及公开文档。</li>
+          <li>每个工具仅收录一条，放入最贴合的单一分类中。</li>
+          <li>描述用一句客观平实的话说明工具用途，不写排名或营销宣称。</li>
+          <li>由项目相关开发者提交，或由维护者补充收录。</li>
+          <li>收录免费且与<a href="sponsors.html">赞助</a>相互独立。课程赞助商卡片会以较大尺寸展示并标注为赞助商。外部链接均带 <code>rel="nofollow"</code>。</li>
+          <li>连续 12 个月无发布或提交记录的条目会被移除。</li>
+        </ul>
+        <p>不常使用 GitHub？<a href="https://github.com/cluster1900/ai-engineering-from-scratch-zh/issues/new?template=landscape_tool.yml" target="_blank" rel="noopener">通过 Issue 提交工具信息</a>，维护者会代为添加。完整指南见 <a href="https://github.com/cluster1900/ai-engineering-from-scratch-zh/blob/main/landscape/README.md" target="_blank" rel="noopener">landscape/README.md</a>。Logo 商标权归各自所有者所有。</p>
+      </section>
+    </article>
+  </main>
+
+  <dialog class="ls-detail" id="landscapeDetail" aria-labelledby="detailName">
+    <div class="ls-detail-inner">
+      <button class="ls-detail-close" id="detailClose" type="button" aria-label="关闭">&times;</button>
+      <div class="ls-detail-head">
+        <span class="ls-detail-logo" id="detailLogo"></span>
+        <div>
+          <h2 id="detailName"></h2>
+          <div class="ls-detail-badges" id="detailBadges"></div>
+        </div>
+      </div>
+      <p class="ls-detail-description" id="detailDescription"></p>
+      <dl class="ls-detail-list" id="detailList"></dl>
+      <div class="ls-detail-actions">
+        <a class="ls-button ls-button-primary" id="detailVisit" href="#" target="_blank" rel="nofollow noopener">访问官网</a>
+        <a class="ls-button" id="detailEdit" href="#" target="_blank" rel="noopener">编辑此条目</a>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 · 开源 · 永久免费</p>
+      <div class="footer-links">
+        <a href="https://github.com/cluster1900/ai-engineering-from-scratch-zh" target="_blank" rel="noopener">GitHub</a>
+        <a href="about.html">关于</a>
+        <a href="catalog.html">课程目录</a>
+        <a href="glossary.html">术语表</a>
+        <a href="sponsors.html">Sponsor us</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://aiengineeringfromscratch.com/landscape.html#page",
+    "url": "https://aiengineeringfromscratch.com/landscape.html",
+    "name": "AI 工程生态全景图",
+    "description": "一份开放的 AI 工程工具生态地图，涵盖开源与闭源工具，按职责分类并关联对应免费课程。提交一个 Pull Request 即可收录你的工具。",
+    "isPartOf": { "@id": "https://aiengineeringfromscratch.com/#website" }
+  }
+  </script>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var stored = '';
+      try { stored = localStorage.getItem('theme') || ''; } catch (_) {}
+      if (stored) {
+        root.setAttribute('data-theme', stored);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        root.setAttribute('data-theme', 'dark');
+      } else {
+        root.setAttribute('data-theme', 'light');
+      }
+
+      function updateIcon() {
+        var icon = document.getElementById('themeIcon');
+        if (!icon) return;
+        icon.textContent = root.getAttribute('data-theme') === 'light' ? 'N' : 'D';
+      }
+
+
+      updateIcon();
+
+      document.addEventListener('DOMContentLoaded', function () {
+        updateIcon();
+        var btn = document.getElementById('themeToggle');
+        if (btn) {
+          btn.addEventListener('click', function () {
+            var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+            root.setAttribute('data-theme', next);
+            try { localStorage.setItem('theme', next); } catch (_) {}
+            updateIcon();
+          });
+        }
+      });
+    })();
+  </script>
+  <script src="landscape-data.js"></script>
+  <script src="landscape-rules.js"></script>
+  <script src="landscape.js" defer></script>
+  <script src="data.js?v=20260821c"></script>
+  <script src="progress.js?v=20260822a"></script>
+  <script src="ui-i18n.js" defer></script>
+  <script src="header.js?v=20260927a" defer></script>
+  <script src="cmdpalette.js?v=20260821a" defer></script>
+  <script defer src="https://va.vercel-scripts.com/v1/script.js"></script>
+</body>
+</html>
