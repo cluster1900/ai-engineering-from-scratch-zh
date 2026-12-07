@@ -47,7 +47,7 @@ Sự bối rối là`exp(mean negative log-likelihood per token)`❖ Thực hi�
 - nghĩa  phải dựa trên vị trí token thực sự, chứ không phải theo chuỗi số.
 - model 预测下一个 Token,所以位置 `i`预测位置 `i+1`Trong đó, những người bị mất đi một lần là những người bị mất đi, nhưng các phép tính sẽ trở nên vô nghĩa.
 
-Các đánh giá sẽ theo lô  tính toán vị trí phi pad `-log p(token)`总和与Token count,最后再相除──这比平均每批复杂性更数值安全(后者会低估短序列的权重),并且符合教科书的定义──
+Các đánh giá sẽ theo lô  tính toán vị trí phi pad `-log p(token)`总和与Token count,最后再相除──这比平均每批复杂性更数值安全(后者将给每批 赋予相同权重,从而使每批中短批中每块Token比长批中 Token占更高权重),并且符合教科书定义──
 
 ## Sự phù hợp chính xác, với việc chuẩn hóa
 

@@ -54,7 +54,7 @@ ECE vì số hộp và mẫu có sự khác biệt. Sử dụng 10 bin và 100 d
 
 ## Brier 分数 là ECE 没有的
 
-ECE chỉ quan tâm đến khoảng cách trung bình. Nếu mô hình quá tự tin đối với một nửa hộp dữ liệu, và thiếu tự tin đối với một nửa hộp dữ liệu khác, thì ECE của nó có thể thấp hơn, đồng thời định chuẩn địa phương cũng rất kém.
+ECE chỉ quan tâm đến khoảng cách trung bình trong mỗi phân khúc. Bởi vì nó đối với mỗi phân khúc có khoảng cách tuyệt đối, sự khác biệt giữa các phân khúc sẽ không chống đối lẫn nhau. Nhưng trong một phân khúc riêng lẻ sẽ chống lại: Nếu một phần dự đoán quá tự tin trong một phân khúc khác, giá trị trung bình của phân khúc có thể phù hợp, do đó hầu như không phải là sự khác biệt trong ECE, nhưng sự xác định của mỗi phân khúc chính nó rất khác nhau.
 
 Đối với kết quả 2元, Brier là`mean((p_i - y_i)^2)` Nó phân chia thành độ tin cậy, độ phân giải và không chắc chắn.
 

@@ -47,7 +47,7 @@ Thứ hai là:`regex_match` sẽ xác định nội dung của tệp phù hợp 
 
 Thứ ba là:`shell_exit_zero` Harness 运行一个 shell命令(通过课26的沙盒), chỉ khi lệnh bằng không 退出时才让任务通过──这能捕捉测试必须通过的任务──
 
-Harness sẽ mỗi nhiệm vụ được vận hành`k`次──Pass@k 是 `1 - (1 - p)^k`, trong đó p là tỷ lệ vượt qua kinh nghiệm;harness cũng báo cáo số liệu thô, thuận tiện để bạn phát hiện sự khác biệt.
+Harness sẽ mỗi nhiệm vụ được vận hành`k`次──Pass@k 是 `1 - (1 - p)^k`, trong đó p là tỷ lệ vượt qua kinh nghiệm;harness cũng báo cáo số liệu thô, dễ dàng để bạn phát hiện sự khác biệt.`1 - C(n - c, k) / C(n, k)`(共 `n`个样本, trong số đó `c`Tiếp theo thông qua) ❖ Ước tính số lượng có sự khác biệt ở mức độ thấp.`n = k`(即本 Harness 的设定) 时, không phân biệt ước tính chỉ có một lần qua là 1 完全失败就是 0, vì vậy chỉ có thể xem liệu có ít nhất là qua một lần không.`n > k`次并使用第 72 课的无偏估量――延迟是每个样品的墙-钟――成本是代理自行报告的任何内容――tương hiệu计数、USD,或两者);
 
 ```figure
 pass-at-k
