@@ -3,7 +3,7 @@
 > 一张图像是由补丁组成的网格―― 一句由代币组成的网格―― 同一个变压器都能处理――
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**阶段7 · 05 (全变压器),阶段4 · 03 (CNN),阶段4 · 14 (视觉变压器介绍)
 **Time:** ~45 minutes
 

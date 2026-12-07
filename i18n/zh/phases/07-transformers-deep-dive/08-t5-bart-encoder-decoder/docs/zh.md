@@ -3,7 +3,7 @@
 > 编码器负责理解. 解码器负责生成. 把它们重新组合在一起,就得到一个专为输入 →输出任务构建模型:翻译、总结、改写、转录。
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**转换器 (全变体),7期06期 (BERT),7期07期 (GPT)
 **Time:** ~45 minutes
 

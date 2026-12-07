@@ -3,7 +3,7 @@
 > 一个密集的70B变压器会为每个代币激活所有参数――一个671B MoE 每个代币只激活37B参数,但在所有基准上胜过它――稀疏性是这个十年最重要的规模化思想――
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**转换器 (全转换器) 阶段7 · 05 (GPT)
 **Time:** ~45 minutes
 

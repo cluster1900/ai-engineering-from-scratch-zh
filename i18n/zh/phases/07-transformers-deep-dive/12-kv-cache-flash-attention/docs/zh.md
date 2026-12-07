@@ -3,7 +3,7 @@
 > 训练是并行且受FLOP限制的. 推理是串行且受内存带宽限制的.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求：**转换器 (GPT) 转换器 (GPT) 转换器 (GPT)
 **Time:** ~75 minutes
 

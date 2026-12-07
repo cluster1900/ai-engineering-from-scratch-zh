@@ -3,7 +3,7 @@
 > 现在,我们可以看到两面.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**转换器 (转换器) 转换器 (转换器)
 **Time:** ~75 分钟
 

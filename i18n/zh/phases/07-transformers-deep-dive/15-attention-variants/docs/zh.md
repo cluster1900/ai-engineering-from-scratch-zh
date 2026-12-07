@@ -3,7 +3,7 @@
 > 完全注意是圆.每个代币都能看到每个代币,而内存为此付出代价.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**阶段7 · 02 (自主注意),阶段7 · 03 (多头),阶段7 · 12 (KV缓存/闪存注意)
 **Time:** ~60 minutes
 
