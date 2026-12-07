@@ -220,7 +220,7 @@ cd phases/13-tools-and-protocols/45-ai-assisted-reverse-engineering
 python3 code/main.py
 ```
 
-当路径中有语时,演示用样本标志编译每个候选人,构建八个差分程序,对每个运行输入92个单元和256个语料,读取DWARF,检查每个引用并打印评分卡;;没有语时,`grid`和 `fuzz`字段为`unknown`每个人都会这样做.
+当路径中有,演示用样本标志编译每个候选人,构建八个差分程序,对每个运行输入92个单元和256个语料,读取DWARF,检查每个引用并打印评分卡. 当路径既没有也没有cc,`grid`和 `fuzz`字段为`unknown`总是这样.`code/fixtures/build-record.json`中记录的例编译器的语音,则仅字节比较将返回提交的目标文件;`grid`和 `fuzz`字段仍将使用主机编译器重新编译每个候选人. 字节比较仅仅在相同的编译器和标志下有意义,并且已提交的目标文件仅在`code/fixtures/build-record.json`仍能与磁盘上的候选源码匹配,才有效:一旦修改源码,字节字段就会报告.`unknown`没有时间的字节做评判.
 
 预期结构:
 
@@ -300,7 +300,7 @@ card = score_candidate(load_candidate("f1_base_64"), Path("/tmp/re45"), run_prog
 card["fields"]["bytes"]["evidence"], card["fields"]["citations"]["evidence"]
 ```
 
-创建`/tmp/re45`传入`None`使用已提交的目标文件──编辑 `fixtures/candidates/f1_base_64.c`将乘数改为100,再运行相同两行,观察`bytes`变为`pass`现在,`citations`仍指出报告中的64个引用将被改为100个再运行.
+创建`/tmp/re45`传入`None`使用已提交的目标文件──编辑 `fixtures/candidates/f1_base_64.c`将乘数改为100,再运行相同两行,观察`bytes`变为`pass`现在,`citations`仍指出报告中的64──使`bytes`变为`pass`只有重建操作`code/fixtures/build-record.json`编译器下运行; 在任何其他语音下,或传入 `None`时,你的修改将使提交的目标文件落后于源码,`bytes`显示为`unknown`之后将引用改为100再运行.
 
 ### 实验C:向分析师发号施令的字符串
 
