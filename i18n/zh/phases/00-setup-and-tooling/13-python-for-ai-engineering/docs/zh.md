@@ -3,7 +3,7 @@
 > 在后续数学和模型课程上,首先掌握它们.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 开发环境、Python 环境
 **Time:** ~120 分钟
 
