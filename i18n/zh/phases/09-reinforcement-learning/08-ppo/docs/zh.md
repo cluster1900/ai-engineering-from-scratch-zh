@@ -3,7 +3,7 @@
 > 通过PPO使用减轻重要性比率 包容政策梯度,这样你可以在同一批数据上做10+个时代,而不会让政策爆炸.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 06 (REINFORCE), Phase 9 · 07 (Actor-Critic)
 **Time:** ~75 分钟
 

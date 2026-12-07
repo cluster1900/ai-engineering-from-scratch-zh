@@ -3,7 +3,7 @@
 > 动态编程需要模型――蒙特卡洛除了节目 什么都不需要――运行政策,观察回报,取平均――这是RL中最简单的想法,也是解锁后续一切的想法――
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 01 (MDPs), Phase 9 · 02 (Dynamic Programming)
 **Time:** ~75 minutes
 

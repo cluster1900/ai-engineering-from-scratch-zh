@@ -3,7 +3,7 @@
 > 强化 很声.$\hat{V}(s)$评论家,从回报中减去它,你就得到了一个预期相似但差异 较低的优势――这就是演员-评论家――A2C 同步运行它;A3C 在线间运行它――两者都是每个现代的深度-RL方法的心理模型――
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 04 (TD Learning), Phase 9 · 06 (REINFORCE)
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > 人类无法为好的助理响应手写奖励函数,但他们可以比较两个响应,并选择更好的一个.把奖励模型适合这些比较,然后使用RL让语言模型对其优化.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 05 (Sentiment), Phase 9 · 08 (PPO)
 **Time:** ~45 分钟
 

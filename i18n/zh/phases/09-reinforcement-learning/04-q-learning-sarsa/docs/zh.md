@@ -3,7 +3,7 @@
 > 蒙特卡罗会一直等到集结.TD 通过启动下一个价值估计,在每一步之后更新.Q-学习是非政策的,且偏乐观的.SARSA是政策的,且偏谨慎的.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **前置要求:**阶段9 · 01 (MDPs),阶段9 · 02 (动态编程),阶段9 · 03 (蒙特卡洛)
 **Time:** ~75 minutes
 

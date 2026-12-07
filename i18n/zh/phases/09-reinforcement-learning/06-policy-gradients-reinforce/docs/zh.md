@@ -3,7 +3,7 @@
 > 停止估值值――直接参数化政策,计算预期回报的梯度,然后沿上坡方向更新――威廉斯 (1992) 用一个定理写清了它――这也是PPO、GRPO以及每个LLM RL循环存在的原因――
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 03 (Backpropagation), Phase 9 · 03 (Monte Carlo), Phase 9 · 04 (TD Learning)
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > 马科夫决策过程由五件事组成:状态,行动,转型,奖励,折扣.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1 · 06 (Probability & Distributions), Phase 2 · 01 (ML Taxonomy)
 **Time:** ~45 minutes
 

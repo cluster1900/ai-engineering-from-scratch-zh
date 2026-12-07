@@ -3,7 +3,7 @@
 > 动态编程是带作弊的RL. 你已经知道过渡和奖励函数;你只需要反复代贝尔曼方程,直到$V$或$\pi$它们是每种基于样本的方法都试图接近基准.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 01 (MDPs)
 **Time:** ~75 minutes
 
