@@ -3,7 +3,7 @@
 > La retropropagación es hacer posible el aprendizaje de algoritmos. Sin ella, la red neuronal es sólo un costoso generador de números al azar.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust, Julia
 **Prerequisites:** Lesson 03.02 (Multi-Layer Networks)
 **Time:** ~120 minutes
 

@@ -3,7 +3,7 @@
 > Descenso gradual  te dice en qué dirección debes moverte. No indica ni mucho más lejos ni mucho más rápido.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.05 (Loss Functions)
 **Time:** ~75 minutes
 

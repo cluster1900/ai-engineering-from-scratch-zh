@@ -3,7 +3,7 @@
 > Tu modelo alcanza el 99% en datos de entrenamiento, pero sólo el 60% en datos de prueba.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.06 (Optimizers)
 **Time:** ~75 minutes
 

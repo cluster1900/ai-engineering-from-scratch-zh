@@ -3,7 +3,7 @@
 > Perceptron es el átomo de la red neuronal. Cuando la deshaces, verás pesas, un sesgo y una decisión.
 
 **类型：**Construcción
-**语言：**Python
+**语言：**Python, Rust, Julia
 **先修要求：**Fase 1 ((Algebra lineal 直觉)
 **时间：**- 60 minutos
 

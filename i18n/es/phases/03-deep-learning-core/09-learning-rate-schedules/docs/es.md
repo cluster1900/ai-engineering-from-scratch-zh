@@ -3,7 +3,7 @@
 > La tasa de aprendizaje es el único hiperparámetro más importante. No es la arquitectura. No es el tamaño del conjunto de datos.
 
 **类型：**Construcción
-**语言：**Python
+**语言：**Python, Tipo de escritura
 **先修：**Lección 03.06 (Optimizaciones), Lección 03.08 (Peso de inicialización)
 **时间：**90 minutos
 

@@ -3,7 +3,7 @@
 > Ya has construido neuronas, capas, redes, backprops, activaciones, pérdida de función, optimizadores, regularización, inicialización y calendarios LR. Son todos componentes independientes distribuidos. Ahora los conectas en un marco.
 
 **类型:**Construcción
-**语言:**Python
+**语言:**Python, Tipo de escritura
 **前置知识:**Fase 03 Todos los contenidos
 **时间:**~ 120 minutos
 
