@@ -1,6 +1,6 @@
 # Décomposition de la valeur singulière
 
-> Le SVD est un outil de référence dans le calcul de la ligne. Chaque matrice a un SVD.
+> 奇异值分解 (SVD) peut diviser une matrice arbitraire en trois matrices plus simples: une rotation ou une réflexion, une non négative de l'accélération de l'axe de chaque coordonné, ainsi qu'une seconde rotation ou une réflexion.
 
 **Type:** Build
 **Languages:** Python, Julia
