@@ -3,7 +3,7 @@
 > Regresión lineal 会在你的数据中画出最佳直线──它是机器学习的 hello world──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust, Julia
 **Prerequisites:** Phase 1 (Linear Algebra, Calculus, Optimization), Phase 2 Lesson 1
 **Time:** ~90 minutes
 

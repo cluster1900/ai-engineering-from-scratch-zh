@@ -3,7 +3,7 @@
 > El árbol de decisión es sólo un proceso de bosque, pero el bosque compuesto por muchos árboles es uno de los instrumentos más poderosos de ML.
 
 **类型：**Construir
-**语言：**Python
+**语言：**Python, Tipo de escritura
 **先修要求：**Fase 1 ((Lecciones 09 Teoría de la información, 06 Probabilidad)
 **时间：**90 minutos
 

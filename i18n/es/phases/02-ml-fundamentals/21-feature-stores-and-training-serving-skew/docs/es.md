@@ -3,7 +3,7 @@
 > Una característica sólo tiene una definición, pero hay dos formas de leer. Entrenamiento de leer el valor histórico de cada etiqueta en el momento, servicio en línea de leer el valor más reciente. Cuando los dos no coinciden, el modelo se encuentra con entradas nunca vistas durante el entrenamiento.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 2，第 08 课（特征工程）、第 13 课（机器学习流水线）、第 15 课（时间序列）和第 19 课（机器学习系统设计）
 **Time:** ~100 分钟
 

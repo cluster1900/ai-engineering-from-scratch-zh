@@ -3,7 +3,7 @@
 > La regresión logística se convertirá en una línea recta en una curva S, con probabilidad responderá a la pregunta de si o no.
 
 **类型：**Construir
-**语言：**Python
+**语言：**Python, Rust, Julia
 **先修要求：**Fase 2 Lección 1-2 (Qué es ML, Regresión Lineal)
 **时间：**90 minutos
 

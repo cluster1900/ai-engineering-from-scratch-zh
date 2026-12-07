@@ -3,7 +3,7 @@
 > 存储一切──通过查看你的邻居来预测──这是最简单而真正有效的算法──
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **前置要求：**Fase 1 (Lección 14 Normas y distancias)
 **Time:** ~90 分钟
 

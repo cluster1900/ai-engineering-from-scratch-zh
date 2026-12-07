@@ -3,7 +3,7 @@
 > 没有标签,没有老师──算法自发发现结构──
 
 **类型:**Construcción
-**语言:**Python
+**语言:**Python, Tipo de escritura
 **前置条件:**Fase 1(Normas y distancias、Probabilidad y distribución)
 **时间:**- 90 minutos
 
