@@ -3,7 +3,7 @@
 > 长周期自主代理人 (METR的1小时到8小时工作曲线) 需要经济代理能力――新兴的**5-layer stack**是:**DePIN**物理计算**Identity**其他国家:**Cognition**(RAG + MCP) →**Settlement**(账户摘要) →**Governance**网络包括生产级代理激励**Bittensor**(TAO子网络奖励任务特定模型)**Fetch.ai / ASI Alliance**(ASI-1 迷你法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法学法) 和**Gonka**(基于变压器的PoW,将计算重新分配到有生产价值的AI任务)**Shapley-value credit attribution**为了公平奖励有贡献的代理人;谷歌研究的大型语言模型机制设计 提出在单调的集结下采用二价付款的**token auctions**△本课会构建一个最小代理市场,将Shapley值信用归因应用于多代理管道,并运行第二价代币拍卖,让游戏理论 机制具体落地──
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**16期 · 16期(谈判和谈判),16期 · 09期
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > 根据1986年的前提,即智能是一个由专家组成的社会,每十年都会被重新发现一次.**multiple agents**和 **multiple rounds**城市独立贡献效果――社会 胜过单独的单独演讲;多轮交流 胜过一次投票――
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > 五个2025-2026年指标 涵盖多代理评估空间**MultiAgentBench / MARBLE**根据"国际数据库"的数据,该数据库的数据量和数据量均为:**graph 最适合 research**认知规划 提高了约3%的里程碑成就.**COMMA**评估多模式不对称信息协调;包括GPT-4o 在内的最先进模型很难超过随机基线――**MedAgentBoard**医疗任务的四类,并且经常发现多代理并不是优于单一LLM.**AgentArch**创业代理架构结合工具使用+内存+调整**SWE-bench Pro**([arXiv:2509.16941](https://arxiv.org/abs/2509.16941)) 包含41个备忘录中1865个问题,覆盖商业应用程序,B2B服务和开发工具;边界模型在Pro上约23%,而在Verified上超过70%**64.3%**并显然使用代理团队协调 尚未发布 预视为初步结果 预视为初步结果 预测 经验 经验 经验 经验 经验 达到**76.1% pass@1**([Verdent technical report](https://www.verdent.ai/blog/swe-bench-verified-technical-report)**AAAI 2026 Bridge Program WMAC**(https://multiagents.org/2026/）是2026年社区焦点──本课基于 MARBLE 的指标,运行拓与指标扫描,并固定仅通过SWE-台验证 不是通用化证据 这条规则──
 
 **类型：**学习
-**语言：**字符串 (stdlib)
+**语言：**字符串 (stdlib),字符串
 **先修：**16 · 15阶段 (投票和辩论主题),16 · 23阶段 (失败模式)
 **时间：**约75分钟
 

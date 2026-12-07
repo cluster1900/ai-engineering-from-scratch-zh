@@ -3,7 +3,7 @@
 > 在MCP之前,在A2A之前,有了FIPA-ACL――2000年,智能物理代理基金会 (FIPA,2005年成为IEEE计算机协会标准委员会) 批准了一种代理通信语言,其中包括20种执行语言、两种内容语言,以及一组互动协议:合同网、订阅/通知、请求-当――它因此从工业界淡之,因为ontology 开销对网络来说太沉重了,但LLM推动的多代理系统 兴起,SON地重新实现相同的思想,只是没有正式的语义:J 合同 取代执行人员,自然语言 取代ontologies――本课会认真解决FIPA-L,让你清晰 2026年协议的复策,哪些内容是真正的解决方案,以及哪些新浪将在2000年代重新出现,
 
 **Type:** 学习
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 01（Why Multi-Agent）
 **Time:** ~60 分钟
 

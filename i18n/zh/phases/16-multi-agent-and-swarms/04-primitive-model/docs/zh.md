@@ -3,7 +3,7 @@
 > 2026年发布的每一个多代理框架 AutoGen、LangGraph、CrewAI、OpenAI Agents SDK、Microsoft Agent Framework  都是四维设计空间中的一个点──四个原始,仅此已:代理、支持、共享状态、管弦乐队──本课从零构建它们,在四个上运行一个玩具系统,然后将每个主流框架映射到同一组坐标轴上,让你能用一段话读懂任何新发布版本──
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 (Agent Engineering), Phase 16 · 01 (Why Multi-Agent)
 **Time:** ~60 minutes
 

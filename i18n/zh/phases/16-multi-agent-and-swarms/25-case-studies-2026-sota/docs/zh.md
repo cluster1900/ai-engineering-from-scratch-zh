@@ -3,7 +3,7 @@
 > 需要学习的三个值得一端的生产级参考案例,每个案例都展示了多代理工程的不同面孔.**Anthropic's Research system**(乐团员,15倍的代币,相比单机Opus 4 +90.2%的虹部署) 是典型的监管者案例.**MetaGPT / ChatDev**(面向软件工程的SOP编码角色专业化;ChatDev的沟通性幻觉化;MacNet通过DAG扩展到1000个代理,arXiv:2406.07155) 是典型的角色分解案例.**OpenClaw / Moltbook**(最初是彼得·斯坦伯格的Clawdbot,2025年11月;两次更名;到2026年3月 GitHub星座达247k;本地ReAct-loop代理;Moltbook 作为只代理社交网络,上线几天内约有2.3M代理帐户,2026-03-10被Meta收购) 展示了人口规模下会发生什么:新兴经济活动、即时注射风险、国家级监管(中国于2026年3月限制政府计算机使用OpenClaw)**Framework landscape April 2026:**长图和 CrewAI 领先生产;AG2 是社区延续的AutoGen;微软AutoGen 进入维护模式(并进入微软代理框架,2026年2月RC);OpenAI代理SDK 是生产的继任者;Google ADK(2025年4月) 是A2A原生参与者.现在每个主流框架都提供MCP支持;大多数提供A2A. 本课将端到端阅读每个案例并提炼共同模式,帮助你为下一个生产系统选择正确参考.
 
 **Type:** 学习（capstone）
-**Languages:** —
+**Languages:** —, Python, TypeScript
 **Prerequisites:** Phase 16 全部内容（Lessons 01-24）
 **Time:** 约 90 分钟
 

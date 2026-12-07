@@ -3,7 +3,7 @@
 > 需要扩大到数千个发行系统.**durable execution**◎长度图的运行时间 会在每个超级步骤后写入一个由`thread_id`标识的检查点 (默认使用 Postgres);工人 崩会释放租,另一个工人 会接手恢复――代理人可以无限休息,等待人工输入――**MegaAgent**运行一个按代理分分的生产者-消费者队列,包含三种状态 (Idle / Processing / Response) 和两层协调 (组内聊天 +组间管理聊天)**Fiber/async**优于每工作线程:线程 99% 的时间都在空等待代币,而纤维会在 I/O 上协作式让出.**FastAPI + Postgres + nothing else**简单架构比预期走得更远. 本课程将构建一个持久的检查点日志,一个随状态转换的每个代理工作队列,一个异步对线程演示,并落地务实.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `asyncio`, `sqlite3`)
+**Languages:** Python (stdlib, `asyncio`, `sqlite3`), TypeScript
 **前置要求：**16 · 09 阶段 (并行群网络), 16 · 13 阶段 (共享内存)
 **Time:** ~75 minutes
 

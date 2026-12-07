@@ -3,7 +3,7 @@
 > 开放AI的群众 (OpenAI的群众) 将多代理编排提炼为两个原语:**routines**(作为系统提示的指令+工具) 和 **handoffs**没有状态机,没有分支的DSLLLM 通过调用正确的交付工具 来路由.OpenAI Agents SDK(2025年3月) 是其生产级后继者.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~60 minutes
 

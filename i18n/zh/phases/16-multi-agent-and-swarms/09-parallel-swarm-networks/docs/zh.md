@@ -3,7 +3,7 @@
 > 与监管者对比:没有中央决定者――代理人 读取共享事件巴士,异步领取工作,并写回结果――长图 明确支持面向去中心化、动态环境的"群众架构"――矩阵 (arXiv:2511.21686) 将控制流和数据流都表示通过分布式排列传递串联信息,以消除主管 瓶──权衡很明确:使用确定性和可追溯性 改变可扩展性――群众 适合包含许多独立子任务;不适合需要单连贯计划的任务――
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `threading`, `queue`)
+**Languages:** Python (stdlib, `threading`, `queue`), TypeScript
 **前置要求：**监管者模式 (第16期)
 **Time:** ~75 minutes
 

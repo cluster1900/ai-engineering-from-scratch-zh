@@ -3,7 +3,7 @@
 > 一个领导代理负责规划和委派;专门的员工在并行环境中执行并回报结果──这是人类研究系统背后的模式──Claude Opus 4作为领导,Sonnet 4作为子组),在内部研究评估上相比单机Opus 4 升级 +90.2%──Anthropic 的工程文章报告称,BrowseComp 上80%的差距仅仅由代币使用 解释多代理 之所以获胜,主要是因为每个子组都获得了一个全新的背景窗口──本课从原始人 构建监督模式,并覆盖生产从部署的2026个工程课程.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `threading`)
+**Languages:** Python (stdlib, `threading`), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~75 minutes
 
