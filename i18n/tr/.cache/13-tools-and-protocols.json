@@ -43,5 +43,5 @@
   "phases/13-tools-and-protocols/42-dynamic-analysis-of-your-own-program/docs/en.md": "3eeb0f91c9a72463f5cd3a101162ca4c649d4771916324c6b328600834362346",
   "phases/13-tools-and-protocols/43-bytecode-and-managed-formats/docs/en.md": "1703c26e97c757a1317cec6d6c39d203583db0ec0a31a29d6d9d17fa7b3007ad",
   "phases/13-tools-and-protocols/44-binary-diffing-and-symbolic-execution/docs/en.md": "28dad4ce859d7799c009b14b2d48f7a61323573dddb68e0fc90ef904696560f9",
-  "phases/13-tools-and-protocols/45-ai-assisted-reverse-engineering/docs/en.md": "72dd5297e14383e63901f07cf6211b1c84536f3c896615056a5fb96015849c45"
+  "phases/13-tools-and-protocols/45-ai-assisted-reverse-engineering/docs/en.md": "6519b48968614cbc7a7cba5c05ce7811a927cdd29ec4b00af102867472deb039"
 }
