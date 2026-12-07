@@ -1,6 +1,6 @@
 # Espectogramas, Escala Mel e características de frequência
 
-> A rede neural não é muito adequada para o consumo direto de forma de onda crua. Eles consomem espectrogramas. Eles consomem mel espectrogramas.
+> O gráfico de frequência de Mel é um gráfico de frequência de Mel que é usado diretamente no modelo de voz e som, mas também em parte do modelo, por isso o primeiro deve ser combinado com o modelo de onda.
 
 **Type:** Build
 **Languages:** Python
