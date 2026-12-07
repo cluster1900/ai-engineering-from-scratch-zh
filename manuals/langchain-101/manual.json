@@ -1,0 +1,515 @@
+{
+  "id": "langchain-101",
+  "title": "LangChain 101",
+  "subtitle": "用 LangChain 1.5、LangGraph 1.2 和 Deep Agents 0.7 构建、运行、持久化并调试智能体，为每个决策提供实测记录的答案",
+  "summary": "详解 LangChain Python 技术栈如何把模型、工具与提示词组合成智能体，以及你究竟何时才需要它。借助带状态检查器的任务套件，我们在本地模型和 Claude 模型上横向对比纯循环、create_agent、LangGraph 与 Deep Agents。真实运行追踪揭示运行时内部机制，并配合基于 FastAPI、Postgres 与审批流的服务落地生产。每段清单均取自 langchain 1.5.0、langchain-core 1.8.0、langgraph 1.2.22 和 deepagents 0.7.38 的真实捕获，每个实测数字均来自真实模型的录制运行。",
+  "audience": "You write Python and you have called a chat model API. You have read some LangChain code, maybe from the 0.x years. You want to know what the 1.x stack does before you build on it.",
+  "edition": "2026.11",
+  "status": "ready",
+  "pin": {
+    "subject": "LangChain (Python): langchain, langchain-core, langgraph, deepagents, langsmith",
+    "version": "1.5.0",
+    "source": "https://github.com/langchain-ai/langchain",
+    "commit": "c2f4036e4c6ca45a8da8a42d8e07a25d2ea48b8f",
+    "date": "2026-11-11",
+    "verified": "2026-11-14"
+  },
+  "outcomes": [
+    "Decide if you need LangChain, LangGraph, or Deep Agents for an agent, from measured quality, time, and cost.",
+    "Install the stack from a lockfile on Python 3.11 or later, and say which package each import comes from.",
+    "Build an agent with create_agent, and predict each model call, tool call, superstep, and checkpoint of a run.",
+    "Choose a structured output method and a set of middleware for your provider, and predict the order in which their hooks run.",
+    "Stream a run in the mode you need, and keep a conversation across turns and restarts with a checkpointer.",
+    "Pause a run for human approval, resume it, and say which code runs again on the resume.",
+    "Count the attempts of each retry layer, and make a side effect safe when a crash replays it.",
+    "Connect MCP tools, a retriever, Deep Agents, and LangSmith tracing, and find the cause of a failure from its message.",
+    "Serve an agent from FastAPI with Postgres, approvals, spans, and evals, and size it from the model server."
+  ],
+  "palette": [
+    {
+      "hue": "violet",
+      "meaning": "你的代码：调用方、输入与配置"
+    },
+    {
+      "hue": "blue",
+      "meaning": "LangChain：create_agent、中间件、消息与工具对象"
+    },
+    {
+      "hue": "indigo",
+      "meaning": "LangGraph：图结构、节点、Pregel 循环及其流式输出"
+    },
+    {
+      "hue": "plum",
+      "meaning": "聊天模型与每次模型调用"
+    },
+    {
+      "hue": "green",
+      "meaning": "工具及其返回的结果"
+    },
+    {
+      "hue": "olive",
+      "meaning": "进程外服务：模型提供方、LangSmith、Ollama"
+    },
+    {
+      "hue": "amber",
+      "meaning": "生命周期：步骤、下一节点、中断与恢复"
+    },
+    {
+      "hue": "teal",
+      "meaning": "持久状态：检查点、存储及其数据行"
+    },
+    {
+      "hue": "rose",
+      "meaning": "故障：异常、错误消息与重复执行的副作用"
+    },
+    {
+      "hue": "grey",
+      "meaning": "LangChain 之外：Python、依赖包、机器与运维人员"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Source code at the release tags",
+      "path": "langchain-ai/langchain at langchain==1.5.0 (c2f4036e), which also holds langchain-core 1.8.0; langchain-ai/langgraph at 1.2.22 (08a20169), with langgraph-checkpoint 4.3.2 and langgraph-prebuilt 1.1.2; langgraph-checkpoint-sqlite 3.1.3 (5bd231cb); langchain-ai/deepagents at deepagents==0.7.38 (c858b364); langchain-ai/langsmith-python at v0.14.17 (15dd2a78); langchain-openai 1.8.0, langchain-anthropic 1.7.10, and langchain-ollama 1.1.0 at their own tags",
+      "usedFor": "every class, function, parameter, default, and error text; cited as code, never quoted"
+    },
+    {
+      "name": "The LangChain documentation",
+      "path": "docs.langchain.com, each page at https://docs.langchain.com/<path> as cited, built from langchain-ai/docs at commit 04d4d4a (2026-11-13), read 2026-11-14",
+      "usedFor": "the documented behaviour and the project's own framing, in our own words and checked against the code and our runs; cited as docs with the page path"
+    },
+    {
+      "name": "The changelog and release notes",
+      "path": "the Python changelog page of the docs at 04d4d4a, and the GitHub releases of each package at its tag",
+      "usedFor": "when each change came, and which package version holds it; cited as docs for the changelog page and as code for a release"
+    },
+    {
+      "name": "The capture kit",
+      "path": "capture/run.py and capture/out/, with Qwen3 4B on Ollama where a scenario needs a model, no keys",
+      "usedFor": "every listing in the manual; cited by file"
+    },
+    {
+      "name": "The lab recordings",
+      "path": "capture/lab/, recorded on the Mac (Apple M1 Max, 10 cores, 64 GiB) and on an x86 server guest (32 vCPU, 48 GiB), with Qwen3 0.6B to 30B-A3B and gpt-oss 20B on Ollama, and Claude Haiku 5.5 and Claude Sonnet 5.5 through the Anthropic API in the bench, with Claude Haiku 5.5 also in the production service of Part 9, with the summaries in capture/lab/summary/, capture/lab/bench/summary-mac.json, and capture/lab/prodapp-mac/summary/",
+      "usedFor": "every number marked as measured; cited by file"
+    },
+    {
+      "name": "GitHub issues, pull requests, and advisories",
+      "path": "langchain-ai/langchain, langchain-ai/langgraph, and langchain-ai/deepagents, read 2026-11-14",
+      "usedFor": "known defects at the pin and the history of a behaviour; cited as issue with its number"
+    },
+    {
+      "name": "The LangChain product pages",
+      "path": "www.langchain.com, read 2026-11-14, not under an open license",
+      "usedFor": "the headline claims that section 1.1 sets beside our results; paraphrased and cited as site"
+    }
+  ],
+  "quoteSources": {
+    "docs": null,
+    "code": null,
+    "issue": null,
+    "site": null
+  },
+  "capture": {
+    "run": [
+      "python3",
+      "capture/run.py"
+    ],
+    "check": [
+      "python3",
+      "capture/run.py",
+      "--check"
+    ],
+    "timeoutSeconds": 300
+  },
+  "front": "front.md",
+  "plate": {
+    "figure": "plate-langchain-run",
+    "title": "一次 invoke，两次模型调用，一次工具调用",
+    "caption": "对套件智能体执行一次 `invoke`，它通过两次模型调用和一次 `add` 工具调用回答 `What is 2 + 3?`。`InMemorySaver` 保存了 5 个检查点（步骤 -1 到 3），最后一个没有下一节点。开启追踪后，LangSmith 收到 7 次运行记录。在 Mac 上使用 Qwen3 4B 时，`create_agent` 每次运行在模型之外耗时 37.6 ms，而纯 `openai` 循环为 25.1 ms。 From capture/out/00-versions.txt, capture/out/05-agent-graph.txt, capture/out/06-agent-run.txt, capture/out/28-checkpoint-memory.txt, capture/out/30-state-history-forks.txt, capture/out/42-langsmith.txt, and capture/lab/summary/overhead-mac-real.json."
+  },
+  "parts": [
+    {
+      "number": 1,
+      "title": "选型决策",
+      "thesis": "三套 harness 在 60 个本地任务中的 60 个上给出完全相同的运行，Claude 通过了它跑过的全部任务，因此应为了持久化、流式输出与审批而选择 harness。",
+      "summary": "把四个项目的宣传声明摆在我们的实测旁，再用带五款本地模型和两款 Claude 模型的任务套件对比四套 harness，最后从 invoke 到最后一个检查点跟完一次 create_agent 运行。",
+      "accent": "blue",
+      "sections": [
+        {
+          "id": "1.1",
+          "file": "sections/1-1-langchain-langgraph-langsmith-and-deep-agents.md"
+        },
+        {
+          "id": "1.2",
+          "file": "sections/1-2-do-you-need-langchain.md"
+        },
+        {
+          "id": "1.3",
+          "file": "sections/1-3-one-create-agent-run.md"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "深入运行时",
+      "thesis": "每次运行都是超步循环，追踪显示在 100 次 sync 崩溃试验中有 97 次让刚返回的任务重新执行了一遍。",
+      "summary": "超步与通道版本、写冲突以及检查点写入路径，随后深入代码剖析中断与恢复、各流模式的来源与检查点增长，全部基于真实模型运行的追踪记录。",
+      "accent": "indigo",
+      "sections": [
+        {
+          "id": "2.1",
+          "file": "sections/2-1-the-superstep-loop-plan-execute-update.md"
+        },
+        {
+          "id": "2.2",
+          "file": "sections/2-2-channels-and-colliding-writes.md"
+        },
+        {
+          "id": "2.3",
+          "file": "sections/2-3-the-checkpoint-write-path-and-durability.md"
+        },
+        {
+          "id": "2.4",
+          "file": "sections/2-4-interrupt-and-resume-in-the-code.md"
+        },
+        {
+          "id": "2.5",
+          "file": "sections/2-5-where-each-stream-mode-comes-from.md"
+        },
+        {
+          "id": "2.6",
+          "file": "sections/2-6-checkpoint-growth-and-the-cost-of-a-superstep.md"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "模型、消息与工具",
+      "thesis": "提供方包决定了智能体的大部分能力，在我们的运行中 ChatOllama 丢弃了 tool_choice，因此信任任何默认值之前都要先测提供方包。",
+      "summary": "依赖包地图与安装方式、init_chat_model 与模型档案、消息与内容块、带 ToolRuntime 的工具及其错误处理，以及系统提示词。",
+      "accent": "green",
+      "sections": [
+        {
+          "id": "3.1",
+          "file": "sections/3-1-install-and-the-package-map.md"
+        },
+        {
+          "id": "3.2",
+          "file": "sections/3-2-init-chat-model-and-model-profiles.md"
+        },
+        {
+          "id": "3.3",
+          "file": "sections/3-3-messages-and-content-blocks.md"
+        },
+        {
+          "id": "3.4",
+          "file": "sections/3-4-tools-toolruntime-and-tool-errors.md"
+        },
+        {
+          "id": "3.5",
+          "file": "sections/3-5-the-system-prompt.md"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "智能体、结构化输出与中间件",
+      "thesis": "create_agent 编译出的图由结构化输出策略和中间件共同塑造每次请求，在 Qwen3 4B 上 ToolStrategy 于 39 个任务中全部未返回对象。",
+      "summary": "create_agent 构建的图、各提供方适用的结构化输出策略、大量工具与工具选择器、中间件钩子及执行顺序、内置中间件、重试与护栏，最后实现一个带写入审批的 SQL 智能体。",
+      "accent": "blue",
+      "sections": [
+        {
+          "id": "4.1",
+          "file": "sections/4-1-create-agent-and-the-graph-it-builds.md"
+        },
+        {
+          "id": "4.2",
+          "file": "sections/4-2-structured-output-autostrategy-providerstrategy-toolstrategy.md"
+        },
+        {
+          "id": "4.3",
+          "file": "sections/4-3-structured-output-which-strategy-on-which-provider.md"
+        },
+        {
+          "id": "4.4",
+          "file": "sections/4-4-many-tools-and-the-tool-selector.md"
+        },
+        {
+          "id": "4.5",
+          "file": "sections/4-5-middleware-hooks-and-their-order.md"
+        },
+        {
+          "id": "4.6",
+          "file": "sections/4-6-the-built-in-middleware.md"
+        },
+        {
+          "id": "4.7",
+          "file": "sections/4-7-retries-backup-models-rate-limits-and-caching.md"
+        },
+        {
+          "id": "4.8",
+          "file": "sections/4-8-guardrails-pii-and-the-decision-middleware-beta.md"
+        },
+        {
+          "id": "4.9",
+          "file": "sections/4-9-a-sql-agent-over-a-local-sqlite-database.md"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "状态、记忆与持久性",
+      "thesis": "检查点器保留每一步状态，而在副作用上加幂等键阻止了重复扣款：无键时 560 次强杀试验中有 331 次扣款两次，加键后 140 次中为 0 次。",
+      "summary": "流模式与 stream_events v3、检查点器与线程、持久性模式与崩溃、存储、摘要与长对话线程、序列化，以及一个重启后仍保留记忆与审批状态的助手。",
+      "accent": "teal",
+      "sections": [
+        {
+          "id": "5.1",
+          "file": "sections/5-1-streaming-v1-v2-stream-events-v3-and-the-tools-mode.md"
+        },
+        {
+          "id": "5.2",
+          "file": "sections/5-2-checkpointers-and-threads.md"
+        },
+        {
+          "id": "5.3",
+          "file": "sections/5-3-durability-modes-and-a-crash-between-two-steps.md"
+        },
+        {
+          "id": "5.4",
+          "file": "sections/5-4-stores-and-long-term-memory.md"
+        },
+        {
+          "id": "5.5",
+          "file": "sections/5-5-context-engineering-and-summarization.md"
+        },
+        {
+          "id": "5.6",
+          "file": "sections/5-6-serialization-of-state-and-what-does-not-round-trip.md"
+        },
+        {
+          "id": "5.7",
+          "file": "sections/5-7-an-assistant-with-memory-and-approvals-that-survives-a-restart.md"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "LangGraph 控制流",
+      "thesis": "你通过状态、归约器和步骤控制 LangGraph 运行，若两个节点写入同一个无归约器的键，该线程此后的每次读取都会失败。",
+      "summary": "StateGraph 与归约器、Send 与 Command、函数式 API，随后讲解中断、人工审核、时间旅行、子图，以及节点的错误处理器与上限控制。",
+      "accent": "indigo",
+      "sections": [
+        {
+          "id": "6.1",
+          "file": "sections/6-1-stategraph-state-and-reducers.md"
+        },
+        {
+          "id": "6.2",
+          "file": "sections/6-2-edges-send-and-command.md"
+        },
+        {
+          "id": "6.3",
+          "file": "sections/6-3-the-functional-api-entrypoint-and-task.md"
+        },
+        {
+          "id": "6.4",
+          "file": "sections/6-4-interrupt-and-resume.md"
+        },
+        {
+          "id": "6.5",
+          "file": "sections/6-5-human-in-the-loop-batched-and-per-call.md"
+        },
+        {
+          "id": "6.6",
+          "file": "sections/6-6-time-travel-replay-update-state-and-forks.md"
+        },
+        {
+          "id": "6.7",
+          "file": "sections/6-7-subgraphs-and-multi-agent-patterns.md"
+        },
+        {
+          "id": "6.8",
+          "file": "sections/6-8-error-handlers-node-timeouts-and-the-recursion-limit.md"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "生态集成",
+      "thesis": "每项集成都有可量化的成本，在相同任务下深度智能体发送的提示词 token 数量是纯循环的 3.6 到 4.3 倍。",
+      "summary": "检索器与向量存储、检索智能体、通过 langchain.mcp 接入 MCP 工具，随后是在任务套件上实测的 Deep Agents 0.7、带子智能体的深度智能体、LangSmith 追踪与评测。",
+      "accent": "olive",
+      "sections": [
+        {
+          "id": "7.1",
+          "file": "sections/7-1-embeddings-splitters-vector-stores-and-retrievers.md"
+        },
+        {
+          "id": "7.2",
+          "file": "sections/7-2-a-retrieval-agent-over-a-local-corpus.md"
+        },
+        {
+          "id": "7.3",
+          "file": "sections/7-3-mcp-with-langchain-mcp.md"
+        },
+        {
+          "id": "7.4",
+          "file": "sections/7-4-deep-agents-0-7.md"
+        },
+        {
+          "id": "7.5",
+          "file": "sections/7-5-a-deep-agent-with-a-subagent-and-files.md"
+        },
+        {
+          "id": "7.6",
+          "file": "sections/7-6-langsmith-tracing.md"
+        },
+        {
+          "id": "7.7",
+          "file": "sections/7-7-evaluation-with-langsmith.md"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "运维与排障",
+      "thesis": "面向他人运行智能体会带来服务器、账单、攻击者、旧代码迁移和夜间故障，而每一项都有实测记录的应对方案。",
+      "summary": "langgraph dev、up 与 deploy 下的 Agent Server、前端接入 Agent Chat UI 与各层成本，随后是含 Deep Agents 文件规则的安全性、0.x 迁移、症状排查表、故障演练与本版局限。",
+      "accent": "grey",
+      "sections": [
+        {
+          "id": "8.1",
+          "file": "sections/8-1-agent-server-langgraph-dev-up-and-deploy.md"
+        },
+        {
+          "id": "8.2",
+          "file": "sections/8-2-agent-chat-ui-in-front-of-langgraph-dev.md"
+        },
+        {
+          "id": "8.3",
+          "file": "sections/8-3-cost-the-framework-against-a-plain-sdk-loop.md"
+        },
+        {
+          "id": "8.4",
+          "file": "sections/8-4-security-deserialization-store-isolation-approvals-and-mcp-subprocesses.md"
+        },
+        {
+          "id": "8.5",
+          "file": "sections/8-5-migration-from-0-x-and-stale-advice.md"
+        },
+        {
+          "id": "8.6",
+          "file": "sections/8-6-symptom-cause-fix.md"
+        },
+        {
+          "id": "8.7",
+          "file": "sections/8-7-a-failure-drill.md"
+        },
+        {
+          "id": "8.8",
+          "file": "sections/8-8-limits-at-the-pin-and-what-comes-in-the-next-edition.md"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "生产落地",
+      "thesis": "实测瓶颈在模型服务器，真实模型会以脚本替身掩盖的方式出错，而崩溃后唯有在工具端加幂等键才阻止了二次退款。",
+      "summary": "一套结合 create_agent、Postgres 与审批流的 FastAPI 服务，跑在 Qwen3 4B、Qwen3 14B 与 Claude Haiku 5.5 上。涵盖运行接口与流式传输、归属校验、带幂等键的审批、关闭 LangSmith 后的 OpenTelemetry 跨度、故障与停机、检查状态的评测，以及工作进程与成本。",
+      "accent": "violet",
+      "sections": [
+        {
+          "id": "9.1",
+          "file": "sections/9-1-the-run-endpoint-and-its-stream.md"
+        },
+        {
+          "id": "9.2",
+          "file": "sections/9-2-postgres-checkpointer-store-and-owner-check.md"
+        },
+        {
+          "id": "9.3",
+          "file": "sections/9-3-approvals-and-the-idempotency-key.md"
+        },
+        {
+          "id": "9.4",
+          "file": "sections/9-4-opentelemetry-spans-with-langsmith-off.md"
+        },
+        {
+          "id": "9.5",
+          "file": "sections/9-5-timeouts-retries-backup-model-and-shutdown.md"
+        },
+        {
+          "id": "9.6",
+          "file": "sections/9-6-evals-that-check-state.md"
+        },
+        {
+          "id": "9.7",
+          "file": "sections/9-7-workers-the-advisory-lock-and-cost.md"
+        }
+      ]
+    }
+  ],
+  "reference": {
+    "title": "参考",
+    "thesis": "本手册的参数、钩子、流事件、持久化方法、环境变量、错误、术语、来源与图索引，集中在一处。",
+    "summary": "create_agent、中间件、流式输出、持久化、环境变量与错误的速查表，随后是术语表、来源与冲突登记表、图索引、本手册的编写方式以及任务套件基准评测方法。",
+    "accent": "teal",
+    "sections": [
+      {
+        "id": "R.1",
+        "file": "sections/r-1-create-agent-parameters.md"
+      },
+      {
+        "id": "R.2",
+        "file": "sections/r-2-middleware-hooks-and-classes.md"
+      },
+      {
+        "id": "R.3",
+        "file": "sections/r-3-stream-modes-and-event-types.md"
+      },
+      {
+        "id": "R.4",
+        "file": "sections/r-4-checkpointer-and-store-api.md"
+      },
+      {
+        "id": "R.5",
+        "file": "sections/r-5-environment-variables.md"
+      },
+      {
+        "id": "R.6",
+        "file": "sections/r-6-errors.md"
+      },
+      {
+        "id": "R.7",
+        "file": "sections/r-7-glossary.md"
+      },
+      {
+        "id": "R.8",
+        "file": "sections/r-8-sources-and-conflicts.md"
+      },
+      {
+        "id": "R.9",
+        "file": "sections/r-9-figure-index.md"
+      },
+      {
+        "id": "R.10",
+        "file": "sections/r-10-how-this-manual-was-made.md"
+      },
+      {
+        "id": "R.11",
+        "file": "sections/r-11-the-bench-method.md"
+      }
+    ]
+  },
+  "related": [
+    "phases/11-llm-engineering/16-langgraph-state-machines",
+    "phases/11-llm-engineering/17-agent-framework-tradeoffs",
+    "phases/14-agent-engineering/13-langgraph-stateful-graphs",
+    "phases/13-tools-and-protocols/01-the-tool-interface",
+    "phases/13-tools-and-protocols/06-mcp-fundamentals",
+    "phases/15-autonomous-systems/12-durable-execution",
+    "phases/15-autonomous-systems/16-checkpoints-rollback"
+  ]
+}
