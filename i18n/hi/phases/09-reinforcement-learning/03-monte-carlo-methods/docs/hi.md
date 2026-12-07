@@ -3,7 +3,7 @@
 > गतिशील प्रोग्रामिंग 需要模型──蒙特卡洛除了 एपिसोड 什么都不需要──运行政策,观察回报,取平均── यह आरएल में सबसे सरल विचार है, यह भी सभी के विचार का解锁后续──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 01 (MDPs), Phase 9 · 02 (Dynamic Programming)
 **Time:** ~75 minutes
 

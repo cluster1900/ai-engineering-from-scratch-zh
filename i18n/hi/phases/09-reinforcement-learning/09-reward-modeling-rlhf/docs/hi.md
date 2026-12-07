@@ -3,7 +3,7 @@
 > लोग अच्छे सहायक प्रतिक्रिया के लिए नहीं कर सकते हैं, लेकिन वे दो प्रतिक्रियाओं की तुलना कर सकते हैं, और बेहतर एक चुन सकते हैं।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 05 (Sentiment), Phase 9 · 08 (PPO)
 **Time:** ~45 分钟
 

@@ -3,7 +3,7 @@
 > मार्कोव निर्णय प्रक्रिया में पांच चीजें शामिल हैंः राज्यों, कार्यों, संक्रमण, पुरस्कार, छूट, आरएल में सब कुछः क्यू-लर्निंग, पीपीओ, डीपीओ, जीआरपीओ, सभी इस रूप में अनुकूलित हैं।
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1 · 06 (Probability & Distributions), Phase 2 · 01 (ML Taxonomy)
 **Time:** ~45 minutes
 

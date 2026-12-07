@@ -3,7 +3,7 @@
 > एकल एजेंट आरएल 假设环境是静止的──把两个学习的代理 放进同一个世界,这个假设就会失效: प्रत्येक एजेंट 其他代理 环境 का हिस्सा है,而且两者都在变化── बहु-代理 आरएल 是一个集团让学习在马尔科夫假设中不复成立时仍能收取技巧──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 04 (Q-learning), Phase 9 · 06 (REINFORCE), Phase 9 · 07 (Actor-Critic)
 **Time:** ~45 minutes
 

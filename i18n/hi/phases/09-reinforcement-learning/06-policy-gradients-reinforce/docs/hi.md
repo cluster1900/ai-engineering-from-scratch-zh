@@ -3,7 +3,7 @@
 > 停止估值值── सीधे नीति को पैरामीटर करें, अपेक्षित रिटर्न का ग्रेडिएंट गणना करें, फिर ऊपर की ओर बढ़कर दिशा अपडेट करें── विलियम्स (1992) ने एक प्रमेय के साथ इसे स्पष्ट किया।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 03 (Backpropagation), Phase 9 · 03 (Monte Carlo), Phase 9 · 04 (TD Learning)
 **Time:** ~75 分钟
 

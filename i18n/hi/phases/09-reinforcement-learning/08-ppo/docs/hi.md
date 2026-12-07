@@ -3,7 +3,7 @@
 > A2C एक बार अपडेट होने के बाद हर रोलआउट को छोड़ देता है। पीपीओ का उपयोग करके महत्वपूर्णता अनुपात को कम करके नीति ग्रेडिएंट को शामिल करें, ताकि आप एक ही बैच डेटा पर 10+ युगों को कर सकें, और नीति को विस्फोट न दें।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 06 (REINFORCE), Phase 9 · 07 (Actor-Critic)
 **Time:** ~75 分钟
 

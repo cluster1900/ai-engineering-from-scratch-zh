@@ -3,7 +3,7 @@
 > मोन्टे कार्लो 会一直等待到集 结束──TD 通过bootstrap 下一个价值估计,在每一步后更新──Q-learning is off-policy 且偏乐观;SARSA is on-policy 且偏谨慎──两者都只是一行代码──两者也支着本阶段中每种深度RL 方法──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **前置要求:**चरण 9 · 01 (एमडीपी), चरण 9 · 02 (गतिशील प्रोग्रामिंग), चरण 9 · 03 (मोंटे कार्लो)
 **Time:** ~75 minutes
 
