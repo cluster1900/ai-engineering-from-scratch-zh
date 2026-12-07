@@ -3,7 +3,7 @@
 > 语法一旦不太流行. 后来每条LLM管道都需要验证结构化抽取,它又回来了.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**五期·01 (文本处理),第二期·14期 (原生)
 **Time:** ~45 minutes
 

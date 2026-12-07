@@ -3,7 +3,7 @@
 > 翻译是为NLP研究而完成了30年的任务,
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**五期·10期 (注意),五期·04期 (全球,快文,字幕)
 **Time:** ~75 minutes
 

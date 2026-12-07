@@ -3,7 +3,7 @@
 > Word2Vec 为每一个词提供一个向量――现代嵌入式模型 为每段落提供一个向量,支持跨语言,并提供稀疏,密集和多向量 视图,尺寸可适应你的索引――选错了,你的RAG就会检查到错误内容――
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 03 (Word2Vec), Phase 5 · 14 (Information Retrieval)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > 之前计数,再思考.到2026年,TF-IDF在定义清晰的任务中仍然胜利了嵌入式.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**五期·01 (文本处理),二期·02 (从零开始的线性回归)
 **Time:** ~75 分钟
 

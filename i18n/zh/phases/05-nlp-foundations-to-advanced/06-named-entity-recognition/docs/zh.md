@@ -3,7 +3,7 @@
 > 让名字提取出来.听起来很简单,直到你遇到模糊边界.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 02 (BoW + TF-IDF), Phase 5 · 03 (Word Embeddings)
 **Time:** ~75 minutes
 

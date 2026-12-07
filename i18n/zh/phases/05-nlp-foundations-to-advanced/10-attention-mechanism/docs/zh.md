@@ -3,7 +3,7 @@
 > 解码器不再用一个压缩摘要费力识别,而是开始查看整个来源.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**阶段5 · 09(序列到序列模型)
 **Time:** ~45 分钟
 

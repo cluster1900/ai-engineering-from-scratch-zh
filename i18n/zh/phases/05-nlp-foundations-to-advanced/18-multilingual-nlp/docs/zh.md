@@ -3,7 +3,7 @@
 > 一个模型,100多种语言,其中大多数语言没有任何训练数据.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**五期·04 (全球,快文,字幕),五期·11 (机器翻译)
 **Time:** ~45 分钟
 

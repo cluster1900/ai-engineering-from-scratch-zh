@@ -3,7 +3,7 @@
 > 转变 学习n-grams──回复 负责记忆──两者都被关注 取代──两者在受限硬件上仍然重要──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**3 阶段 · 11 (PyTorch 入门), 5 阶段 · 03 (词嵌入), 4 阶段 · 02 (从零转变)
 **Time:** ~75 分钟
 

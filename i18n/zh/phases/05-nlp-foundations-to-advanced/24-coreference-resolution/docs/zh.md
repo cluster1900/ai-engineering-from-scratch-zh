@@ -3,7 +3,7 @@
 > 她打电话给他. 他没有接电话.医生在吃午饭.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 06 (NER), Phase 5 · 07 (POS & Parsing)
 **Time:** ~60 分钟
 

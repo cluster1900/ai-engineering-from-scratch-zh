@@ -3,7 +3,7 @@
 > 三类系统塑造了现代QA──提取性 找到跨度──恢复增强性 将它们将地带到文件中──生成性 生成答案──每一个现代人工智能助理都是这三者的混合──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**五期·11期 (机器翻译),五期·10期 (注意)
 **Time:** ~75 minutes
 
