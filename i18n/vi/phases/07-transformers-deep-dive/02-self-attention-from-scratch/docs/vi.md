@@ -1,6 +1,6 @@
 # Từ zero thực hiện sự chú ý
 
-> Sự chú ý là một bảng câu hỏi, trong đó mỗi từ đều hỏi:
+> tự chú ý cơ chế (Self-Attention) để mỗi token trong chuỗi đều có thể xem tất cả các token còn lại, và quyết định tầm quan trọng của chúng: mỗi từ sẽ hỏi ai quan trọng đối với tôi?并学习答案。 Trong bài học này, bạn sẽ chỉ sử dụng NumPy từ zero để thực hiện điểm-sản phẩm quy mô với sự chú ý tự chủ nhiều đầu, bao gồm truy vấn, khóa, giá trị, dự đoán và mặt nạ nguyên nhân。
 
 **类型：**构建
 **语言：**Python

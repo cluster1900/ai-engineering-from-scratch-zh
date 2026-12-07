@@ -178,9 +178,9 @@ def tiled_softmax_dot(q, K, V, tile=4):
 
 输出与一次性计算 `softmax(qK) V`Một chút giống hệt nhau, nhưng bất cứ lúc nào của bộ làm việc đều chỉ là một.`tile × d_head`khối, thay vì hoàn chỉnh `N × d_head`
 
-### 步骤 3: Trong thế hệ mã thông báo 100 上比较 ngây thơ vs giải mã cache
+### 步骤 3: So sánh ngây thơ với việc giải mã cache
 
-统计 chú ý 操作数――Naive:$O(N^2)$= 5050。Cached:$O(N)$= 100 ⋅代码会打印二者⋅
+统计 chú ý 操作数──两种解码器 执行查询-key 比较次数完全相同:第 `t`步都要对前 `t`个代币做注意, do đó tổng so sánh số lần là 1 + 2 + ... + N = N(N+1)/2。代码运行 N = 10, hai loại decoder sẽ in 55。 đối với 100 token 生成, cả hai đều thực hiện 5050 lần so sánh。 KV cache thực sự省掉 là K và V của dự đoán tính toán: không có cache 时, mỗi bước phải để hoàn toàn trước  tái tính toán K và V, do đó 100 token 生成会计算 5050 token 状态; bật cache 后, mỗi token của K và V chỉ cần tính một lần, cùng một quá trình tạo chỉ cần tính toán 100  token 状态.
 
 ## Sử dụng nó
 

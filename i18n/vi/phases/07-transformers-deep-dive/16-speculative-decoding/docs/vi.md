@@ -70,7 +70,7 @@ Mỗi đầu 输出 logits của riêng mình
 
 ### Eagle  通过复用隐藏状态 获得更好的草案
 
-EAGLE-1/2/3 (Li et al., 20242025) sẽ thiết kế mô hình dự thảo được thiết kế cho một biến thể rất nhỏ (đường là 1 tầng), nhập vào trạng thái ẩn lớp cuối cùng của trình xác minh. Vì dự thảo có thể thấy đại diện tính năng của trình xác minh, dự đoán của nó và phân bố đầu ra của trình xác minh có liên quan cao.
+EAGLE-1/2/3 (Li et al., 20242025) sẽ thiết kế mô hình dự thảo được thiết kế cho một biến đổi rất nhỏ (thường là 1 tầng), nhập vào trạng thái ẩn lớp cuối cùng của xác minh viên. Bởi vì dự thảo có thể thấy đại diện tính năng của xác minh viên, dự đoán của nó và phân bố đầu ra của xác minh viên có liên quan cao. Tỷ lệ chấp nhận từ khoảng 0.6 ((vanilla) tăng lên 0.85+.
 
 EAGLE-3 (2025)  đã gia nhập tìm kiếm cây đối với sự tiếp tục của ứng cử viên.
 
