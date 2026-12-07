@@ -3,7 +3,7 @@
 > Dos RNN 假装自己是翻译器──它们 se encuentran en un cuello de botella, es la razón de la atención 存在──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 08 (CNNs + RNNs for Text), Phase 3 · 11 (PyTorch Intro)
 **Time:** ~75 minutes
 

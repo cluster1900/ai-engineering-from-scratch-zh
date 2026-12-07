@@ -3,7 +3,7 @@
 > La gramática una vez no era muy popular. Después cada LLM necesitaba un proceso de prueba estructurado.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Fase 5 · 01 (文本处理), Fase 2 · 14 (Naive Bayes)
 **Time:** ~45 minutes
 

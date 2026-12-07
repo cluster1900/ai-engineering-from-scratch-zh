@@ -3,7 +3,7 @@
 > Extractivo 系统告诉你文档说了什么――Abstractivo 系统告诉你作者想表达什么―― tareas diferentes, en la trampa también diferentes――
 
 **类型：**Construir
-**语言：**Python
+**语言：**Python, Tipo de escritura
 **先修：**Fase 5 · 02 (BoW + TF-IDF), Fase 5 · 11 (Traducción automática)
 **时间：**~ 75 minutos
 

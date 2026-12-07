@@ -3,7 +3,7 @@
 > Convolucciones, aprendizaje de n-gramos, recurrencias, responsabilidades de memoria, dos de ellas han sido objeto de atención, dos de ellas siguen siendo importantes en los dispositivos restringidos.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Fase 3 · 11 (PyTorch 入门), Fase 5 · 03 (Inmoblidación de palabras), Fase 4 · 02 (Convoluciones desde cero)
 **Time:** ~75 分钟
 

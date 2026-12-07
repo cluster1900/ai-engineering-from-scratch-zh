@@ -3,7 +3,7 @@
 >  ella llamó a él.  él no lo hizo.  Médecins en el almuerzo.  Tres referencias, dirigidas a dos personas, y nadie fue nombrado.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 06 (NER), Phase 5 · 07 (POS & Parsing)
 **Time:** ~60 分钟
 

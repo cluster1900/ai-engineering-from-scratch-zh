@@ -3,7 +3,7 @@
 > NER 找到了 "Paris"──Entidad que vincula debe decidir: París, Francia? París Hilton? París, Texas? París(príncipe troyano)? Si no se vincula, tu gráfico de conocimiento  sigue siendo ambigua de──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 06 (NER), Phase 5 · 24 (Coreference Resolution)
 **Time:** ~60 分钟
 

@@ -3,7 +3,7 @@
 > "t implica h" significa que la persona que lee t 后会得出 h 为真实结论──NLI es una tarea de previsión de implicación / contradicción / neutralidad── superficialmente seca, pero en la producción asume un papel clave──
 
 **类型：**El aprendizaje
-**语言：**Python
+**语言：**Python, Tipo de escritura
 **先修：**Fase 5 · 05 (Análisis de sentimientos), Fase 5 · 13 (Respuesta a preguntas)
 **时间：**- 60 minutos
 

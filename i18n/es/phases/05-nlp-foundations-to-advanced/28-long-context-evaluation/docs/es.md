@@ -3,7 +3,7 @@
 > Gemini 3 Pro 宣称拥有10M tokens的背景──在1M tokens下,8-agullas MRCR 降至26.3%──宣称 ≠可用──Long-context evaluation 会告诉你正在上线的模型的实际容量──
 
 **类型：**El aprendizaje
-**语言：**Python
+**语言：**Python, Tipo de escritura
 **先修要求：**Fase 5 · 13  Respuestas a preguntas  Fase 5  23  Estrategias de reducción de los costes
 **时间：** 60 minutos
 

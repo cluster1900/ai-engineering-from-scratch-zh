@@ -3,7 +3,7 @@
 > El decodificador no vuelve a usar un resumen de resumen para identificar, sino que comienza a ver toda la fuente.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Fase 5 · 09(Modelos de secuencia a secuencia)
 **Time:** ~45 分钟
 

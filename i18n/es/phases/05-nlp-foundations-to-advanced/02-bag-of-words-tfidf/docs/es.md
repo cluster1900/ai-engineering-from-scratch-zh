@@ -3,7 +3,7 @@
 > Antes de contar, volver a pensar... hasta 2026 años, el TF-IDF sigue ganando Embeddings en la tarea de definir claramente...
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Fase 5 · 01 (文本处理), Fase 2 · 02 (Regressión lineal desde cero)
 **Time:** ~75 分钟
 

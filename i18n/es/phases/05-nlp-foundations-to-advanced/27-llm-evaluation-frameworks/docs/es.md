@@ -3,7 +3,7 @@
 > El resultado de la evaluación artificial no puede ser escalado. El LLM como juez es la respuesta del entorno de producción.
 
 **类型：**Construcción
-**语言：**Python
+**语言：**Python, Tipo de escritura
 **前置要求：**Fase 5 · 13 (respuesta a preguntas), Fase 5 · 14 (recuperación de información)
 **时间：**~ 75 minutos
 

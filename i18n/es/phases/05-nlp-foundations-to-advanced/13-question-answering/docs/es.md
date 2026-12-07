@@ -3,7 +3,7 @@
 > Tres tipos de sistemas han formado la QA moderna. Extráctivo  encontrar espacios. Recuperación aumentada, basándolos en documentos.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Fase 5 · 11 (Traducción automática), Fase 5 · 10 (atención)
 **Time:** ~75 minutes
 
