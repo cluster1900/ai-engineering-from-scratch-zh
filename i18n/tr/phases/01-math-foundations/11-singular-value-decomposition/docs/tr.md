@@ -1,6 +1,6 @@
 # Tek değerlerin parçalanması
 
-> SVD, 線性代数 içindeki bir 瑞士軍刀. Her matrisde SVD vardır.
+> 奇异值分解 (SVD) herhangi bir矩阵ı üç daha basit矩阵ye ayırmak mümkündür: bir dönüm veya refleks, 坐标轴lerindeki negatif eksikliği, ayrıca ikinci dönüm veya refleks. SVD, 线性代数 içindeki bir 瑞士军刀, her矩阵da SVD vardır. Bu dersde, SVD'yi gerçekleştirmek için güç iterasyonu ile güç iterasyonuna geçeceksiniz ve onu görüntü sıkıştırılması, 噪声 giderme ve sahte tersini çözmek için kullanırsınız.
 
 **Type:** Build
 **Languages:** Python, Julia
