@@ -3,7 +3,7 @@
 > 你永远不会在没有测试的情况下部署网络应用程序. 你永远不会在没有回滚计划的情况下发布数据库迁移. 但现在,大多数团队发布的LLC应用程序的方式是读10条输出然后说,看起来不错. 这不是评估. 这不是希望. 希望不是工程实践. 每次提示 变化,每次模型 变化,每次温度调整,都会让你无法通过阅读少量示例预测来改变输出分布.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 Lesson 01 (Prompt Engineering), Lesson 09 (Function Calling)
 **Time:** ~45 minutes
 **Related:**基于NLI的忠诚度,判断校准,RAG四)  5 期 · 27 (LLM评估 RAGAS,DeepEval,G-Eval) 覆盖框架 层面的概念•基于NLI的忠诚度、判断校准,RAG四) ・ 5 期 · 28 (长文本评估) 覆盖用于背景长度回归的NIAH / RULER / LongBench / MRCR──本课聚焦LLM工程 特有内容:CI/CD集成、成本定向的评估运行、回归仪表板──

@@ -3,7 +3,7 @@
 > 每个框架都在卖同一个演示 (研究代理构建报告),也都藏在同一个bug (状态方案和配套层互相打架) 设置.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 · 09 (Function Calling), Phase 11 · 16 (LangGraph)
 **Time:** ~45 minutes
 
