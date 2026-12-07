@@ -54,7 +54,7 @@
 
 ### अमेरिकी CAISI(2025 साल 6 月)
 
-ट्रम्प सरकार ने एनआईएसटी के एआई सुरक्षा संस्थान को एआई मानकों और नवाचार के लिए केंद्र में बदल दिया है।
+ट्रम्प सरकार ने एनआईएसटी के एआई सुरक्षा संस्थान को एआई मानकों और नवाचार के लिए केंद्र में बदल दिया है। वीपी वेंस ने पेरिस एआई एक्शन समिट में दिए अपने भाषण के अनुसार, विकास के लिए एआई नीतियों की दिशा में बदलाव किया है।
 
 ### कोरियाई एआई फ्रेमवर्क एक्ट
 
@@ -109,7 +109,7 @@ an-eu-act-timeline
 | GPAI | “general-purpose AI” | 大型 foundation models；系统性风险子集有额外义务 |
 | Article 50 | “transparency obligations” | AI 生成内容标注；2026 年 8 月适用 |
 | UK AISI | “AI Security Institute” | 2025 年 2 月更名；更窄的前沿安全重点 |
-| CAISI | “US center for AI standards” | 2025 年 6 月由 AI Safety Institute 更名而来；支持增长的姿态 |
+| CAISI | “US center for AI standards” | 2025 年 6 月由 AI Safety Institute 更名而来；支持增长的姿态；2026 年更名为 CAISSI |
 | Korean AI Framework Act | “MSIT horizontal regulation” | 亚洲第一部综合性 AI 法；2026 年 1 月生效 |
 | Systemic-risk GPAI | “the 1e25 FLOP threshold” | 额外义务分层；估计约束 5-15 家公司 |
 
