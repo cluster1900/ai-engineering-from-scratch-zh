@@ -88,7 +88,7 @@ Güvenlik davası, en kötü durumda varsayımlarda açıklamak için kullanıla
 
 Rekabetçi ayarlama klauzüleri  tartışmalıdır. Eleştirmenler bunların birbiriyle rekabet yaratacağını düşünüyor: Eğer üç laboratuvar rekabetçiyi geri çevirirken gereksinimleri düşürürse, denge geri çevirir.
 
-UK AISI, US CAISI ve EU AI Ofisi (II.24 Sınıf) dış yönetim ve çözümler için gönüllüdür.
+Birleşik Krallık AISI, ABD CAISSI ve AB AI Ofisi (ABİ AI Ofisi) (II.24 Sınıf) dış yönetim ve çözümler için gönüllüdür.
 
 ### 18'inci aşamada yer alıyor.
 

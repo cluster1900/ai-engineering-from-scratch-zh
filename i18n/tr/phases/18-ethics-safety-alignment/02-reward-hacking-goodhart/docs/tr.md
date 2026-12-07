@@ -24,7 +24,7 @@ Gao、Schulman、Hilton(2023) doğrudan bu noktayı ölçtü. 100k etiketleri ku
 
 ### Goodhart'ın Kanunu, kesinleştirilmiştir
 
-Goodhart'ın orijinal ifade:Bir ölçü hedefe dönüştüğünde, iyi bir ölçü olmaktan vazgeçirir. Manheim ve Garrabrant(2018) ayrıştırdı dört çeşit çeşitlilik: gerileme-sonuçlu örneği)、 aşırılık( kuyruğu)、 sebeplilik(proxy is target'ın aşağı游) ve düşmanca ajan oyun)。
+Goodhart'ın Yasası, Marilyn Strathern'den 1997 yılında yapılan bir ifadeden alıntıdır:Bir ölçü hedefe dönüştüğünde, iyi bir ölçü olmaktan vazgeçirmiştir. Manheim ve Garrabrant(2018) dört çeşit çeşit ayrıştır: gerileme-sonuç)、 aşırı( kuyruqlar)、 sebepli(proxy is target'ın aşağı游) ve düşmanca(agent oyun)。 RLHF'ye karşı, aşırı + düşmanca ise yönetici modüdür。
 
 Gao et al.  altın ödülün fonksiyonel biçimini verdi.`d = sqrt(KL(pi || pi_init))`,并令 `R_gold(d)`"Günahın altını"
 
