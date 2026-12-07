@@ -24,7 +24,7 @@
 
 ### 格德哈特的定律,精确的
 
-格德哈特的原始表述是:当一个措施成为目标时,它不再是一个好的措施.曼海姆和加拉布兰特 (Manheim and Garrabrant) 区分了四种变体:回归式 (regressional) 极限 (extremal) 尾巴 (causal) 代理是目标的下游) 和对抗性 (adversarial) 代理游戏 (gaming) 对 RLHF 来说,极限+对抗性是主导模式──
+戈德哈特法 最常见的表述来自马林·斯特拉瑟恩在1997年的措辞:当一个措施成为目标时,它不再是一个好的措施.曼海姆和加拉布兰特 (Manheim and Garrabrant) 区分了四种变体:回归式 (regressional) 限量样本 (finite-sample) 极限 (extreme) 尾巴 (tail) 原因 (causal) 代理是目标的下游 (proxy is target) 和对抗性 (adversarial) 代理游戏 (agent gaming) 对RLHF来说,极限+对抗性是主导模式 (主导模式)).
 
  Gao等 给出了金奖的功能形式──命令.`d = sqrt(KL(pi || pi_init))`并令`R_gold(d)`为了平均金钱奖励:
 
