@@ -34,7 +34,7 @@ Speküel dekodlama bu farkı kullanıyor. Ucuz bir taslak modeli kullanarak K �
 
 Yabancı Token yok olmaz, onlar ilk Yabancı Token için ikinci hedef ileri sürmek zorunlu olacaktır. Alfa  düşen 0.4 iş yükü üzerinde, taslak overhead ödemek gerekir, verifikasyon, ve yeniden yuvarlamak.
 
-Alpha 会随着工作负荷变化──在 ShareGPT 风格的通用聊天天, ShareGPT 训练的EAGLE-3 能达到0.6-0.8──在域特异流量中,通用数据训练的草案头会降至0.4-0.6──训练域特异草案头可以恢复 alfa;目标细节调整相比,这是一个轻量、快速的训练任务──
+Alpha 会随着工作负荷变化──在 ShareGPT 风格的通用聊天天,ShareGPT 风格的通用聊天天,用 EAGLE-3 训练的能达到0.6-0.8──在域特异化流量中,用通用数据训练的草案头会降至0.4-0.6──训练域特异性草案头可以恢复 alfa;与目标细节调整相比,这是一个轻量、快速的训练任务──Phase 7 · 16 和Phase 10 · 15 及以上)
 
 ### KİÇİN 代际一览
 

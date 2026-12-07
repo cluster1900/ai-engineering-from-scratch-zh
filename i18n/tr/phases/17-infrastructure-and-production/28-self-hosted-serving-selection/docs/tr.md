@@ -1,6 +1,6 @@
 # Kendine Konutlanan Hizmetler 选择  llama.cpp, Ollama, TGI, vLLM, SGLang
 
-> 2026 yılında, dört motor yönetici kendi kendine kontrol sonucu seçmek için.**llama.cpp**CPU'da en hızlı  model 支持最广,对量化和线程 拥有完全控制──**Ollama**Llama.cpp 慢約15-30% (Go + CGo + HTTP serializasyon) ), sınıf üretim yük altında 吞吐量差 3x**TGI 于 2025 年 12 月 11 日进入维护模式** Sadece hata düzeltmeleri yapılır, çiğ üretimi vLLM'den %10 oranında yavaşlar, ancak geçmişte gözlemlebilirlik ve HF ekosistem entegrasyonu açısından genellikle üst düzey seviyededir. Bu bakım durumu, yeni projeler için daha güvenli bir öntanımlı seçenek haline getirir.**vLLM**Yeni gelişmiş PyTorch 2.10、RTX Blackwell SM120、H200 optimizasyonu──**SGLang**Yapılan çalışmaların sonucunda, bu işlemler, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir sürece, bir sürece, bir sürece, bir sürece, bir sürece, bir sürecececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececece
+> 引擎选择取决于硬件、规模与生态系统,而不是榜单排名──2026年,四个引擎主导自托管推论:llama.cpp、Ollama、vLLM、SGLang,而TGI则处于维护模式──**llama.cpp**CPU'da en hızlı  model 支持最广,对量化和线程 拥有完全控制──**Ollama**Bu, bir çalışma programı geliştirme notu üzerinde bir emir ve yükleme programıdır.**TGI 于 2025 年 12 月 11 日进入维护模式** Sadece hata düzeltmeleri yapılır, çiğ üretimi vLLM'den %10 oranında yavaşlar, ancak geçmişte gözlemlebilirlik ve HF ekosistem entegrasyonu açısından genellikle üst düzey seviyededir. Bu bakım durumu, yeni projeler için daha güvenli bir öntanımlı seçenek haline getirir.**vLLM** 版本代频繁:v0.15.1(2026年 2月)                                                                                                                                                                                                                                                     **SGLang**Yapılan çalışmalarda ise, bu süreçte, yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan ve yeni bir sistem oluşturulan bir sistem oluşturulan ve yeni bir sistem oluşturulan bir sistem oluşturulmuştur.
 
 **Type:** Learn
 **Languages:** Python (stdlib, engine-decision tree walker)
@@ -24,9 +24,9 @@ Senin takım yeni bir kendi kendine yönetim LLM projesi başlattı. Bir mühend
 | Engine | Best for | Notes |
 |--------|----------|-------|
 | **llama.cpp** | CPU / edge / minimal deps / 最广 model 支持 | CPU 上最快，完全控制 |
-| **Ollama** | Dev laptops、单用户、一条命令安装 | 比 llama.cpp 慢 15-30%；生产 throughput 差距 3x |
+| **Ollama** | Dev laptops、单用户、一条命令安装 | 面向单机设计；投入类生产负载前请先实测基准 |
 | **TGI** | HF ecosystem、regulated industries | **2025 年 12 月 11 日维护模式** |
-| **vLLM** | 通用生产、100+ 用户 | 广泛的生产默认选择；v0.15.1 2026 年 2 月 |
+| **vLLM** | 通用生产、100+ 用户 | 广泛的生产默认选择；v0.34.0（2026 年 11 月） |
 | **SGLang** | Agentic 多轮、prefix-heavy workloads | 生产中有 400,000+ GPUs |
 
 ### 硬件 öncelik kararları
@@ -39,7 +39,7 @@ Senin takım yeni bir kendi kendine yönetim LLM projesi başlattı. Bir mühend
 
 **NVIDIA Blackwell (B200 / GB200)**→ TRT-LLM                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
 
-**Apple Silicon (M-series)**→ llama.cpp(Metal) ・ Ollama ona bir封装 yaptı。
+**Apple Silicon (M-series)**→ llama.cpp(Metal) ・ Ollama için bir paketleştiriliyor。 vLLM 快速入门中也列出了通过 vLLM-Metal 运行的 macOS 路径。
 
 ### 规模其次决策
 
@@ -84,9 +84,9 @@ Ollama  çok uygundur dev. Bu paylaşım üretimi için uygun değildir: Git HTT
 ### Hatırlamalı olduğun bir sayı var.
 
 - TGI 维护模式:2025 年 12 月 11 日。
-- VLLM v0.15.1:2026 年 2 月;PyTorch 2.10;Blackwell SM120 支持──
+- VLLM v0.15.1:2026 年 2 月,包含 RTX Blackwell(SM120)修复;v0.34.0:2026 年 11 月。
 - SGLang 生产足迹: 400.000+ GPU'lar
-- Ollama üretimi 相对 llama.cpp 差:慢 15-30%;生产负载下 3x。
+- Ollama karşılama.cpp veya vLLM: hiç bir tek bir kılavuz sayı, lütfen kendi donanım üzerinde gerçekleştirebilirsiniz
 
 
 ```figure

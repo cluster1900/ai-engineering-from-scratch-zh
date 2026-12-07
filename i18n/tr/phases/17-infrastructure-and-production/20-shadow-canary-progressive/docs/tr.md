@@ -81,7 +81,7 @@ Kanarya kapıları Her 5-15 dakika bir kez kontrol edilir, özellikle trafiğin 
 
 ### A/B 步骤是可选的
 
-Yeni model 明显不同( farklı davranış, farklı maliyet eğri, farklı ton), kanary 通過後以50% A/B test yapın.
+Yeni model 明显不同( farklı davranış、 farklı maliyet eğri、 farklı ton), kanarya 通過後以 50% yapmak A/B testı。 eğer sadece aynı davranışın geliştirilmiş sürümü ise, kanarya kapıları 通過後可直接推进至 100%。
 
 ### Hatırlamalı olduğun bir sayı var.
 

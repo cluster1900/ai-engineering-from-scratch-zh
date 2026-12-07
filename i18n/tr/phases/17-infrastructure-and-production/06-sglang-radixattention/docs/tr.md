@@ -1,6 +1,6 @@
-# 面向 Prefix-Heavy Workloads 的 SGLang 与 RadixAttention
+# Önbellek Servisleri  RadixAttention 与 KV 复用
 
-> SGLang'ın önbelleği bilgili programcısı ise daha uzun paylaşımlı önleme ile öncelikli işlem yapacaktır. Aslında, derinlikten ilk kök geçiş, sıcak dalları HBM'de kalmaya devam etmektedir. Llama 3.1 8B'de GPT benzeri 1K istekleri ile birlikte GPU paylaşılan bir sahada, SGLang yaklaşık 16.200 tok/s'ye ulaştı, ve vLLM yaklaşık 12.500'e ulaştı. Bu avantaj, %29'a ulaştı. Bu avantaj, ağır prefix RAG iş yüklerinde, 6.4x'e ulaştı.
+> KV kasesi                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          `fcfs`, en uzun  uyum düzenini etkinleştirmek açıkça belirlenmiş olmalıdır `--schedule-policy lpm`(SGLang v1.0.0 doğrulama göre,2026 yıl 12 月) ⋅ Kılavuz sistemleri, çeşitli kılavuz görevleri karşılaştırıldığında 2023 yıl kılavuz sistemleri arasında en yüksek 6.4x'lik bir toplama yükseltme, %50 ila %99 arasında kasesi isabet oranını gerçekleştirdi. SGLang'ın resmi dosyalarına göre, 400.000'den fazla GPU üzerinde çalışmaktadır.
 
 **Type:** Learn
 **Languages:** Python (stdlib, toy radix-tree cache + cache-aware scheduler)
@@ -14,7 +14,7 @@
 - Bu rakamın gerçek olduğunu göstermek için 6.4x'in ortaya çıkmasını sağlamak için değil, kazanç eksikliği için hızlı bir şekilde sipariş etmek için.
 
 ## 问题
-经典服务 会将每个请求的提示 当作模糊──即使 5,000 个RAG 请求都用同一个2000-Token系统提示加同一个检索序言 开头,vLLM 也会对这个2000-Token prefix 预填5000次──GPU 一次又一次地做同一个工作──
+ prefix cache  servis motorları her istekleri bir bütün olarak açık olmayan şekilde yapar.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
 
 观察结论是:agentic 和 RAG workloads 中的提示 几乎总是共享长久的预写――System prompt、工具 schemas、 few-shot examples、检索头条、对话史,全都会在请求之间重复── Eğer bu özenin KV önbelleğini 存存一次并复用它,就不需要再填充──
 
@@ -27,7 +27,7 @@ RadixAttention aynen böyle yapılıyor. Tokenler radix ağacına indeksi edilme
 
 radix ağaç(kompakt üçleme) depolama Token dizileri。 her düğüm 拥有一个 Token range,以及为该范围 计算出的 KV 块──儿童 会把序列 扩展一个或多个 Token──
 
-```
+```text
 root
  |- "You are a helpful assistant..."  (2,000 tokens, 124 KV blocks)
       |- "Context: <doc A>..."        (500 tokens, 31 blocks)
@@ -49,19 +49,23 @@ FCFS, bu iki noktayı ihlal etti. 2000 Token'in isteğini paylaştı. 50 Token'i
 
 ### Hatırlamalı olduğunuz bir referans rakamı.
 
-- Llama 3.1 8B、H100、ShareGPT 1K istekleri:SGLang ~16,200 tok/s, vLLM ~12,500(約 29% 优势)
-- Önbellek ağır RAG( Aynı sistem + Aynı belge, değişim sorusu):SGLang 上最高可达 6.4x。
-- Ses klonlama iş yükleri: %86.4 önbellek-cache vurma oranı
-- SGLang müşterilerinin üretim oranları: 50 ila 99%'a bağlıdır.
-- 2026 yılında 400.000+ GPU'da dağıtıldı.
+Son bir makale dışında, aşağıdaki veriler SGLang 论文  arXiv:2312.07104) tarafından elde edilen sonuçlara göre 2023 yılının temel sisteminin karşılaştırma sonuçlarıdır.
+
+- Bu, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir süre sonra, bir sürece bir sürececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececececece
+- Bu temel görevlerde cache hit oranı %50 ila %99'dur.
+- Chatbot Arena'da bir aylık online serviste:LLaVA-NeXT-34B yaşam oranı %52.4'e ulaştı, Vicuna-33B %74.1'e ulaştı, Vicuna-33B'nin ilk token gecikmesi ortalaması 1.7x düştü.
+- Geçmiş versiyonlara kıyasla, bir kez daha kaydedilmeye değer bir temel sayı yok.
+- SGLang 文档(2026年 12月查阅), SGLang 运行 400.000'den fazla GPU' var.
 
 ### sipariş 陷
 
-6.4x Bu rakam, uyumlu bir istek şablon siparişine bağlıdır. Eğer müşteriniz belirli bir istek içinde istekleri oluşturursa`[system, tools, context, history, question]`, diğer istekler arasında oluşturulmuştur .`[system, context, tools, history, question]`, ağaçlarda paylaşımlı bir öncü bulunmuyor. İnsanlarda paylaşımlı bir öncü gibi görünen bir şey var.
+Bu kaliteli kazanç elde etmek için, şart uyumlu bir istek-semplate siparişlerini sürdürmek.`[system, tools, context, history, question]`, diğer istekler arasında oluşturulmuştur .`[system, context, tools, history, question]`, ağaçlarda paylaşımlı bir öncü bulunmuyor. İnsanlarda paylaşımlı bir öncü gibi görünen bir şey var.
 
 工程师的杆:你的提示模板就是缓存键──固定顺序──把所有不可变的内容(系统、工具、方案) 面面──然后放回复文──最后放用户问题──不要把动态内容 交错插入前──
 
-Araştırma Aracında Gerçek Örnek: Dinamik içeriği cacheable prefix'ten taşı, bir kez deployment cache hit oranı  bir kez değiştirme ile % 7 提升到 74% 
+論文deki消融 deneyi nedenleri açıkladı: Daha yüksek cache çarpma oranı daha büyük geçerli parti boyutunu getirir, daha yüksek sıvı ve daha düşük gecikme (Fig. 8) 
+
+Bir açık örnek: ProjectDiscovery 发文称, yalnızca hareketli içeriği depolama önüne taşıma yönünde bu değişimle, deployment cache hit oranı %7'ten %74'e yükseldi. Bu şirketin kendi akış raporlarına yönelik verileri değil, bu kursun gerçek sonuçlarıdır.
 
 ### RadixAttention 赢在哪里,输在哪里
 
@@ -71,7 +75,7 @@ Kazanç:
 - 带长系统提示的聊天──
 - 具有重复 preambles  Ses / görme iş yükleri
 
-VLLM seviyesindeki geçiş kaybı:)
+Kaybetir( hiç tekrarlanabilir ortak önbellek):
 - Uygulamaz çağrılar kullanın.
 - Her istek, benzersiz içeriği 交错插入 prefix'in dinamik isteklerini oluşturur.
 
@@ -81,7 +85,7 @@ KV'yi yeniden kullanmak için bir çekirdek hilesi yapabilirsiniz. SGLang'ın fi
 
 ### VLLM ile etkileşim
 
-Bu iki sistem de ciddi bir rekabet ilişkisi değil.`--enable-prefix-caching`) ve cache-açık yönlendiricisi) ;; Rust 实现的 vLLM Router) ;;差距缩小了,但没有完全消失,SGLang'ın tüm yığını radix-first;vLLM 是后接上去的──对于由前音重复使用 主导的工作负荷,SGLang 仍然是默认选择──对于没有强前音模式的一般用途服务,vLLM 仍然相当或更好──
+Bu iki sistem de ciddi bir rekabet ilişkisi değil, ve ikisi de öncü kaydı destekler.`--enable-prefix-caching` Automatic Prefix Caching başlatıldı; mevcut sürümde, sadece model desteklenmesi için v0.34.0 验证 olarak açıldı,2026 yıl 11 月;`--no-enable-prefix-caching`Bu iki tasarım düşüncesi farklıdır: vLLM her KV bloğunu önündeki tüm içeriğe bağlı olarak kullanır.`--schedule-policy`Aynı şey.`fcfs`(v1.0.0 验证,2026年 12月)`--schedule-policy lpm`Konferanslar, öncülerin ve diğer işverenlerin çalışma yüklerinin önde gelen olarak kullanılması için önerilir.`--schedule-policy lpm`测试 SGLang; For no strong prefix patterns of general reasoning service, vLLM is usually a regular default choice.
 
 
 ```figure
@@ -120,4 +124,4 @@ roofline
 - [SGLang documentation](https://sgl-project.github.io/) RadixAttention 和 scheduling 细节──
 - [SGLang paper — 高效编程 Large Language Models (arXiv:2312.07104)](https://arxiv.org/abs/2312.07104) デザイン参照──
 - [LMSYS blog — SGLang with RadixAttention](https://www.lmsys.org/blog/2024-01-17-sglang/) referans sayı ve planlayıcı mantığı¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬
-- [vLLM — Prefix Caching](https://docs.vllm.ai/en/latest/features/prefix_caching.html) vLLM  kendi kök benzeri 实现,用于比较。
+- [vLLM — Automatic Prefix Caching](https://docs.vllm.ai/en/latest/features/automatic_prefix_caching/) vLLM 哈希'e dayalı ön 缓存实现(Her KV bloğu oluşur, bir 哈希 oluşur, karşılaştırmak için kullanılır。

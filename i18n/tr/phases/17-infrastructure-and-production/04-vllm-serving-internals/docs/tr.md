@@ -25,9 +25,9 @@ vLLM 同时解决三个问题──PagedAttention 阻止KV缓存 碎片化像经
 
 KV önbelleği her sekvense için`num_layers × 2 × num_heads × head_dim × seq_len × bytes_per_element`❖ 8192 token için Llama 3.3 70B, BF16'da aşağıdaki her dizi için yaklaşık 1.25 GB. Eğer her talep için 预留 8192 槽, ancak ortalama talep sadece 1500 token kullanırsanız, o zaman siz öncelik verilmiş HBM'lerin %82'ini harcayacaksınız.
 
-PagedAttention 借借鉴了 OS sanal belleğinin düşüncesi。KV cache sıraya göre değildir 连续存放的。 sabit büyüklükteki bloklara göre ayrılmıştır(默认16 token)。 her sırada bir blok tablosu vardır, mantıklı token konumlarını 映射到物理块 IDs。 bir sırada 分配过的块 时,会再添加一个块。 sona erince, blokları 会返回池。
+PagedAttention 借鉴了 OS sanal belleğinin düşüncesi。KV cache sırasıyla 连续存储的不是──它以固定大小的块 分配(在 vLLM v0.34.0 中默认为64代币;使用ROCm`ROCM_ATTN`后端时为16代币) ・ her dizide bir blok tablosu vardır, logik token konumlarını 映射到物理块IDs──当一个列 超过已分配的块时,会再添加一个块──当它结束时,它的块会返回池──
 
-碎片化 from 60-80% (Klasik yöntem) aşağıya düşer 4% ( aşağıda yer almaktadır)`--gpu-memory-utilization`(默认 0.9), yükleme ağırlıkları ve aktivasyonları 后, KV blokları 预留多少HBM 〜
+碎片化 from 60-80% (Klasik yöntem) aşağıya düşer 4% ( aşağıda yer almaktadır)`--gpu-memory-utilization`, vLLM'de, vLLM v0.34.0'da, genişletilebilir KV cacheyi etkinleştirmek için geçerlidir. CUDA ve ROCm'de, gerçek testlere göre kullanılabilir depolama için değer değerini tahmin etmek için kullanılabilir kapasiteye göre öntanımlı olarak 1.0 olarak, eski sürümde öntanımlı olarak 0.92 olarak, öntanımlı olarak, tahmin edilen kapasite hesaplama moduna dayanan bir kalıp olarak kullanılabilir.`--kv-cache-memory-bytes`时,vLLM 会该字节数 按分配 KV缓存并忽略 `--gpu-memory-utilization`Bu durumda 0.5 adet örnek yarım çan kart içinde sınırlanacak.
 
 ### İterasyon 层面的 Sürekli serileme
 
@@ -126,7 +126,7 @@ tensor-parallel
 | ITL | “inter-token latency” | 连续 decode tokens 之间的时间；由 batch size 主导 |
 | Goodput | “满足 SLO 的 throughput” | 仍命中 TTFT 和 ITL targets 的 requests/sec（Phase 17 · 08 将其报告为 requests 的占比） |
 | V1 scheduler | “new scheduler” | vLLM 的 2026 scheduler；N-gram spec decode 是与 chunked-prefill 兼容的路径 |
-| `--gpu-memory-utilization` | “memory knob” | 在 weights 和 activations 之后为 KV blocks 预留的 HBM 比例 |
+| `--gpu-memory-utilization` | “memory knob” | 单个实例总共可使用的 HBM 比例；KV blocks 获得加载权重与激活值后的剩余份额；设置 `--kv-cache-memory-bytes` 时忽略此参数 |
 
 ## 延伸阅读
 - [vLLM documentation — Speculative Decoding](https://docs.vllm.ai/en/latest/features/spec_decode/)                                                                                                                                                                                                                                                              
