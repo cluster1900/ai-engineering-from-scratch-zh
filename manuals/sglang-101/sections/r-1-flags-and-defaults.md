@@ -2,7 +2,9 @@
 
 > 本手册改过或解释过的旗标，以及代码设的默认、我们 Mac 解析出的值，和何时改它。
 
-`sglang serve --help` 在 0.5.22 列出 535 个选项（[捕获的帮助输出](manuals/sglang-101/capture/out/serve-help.txt)）。多数对你永远不重要。下表收着本手册用到的主要那些。各节在用到的地方还会点名另一些旗标。
+在 1.0.0 中，`sglang serve --help` 列出 544 个选项。我们的[捕获的帮助输出](manuals/sglang-101/capture/out/serve-help.txt)来自 0.5.22。下表的默认值来自 1.0.0 代码，且每一项都与 0.5.22 相同。「在我们的 Mac 上」一列的值来自我们的 0.5.22 运行。
+
+多数对你永远不重要。下表收着本手册用到的主要那些。各节在用到的地方还会点名另一些旗标。
 
 代码里很多默认是 `None`。启动钩子用取决于 GPU、模型和空闲内存的值替换它们。「在我们的 Mac 上」列展示那个解析后的值，来自[默认服务器日志](manuals/sglang-101/capture/out/server-default.log)的 `server_args` 行。
 
@@ -23,7 +25,7 @@
 | 旗标 | 代码中的默认 | 在我们的 Mac 上 | 何时改 | 节 |
 |---|---|---|---|---|
 | `--schedule-policy` | `fcfs` | `fcfs` | 许多排队请求共享长前缀时，试试 `lpm` | [2.2](#s-the-scheduler-loop-and-schedule-policy) |
-| `--disable-overlap-schedule` | `False` | `False` | 仅用于调试，且切勿在 0.5.22 的 MLX 上（会崩溃） | [2.4](#s-the-overlap-scheduler) |
+| `--disable-overlap-schedule` | `False` | `False` | 仅用于调试，且在 MLX 上务必先测试，因为它曾让我们的 0.5.22 服务器崩溃 | [2.4](#s-the-overlap-scheduler) |
 | `--stream-interval` | 1 | 1 | 向许多客户端流式输出且想减少消息时 | [2.5](#s-streaming-stop-strings-and-the-openai-api) |
 
 ## 缓存 {#s-ref-flags-and-defaults-cache}
@@ -42,11 +44,11 @@
 |---|---|---|---|---|
 | `--attention-backend` | `None`，按 GPU 与模型选定 | `torch_native`，MLX 并不使用它 | 你测到对模型更好的后端时 | [4.2](#s-attention-backend) |
 | `--grammar-backend` | `None`，解析为 `xgrammar` | `xgrammar` | 某条 grammar 编译失败时 | [4.5](#s-structured-outputs-with-xgrammar) |
-| `--disable-cuda-graph`, deprecated | `False` | `True`，按 Apple 说明 | 在 Apple silicon 上，那里没有 CUDA graph。优先用 `--cuda-graph-backend-decode disabled` 与 `--cuda-graph-backend-prefill disabled` | [4.1](#s-forwardmode-and-cuda-graphs) |
+| `--disable-decode-cuda-graph`、`--disable-prefill-cuda-graph` | `False` | 通过 0.5.22 旗标 `--disable-cuda-graph` 设为 `True` | 在 Apple silicon 上（那里没有 CUDA graph），以及调试 graph 故障时 | [4.1](#s-forwardmode-and-cuda-graphs) |
 | `--speculative-algorithm` | `None` | `None` | 低并发下 decode 延迟最要紧时 | [4.4](#s-speculative-decoding) |
 | `--enable-deterministic-inference` | `False` | `False` | 任意 batch 下同一输入需要同一输出时 | [4.6](#s-deterministic-inference-and-logprobs) |
 
-`--disable-cuda-graph` 在 0.5.22 仍可用，按阶段的旗标 `--cuda-graph-backend-decode` 和 `--cuda-graph-backend-prefill` 替换它。
+SGLang 1.0.0 移除了 `--disable-cuda-graph`，传入该旗标启动会在启动时中止 {{code}}。改用表中的两个旗标，或 `--cuda-graph-backend-decode disabled` 与 `--cuda-graph-backend-prefill disabled`。这四个旗标在 0.5.22 中也已存在。
 
 ## 并行与运维 {#s-ref-flags-and-defaults-parallelism-and-operations}
 
@@ -59,4 +61,4 @@
 | `--enable-metrics` | `False` | `True`，由套件设定 | 生产环境始终打开 | [5.2](#s-the-metrics-endpoint) |
 | `--watchdog-timeout` | 300 s | 300 s | 单次前向可能超过五分钟时 | [7.1](#s-operating-sglang) |
 
-Sources: python/sglang/srt/arg_groups/fields/schedule.py, memory.py, exec_.py, model.py, parallel.py, spec.py, serving.py, observability.py, device.py at v0.5.22; capture/out/serve-help.txt, server-default.log, server-small-pool.log.
+Sources: python/sglang/srt/arg_groups/fields/schedule.py, memory.py, exec_.py, model.py, parallel.py, spec.py, serving.py, observability.py, device.py at v1.0.0; capture/out/serve-help.txt, server-default.log, server-small-pool.log; capture files recorded on SGLang 0.5.22; where the text names 0.5.22 behaviour, the same files at v0.5.22; the SGLang v1.0.0 release notes.

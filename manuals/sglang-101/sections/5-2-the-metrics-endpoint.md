@@ -6,9 +6,11 @@
 
 读完本节后，你能打开该端点，并分清 gauge、计数器与直方图。你能算出有意义的命中率，并为过了拐点的服务器写六条告警。
 
+**实测版本：SGLang 0.5.22。** 本节中的日志与数字来自我们在 SGLang 0.5.22 上的运行。正文描述的命令与行为对应 SGLang 1.0.0。
+
 ## 先打开它 {#s-the-metrics-endpoint-turn-it-on-first}
 
-该端点默认关闭。字段 `enable_metrics` 在 v0.5.22 默认是 `False` {{code}}，没有 `--enable-metrics` 时服务器根本不挂载 `/metrics` 路径。我们的捕获服务器带着该标志启动，如[第 5.1 节](#s-sglang-benchmark-serving)所示。默认实验之后，它导出了 81 个以 `sglang:` 开头的度量族，共 603 条样本行。
+该端点默认关闭。字段 `enable_metrics` 在 1.0.0 默认是 `False` {{code}}，没有 `--enable-metrics` 时服务器根本不挂载 `/metrics` 路径。我们的捕获服务器带着该标志启动，如[第 5.1 节](#s-sglang-benchmark-serving)所示。默认实验之后，它导出了 81 个以 `sglang:` 开头的度量族，共 603 条样本行。
 
 **我们的立场：** 每台服务器都以 `--enable-metrics` 启动，包括你笔记本上的那台。我们没有测它的成本，并预期它相对一次 decode 步很小。没有历史的一次事故，代价是整次调查。
 
@@ -114,7 +116,7 @@ sglang:time_to_first_token_seconds_count{…is_streaming="true"…} 261.0
 
 ## 事故 {#s-the-metrics-endpoint-the-incidents}
 
-**一个永不移动的 gauge。** v0.5.22 的调度器代码带着一条注释：`sglang:utilization` 自一次它链到 #22713 的回退以来一直为 0 {{code}}。我们的捕获同意：在让服务器忙了几分钟的运行之后，该 gauge 读数为 0.0。建在它上面的仪表盘面板会在故障期间显示空闲集群。
+**一个永不移动的 gauge。** 1.0.0 的调度器代码仍带着一条注释：`sglang:utilization` 自一次它链到 #22713 的回退以来一直为 0 {{code}}。我们的捕获同意：在让服务器忙了几分钟的运行之后，该 gauge 读数为 0.0。建在它上面的仪表盘面板会在故障期间显示空闲集群。
 
 **堆积工作的健康探测。** [Issue #35884](https://github.com/sgl-project/sglang/issues/35884) 报告超时的 `/health` 调用没有在调度器里取消其请求 {{issue #35884}}。每次失败的探测都留下又一个孤儿请求，负载下这些探测加重了它们试图检测的负载。相关报告 [issue #22511](https://github.com/sgl-project/sglang/issues/22511) 显示大模型高负载下的消息 "health check failed" {{issue #22511}}。看队列与延迟序列，并把失败的探测当作又一种症状。
 
@@ -123,8 +125,8 @@ sglang:time_to_first_token_seconds_count{…is_streaming="true"…} 261.0
 - 对窗口上的直方图百分位与计数器速率告警，从不对单次 gauge 抓取告警。
 - 从 `prefill_effective_tokens_total` 计算缓存命中率，而不是从 `cache_hit_rate` gauge。
 - 对持续高于 0 的 `num_queue_reqs` 与接近 1.0 的 `token_usage` 呼叫值班。
-- 在 v0.5.22 忽略 `sglang:utilization`，因为它一直为 0。
+- 忽略 `sglang:utilization`，因为在 1.0.0 它仍然一直为 0。
 - 比较同一批请求的队列时间与 TTFT，看有多少延迟是在等待。
 ```
 
-Sources: python/sglang/srt/arg_groups/fields/observability.py (enable_metrics), python/sglang/srt/managers/scheduler_components/metrics_reporter.py (cache hit rate and utilization), python/sglang/srt/observability/metrics_collector.py, all at v0.5.22 (baa9befa); capture/out/metrics.txt, capture/out/no-radix-cache-metrics.txt, capture/out/server-default.command.txt; issues #35884 and #22511.
+Sources: python/sglang/srt/arg_groups/fields/observability.py (enable_metrics), python/sglang/srt/managers/scheduler_components/metrics_reporter.py (cache hit rate and utilization), python/sglang/srt/observability/metrics_collector.py, all at v1.0.0 (baa9befa); capture/out/metrics.txt, capture/out/no-radix-cache-metrics.txt, capture/out/server-default.command.txt; issues #35884 and #22511; capture files recorded on SGLang 0.5.22; where the text names 0.5.22 behaviour, the same files at v0.5.22; the SGLang v1.0.0 release notes.

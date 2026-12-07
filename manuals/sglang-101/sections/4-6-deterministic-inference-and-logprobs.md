@@ -6,6 +6,8 @@
 
 读完本节后，你能解释为什么批处理改变输出，以及确定性模式切换了什么。你也能读 SGLang 返回的 logprobs，并测试你的模型是否确定。
 
+**实测版本：SGLang 0.5.22 与 1.0.0。** L4 上的 BF16 确定性测试及其后端日志行跑在 SGLang 1.0.0 上。GB10 结果、FP8 检查、logprob 测试，以及缓存和 dtype 计数来自 SGLang 0.5.22。正文描述的命令和行为对应 SGLang 1.0.0。
+
 ## 代价：加法顺序取决于批 {#s-deterministic-inference-and-logprobs-the-cost-addition-order-depends-on-the-batch}
 
 浮点加法不结合。同一组数用不同顺序求和，可以改结果的最后几位。矩阵乘、softmax 或 norm 把求和拆成块，很多内核从批大小选块切分。批大小 1 里的一条请求，和批大小 37 里的同一条请求，走不同的切分。
@@ -30,7 +32,7 @@ id: fig-4-9
 kind: comparison
 title: 一行在两个 batch 里做归约
 claim: 默认内核在两个 batch 里把同一行切得不一样，批不变内核对每个 batch 用同一种切法.
-caption: 每一列从上往下读。这一行是一条请求，小块是部分和。 From the batch-invariant operator overrides at v0.5.22.
+caption: 每一列从上往下读。这一行是一条请求，小块是部分和。 From the batch-invariant operator overrides at v1.0.0.
 ```
 
 第五点对服务器最要紧。用 `flashinfer` 时，确定性模式关掉前缀缓存。每个重复前缀再付一整次 prefill。[第 3.3 节](#s-radixcache) 解释那个缓存省了什么。
@@ -123,20 +125,19 @@ note: 启动日志里的三行。时间戳和第二行的末尾已截去。
 
 ## 我们在 L4 上测到的 {#s-deterministic-inference-and-logprobs-what-we-measured-on-an-l4}
 
-在 L4 上用 BF16 的 `Qwen/Qwen3-8B`，后面四条单独请求也彼此匹配、不匹配第一条。那里的成批请求写了另外两段文本，所以默认服务器对一条 prompt 给出四个不同答案。开着旗标时，L4 上全部十条也匹配。
+在 L4 上用 BF16 的 `Qwen/Qwen3-8B` 和 SGLang 1.0.0，后面四条单独请求也彼此匹配、不匹配第一条。那里的成批请求写了另外一段文本，所以默认服务器对一条 prompt 给出三个不同答案。在 0.5.22 上，成批请求写了另外两段文本，一共四个答案。开着旗标时，两个版本在 L4 上全部十条都匹配。
 
-后来的检查在同一 L4 节点第二块 GPU 上用了 `Qwen/Qwen3-8B-FP8`。单独的第一条再次不同于后面四条。这次批又加了一段文本，不是两段。开着旗标时，全部十条再次匹配。
+后来在 SGLang 0.5.22 上的检查在同一 L4 节点第二块 GPU 上用了 `Qwen/Qwen3-8B-FP8`。单独的第一条再次不同于后面四条。这次批又加了一段文本，不是两段。开着旗标时，全部十条再次匹配。
 
-那次检查还展示了后端变化。开着旗标、不设 `--attention-backend` 时，SGLang 在 L4（SM 8.9）上选了 `fa3`。同一块 GPU 上的默认服务器用 `flashinfer`。
+这个旗标也会改后端。开着旗标、不设 `--attention-backend` 时，SGLang 1.0.0 在 L4（SM 8.9）上选了 `fa3`，0.5.22 也是如此。同一块 GPU 上的默认服务器用 `flashinfer`。
 
 ```listing
 title: 确定性模式在 L4 上选的 attention 后端
-source: capture/gpu/out-l4/livecheck-2026-10-23.txt
+source: capture/gpu/out-l4/server-deterministic.log
 lang: text
-note: 启动日志里的一行，以及它下面的注释。
+note: SGLang 1.0.0 确定性服务器启动日志里的一行。时间戳已截去。
 ---
-Attention backend not specified. Falling back to 'fa3' for deterministic inference
-The server ran on fa3 on SM 8.9 with no error. The default server on this GPU uses flashinfer.
+… Attention backend not specified. Falling back to 'fa3' for deterministic inference. You can explicitly set --attention-backend to one of ['ascend', 'fa3', 'fa4', 'flashinfer', 'intel_xpu', 'triton'].
 ```
 
 所以在这块 GPU 上，旗标也改了 attention 后端。用 `fa3` 时，上面列表的第五点保持 radix cache 开着。
@@ -179,7 +180,7 @@ cache on against cache off     25 of 32 (26) 21 of 32 (48)
 
 把 `--enable-deterministic-inference` 当成一个模型和一个后端上的承诺，并测试那个承诺。为强化学习 rollout 和你想复现的评估打开它。为生产流量关掉它，那里前缀缓存和更快的内核比相同的比特更值钱。不要假设温度 0 单独就给出相同文本。在 GB10 上它没有。
 
-给每条必须复现的请求设 `sampling_seed`。人人都用种子 42，会让每条采样请求抽同一串随机数。
+给每条必须复现的请求设 `sampling_seed`。人人都用种子 42，会让每条采样请求抽同一串随机数。在 1.0.0，默认 CUDA 路径上即使不加 `--enable-deterministic-inference`，每条请求的 `sampling_seed` 也会生效 {{code}}。开启 speculative decoding 或使用 MLX 后端时，除非打开该旗标，否则服务器会忽略该种子，并打一条警告。
 
 把同一评估跑两遍，并按 token 比输出，不要只比分数。两次运行之间调用 `POST /flush_cache` 或重启服务器，像 [第 5.1 节](#s-sglang-benchmark-serving) 展示的那样。把缓存设置和缓存的 token 写在结果旁边。
 
@@ -202,4 +203,4 @@ cache on against cache off     25 of 32 (26) 21 of 32 (48)
 - 在 Apple silicon 上，当请求需要温度或 logprobs 时传 --mlx-enable-sampling。
 ```
 
-Sources: capture/gpu/out-gb10/determinism.txt, deterministic-determinism.txt, server-deterministic.log, bench-random-c8.txt, deterministic-bench-random-c8.txt, capture/gpu/out-l4/determinism.txt, deterministic-determinism.txt, capture/gpu/out-l4/livecheck-2026-10-23.txt, capture/gpu/out-l4/greedy-output-cache-batch-dtype.txt, capture/gpu/out-l4/logprobs-top-p.txt, capture/gpu/determinism_probe.py, python/sglang/srt/batch_invariant_ops/batch_invariant_ops.py (enable_batch_invariant_mode), arg_groups/attention_hook.py (handle_deterministic_inference), arg_groups/choices.py (DETERMINISTIC_ATTENTION_BACKEND_CHOICES, RADIX_SUPPORTED_DETERMINISTIC_ATTENTION_BACKEND), sampling/sampling_batch_info.py, layers/sampler.py, and python/sglang/test/test_deterministic.py at v0.5.22; capture/out/serve-help.txt; issues #43055, #43413, #36174, #31261, and #39597; Thinking Machines, Defeating Nondeterminism in LLM Inference (2025-09), the 1,000 Qwen3-8B requests on vLLM; python/sglang/srt/entrypoints/http_server.py (flush_cache) at v0.5.22; Patodiya, Same Request, Different Answer: Quantization Amplifies Cache-Induced Divergence in LLM Serving, arXiv 2609.04748 (2026-09, revised 2026-10); Zhao and others, CoRun: Padding is Simple and Efficient for Deterministic LLM Inference, arXiv 2608.14376 (2026-08); Qin and others, Vosti: Specifying, Implementing, and Verifying Deterministic LLM Inference, arXiv 2609.38981 (2026-09).
+Sources: capture/gpu/out-gb10/determinism.txt, deterministic-determinism.txt, server-deterministic.log, bench-random-c8.txt, deterministic-bench-random-c8.txt, capture/gpu/out-l4/determinism.txt, deterministic-determinism.txt, server-deterministic.log, capture/gpu/out-l4/livecheck-2026-10-23.txt, capture/gpu/out-l4/greedy-output-cache-batch-dtype.txt, capture/gpu/out-l4/logprobs-top-p.txt, capture/gpu/determinism_probe.py, python/sglang/srt/batch_invariant_ops/batch_invariant_ops.py (enable_batch_invariant_mode), arg_groups/attention_hook.py (handle_deterministic_inference), arg_groups/choices.py (DETERMINISTIC_ATTENTION_BACKEND_CHOICES, RADIX_SUPPORTED_DETERMINISTIC_ATTENTION_BACKEND), sampling/sampling_batch_info.py, layers/sampler.py, and python/sglang/test/test_deterministic.py at v1.0.0; capture/out/serve-help.txt; issues #43055, #43413, #36174, #31261, and #39597; Thinking Machines, Defeating Nondeterminism in LLM Inference (2025-09), the 1,000 Qwen3-8B requests on vLLM; python/sglang/srt/entrypoints/http_server.py (flush_cache) at v1.0.0; Patodiya, Same Request, Different Answer: Quantization Amplifies Cache-Induced Divergence in LLM Serving, arXiv 2609.04748 (2026-09, revised 2026-10); Zhao and others, CoRun: Padding is Simple and Efficient for Deterministic LLM Inference, arXiv 2608.14376 (2026-08); Qin and others, Vosti: Specifying, Implementing, and Verifying Deterministic LLM Inference, arXiv 2609.38981 (2026-09); GB10 and Mac capture files recorded on SGLang 0.5.22 and L4 capture files recorded on SGLang 1.0.0, except the L4 files that the text marks as 0.5.22; where the text names 0.5.22 behaviour, the same files at v0.5.22; the SGLang v1.0.0 release notes.

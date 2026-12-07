@@ -6,6 +6,8 @@
 
 读完本节后，你能解释决定准入的 token 预算，并算出一个 pool 能装多少请求。你也能在日志里分清健康的队列和收回问题。
 
+**实测版本：SGLang 0.5.22。** 本节中的日志和数字来自我们在 SGLang 0.5.22 上的运行。正文描述的命令与行为均以 SGLang 1.0.0 为准。
+
 ## 代价：你以后会需要的内存 {#s-admission-and-retraction-the-cost-memory-you-will-need-later}
 
 一条请求现在需要 prompt 的 KV cache，以后生成的每个 token 也需要。调度器不知道一条请求会生成多少 token。它只知道上限 `max_new_tokens`。
@@ -79,7 +81,7 @@ Mean TPOT (ms):                          24.26
 
 **收回：** 把正在跑的请求从 decode batch 里拿掉以释放它们的 KV 槽，并把它们放回等待队列。它们稍后会再次 prefill。
 
-检查失败时，SGLang 记下 `KV cache pool is full. Retract requests.`。它先收回输出 token 最少的请求，在那些里再先收回 prompt 最长的，因为它们丢掉的活最少 {{code}}。它把比率重置为新的估计：到目前为止 decode 的 token 数加上每请求 20，再除以总的 `max_new_tokens`。在 v0.5.22，如果连最后一条请求都装不下，它会用 "Out of memory even after retracting all other requests" 中止那条请求，而不是死循环。
+检查失败时，SGLang 记下 `KV cache pool is full. Retract requests.`。它先收回输出 token 最少的请求，在那些里再先收回 prompt 最长的，因为它们丢掉的活最少 {{code}}。它把比率重置为新的估计：到目前为止 decode 的 token 数加上每请求 20，再除以总的 `max_new_tokens`。在 1.0.0，如果连最后一条请求都装不下，它会用 "Out of memory even after retracting all other requests" 中止那条请求，而不是死循环。
 
 我们的小 pool 运行完全没有收回。它的服务器日志没有 `Retract requests` 行。Metrics 端点也同意，但有一个限制。`num_retracted_reqs` 是一个 gauge，调度器在每个日志间隔后重置。所以读到 0 只覆盖最后一个间隔。计数器 `num_retracted_requests_total` 覆盖整次运行。
 
@@ -98,12 +100,12 @@ id: fig-2-3b
 kind: timeline
 title: 600 步 decode 上的 new token ratio
 claim: 比率从 0.7 起，600 步 decode 之后降到 0.098，一次收回之后又跳回去，所以准入越来越大胆，直到失败.
-caption: 沿 decode 步从左到右读。琥珀色线是没设 ignore_eos 的请求的默认比率。玫瑰色标记是一次收回。常数来自 v0.5.22 的 new_token_ratio_tracker.py。
+caption: 沿 decode 步从左到右读。琥珀色线是没设 ignore_eos 的请求的默认比率。玫瑰色标记是一次收回。常数来自 v1.0.0 的 new_token_ratio_tracker.py，与 v0.5.22 相同。
 ```
 
 ## 事故：收回本身就是问题 {#s-admission-and-retraction-incidents-when-retraction-is-the-problem}
 
-一台在八块 H20 上跑 DeepSeek-R1 的服务器，每个 rank 都反复记下 `KV cache pool is full. Retract requests.`，然后不再回答健康检查 {{issue #8463}}。一位评论者把它追到无法释放足够内存、又永远重复的收回。Issue 在没有修复的情况下关闭了。在 v0.5.22，调度器在收回其他所有请求后仍内存不足时，会中止最后一条请求。这次中止意在结束那个循环。我们没有复现该 issue。
+一台在八块 H20 上跑 DeepSeek-R1 的服务器，每个 rank 都反复记下 `KV cache pool is full. Retract requests.`，然后不再回答健康检查 {{issue #8463}}。一位评论者把它追到无法释放足够内存、又永远重复的收回。Issue 在没有修复的情况下关闭了。在 1.0.0，调度器在收回其他所有请求后仍内存不足时，会中止最后一条请求。这次中止意在结束那个循环。我们没有复现该 issue。
 
 另一位用户在一次收回之后看到 decode 吞吐从大约 429 降到每秒 20 到 38 个 token，并停在那里 {{issue #26248}}。那个 issue 因不活跃关闭，没有记下原因。教训成立：日志里的一次收回就是性能警报。
 
@@ -123,4 +125,4 @@ SGLang 调优文档说偶尔一次收回，大约每分钟一次，没问题。�
 - 让客户端发送现实的 max_new_tokens，好让准入正确度量请求。
 ```
 
-Sources: python/sglang/srt/managers/schedule_policy.py (PrefillAdder.add_one_req, _get_running_request_total_token_offset, CLIP_MAX_NEW_TOKENS), python/sglang/srt/managers/scheduler_components/new_token_ratio_tracker.py, python/sglang/srt/managers/schedule_batch.py (check_decode_mem, retract_decode, _get_decode_retraction_order), python/sglang/srt/managers/scheduler.py (update_running_batch), python/sglang/srt/environ.py, python/sglang/benchmark/serving.py (ignore_eos default) at v0.5.22; docs/docs/advanced_features/hyperparameter_tuning.mdx at v0.5.22; capture/out/server-small-pool.command.txt, server-small-pool.log, small-pool-bench-long-output-c16.txt, small-pool-metrics.txt; issues https://github.com/sgl-project/sglang/issues/8463 and https://github.com/sgl-project/sglang/issues/26248.
+Sources: python/sglang/srt/managers/schedule_policy.py (PrefillAdder.add_one_req, _get_running_request_total_token_offset, CLIP_MAX_NEW_TOKENS), python/sglang/srt/managers/scheduler_components/new_token_ratio_tracker.py, python/sglang/srt/managers/schedule_batch.py (check_decode_mem, retract_decode, _get_decode_retraction_order), python/sglang/srt/managers/scheduler.py (update_running_batch), python/sglang/srt/environ.py, python/sglang/benchmark/serving.py (ignore_eos default) at v1.0.0; docs/docs/advanced_features/hyperparameter_tuning.mdx at v1.0.0; capture/out/server-small-pool.command.txt, server-small-pool.log, small-pool-bench-long-output-c16.txt, small-pool-metrics.txt; issues https://github.com/sgl-project/sglang/issues/8463 and https://github.com/sgl-project/sglang/issues/26248; capture files recorded on SGLang 0.5.22; where the text names 0.5.22 behaviour, the same files at v0.5.22; the SGLang v1.0.0 release notes.

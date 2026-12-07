@@ -6,6 +6,8 @@
 
 读完本节后，你能解释 draft、verify 和接受长度，并读出 SGLang 选的默认。你也能找到推测设下的请求上限，并决定推测该放哪里。
 
+**实测版本：SGLang 0.5.22 与 1.0.0。** GB10 结果以及真实 prompt 和长答案的 L4 运行来自 SGLang 0.5.22。L4 启动与 L4 负载扫描来自 SGLang 1.0.0。正文描述的命令和行为对应 SGLang 1.0.0。
+
 ## 代价：decode 一次一个 token {#s-speculative-decoding-the-cost-decode-is-one-token-at-a-time}
 
 每一步 decode 为每条请求提交一个 token，下一步需要那个 token 作输入。在批大小 1 时，一步读模型的每个权重来算一个 token。GPU 有多余算力，内存流量是上限。更大的批用其他请求填满那份多余算力。
@@ -21,7 +23,7 @@ id: fig-4-6
 kind: sequence
 title: 一步 EAGLE，steps 3、topk 1、4 个 draft token
 claim: 一步 EAGLE 起草一串 token，用一次目标前向验证它们，并提交接受的前缀再加一个奖励 token.
-caption: 从上往下读。数字跟的是 v0.5.22 对多数模型的默认 (3, 1, 4)。绿色 token 被接受，玫瑰色 token 被拒绝。 From EAGLEWorkerV2.forward_batch_generation at v0.5.22.
+caption: 从上往下读。数字跟的是 1.0.0 对多数模型的默认 (3, 1, 4)。绿色 token 被接受，玫瑰色 token 被拒绝。 From EAGLEWorkerV2.forward_batch_generation at v1.0.0.
 ```
 
 1. **Draft.** draft 模型跑 `--speculative-num-steps` 次。`--speculative-eagle-topk` 大于 1 时，每一步为每个节点保留几个候选，并长成一棵树。树构建器保留最好的 `--speculative-num-draft-tokens` 个节点，并建树掩码。
@@ -34,7 +36,7 @@ caption: 从上往下读。数字跟的是 v0.5.22 对多数模型的默认 (3, 
 
 `--speculative-algorithm` 接受 `EAGLE`、`EAGLE3`、`NEXTN`、`STANDALONE`、`NGRAM`、`DFLASH`、`DSPARK` 和 `UNO`。`NEXTN` 是 `EAGLE` 的另一个名字。对检查点里带有多 token 预测层的 DeepSeek V3 等模型，SGLang 把 draft 模型路径设成模型路径。`NGRAM` 根本不需要 draft 模型。它在已经见过的文本里查找重复的 token 序列。
 
-用 `NGRAM` 时，SGLang 关掉混合分块 prefill {{code}}。v0.5.22 的文档页还说 `NGRAM` 关掉 overlap 调度器，并且只在 CUDA 上跑。v0.5.22 的代码接受 CUDA、CPU 和 XPU，并且只在 CPU 上关掉 overlap {{code}}。从 `GET /server_info` 读 `disable_overlap_schedule`，看你的服务器跑什么。当你对比 `NGRAM` 和没有推测时，两边用同一 overlap 设置跑。
+用 `NGRAM` 时，SGLang 关掉混合分块 prefill {{code}}。0.5.22 的文档页还说 `NGRAM` 关掉 overlap 调度器，并且只在 CUDA 上跑。1.0.0 的代码接受 CUDA、CPU 和 XPU，并且只在 CPU 上关掉 overlap {{code}}。从 `GET /server_info` 读 `disable_overlap_schedule`，看你的服务器跑什么。当你对比 `NGRAM` 和没有推测时，两边用同一 overlap 设置跑。
 
 你不设形状时，SGLang 从模型架构选 `(num_steps, topk, num_draft_tokens)`。
 
@@ -47,7 +49,7 @@ topk 为 1 时，代码强制 draft token 数等于步数加一。
 
 ## 没人要的上限 {#s-speculative-decoding-the-limit-nobody-asked-for}
 
-v0.5.22 的 EAGLE、NGRAM、DFLASH 和 DSPARK 处理程序在你没设 `--max-running-requests` 时各做同一件事。它把值设成 48，并打一条警告：`Max running requests is reset to 48 for speculative decoding` {{code}}。推测需要 draft token 的内存，并在小批上最好，所以上限保护服务器。它也封顶你的基准。
+1.0.0 的 EAGLE、NGRAM、DFLASH 和 DSPARK 处理程序在你没设 `--max-running-requests` 时各做同一件事。它把值设成 48，并打一条警告：`Max running requests is reset to 48 for speculative decoding` {{code}}。推测需要 draft token 的内存，并在小批上最好，所以上限保护服务器。它也封顶你的基准。
 
 开着推测、没有显式上限的吞吐测试，量的是一台准入 48 条请求的服务器。如果你的流量跑 200 并发请求，另外 152 条在队列里等，首 token 时间增长。警告在启动时打一次，在第一条请求之前就滚走了。
 
@@ -55,7 +57,7 @@ v0.5.22 的 EAGLE、NGRAM、DFLASH 和 DSPARK 处理程序在你没设 `--max-ru
 
 调度器在每条 decode 日志行上记下 `accept len` 和 `accept rate`，`/metrics` 导出 `sglang:spec_accept_length` 和 `sglang:spec_accept_rate`。在你自己的 prompt 上量它们，因为接受取决于文本和 draft。David Noel Ng 的现场报告 {{field David Noel Ng 2026-08}} 在两块 GH200 上，加载器修好之后，在 DeepSeek-V4-Flash 上量到 3.5 到 5.05 个 token。
 
-用你自己的流量样本，有推测和没有推测各跑一遍。保持你真实的输出长度，并向基准客户端传 `--disable-ignore-eos`。没有流量样本时，`--dataset-name speed-bench` 在 v0.5.22 读 SPEED-Bench prompt 的本地副本 {{code}}。对比这些数字：
+用你自己的流量样本，有推测和没有推测各跑一遍。保持你真实的输出长度，并向基准客户端传 `--disable-ignore-eos`。没有流量样本时，使用 `--dataset-name speed-bench`，并把 `--dataset-path` 指向下载好的 SPEED-Bench 吞吐 JSONL 副本。在 1.0.0，缺少该路径时客户端会直接停下 {{code}}。对比这些数字：
 
 1. 接受长度，来自 `sglang:spec_accept_length`。
 2. 中位 TPOT 和输出吞吐。
@@ -79,7 +81,7 @@ caption: 一块 A6000 上 Llama-3.1-8B 有无 EAGLE-3 的输出 tok/s，issue 52
 第一次启动失败了。draft config 说 2,048 个位置，目标说 262,144。上下文长度检查抛出 `ValueError`，并以 `To allow overriding this maximum, set the env var SGLANG_ALLOW_OVERWRITE_LONGER_CONTEXT_LEN=1` 结束 {{code}}。这对的 cookbook 命令设了那个变量，所以我们也设了。
 
 ```listing
-title: 设了覆盖之后的 draft 上下文长度检查
+title: 设了覆盖之后的 draft 上下文长度检查，GB10，SGLang 0.5.22
 source: capture/gpu/out-gb10/server-eagle3.log
 lang: text
 note: 启动日志里的三行。时间戳已截去。
@@ -94,15 +96,15 @@ note: 启动日志里的三行。时间戳已截去。
 我们预期在 24 GB L4 上会有同样的拒绝。我们用 draft `Tengyunw/qwen3_8b_eagle3`、不设变量启动了 `Qwen/Qwen3-8B`，服务器启动了。那个 draft 声明 40,960 个位置，与目标相同，所以检查没什么可拒的。变量属于一份 draft config，不属于 EAGLE-3。在设它之前，比较两份 config 里的 `max_position_embeddings`。
 
 ```listing
-title: 24 GB L4 上的一次 EAGLE-3 启动
+title: 24 GB L4 上的一次 EAGLE-3 启动，SGLang 1.0.0
 source: capture/gpu/out-l4/server-eagle3-no-env.log
 lang: text
 note: 启动日志里的四行。时间戳已截去。
 ---
-… Load weight end. elapsed=3.89 s, type=Qwen3ForCausalLM, avail mem=6.41 GB, mem usage=15.28 GB.
-… Load weight end. elapsed=0.67 s, type=LlamaForCausalLMEagle3, avail mem=4.50 GB, mem usage=1.90 GB.
+… Load weight end. elapsed=3.69 s, type=Qwen3ForCausalLM, avail mem=6.41 GB, mem usage=15.28 GB.
+… Load weight end. elapsed=0.66 s, type=LlamaForCausalLMEagle3, avail mem=4.50 GB, mem usage=1.90 GB.
 … KV Cache is allocated. dtype: torch.bfloat16, #tokens: 8827, K size: 0.61 GB, V size: 0.61 GB
-… max_total_num_tokens=8827, chunked_prefill_size=4096, max_prefill_tokens=16384, max_running_requests=48, context_len=40960, available_gpu_mem=1.19 GB
+… max_total_num_tokens=8827, chunked_prefill_size=4096, max_prefill_tokens=16384, max_running_requests=48, context_len=40960, available_gpu_mem=1.27 GB
 ```
 
 同一次启动展示了小卡上 draft 的代价。目标单独在这块 L4 上有 24,094 个 token 的 pool。加载了 draft 后，pool 持有 8,827 个 token，大约 14 条我们 640 token 的请求。同一块卡上的扫描服务器启动时有更多空闲内存，持有 9,951 个 token。
@@ -132,42 +134,42 @@ caption: 这条线是每一档并发上基线中位 TPOT 除以 EAGLE-3 中位 T
 
 ## 我们在 24 GB L4 上测到的 {#s-speculative-decoding-what-we-measured-on-a-24-gb-l4}
 
-我们在一块 L4 上用稠密 `Qwen/Qwen3-8B` 和 `Tengyunw/qwen3_8b_eagle3` draft 跑了同一扫描。默认服务器跑在 2026-10-16，EAGLE-3 服务器跑在 2026-10-17，两者中位时钟都是 1,080 MHz 或更高。这次我们设了变量，像扫描对每台 EAGLE-3 服务器做的那样。
+我们在一块 L4 上用稠密 `Qwen/Qwen3-8B` 和 `Tengyunw/qwen3_8b_eagle3` draft 跑了同一扫描。两台服务器于 2026-12-05 运行在同一块卡的 SGLang 1.0.0 上。除 EAGLE-3 在 64 用户时为 900 MHz 外，每个点的中位时钟都是 1,160 MHz 或更高。这次我们设了变量，像扫描对每台 EAGLE-3 服务器做的那样。
 
 ```listing
-title: L4 上 EAGLE-3 服务器的 pool
+title: L4 上 EAGLE-3 服务器的 pool，SGLang 1.0.0
 source: capture/gpu/out-l4/server-load-eagle3.log
 lang: text
 note: 这次 sweep 的服务器日志里的启动行。时间戳已截去。
 ---
 … KV Cache is allocated. dtype: torch.bfloat16, #tokens: 9951, K size: 0.68 GB, V size: 0.68 GB
-… max_total_num_tokens=9951, chunked_prefill_size=4096, max_prefill_tokens=16384, max_running_requests=48, context_len=40960, available_gpu_mem=1.23 GB
+… max_total_num_tokens=9951, chunked_prefill_size=4096, max_prefill_tokens=16384, max_running_requests=48, context_len=40960, available_gpu_mem=1.31 GB
 ```
 
 **我们测到** 9,951 个 token 的 pool，对没有 draft 时的 24,094。那份 pool 大约装得下 15 条我们 640 token 的请求，少于上限 48。
 
 | 并发 | 默认中位 TPOT | EAGLE-3 中位 TPOT | 默认输出 tok/s | EAGLE-3 输出 tok/s |
 |---|---|---|---|---|
-| 1 | 60.16 ms | 25.61 ms | 13.42 | 31.81 |
-| 8 | 66.01 ms | 35.58 ms | 112.62 | 181.55 |
-| 32 | 96.18 ms | 43.82 ms | 270.11 | 269.42 |
-| 64 | 107.42 ms | 51.50 ms | 250.85 | 245.34 |
+| 1 | 60.16 ms | 26.53 ms | 13.62 | 31.97 |
+| 8 | 66.01 ms | 35.68 ms | 112.48 | 181.50 |
+| 32 | 96.04 ms | 44.17 ms | 271.17 | 271.43 |
+| 64 | 106.98 ms | 53.84 ms | 255.40 | 235.49 |
 
-接受长度在每个并发上都是每步 2.73 到 2.74 个 token。每个 token 在每个负载上都快了 1.6 到 2.3 倍。可是从并发 32 起，服务器交付的每秒 token 并不比默认更多。
+接受长度在每个并发上都是每步 2.71 到 2.73 个 token。每个 token 在每个负载上都快了 1.6 到 2.3 倍。SGLang 0.5.22 在这块卡上给出了同样的图景，每个点的吞吐相差都在 4% 以内。可是从并发 32 起，服务器交付的每秒 token 并不比默认更多。
 
 ```figure
 id: fig-4-4c
 kind: chart
 title: 在 24 GB 卡上每个 token 变快了，整台服务器的吞吐没有
-claim: 在 L4 上，EAGLE-3 在并发 1 给出 2.37 倍输出吞吐，在并发 32 给出 1.00 倍.
+claim: 在 L4 上，EAGLE-3 在并发 1 给出 2.35 倍输出吞吐，在并发 32 给出 1.00 倍.
 caption: 紫罗兰色是默认 TPOT 除以 EAGLE-3 TPOT。青色是 EAGLE-3 输出吞吐除以默认。玫瑰色虚线表示没有增益。 From capture/gpu/summary/l4.json.
 ```
 
-pool 解释了差别。pool 里有 15 条请求时，其余的在等槽。在并发 32 时，有 EAGLE-3 的中位首 token 时间是 8,040 ms，没有是 2,970 ms。在 KV pool 是上限的卡上，draft 花掉批需要的那份内存。
+pool 解释了差别。pool 里有 15 条请求时，其余的在等槽。在并发 32 时，有 EAGLE-3 的中位首 token 时间是 7,950 ms，没有是 2,931 ms。在 KV pool 是上限的卡上，draft 花掉批需要的那份内存。
 
 ## 知道我们结果的限制 {#s-speculative-decoding-know-the-limits-of-our-results}
 
-两次扫描都用了基准客户端的 `random` 数据集，512 进、128 出，`ignore_eos` 开着。在 v0.5.22，那个数据集取 ShareGPT 对话的第一轮，然后裁或重复到 512 个 token {{code}}。它是真实文本，但不是你的流量。
+两次扫描都用了基准客户端的 `random` 数据集，512 进、128 出，`ignore_eos` 开着。在 0.5.22，那个数据集取 ShareGPT 对话的第一轮，然后裁或重复到 512 个 token {{code}}。它是真实文本，但不是你的流量。
 
 其他团队发现像我们这样的测试可能夸大收益。我们自己没量这些效应：
 
@@ -270,4 +272,4 @@ vLLM EAGLE3     ShareGPT   2.35                     0.67 / 0.42 / 0.26
 - 把 SGLANG_ALLOW_OVERWRITE_LONGER_CONTEXT_LEN=1 当成去掉的检查，并自己测长 prompt。
 ```
 
-Sources: capture/gpu/out-gb10/server-eagle3.log, capture/gpu/out-l4/server-eagle3-no-env.log, capture/gpu/out-l4/server-load-eagle3.log, capture/gpu/summary/l4.json, server-eagle3.command.txt, eagle3-bench-random-c1.txt, eagle3-bench-random-c8.txt, eagle3-bench-random-c32.txt, capture/gpu/summary/gb10.json, python/sglang/srt/configs/model_config.py (_derive_context_length), docs/cookbook/specbundle/specbundle_usage.mdx, python/sglang/srt/speculative/eagle_worker_v2.py (forward_batch_generation), speculative/eagle_utils.py (build_tree_kernel_efficient, eagle_sample), arg_groups/speculative_hook.py (_auto_choose_speculative_params, _handle_eagle_family, _handle_ngram, _disable_overlap_schedule_for_cpu, _resolve_speculative_algorithm_alias), arg_groups/fields/spec.py, managers/tokenizer_manager.py (speculative meta_info), python/sglang/benchmark/datasets/random.py (sample_random_requests), python/sglang/benchmark/datasets/speed_bench.py, python/sglang/benchmark/serving.py (--disable-ignore-eos), docs/docs/advanced_features/speculative_decoding.mdx (the NGRAM row), managers/scheduler_components/metrics_reporter.py, and observability/metrics_collector.py at v0.5.22; issues #5274 and #6783; PR #33276; field reports by Ant Group on the LMSYS blog (2025-09-26) and David Noel Ng (2026-08-04); vendor reports by Google Cloud (2025-11-25) and Modal with Decagon (2025-11-13); Abramovich and others, SPEED-Bench: A Unified and Diverse Benchmark for Speculative Decoding, arXiv 2604.09557 (2026-02, revised 2026-05), Kumar, Sanghavi, and Das, Test-Time Speculation, arXiv 2605.09329 (2026-05), capture/gpu/out-l4/eagle3-acceptance-by-position.txt, Agrawal and others, On Evaluating Performance of LLM Inference Serving Systems, arXiv 2507.09019 (2025-07), capture/gpu/out-l4/spec-real-prompts.txt, capture/gpu/out-l4/eagle3-long-outputs.txt.
+Sources: capture/gpu/out-gb10/server-eagle3.log, server-eagle3.command.txt, eagle3-bench-random-c1.txt, eagle3-bench-random-c8.txt, eagle3-bench-random-c32.txt, capture/gpu/summary/gb10.json (SGLang 0.5.22); capture/gpu/out-l4/server-eagle3-no-env.log, capture/gpu/out-l4/server-load-eagle3.log, capture/gpu/summary/l4.json (SGLang 1.0.0); python/sglang/srt/configs/model_config.py (_derive_context_length), docs/cookbook/specbundle/specbundle_usage.mdx, python/sglang/srt/speculative/eagle_worker_v2.py (forward_batch_generation), speculative/eagle_utils.py (build_tree_kernel_efficient, eagle_sample), arg_groups/speculative_hook.py (_auto_choose_speculative_params, _handle_eagle_family, _handle_ngram, _disable_overlap_schedule_for_cpu, _resolve_speculative_algorithm_alias), arg_groups/fields/spec.py, managers/tokenizer_manager.py (speculative meta_info), python/sglang/benchmark/datasets/random.py (sample_random_requests), python/sglang/benchmark/datasets/speed_bench.py, python/sglang/benchmark/serving.py (--disable-ignore-eos), docs/docs/advanced_features/speculative_decoding.mdx (the NGRAM row), managers/scheduler_components/metrics_reporter.py, and observability/metrics_collector.py at v1.0.0; issues #5274 and #6783; PR #33276; field reports by Ant Group on the LMSYS blog (2025-09-26) and David Noel Ng (2026-08-04); vendor reports by Google Cloud (2025-11-25) and Modal with Decagon (2025-11-13); Abramovich and others, SPEED-Bench: A Unified and Diverse Benchmark for Speculative Decoding, arXiv 2604.09557 (2026-02, revised 2026-05), Kumar, Sanghavi, and Das, Test-Time Speculation, arXiv 2605.09329 (2026-05), capture/gpu/out-l4/eagle3-acceptance-by-position.txt, Agrawal and others, On Evaluating Performance of LLM Inference Serving Systems, arXiv 2507.09019 (2025-07), capture/gpu/out-l4/spec-real-prompts.txt, capture/gpu/out-l4/eagle3-long-outputs.txt; GB10 and Mac capture files recorded on SGLang 0.5.22 and L4 capture files recorded on SGLang 1.0.0, except the L4 files that the text marks as 0.5.22; where the text names 0.5.22 behaviour, the same files at v0.5.22; the SGLang v1.0.0 release notes.

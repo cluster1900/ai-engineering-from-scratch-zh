@@ -66,7 +66,7 @@ EXPECTED_MAIN_ONLY = {
     ("manuals/miles-101/sections/r-4-sources.md", 27, "Score Centering Stabilizes Off-policy Reinforcement Learning，arXiv 2609.20807。"),
     # author joins on other paper rows are now CJK (等 / 与); main no longer flags them.
     # Patodiya is a single Latin name, so main still flags the cell.
-    ("manuals/sglang-101/sections/r-5-sources.md", 60, "Patodiya，Same Request, Different Answer: Quantization Amplifies Cache-Induced Divergence in LLM Serving, [arXiv 2609.047"),
+    ("manuals/sglang-101/sections/r-5-sources.md", 63, "Patodiya，Same Request, Different Answer: Quantization Amplifies Cache-Induced Divergence in LLM Serving, [arXiv 2609.047"),
     # product-name list false positive
     ("manuals/vllm-101/sections/4-5-change-the-attention-backend-only-for-a-reason.md", 34, "FlashInfer、FlashAttention、Triton、FlexAttention、TurboQuant"),
     ("manuals/vllm-101/sections/4-5-change-the-attention-backend-only-for-a-reason.md", 35, "FlashAttention、FlashInfer、Triton、FlexAttention、TurboQuant"),
@@ -1409,15 +1409,19 @@ class ReaderCaptionFromTailTests(unittest.TestCase):
 
     @staticmethod
     def _main_from_tails() -> dict[tuple[str, str], str]:
-        """Stripable From-tails from origin/main, with a committed baseline fallback.
+        """Stripable From-tails from origin/main, with baseline overlay for sync PRs.
 
-        Prefer live ``git show origin/main`` (after an optional fetch) so the
-        check tracks main; if that is unavailable in CI, load
-        scripts/fixtures/figure_caption_from_tails_main.json.
+        Prefer live ``git show origin/main`` (after an optional fetch) so untouched
+        manuals track main; if a PR explicitly updates entries in
+        scripts/fixtures/figure_caption_from_tails_main.json (e.g. an upstream
+        manual version bump from v0.5.22 to v1.0.0), those updated entries take
+        precedence until merge.
         """
         baseline_path = (
             Path(__file__).resolve().parent / "fixtures" / "figure_caption_from_tails_main.json"
         )
+        baseline_data = json.loads(baseline_path.read_text(encoding="utf-8"))
+        baseline = {(row["rel"], row["id"]): row["main_tail"] for row in baseline_data}
         # Try to make origin/main available (no-op when already fetched).
         subprocess.run(
             ["git", "fetch", "--no-tags", "--depth=1", "origin", "main"],
@@ -1427,6 +1431,7 @@ class ReaderCaptionFromTailTests(unittest.TestCase):
         )
         live: dict[tuple[str, str], str] = {}
         head_rels = sorted({rel for rel, _fid, _c in chk.figure_captions(REPO_ROOT)})
+        any_main_file = False
         for rel in head_rels:
             proc = subprocess.run(
                 ["git", "show", f"origin/main:{rel}"],
@@ -1435,16 +1440,28 @@ class ReaderCaptionFromTailTests(unittest.TestCase):
                 check=False,
             )
             if proc.returncode != 0:
-                live = {}
-                break
+                continue
+            any_main_file = True
             for fig_id, caption in chk.figure_captions_in_text(proc.stdout.decode("utf-8")):
                 tail = ReaderCaptionFromTailTests._from_tail(caption)
                 if tail is not None:
                     live[(rel, fig_id)] = tail
-        if live:
-            return live
-        data = json.loads(baseline_path.read_text(encoding="utf-8"))
-        return {(row["rel"], row["id"]): row["main_tail"] for row in data}
+        if not any_main_file:
+            return baseline
+        # Overlay entries that this branch explicitly changed or added in baseline_path.
+        main_base_proc = subprocess.run(
+            ["git", "show", "origin/main:scripts/fixtures/figure_caption_from_tails_main.json"],
+            cwd=REPO_ROOT,
+            capture_output=True,
+            check=False,
+        )
+        if main_base_proc.returncode == 0:
+            main_base_rows = json.loads(main_base_proc.stdout.decode("utf-8"))
+            main_base = {(row["rel"], row["id"]): row["main_tail"] for row in main_base_rows}
+            for key, tail in baseline.items():
+                if main_base.get(key) != tail:
+                    live[key] = tail
+        return live
 
     def test_stripable_from_tails_match_main_and_reader_has_no_lai_sentence(self):
         # E. For every main-stripable figure: head's stripped From-tail matches

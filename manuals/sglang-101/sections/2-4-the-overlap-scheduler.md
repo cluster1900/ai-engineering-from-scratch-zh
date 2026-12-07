@@ -1,10 +1,12 @@
 # Overlap 调度器
 
-> Overlap 调度器在 GPU 跑 batch N 的同时，在 CPU 上准备 batch N+1，在 v0.5.22 它是默认路径。
+> Overlap 调度器在 GPU 跑 batch N 的同时，在 CPU 上准备 batch N+1，在 1.0.0 它是默认路径。
 
 给一个简单的服务循环做 profile，你会在 decode 步之间的 GPU 时间线上找到空隙。每个空隙里，GPU 在等，而 Python 读采样到的 token、检查 stop string、释放内存、建下一批。小模型上一步 decode 只要几毫秒，所以一毫秒的空隙就是步长的很大一部分。
 
 读完本节后，你能解释 SGLang 如何隐藏步之间的 CPU 活，并说出 overlap 何时关掉。你能决定 `--disable-overlap-schedule` 该不该出现在你的命令里。
+
+**实测版本：SGLang 0.5.22 与 1.0.0。** MLX 崩溃和 GB10 的数字来自我们在 SGLang 0.5.22 上的运行。L4 对照组跑在 SGLang 1.0.0 上。正文描述的命令与行为均以 SGLang 1.0.0 为准。
 
 ## 代价：GPU 步之间的 CPU 时间 {#s-the-overlap-scheduler-the-cost-cpu-time-between-gpu-steps}
 
@@ -25,7 +27,7 @@ id: fig-2-4
 kind: timeline
 title: 同样的三步 decode，没有 overlap 和有 overlap
 claim: 没有 overlap 时 GPU 每一步之后都等 CPU 记账，有 overlap 时 CPU 处理第 N 步而 GPU 已经在跑第 N+1 步.
-caption: 沿时间从左到右读。梅红色条是 GPU 前向，蓝色条是 CPU 上的活，灰色斜线条是空闲的 GPU。形状是示意，循环顺序来自 v0.5.22 的 event_loop_overlap。
+caption: 沿时间从左到右读。梅红色条是 GPU 前向，蓝色条是 CPU 上的活，灰色斜线条是空闲的 GPU。形状是示意，循环顺序来自 v1.0.0 的 event_loop_overlap。
 ```
 
 ## 在 Mac 上怎么工作 {#s-the-overlap-scheduler-how-it-works-on-a-mac}
@@ -74,20 +76,20 @@ Warmup completed with 1 sequences. Starting main benchmark run...
 requests.exceptions.ConnectionError: HTTPConnectionPool(host='0.0.0.0', port=30000): Max retries exceeded with url: /server_info (Caused by NewConnectionError("HTTPConnection(host='0.0.0.0', port=30000): Failed to establish a new connection: [Errno 61] Connection refused"))
 ```
 
-它在我们这一次 MLX 录制里以这种方式失败。我们按发现的样子报告：平台文档推荐的旗标，在钉住的发行版上把平台弄崩了。
+它在我们这一次 MLX 录制里以这种方式失败。我们按发现的样子报告：平台文档推荐的旗标，在 SGLang 0.5.22 上把平台弄崩了。
 
-同一套 kit 配置在 CUDA 上没有错误，在 L4 和 GB10 上 64 条请求全部服务成功。每块卡在 8 个用户下各跑了一次 overlap 开和一次关。两次结果不一致：
+同一套 kit 配置在 CUDA 上没有错误，在 L4 和 GB10 上 64 条请求全部服务成功。每块卡在 8 个用户下各跑了一次 overlap 开和一次关。L4 对照组跑在 SGLang 1.0.0 上，GB10 对照组跑在 0.5.22 上。两次结果不一致：
 
 | 卡、模型 | 输出 tok/s，重叠开 / 关 | 中位 TPOT，重叠开 / 关 |
 |---|---|---|
-| L4, Qwen3-8B | 73.71 / 84.17 | 91.24 / 69.38 ms |
-| GB10, Qwen3-30B-A3B | 78.92 / 73.59 | 97.30 / 103.21 ms |
+| L4, Qwen3-8B, SGLang 1.0.0 | 68.81 / 80.75 | 98.59 / 75.60 ms |
+| GB10, Qwen3-30B-A3B, SGLang 0.5.22 | 78.92 / 73.59 | 97.30 / 103.21 ms |
 
-在 L4 上，没有 overlap 的服务器快 14%，在 GB10 上慢 7%。这些是没有时钟记录的单次运行，所以烫卡可以解释任何一边。它们没有展示 SGLang 团队报告的 1.1x 收益，也没有证伪它。
+在 L4 上，没有 overlap 的服务器快 17%，在 GB10 上慢 7%。在 0.5.22 上，同样的 L4 对照组测得每秒 73.71 和 84.17 个 token，方向相同，相差 14%。这些是没有时钟记录的单次运行，所以烫卡可以解释任何一边。它们没有展示 SGLang 团队报告的 1.1x 收益，也没有证伪它。
 
 ## 同一根因的一次 GPU 事故 {#s-the-overlap-scheduler-a-gpu-incident-with-the-same-root}
 
-在 CUDA 上，一位用户开着 overlap 跑，在 token usage 94% 时紧挨着 `KV cache pool is full` 撞上了分配失败 {{issue #14972}}。在 overlap 下，下一批在上一批的 token 还在算时就被规划了。收回必须考虑会在下一步才完成的请求。Pull request #15626 提出的修法未合并就关闭了。在 v0.5.22，调度器会把将按长度完成的请求从下一次 decode batch 里拿掉。它也会在完成中的请求将释放 KV 的那一步跳过收回 {{code}}。
+在 CUDA 上，一位用户开着 overlap 跑，在 token usage 94% 时紧挨着 `KV cache pool is full` 撞上了分配失败 {{issue #14972}}。在 overlap 下，下一批在上一批的 token 还在算时就被规划了。收回必须考虑会在下一步才完成的请求。Pull request #15626 提出的修法未合并就关闭了。在 1.0.0，调度器会把将按长度完成的请求从下一次 decode batch 里拿掉。它也会在完成中的请求将释放 KV 的那一步跳过收回 {{code}}。
 
 两个故事有同一个教训。Overlap 是调度器脑子里时间线的第二份拷贝，每个功能都必须与它一致。
 
@@ -100,8 +102,8 @@ requests.exceptions.ConnectionError: HTTPConnectionPool(host='0.0.0.0', port=300
 ```takeaways
 - 除非你自己的测量说不该开，否则保持 overlap 调度器开着。
 - 只用 --disable-overlap-schedule 来隔离 bug，并且先测。
-- 在 v0.5.22 的 MLX 上不要加 --disable-overlap-schedule。
+- 在 MLX 上使用 --disable-overlap-schedule 之前先测一下，因为它弄崩了我们的 0.5.22 服务器。
 - 从栈底读 scheduler traceback，找到失败的组件。
 ```
 
-Sources: python/sglang/srt/managers/scheduler.py (event_loop_overlap, event_loop_normal, _dispatch_event_loop_once, run_batch, _relay_forward_payload, update_running_batch), python/sglang/srt/managers/overlap_utils.py (FutureMap.stash), python/sglang/srt/hardware_backend/mlx/scheduler_mixin.py (event_loop_overlap_mlx) at v0.5.22; docs/docs/hardware-platforms/apple_metal.mdx at v0.5.22; LMSYS, "SGLang v0.4: Zero-Overhead Batch Scheduler", 2024-12-04, https://lmsys.org/blog/2024-12-04-sglang-v0-4/; pull request https://github.com/sgl-project/sglang/pull/11210; issue https://github.com/sgl-project/sglang/issues/14972 and pull request https://github.com/sgl-project/sglang/pull/15626; capture/out/server-no-overlap.command.txt, server-no-overlap.log, no-overlap-bench-random-c8.txt, capture/gpu/out-l4/bench-random-c8.txt, capture/gpu/out-l4/no-overlap-bench-random-c8.txt, capture/gpu/out-gb10/bench-random-c8.txt, capture/gpu/out-gb10/no-overlap-bench-random-c8.txt
+Sources: python/sglang/srt/managers/scheduler.py (event_loop_overlap, event_loop_normal, _dispatch_event_loop_once, run_batch, _relay_forward_payload, update_running_batch), python/sglang/srt/managers/overlap_utils.py (FutureMap.stash), python/sglang/srt/hardware_backend/mlx/scheduler_mixin.py (event_loop_overlap_mlx) at v1.0.0; docs/docs/hardware-platforms/apple_metal.mdx at v1.0.0; LMSYS, "SGLang v0.4: Zero-Overhead Batch Scheduler", 2024-12-04, https://lmsys.org/blog/2024-12-04-sglang-v0-4/; pull request https://github.com/sgl-project/sglang/pull/11210; issue https://github.com/sgl-project/sglang/issues/14972 and pull request https://github.com/sgl-project/sglang/pull/15626; capture/out/server-no-overlap.command.txt, server-no-overlap.log, no-overlap-bench-random-c8.txt, capture/gpu/out-l4/bench-random-c8.txt, bench-random-c8.jsonl, no-overlap-bench-random-c8.txt, no-overlap-bench-random-c8.jsonl (SGLang 1.0.0), capture/gpu/out-gb10/bench-random-c8.txt, capture/gpu/out-gb10/no-overlap-bench-random-c8.txt (SGLang 0.5.22); Mac and GB10 capture files recorded on SGLang 0.5.22 and L4 capture files recorded on SGLang 1.0.0; where the text names 0.5.22 behaviour, the same files at v0.5.22; the SGLang v1.0.0 release notes.

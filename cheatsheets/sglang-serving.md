@@ -2,10 +2,10 @@
 id: sglang-serving
 title: LLM Serving with SGLang
 code: LS
-subtitle: 启动、定容、测量并修好一台 SGLang 服务器。SGLang 0.5.22。
+subtitle: 启动、定容、测量并修好一台 SGLang 服务器。SGLang 1.0。
 hue: 200
 sources: manuals/sglang-101
-source_hash: d7a954f07c2cb645
+source_hash: 8e11f8f4f4ede156
 ---
 
 ## 启动服务器
@@ -76,7 +76,7 @@ from: manuals/sglang-101/sections/r-1-flags-and-defaults.md, manuals/sglang-101/
 | `--kv-cache-dtype` | `auto` | 保持模型数据类型 |
 | `--stream-interval` | 1 | 每一步之后流式输出 |
 | `--tp-size` | 1 | 一个 GPU，除非权重要更多 |
-| `--cache-threshold` | 0.3 | 网关前缀亲和的匹配率 |
+| `sgl-router --policy` | `round_robin` | 聊天流量请传 `cache_aware`，并在每台服务器上启用 `--kv-events-config` |
 
 ## 修这些错误
 type: troubleshooting
