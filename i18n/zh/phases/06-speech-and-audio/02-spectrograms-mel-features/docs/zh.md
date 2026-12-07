@@ -3,7 +3,7 @@
 > 梅尔频谱图 (梅尔频谱图) 是声音的图像:横轴为时间、纵轴为频率,并且频率分盒根据梅尔刻度,分为与人耳对高音的感知. 对数梅尔频谱图是语音和音频模型最常用的固定前端,但也有部分模型直接从原始波形学习,因此前端必须与下游模型匹配. 在本课程中,你将从零构建STFT、梅尔波器组、对数梅尔特征以及MFCC──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 01 (Audio Fundamentals)
 **Time:** ~45 分钟
 

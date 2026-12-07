@@ -3,7 +3,7 @@
 > 2024-2026年重新定义语音 AI。Moshi 发布了一个单一模型,可以以200 ms延迟同时听和说。Hibiki 逐块完成语音翻译──两者都放弃了ASR → LLM → TTS管道,转向基于Mimi代码符号的统一全双重架构──这是新的参考设计──
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 13 (Neural Audio Codecs), Phase 6 · 11 (Real-Time Audio), Phase 7 · 05 (Full Transformer)
 **Time:** ~75 分钟
 

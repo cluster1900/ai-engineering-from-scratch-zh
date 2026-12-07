@@ -3,7 +3,7 @@
 > 2026年的音频生成几乎全部都是代币.EnCodec、SNAC、Mimi 和 DAC 会将连续波形转换为变体. 可以预测的离散序列.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 02 (Spectrograms), Phase 10 · 11 (Quantization), Phase 5 · 19 (Subword Tokenization)
 **Time:** ~60 minutes
 

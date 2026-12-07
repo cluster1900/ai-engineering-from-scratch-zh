@@ -3,7 +3,7 @@
 > 语音系统需要两种东西:一个将真语音与假语音分类检测器 (AASIST,RawNet2) 和一个能经受压缩和编辑的水印 (AudioSeal) 两者都需要上线,否则就不要上线语音克隆――
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**阶段6 · 06 (扬声器识别),阶段6 · 08 (语音克隆)
 **Time:** ~75 minutes
 

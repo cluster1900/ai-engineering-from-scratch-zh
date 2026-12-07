@@ -3,7 +3,7 @@
 > 语音识别是每次进行音频分类的步骤,再由一个懂英语和静音的序列模型把它们粘在一起――CTC、RNN-T 和注意力是实现它的三种方式――选择一种,并理解为什么――
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 02 (Spectrograms & Mel), Phase 5 · 08 (用于文本的 CNNs & RNNs), Phase 5 · 10 (Attention)
 **Time:** ~45 分钟
 

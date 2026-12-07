@@ -3,7 +3,7 @@
 > 2026年的音频语言模型可以对语音+环境声音+音乐进行推理. 在MMAU-Pro上Qwen2.5-Omni-7B达到GPT-4o音频水平. 在LongAudioBench上超过双子 2.5 Pro.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 04 (ASR), Phase 12 · 03 (Vision-Language Models), Phase 7 · 10 (Audio Transformers)
 **Time:** ~45 分钟
 

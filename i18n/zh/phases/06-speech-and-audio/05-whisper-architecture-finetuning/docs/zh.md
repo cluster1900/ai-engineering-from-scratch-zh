@@ -3,7 +3,7 @@
 > 语是30秒钟的窗口变压器编码解码器,训练于680万小时的多语言弱监督音频文本对――一个架构,多种任务,跨99种语言都强――2026年参考ASR――
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 04 (ASR), Phase 5 · 10 (Attention), Phase 7 · 05 (Full Transformer)
 **Time:** ~75 分钟
 

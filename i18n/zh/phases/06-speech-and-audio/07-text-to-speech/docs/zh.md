@@ -3,7 +3,7 @@
 > 语音将转换为文本;TTS将文本转换为语音――2026年技术分为三部分:文本 →标记 →标记 →标记,mel →波形――每部分都有一个适合笔记本电脑运行的默认模型――
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求:**阶段6 · 02 (光谱图和MEL),阶段5 · 09 (Seq2Seq),阶段7 · 05 (全变压器)
 **Time:** ~75 minutes
 
