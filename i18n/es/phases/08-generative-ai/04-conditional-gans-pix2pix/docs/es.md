@@ -3,7 +3,7 @@
 > El primer gran avance de 2014-2017 fue controlar GAN 生成什么──附加一个标签、一张图像,或一个句子──Pix2Pix hace una versión de imagen, y en la estrecha misión de imagen a imagen, hasta el día de hoy sigue superando a todos los modelos generales de texto a imagen──
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 03 (GANs), Phase 4 · 06 (U-Net), Phase 3 · 07 (CNNs)
 **Time:** ~75 分钟
 

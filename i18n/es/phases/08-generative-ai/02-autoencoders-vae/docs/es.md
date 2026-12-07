@@ -3,7 +3,7 @@
 > Normal Autoencoder pre-comprimido re-construir. Se recuerda. No se genera.$z = \mu + \sigma \cdot \epsilon$La reparameterización, es por qué cada modelo de difusión latente y de flujo de imagen que se utilice en 2026 tiene un VAE en el extremo de entrada.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 3 · 07 (CNNs), Phase 8 · 01 (Taxonomy)
 **Time:** ~75 分钟
 

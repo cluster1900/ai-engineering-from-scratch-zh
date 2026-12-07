@@ -3,7 +3,7 @@
 > Cada clasificación de modelos generados se basa en la puntuación FID, CLIP y en la tasa de ganancias de los campos de juego de preferencias humanas. Cada número tiene un modelo de fracaso que los investigadores tienen en mente. Si no entiendes estos modelos de fracaso, no puedes distinguir entre la verdadera mejora y la actual operación.
 
 **类型:**Construir
-**语言:**Python
+**语言:**Python, Tipo de escritura
 **先修:**Fase 8 · 01 (Taxonomía), Fase 2 · 04 (Métricas de evaluación)
 **时间:**- 45 minutos
 

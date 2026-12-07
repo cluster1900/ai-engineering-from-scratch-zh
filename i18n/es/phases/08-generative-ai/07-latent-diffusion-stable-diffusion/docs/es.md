@@ -3,7 +3,7 @@
 > Rombach et al. (2022) observan que para generar una imagen no se necesita toda la dimensión de 786k, se necesita suficiente para capturar la dimensión de la estructura de la lengua, así como un decodificador único para procesar el resto del espacio latente de VAE.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 02 (VAE), Phase 8 · 06 (DDPM), Phase 7 · 09 (ViT)
 **Time:** ~75 minutes
 

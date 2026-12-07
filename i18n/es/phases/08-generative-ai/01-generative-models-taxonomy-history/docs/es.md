@@ -3,7 +3,7 @@
 > Cada modelo de imagen, modelo de texto, modelo de video y modelo 3D pertenecen a una de las cinco categorías.
 
 **类型:**El aprendizaje
-**语言:**Python
+**语言:**Python, Tipo de escritura
 **先修要求:**Fase 2 (Fundamentos del aprendizaje en profundidad), Fase 3 (Centro de aprendizaje profundo), Fase 7 · 14 (Transformadores)
 **时间:**- 45 minutos
 

@@ -3,7 +3,7 @@
 > Goodfellow en 2014 las técnicas de la década de 2014 fueron completamente saltadas de densidad. Dos redes. Una fabricación de falsos. Una captura de ellos. Ellos se oponen entre sí, hasta que los falsos y el verdadero ejemplar no pueden distinguirse.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 3 · 08 (Optimizers), Phase 8 · 02 (VAE)
 **Time:** ~75 minutes
 

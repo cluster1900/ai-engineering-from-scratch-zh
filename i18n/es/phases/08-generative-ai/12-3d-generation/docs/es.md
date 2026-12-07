@@ -3,7 +3,7 @@
 > 3D es la modalidad más fuerte de 2D a 3D. La ruptura del año 2023 es la generación de 3D Gaussian Splating.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求:**Fase 4 (Visión), Fase 8 · 07 (Difusión latente)
 **Time:** ~45 minutes
 

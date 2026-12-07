@@ -3,7 +3,7 @@
 > Ho、Jain、Abbeel(2020) ha dado a este campo una forma de hacer que no se pueda abandonar── con el ruido 经过千个小步骤摧毁数据── entrenar una red neuronal para predecir el ruido── en inferencia 时反转这个过程── hoy en día, cada modelo de imagen, vídeo, 3D y música se ejecuta en este circuito, puede estar también sobre la misma.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 8 · 02 (VAE)
 **Time:** ~75 分钟
 

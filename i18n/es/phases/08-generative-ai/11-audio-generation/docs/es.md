@@ -3,7 +3,7 @@
 > 音频是16-48 kHz de señal 1-D. En un segmento de cinco segundos hay una muestra de 80-240k. Ningún Transformer asistirá directamente a esta secuencia.
 
 **类型：**Construcción
-**语言：**Python
+**语言：**Python, Tipo de escritura
 **先修要求：**Fase 6 · 02(Features de audio) Fase 6 · 04(ASR) Fase 8 · 06(DDPM)
 **时间：** 45 minutos
 

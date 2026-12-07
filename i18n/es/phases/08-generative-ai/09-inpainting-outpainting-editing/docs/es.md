@@ -3,7 +3,7 @@
 > Text-to-image 会创造新事物──Inpainting 会修复旧事物──En el entorno de producción, el 70% de las imágenes se cuestan editando: sustituir el contexto、 remover el logotipo、 ampliar el dibujo、 reproduzir una sola mano──Inpainting 正是传播 体现价值──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 07 (Latent Diffusion), Phase 8 · 08 (ControlNet & LoRA)
 **Time:** ~75 minutes
 

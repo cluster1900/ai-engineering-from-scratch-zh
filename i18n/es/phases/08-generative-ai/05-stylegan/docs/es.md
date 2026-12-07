@@ -3,7 +3,7 @@
 > La mayoría de los generadores lo harán.$z$Con el tiempo, en cada uno de los niveles.$z$映射到中间表示 $w$, y luego a través de AdaIN en cada nivel de resolución * inyección * $w$ Este cambio ha abierto el espacio latente, y ha hecho que la realidad de las fotos se haya resuelto en los últimos siete años
 
 **类型：**Construcción
-**语言：**Python
+**语言：**Python, Tipo de escritura
 **前置要求：**Fase 8 · 03 (GAN), Fase 4 · 08 (Normalización), Fase 3 · 07 (CNNs)
 **时间：**- 45 minutos
 

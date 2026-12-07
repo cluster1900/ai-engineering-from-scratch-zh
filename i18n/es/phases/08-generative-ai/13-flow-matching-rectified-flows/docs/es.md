@@ -3,7 +3,7 @@
 > Los modelos de difusión necesitan de 20 a 50 pasos de la toma, ya que se basan en el camino de los datos desde el ruido hasta el ruido.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 06 (DDPM), Phase 1 · Calculus
 **Time:** ~45 minutes
 
