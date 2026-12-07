@@ -3,7 +3,7 @@
 > 变压器通过注意力换质量,但代价是二次复杂性. 变压器通过推推换取线性时间推理和常量内存,但质量落后. AI21的Jamba (三月2024年) 和Jamba 1.5 (八月2024年) 将它们放进同一个模型:每7个Mamba层配 1个变压器层,每块使用MoE,并提供可在单张80GB GPU 上运行的256k窗口.
 
 **Type:** Learn
-**Languages:** Python (stdlib, layer-mix calculator)
+**Languages:** Python (stdlib, layer-mix calculator), Rust
 **前置要求:**阶段10 · 14 (开放型号建筑),阶段10 · 17 (原生稀疏关注)
 **Time:** ~60 minutes
 

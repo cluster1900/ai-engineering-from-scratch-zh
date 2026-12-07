@@ -3,7 +3,7 @@
 > 采用2.048张H800GPU 训练,MoE专家分布在多个节点上――跨节点专家通讯 每1GPU-小时的计算需要1GPU-小时的通信――GPU 时间的半个时间处于空――DualPipe(DeepSeek,2024年12月) 是一种双向管道,它将向前和向后计算与它们触发的通讯重叠起来――泡减少,吞吐量提高,而且保留两个模型参数副本名称 (dual源) 在专家平行主义课程中已经将专家分为各个阶段的情况很低成本――本是学习类型的解说,介绍双管 实际做什么,以及如何进而进的价格,以及对双管 实验室 2 微型的改进,更为微型的代价.
 
 **Type:** Learn
-**Languages:** Python (stdlib, schedule simulator)
+**Languages:** Python (stdlib, schedule simulator), Rust
 **Prerequisites:** Phase 10 · 05（distributed training、FSDP、DeepSpeed），Phase 10 · 14（open-model architectures 和 MoE）
 **Time:** ~60 minutes
 

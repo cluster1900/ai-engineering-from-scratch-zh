@@ -3,7 +3,7 @@
 > 从GPT-2到Llama3,每个自归LLM在每个位置都基于一个损失 训练:预测下一个代币――DeepSeek-V3在每个位置增加了第二个损失:预测再后面的代币――额外的14B参数――在671B模型上) 通过渐进流被蒸回主模型,而训练好的MTP头脑在推理中被重新用于猜测解码草稿人,接受率超过80%――1.8× 生产吞吐量几乎是免费的.本课程将基于DeepSeek 报告技术构建序列MTP模块,计算损失和头部,并解释为什么MTP保留了因果链,而Gloeckle等最初的并行MTP破坏.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 10 · 04（预训练 mini GPT）、Phase 10 · 15（speculative decoding）
 **Time:** ~60 分钟
 

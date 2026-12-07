@@ -3,7 +3,7 @@
 > 课程01到12的内容都是同一管道的一个阶段. 本课是把这些阶段转化为一个端到端运行的脚本架:托克尼化,预训练,规模,SFT,配线,评估,量化,服务.你不会在笔记本电脑上训练一个70B模型.你会出台一个管弦层,表现,时代门和滚动套件计划,也就是2026年边境团队用决定什么可以发布的机制.这是本阶段的关键石.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** All Phase 10 lessons 01-12
 **Time:** ~120 minutes
 

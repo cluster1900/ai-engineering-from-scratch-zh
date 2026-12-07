@@ -3,7 +3,7 @@
 > 你在第4课从零构建一个GPT-2小――2026年前沿开放模型 属于同一个家族,只是有五六项具体变化――使用RMSNorm 取代LayerNorm――使用SwiGLU 取代GELU――使用RoPE 取代学到的位置――使用GQA或MLA 取代完整的MHA――使用大规模的专家混合――你已经掌握了数学覆盖了其中95%――本会并排阅读Llama 3、DeepSeek-V3、Mixtral、Qwen 和 Gemma,并指出每个架构发生分歧的确切位置――
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 10, Lessons 04, 05, 12 (Pre-training, Scaling, Inference)
 **Time:** ~45 minutes
 

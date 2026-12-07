@@ -3,7 +3,7 @@
 > 第7阶段 · 第16课证明了数学:Leviathan 拒绝规则会精确确保留验证器的分布. 本课从训练视角审视 2026年生产级 投机解码.EAGLE-3将从廉价近似变成专门设计的微型网络,它基于验证器本身的隐藏状态进行训练,并加入训练时间测试循环,使训练分布和推理分布对齐.结果:端到端速度提高3×到6.5×,聊天场景中每个代币接受率超过0.9,并且没有分布层取舍.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 7 · 16（speculative decoding math），Phase 10 · 12（inference optimization）
 **Time:** ~75 minutes
 

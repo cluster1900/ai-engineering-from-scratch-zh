@@ -3,7 +3,7 @@
 > 在64k代币下,注意力会吞70-80%的解码延迟.每个开放模型实验室都有修复方案.DeepSeek的 NSA(ACL 2025最佳论文) 是真正的稳定脚跟方案:三个并行注意力 分支,即压缩后粗粒度代币.选择性保留的细粒度代币,以及用于本地背景的滑动窗口,通过学习门组合在一起. 它是硬件对齐的 (内核友好的) √原生训练的 (可同时用于预训练,而不是在推测时外),并且在64k代码上,它比FlashAttention更快,达到或超过注意力质量. 本端将挂到构建这三个分支,展示为什么这种稀疏性可以在端子上微分.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 7 · 12 (KV cache, flash-attention), Phase 7 · 15 (attention variants), Phase 10 · 16 (differential attention)
 **Time:** ~60 minutes
 
