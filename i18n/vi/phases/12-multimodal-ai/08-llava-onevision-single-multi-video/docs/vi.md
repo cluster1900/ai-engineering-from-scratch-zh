@@ -1,6 +1,6 @@
 # LLaVA-OneVision: Một hình ảnh đơn trong một mô hình, nhiều hình ảnh và video
 
-> Trước khi mở LLaVA-OneVision (Li et al., tháng 8 năm 2024) VLM World có một chuỗi phân biệt giữa hai người: được sử dụng cho các mô hình đơn LLaVA-1.5, mô hình nhiều hình ảnh như Mantis và VILA, cũng như mô hình video như Video-LLaVA và Video-LLaMA. Mỗi mô hình đều giành được điểm chuẩn của riêng mình, nhưng thất bại trong các trường hợp khác.
+> LLaVA-OneVision là một mô hình ngôn ngữ thị giác mở nguồn (VLM), có thể xử lý cùng một mô hình cùng một lúc với các nhiệm vụ hình ảnh đơn, nhiều hình ảnh và video. Trong bài học này, bạn sẽ phân giải các mô hình của nó. Địa chỉ thị trường ngân sách và khóa học đào tạo.
 
 **Type:** Build
 **Languages:** Python (stdlib, token budget solver + curriculum planner)

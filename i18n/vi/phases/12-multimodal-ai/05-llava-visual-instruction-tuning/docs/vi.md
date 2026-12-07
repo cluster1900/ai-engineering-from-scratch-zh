@@ -87,7 +87,7 @@ LLaVA-1.5(2023 年 10 月)加入:
 - 论文中的格分 HD 变体, sau đó được phát hành bởi LLaVA-NeXT 以 AnyRes形式──
 
 LLaVA-NeXT(2024 年 1 月)加入:
-- AnyRes:把高分辨率图像切成2x2或1x3 网格的336x336 crop,再加一个全球低分辨率图片.
+- AnyRes: hãy cắt hình ảnh độ phân giải cao thành 336x336 cây trồng 2x2 hoặc 1x3 网格, thêm một bản thu nhỏ độ phân giải thấp toàn cầu. Mỗi cây trồng trở thành 576  Token.
 - Sử dụng ShareGPT4V(高质量 GPT-4V phụ đề) của sự kết hợp dữ liệu hướng dẫn tốt hơn.
 - 更强的基础 LLM(Mistral-7B、Yi-34B)
 
@@ -99,7 +99,7 @@ Bài học 12.08 会深入讲 OneVision──简短版: cùng một máy chiếu
 
 | | Q-Former（BLIP-2） | MLP（LLaVA） |
 |---|---|---|
-| 每张图像的 visual Token | 32 | 576（base）或 2880（AnyRes） |
+| 每张图像的 visual Token | 32 | 576（base）或约 2880（AnyRes，2x2 网格） |
 | 可训练参数 | 188M + LM | ~22M（7B）+ LM |
 | Stage 1 loss | ITC+ITM+ITG | 仅 LM |
 | LLM drop-in | 需要重新训练 | 最小重新训练即可替换 |
@@ -115,7 +115,7 @@ MLP 赢在简单性和 Token 灵活性──Q-Đã 赢在 Token ngân sách─�
 A chat between a curious human and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the human's questions. USER: <image> Describe this image in detail. ASSISTANT: The image shows ...
 ```
 
-`<image>`Trong token hóa, nó sẽ được thay thế thành 576 token hình ảnh (AnyRes) xuống 2880 token (Tokenizer) được xem trong chuỗi hơn một chút trong thời gian đào tạo, nhưng LLM có thể xử lý các mục nhập mới này, vì giai đoạn 1 đã dạy nó.
+`<image>`Trong quá trình token hóa, nó sẽ được thay thế thành 576 token hình ảnh, sử dụng 2x2 AnyRes 格时约为 2880 个.
 
 ### 参数经济性
 
