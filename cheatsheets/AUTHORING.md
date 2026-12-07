@@ -47,7 +47,7 @@ front matter 有五个必填键。`id`、`title` 和 `subtitle` 是文本。副�
 | `glossary` | 紫色 | 列表：`- **ABBR**: what it stands for and one line` |
 | `task-table` | 蓝色 | 表格：`\| Task \| Code \|`。代码单元格放在反引号中 |
 | `command-table` | 蓝色 | 表格：`\| Command \| What it does \|` |
-| `annotated-code` | 墨色 | 一个围栏代码块。注释放在两个或更多空格之后。构建脚本会把注释对齐成一列 |
+| `annotated-code` | 墨色 | 一个带语言标签（如 `bash` 或 `python`）的围栏代码块。注释放在两个或更多空格之后。构建脚本会把注释对齐成一列，且点击 Copy 只复制不含注释的代码 |
 | `flow` | 青色 | 编号列表：`1. **Actor**: what happens`。构建脚本会画出带编号的步骤 |
 | `architecture` | 青色 | 一个围栏 `arch` 块，包含 `node` 和 `edge` 行，见下文 |
 | `defaults` | 琥珀色 | 表格：`\| Setting \| Default \| Note \|` |

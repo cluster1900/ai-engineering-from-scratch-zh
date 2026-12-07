@@ -85,8 +85,8 @@ Abbreviations: L25 = phases/17-infrastructure-and-production/25-security-secrets
 
 ## 四个司法辖区 (comparison)
 - Posture EU strict, US innovation-favouring, UK narrow security, Korea MSIT-led: R24/docs/en.md:72-75
-- Bodies AI Office, CAISI under NIST, AI Security Institute, AISI under MSIT: R24/docs/en.md:45, 57, 51-53, 63
-- Dates in force Aug 2024, Jun 2025, Feb 2025, Jan 2026: R24/docs/en.md:108, 112, 111, 113
+- Bodies AI Office, CAISSI under NIST, AI Security Institute, AISI under MSIT: R24/docs/en.md:45, 57, 51-53, 63
+- Dates in force Aug 2024, Jun 2025 and 2026, Feb 2025, Jan 2026: R24/docs/en.md:108, 112, 111, 113
 - Core duties risk tiers + logging, standards support, frontier security, local representative: R24/docs/en.md:25, 57, 53, 64
 
 ## 排障 (troubleshooting)

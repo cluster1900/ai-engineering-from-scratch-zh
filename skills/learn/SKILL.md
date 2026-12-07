@@ -58,6 +58,7 @@ supported state files and their route owners:
   `learn-mcp` route, not a separate route.
 - `AGENT-SKILLS-LEARNING.md` belongs to `learn-agent-skills`.
 - `CLAUDE-CERTIFICATION.md` belongs to `claude-certification`.
+- `INTERVIEW-LEARNING.md` belongs to `interview-prep` for interview practice.
 
 If the learner names a route in a resume or continue request, dispatch to its
 owner immediately even when other state files exist. If that owner is `learn`,
