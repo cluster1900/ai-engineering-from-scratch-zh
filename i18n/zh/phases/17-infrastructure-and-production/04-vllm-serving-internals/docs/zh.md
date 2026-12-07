@@ -3,7 +3,7 @@
 > 2026年,vLLM的主导地位取决于三个相互叠加的默认设置,而不是某个单一技巧――PagedAttention 始终开启――持续批量会在解码演变之间将新请求输入活跃批量――碎片预填会切分长提示,让解码代码标志永远不会饿着――把这三种全部开放后,单张H100 SXM5 上的Llama 3.3 70B FP8 在 128 并发达可达到2,200-2,400 tok/s,比vLLM 自身默认值高约25%,约为简单的 PyTorch 的 3-4倍――本课程深入到你能绘图说明表和并关注内核层级循环,以`code/main.py`玩具中一个连续批量 结束,它会像vLLM 一样调调预填和解码.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy continuous batching scheduler)
+**Languages:** Python (stdlib, toy continuous batching scheduler), TypeScript
 **前置要求：**第17阶段 · 01 (服务模式),第11阶段 (LLM工程)
 **Time:** ~75 minutes
 

@@ -3,7 +3,7 @@
 > 通过RAG,AI SRE 采用基于基础设施数据的LLM,来自动化调查,文档记录和协调阶段.2026年的架构模式是多代理配套.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy multi-agent incident triage simulator)
+**Languages:** Python (stdlib, toy multi-agent incident triage simulator), TypeScript
 **Prerequisites:** Phase 17 · 13 (Observability), Phase 17 · 24 (Chaos Engineering)
 **Time:** ~60 minutes
 

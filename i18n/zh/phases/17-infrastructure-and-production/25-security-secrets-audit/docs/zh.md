@@ -3,7 +3,7 @@
 > 通过集中式库存 (HashiCorp Vault、AWS Secrets Manager、Azure Key Vault) 消除秘密 蔓延──绝不要把凭证存放在配置文件、VCS 中的 env文件、表格里──优先使用IAM角色,而不是静态密钥;CI/CD 使用OIDC──AI-gateway模式是2026年关系解决方案:应用程序 →网关服务器,网关服务器 在行驶时从库存 拉证券──在库中轮换后,所有应用程序将在几分钟内获取更新,也不需要部署,也需要在 Slack 里有新承诺──使用轮换政策 ≤90天;每次都只使用TrumpleHog / GBA / GBA / GPC 扫描,VIP 测试,GBA / GBA 网络的使用者:GBA 网络密码,GBA / GBA 网络密码,GBA 网络密码,GBA / GBA 网络密码,GBA 网络密码,GBA / GBA 网络密码,GBA 密码,GBA / GBA 网络密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA 密码,GBA `api.openai.com`,我知道.`api.anthropic.com`通过被攻击的CI/CD凭证泄露了数千个客户部署的环境.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy PII-scrubber + audit-log writer)
+**Languages:** Python (stdlib, toy PII-scrubber + audit-log writer), TypeScript
 **Prerequisites:** Phase 17 · 19 (AI Gateways), Phase 17 · 13 (Observability)
 **Time:** ~60 minutes
 

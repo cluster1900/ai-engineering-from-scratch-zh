@@ -3,7 +3,7 @@
 > 2026年推断 市场不再只是GPU 时间租. 它分为定制 (Groq、Cerebras、SambaNova) 格PU平台.$1/hr，而 $4B 估值和每天10T+代币的处理量说明了基于数量的模型是可行的.$5B 估值完成了 $300M 系列E──竞争定位规则很简单:火灾 优化延迟,一起 优化目录宽度,基板 优化企业抛光,模拟 优化Python原生DX,复制 优化多模达达,Anyscale 优化分布式Python──本课会给你一个可以直接交给创始人的矩阵──
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy per-call economics comparator)
+**Languages:** Python (stdlib, toy per-call economics comparator), TypeScript
 **前置要求:**第17期 (管理的LLM平台),第17期 (vLLM服务内部)
 **Time:** ~60 minutes
 

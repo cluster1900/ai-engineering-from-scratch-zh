@@ -3,7 +3,7 @@
 > 五个指标决定一次推断部署 是否正常工作.TTFT 是预填加排加网络──TPOT(通常被报告为ITL,但各工具对ITL 是否计入第一个代币 看法不一) 是每个代币的内存绑定解码 成本──端到端延迟是TTFT加上TPOT 乘以输出长度──通过输出是整个机队 集成后每秒代币数量──但对产品真正重要的是好的输出:同时满足每个SLO请求的比例下面──在高输出中,意味着正在处理的代币不能按时达到用户的时间.2026年TRT-LLM 上面-3.Llama1B-Instruct的参考数字:TTFT,TTFT,TTFT,TTFT,E 报告中1.093 ,TTFT,TTFT,TTFT,T.
 
 **Type:** 学习
-**Languages:** Python（stdlib，玩具版 percentile calculator 和 goodput reporter）
+**Languages:** Python（stdlib，玩具版 percentile calculator 和 goodput reporter）, TypeScript
 **Prerequisites:** Phase 17 · 04（vLLM Serving Internals）
 **Time:** 约 60 分钟
 

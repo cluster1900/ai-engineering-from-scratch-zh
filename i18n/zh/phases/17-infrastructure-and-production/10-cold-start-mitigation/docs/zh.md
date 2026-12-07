@@ -3,7 +3,7 @@
 > 大模型从冷到服务需要几分钟:一个70B模型 在全新节点上大约需要 3-8分钟才能产出第一个代币. 在真正的无服务器世界里,这不是加热,而是停机.`min_workers=1`)、层次加载(ServerlessLLM的NVMe→DRAM→HBM管道,延迟降低10-200x),外加额外的第六种模式:传输输输入代币(KB) 而不是KV缓存(GB) 的现场迁移――模型 发布的 2-4s冷开始是下限;Baseten 默认 5-10s,配合预加热可达次下半.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy cold-start path simulator)
+**Languages:** Python (stdlib, toy cold-start path simulator), TypeScript
 **前置要求：**期17 · 02 (推理平台经济学),期17 · 03 (GPU自动扩展)
 **Time:** ~60 minutes
 

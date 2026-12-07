@@ -3,7 +3,7 @@
 > 量子化格式不是一个通用选择,而是硬件、服务引擎 和工作负载的函数──GGUF Q4_K_M 或 Q5_K_M 通过 llama.cpp 和 Ollama 交付,占据CPU 和边缘场景──GPTQ 在 vLLM 内部胜出,适合你需要在同一基础上运行多LoRA的情况──带 Marlin-AWQ核 AWQ 在 7B级模型上可达到约 741个/s,并在 INT4 下有最佳的数据中心生产默认选择@1, 2026 年FP8 在Adaper 库存和黑色的保持中间带,类似无损和广泛的支持──NVFP4 和 MXFP4黑色微软化团队的生产) 需要逐步验证 进进两个陷: AQQ 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组 组
 
 **Type:** 学习
-**Languages:** Python（stdlib，用于跨格式的 toy memory 和 throughput 比较）
+**Languages:** Python（stdlib，用于跨格式的 toy memory 和 throughput 比较）, TypeScript
 **Prerequisites:** Phase 10 · 13（Quantization 基础），Phase 17 · 04（vLLM Serving Internals）
 **Time:** 约 75 分钟
 

@@ -3,7 +3,7 @@
 > 根据vLLM的生产堆是库伯内特部署,把路由器、引擎和可观察性 连接在一起.LMCache 是KV卸载层,它将KV缓存从GPU内存中抽取出来,并在查询和引擎之间复用.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy KV-spill simulator)
+**Languages:** Python (stdlib, toy KV-spill simulator), TypeScript
 **前置要求：**工作阶段17 · 04 (vLLM服务内部),17 · 06 (SGLang/RadixAttention)
 **Time:** ~60 minutes
 

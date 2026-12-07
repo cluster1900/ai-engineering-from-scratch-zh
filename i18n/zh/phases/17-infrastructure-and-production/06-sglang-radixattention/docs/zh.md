@@ -3,7 +3,7 @@
 > 将KV缓存视为存储在基底树中等可复用资源,调度方式也随之改变:不同于vLLM默认的FCFS(第一来,第一服务) 策略,缓存意识的调度器会优先处理更长的共享预先的请求本质上是深度第一基底穿越,让热分支保持在HBM中驻留.SGLang是围绕这个概念构建推理引擎,不过它出厂默认调度策略同样是`fcfs`启用最长前匹配调度需要明确指定`--schedule-policy lpm`根据SGLang v1.0.0 验证,2026年12月) ⋅其论文在各基准任务上实现了最高的6.4倍的吞吐提升,缓存击中率在50%到99%.根据SGLang 官方文档,其运行在超过400,000块GPU上.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy radix-tree cache + cache-aware scheduler)
+**Languages:** Python (stdlib, toy radix-tree cache + cache-aware scheduler), TypeScript
 **前置要求：**阶段17 · 04 (vLLM服务内部),阶段14 (Agentic RAG)
 **Time:** ~75 minutes
 

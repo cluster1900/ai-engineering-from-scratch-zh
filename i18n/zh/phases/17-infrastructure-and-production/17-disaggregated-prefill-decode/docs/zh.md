@@ -3,7 +3,7 @@
 > 预填是计算的;解码是内存的. 在同一块GPU上同时运行,它们将自动分开成独立资源池,并通过NIXL进行分离. 通过RDMA/InfiniBand或 TCP fallback) 它们之间传输KV缓存. 通过NVIDIA Dynamo. GTC 2025发布,1.0 GA总部位于vLLM/SGLang/TRT-LLM 上,其规划器在调整器+SLA规划器上会自动按速度分配预填:解码比如满足SLO. NVIDIA发布的吐槽在这个范围内不适合.$2M 级别推理支出上节省 30–40%（即 $具体情况:$2M→$600-800K 数字是内部复合的,不是单个已发布的案例研究,应把它作为数量级点,而不是引用参考.
 
 **Type:** 学习
-**Languages:** Python（stdlib，玩具级 disaggregated-vs-colocated simulator）
+**Languages:** Python（stdlib，玩具级 disaggregated-vs-colocated simulator）, TypeScript
 **Prerequisites:** Phase 17 · 04（vLLM Serving Internals），Phase 17 · 08（Inference Metrics）
 **Time:** ~75 分钟
 

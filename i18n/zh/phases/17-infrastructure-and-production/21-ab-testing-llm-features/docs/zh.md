@@ -3,7 +3,7 @@
 > 传统A/B测试不是为不确定性构建的. 关键区别:evals 回答模型能完成这项工作吗? A/B测试 回答用户意意吗?两者都不可缺少;基于氛围检查 发布已结束. 2026年应该测试什么:快速工程 (?? 措辞) 模型选择(GPT-4 vs GPT-3.5 vs OSS;确准率 vs 成本 vs 延迟) 代码参数(温度,顶级p) ⋅真实案例:一个聊天机器人奖励模型 变体带来 +70% 对话长度和 +30% 留存; 下一个科目线实验在奖励功能优化后带来 +1% CTR;Khanmigo 围绕延迟的数学轴线与  断的AI平台:**Statsig**测试,CUPED,一体化.**GrowthBook**开源,仓库本土,贝叶式+频率主义+序列式引擎,CUPED,SRM检查,Benjamini-Hochberg+Bonferroni校正.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy sequential test simulator)
+**Languages:** Python (stdlib, toy sequential test simulator), TypeScript
 **Prerequisites:** Phase 17 · 13 (Observability), Phase 17 · 20 (Progressive Deployment)
 **Time:** ~60 minutes
 

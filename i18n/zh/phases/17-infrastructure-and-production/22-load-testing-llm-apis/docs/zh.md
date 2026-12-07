@@ -3,7 +3,7 @@
 > 传统的加载测试器不是用于流媒体响应,可变输出长度,Token 级测量或 GPU 和而设计的.大多数团队都会被两个陷咬住.GIL 陷:Locust 的代币级测量在 Python GIL 下运行代币化,在高并发时会与请求生成竞争;代币化后载 随后会提高报告的代币间延迟  瓶在你的客户端,而不是服务器.`--mean-input-tokens`其他`--stddev-input-tokens`修复这一点──2026年工具映射:LLM 专用工具(GenAI-Perf、LLMPerf、LLM-Locust、guidellm)用于代币级准确性;**k6 v2026.1.0**其他**k6 Operator 1.0 GA（2025 年 9 月）**流量知晓、Kubernetes-原生,通过TestRun/PrivateLoadZone CRD做分布式测试,最适合CI/CD门;Vegeta 用于Go常率和;Locust 2.43.3 只有配合LLM-Locust扩展才适用于流量──负载模式:稳定状态、ramp、spike(自动扩展测试)、soak(记忆泄漏)──
 
 **Type:** Build
-**Languages:** Python (stdlib, toy realistic-prompt generator + latency collector)
+**Languages:** Python (stdlib, toy realistic-prompt generator + latency collector), TypeScript
 **前置要求：**时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: 时间: : 时间: : : 时间: : : 时间: : 时间: : : : 
 **Time:** ~75 minutes
 

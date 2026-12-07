@@ -3,7 +3,7 @@
 > 是三层,不是一层. 卡巴中心 动态供应节点(不到一分钟,比集群自动缩放器 快 40%) ∙KAI 计划器 处理帮派排序、拓感知和分层队列  它可以避免7个8个部分的分配陷:七个节点因为缺少一个GPU而等并烧钱. 应用层自动缩放器(NVIDIA Dynamo 计划器, llm-d 工作负载变量自动缩放器) 基于推断专业信号扩容  队列深度、KV缓存利用率 而不是CPU/DCGM 工作周期. 经典HPA 陷在`DCGM_FI_DEV_GPU_UTIL`由于它是个任务周期测量:100% 可能是10个请求,也可能是100个.`WhenEmptyOrUnderutilized`策略,因为它会在推算过程中终止正在运行的GPU工作.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy queue-depth autoscaler simulator)
+**Languages:** Python (stdlib, toy queue-depth autoscaler simulator), TypeScript
 **前置要求：**阶段17 · 02 (信息平台经济学),阶段17 · 04 (vLLM服务内部)
 **Time:** ~75 minutes
 

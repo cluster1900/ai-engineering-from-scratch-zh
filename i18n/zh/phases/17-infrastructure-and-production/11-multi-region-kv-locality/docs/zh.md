@@ -3,7 +3,7 @@
 > 对于缓存式LLM推断来说,圆负载平衡是有害的. 如果没有落到持有其先的节点,则必须支付完整的预填费. 成本:长提示上P50约800 ms,而缓存击中约80 ms. 到2026年,生产模式是缓存知路由器. 它消耗了KV-cache 事件,并基于预先匹配进行路由. 近期研究 (GORGO) 将跨区域网络延迟路由目标的显式比分. 中央商业化"跨区域推断"作为产品量推断.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy prefix-cache-aware router simulator)
+**Languages:** Python (stdlib, toy prefix-cache-aware router simulator), TypeScript
 **Prerequisites:** Phase 17 · 04 (vLLM Serving), Phase 17 · 06 (SGLang RadixAttention)
 **Time:** ~60 minutes
 

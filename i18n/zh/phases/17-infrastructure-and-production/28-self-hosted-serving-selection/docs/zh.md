@@ -3,7 +3,7 @@
 > 引擎选择取决于硬件,规模和生态系统,而不是单排名.**llama.cpp**在CPU上最快的模式支持最广,对量化和线程拥有完全控制.**Ollama**是开发笔记本上的一个命令安装方案; 在投入类生产负载之前,请先在自己的硬件上对实测它与 llama.cpp、vLLM的表现.**TGI 于 2025 年 12 月 11 日进入维护模式**只做错误修复,原始产量比VLLM慢约10%,但过去在可观和HF生态系统集成方面通常是顶级水平.**vLLM**是通用生产默认选择  版本 代频繁:v0.15.1(2026年2月) 是包含RTX黑尔(SM120)修复的补丁版本,随后于2026年11月发布了v0.34.0。**SGLang**是代理多轮/前重 专家  生产中有400,000+ GPUs(xAI、LinkedIn、Cursor、Oracle、GCP、Azure、AWS) ⋅硬件约束:仅CPU → llama.cpp。AMD /非NVIDIA → vLLM 是支持最强的路径(TRT-LLM 被 NVIDIA锁定) ・2026管道 模式:dev = Ollama,staging = llama.cpp,prod = vLLM 或 SGLang──不同引擎使用权重格式(lGU.cpp 家族使用 GlamaF,GPU 引擎使用 HF 安全器),因此阶段间可能需要格式转换.
 
 **Type:** Learn
-**Languages:** Python (stdlib, engine-decision tree walker)
+**Languages:** Python (stdlib, engine-decision tree walker), TypeScript
 **Prerequisites:** 覆盖 engines 的所有 Phase 17 课程（04、06、07、09、18）
 **Time:** ~45 分钟
 
