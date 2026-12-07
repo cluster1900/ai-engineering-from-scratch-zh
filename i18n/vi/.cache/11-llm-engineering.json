@@ -14,6 +14,6 @@
   "phases/11-llm-engineering/13-production-app/docs/en.md": "9fd885451f04a1621fba57a25f7c491ad625a4d228009463ee6b8bf9674bbf6a",
   "phases/11-llm-engineering/14-model-context-protocol/docs/en.md": "4740547a64a61d2ec2d128b8ca78c6f015e78039951b3dfdfd55dec349df4bbe",
   "phases/11-llm-engineering/15-prompt-caching/docs/en.md": "79d94f2cc61e89ae240698400242154f05072cee02dbc55b21991daf67e72f53",
-  "phases/11-llm-engineering/16-langgraph-state-machines/docs/en.md": "256240504f2e083d6b5fadc7bbbd7d6eff8244092b3bdb2e63b72f6858d2d233",
+  "phases/11-llm-engineering/16-langgraph-state-machines/docs/en.md": "dce003e81101db9843cf08832d48c29634f1af8acc7b2901d0651c72bb00f284",
   "phases/11-llm-engineering/17-agent-framework-tradeoffs/docs/en.md": "7594ae68b639f7ed1875fa8496a1ae3ee96eed0da3ff148e90fda26821af43b6"
 }

@@ -31,7 +31,7 @@ Bạn sẽ biên soạn biểu đồ này. Bạn sẽ biên soạn tập tập h
 
 **Checkpointing.**Mỗi lần chuyển đổi nút sẽ đưa ra trạng thái mới 写入店 测试用 in-memory,prod 用 Postgres/Redis/SQLite) ⋅ 用同一个 `thread_id`Quá lần nữa điều chỉnh biểu đồ 即可恢复.
 
-**Interrupts.**用 `interrupt_before=["human_review"]`标记一个节点,执行 会在该节点 运行前停止――状态 会被持久化――你的API向用户 返回等审批──之后对同一个 `thread_id`发起带有 `Command(resume=...)`                                                                                                                                                                                                                                                              
+**Interrupts.**用 `interrupt_before=["human_review"]`标记一个节点,执行 会在该节点 运行前停止――状态 会被持久化――你的API向用户 返回等审批──之后对同一个 `thread_id`发起带有 `Command(resume=...)`Các yêu cầu có thể tiếp tục thực hiện.`interrupt()`接口,并将内存检查点保存器命名为 `InMemorySaver`;下文使用的 `MemorySaver`Đó là một loại tên cũ.
 
 **Streaming.** `graph.stream(state, mode="updates")`会在州地域发生时 yield 它们.`mode="messages"`会 stream model node 内部的 LLM token──`mode="values"`Sẽ tạo ra những bức ảnh đầy đủ. Bạn có thể chọn trong UI hiển thị loại nào.
 
