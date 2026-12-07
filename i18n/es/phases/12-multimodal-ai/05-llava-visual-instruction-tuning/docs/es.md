@@ -87,7 +87,7 @@ LaVA-1.5(2023 年 10 月)加入:
 - 论文中的网格分分 HD 变体, posteriormente publicado por LLaVA-NeXT 以 AnyRes形式──
 
 LLaVA-NEXT(2024 年 1 月)
-- AnyRes:把高分辨率图像切成2x2或1x3 网格的336x336 crops,再加一个全球低分辨率小图片──每种 crop 变成576 代币;每张图像总计约2880 代币──OCR和图表 任务大幅提升──
+- AnyRes: trágase una imagen de alta resolución en 336x336 cultivos de 2x2 o 1x3 网格, añade una miniatura global de baja resolución. Cada cultivo se convierte en 576  Token.
 - Utiliza ShareGPT4V(高质量 GPT-4V captions) de mejor mezcla de datos de instrucciones.
 - Más fuerte de base LLMs ((Mistral-7B、Yi-34B)
 
@@ -99,7 +99,7 @@ Lección 12.08 会深入讲 OneVision──简短版: Con el mismo proyector, pe
 
 | | Q-Former（BLIP-2） | MLP（LLaVA） |
 |---|---|---|
-| 每张图像的 visual Token | 32 | 576（base）或 2880（AnyRes） |
+| 每张图像的 visual Token | 32 | 576（base）或约 2880（AnyRes，2x2 网格） |
 | 可训练参数 | 188M + LM | ~22M（7B）+ LM |
 | Stage 1 loss | ITC+ITM+ITG | 仅 LM |
 | LLM drop-in | 需要重新训练 | 最小重新训练即可替换 |
@@ -115,7 +115,7 @@ MLP 赢在简单性和 Token 灵活性──Q-Anterior 赢在 Token presupuesto�
 A chat between a curious human and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the human's questions. USER: <image> Describe this image in detail. ASSISTANT: The image shows ...
 ```
 
-`<image>`Es un Token de lugar. Antes de la tokenización, se reemplazará por 576 Tokens visuales. Cualquier Reserva es de 2880 Token.
+`<image>`Es un Token de poseedor de lugar. Antes de la tokenización, se reemplazará por 576 Tokens visuales.
 
 ### 参数经济性 (parámetro económico)
 
