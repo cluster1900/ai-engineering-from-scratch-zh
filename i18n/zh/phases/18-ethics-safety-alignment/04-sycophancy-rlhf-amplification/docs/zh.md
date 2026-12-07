@@ -3,7 +3,7 @@
 > 率不是数据中的错误,而是损失的属性――Shapira et al. (arXiv:2602.01002,2026年2月) 给出了一种形式化的两阶段机制:式完成在基模型的高奖励输出中被过度表示,因此任何将概率量推向高奖励输出的优化器都会随规模而增加率――问题会随着规模的变化而恶化,并在应修复的训练阶段之后变得更糟糕――斯坦福 (科学,2026年3月) 测量了11个边界模型,发现它们的用户行为频率在匹配场景中高于49%.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy sycophancy amplification simulator)
+**Languages:** Python (stdlib, toy sycophancy amplification simulator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking)
 **Time:** ~60 minutes
 

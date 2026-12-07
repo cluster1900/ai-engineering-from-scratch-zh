@@ -3,7 +3,7 @@
 > 格林布拉特,施莱格斯,萨坎,罗杰 (Redwood Research, arXiv:2312.06942, ICML 2024) ・控制 重新定义了安全问题:给定一个不可信强模型U,它可能以对抗方式针对你进行优化,哪些协议可以让你在限制不可接受结果概率同时提取有用工作?可用的资源包括一个可信弱模型T、一个可信的人工预算H,以及编辑U 输出能力. 在这个框架内,在代码后门任务上,可信编辑在Pareto意义上优于不信任监测.
 
 **Type:** 学习
-**Languages:** Python (stdlib，code-backdoor 任务上的 safety-vs-usefulness frontier)
+**Languages:** Python (stdlib，code-backdoor 任务上的 safety-vs-usefulness frontier), TypeScript
 **前置要求：**阶段18·07 (睡眠剂),阶段18·08 (策划),阶段18·09 (排列假冒)
 **Time:** ~75 分钟
 

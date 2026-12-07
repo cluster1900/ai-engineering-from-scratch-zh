@@ -3,7 +3,7 @@
 > 由于这种情况,DPGD仍然是标准做法:注入噪音的渐进更新提供形式化 (epsilon, delta) 保证――计算,内存和效用方面的开销都很大;参数高效的DPGD细节调整 (LoRA + DP-SGD) 是常见的2025配置 (ACM 2025) 两类证据存在张力:基于加拿大成员制推断 (Duan et al., 2024) 报告称对语言模型的成功有限;培训数据提取 (Carlon et al., 2021;Nasr et al., 2025) 恢复大量的字体内存方式 (arX:2503.808 于2025年3月得到了信任):06差距在测量中是不同:插入提议的对象 最容易被取取的数据.
 
 **Type:** Build
-**Languages:** Python (stdlib, DP-SGD 噪声注入和 ε-δ accountant 演示)
+**Languages:** Python (stdlib, DP-SGD 噪声注入和 ε-δ accountant 演示), TypeScript
 **Prerequisites:** Phase 01 · 09（信息论），Phase 10 · 01（大模型训练）
 **Time:** ~60 分钟
 

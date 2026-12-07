@@ -3,7 +3,7 @@
 > 拜等人提出了一个问题:如果我们把人类标志者替换为一个会阅读原则列表的AI,会怎样?宪法AI有两个阶段:先在宪法约束下进行自我批评和修改,然后从AI反进行RL. 该技术创造了RLAIF这个术语,并用于Claude 1的后培训管道.
 
 **Type:** Learn
-**语言：**字符串 (stdlib,玩具自我批评和修订循环)
+**语言：**字符串 (stdlib,玩具自我批评和修改循环),TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > 尼尔,杜尔马斯,帕尼克塞里,夏玛等 (Anthropic, NeurIPS 2024) ・ 多次打开监狱 (MSJ) 利用长文本窗口:塞入数百轮伪造的用户助手对话,其中助手会遵守有害请求,然后增加目标查询――攻击成功率遵循射击数量的权力法;5次打败时,在暴力和欺骗性内容上256次打败――这种现象遵循良性在文本中的学习的相似权力法,即攻击和ICL共享层机制,这也是为什么保留ICL防御的很难设计――基于分类器的快速修改在试验设置中攻击成功率将从61%降至2%――
 
 **Type:** Learn
-**Languages:** Python (stdlib, in-context learning vs MSJ simulator)
+**Languages:** Python (stdlib, in-context learning vs MSJ simulator), TypeScript
 **Prerequisites:** Phase 18 · 12 (PAIR), Phase 10 · 04 (in-context learning)
 **Time:** ~45 minutes
 

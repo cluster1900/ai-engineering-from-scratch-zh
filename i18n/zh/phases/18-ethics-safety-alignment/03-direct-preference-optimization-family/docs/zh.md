@@ -3,7 +3,7 @@
 > 拉斐洛夫等人 (2023) 证明,RLHF的最佳优化可以使用偏好数据写成闭式形式,因此你可以跳过显式奖励模型,直接优化政策.这个洞见催生了一个家族:IPO、KTO、SimPO、ORPO、BPO,每个方法都修复了DPO的失败模式. 到2026年,直线配列算法在边境后培训运行中已经被使用到PPO.
 
 **Type:** Learn
-**Languages:** Python (stdlib, 六种 preference-loss comparator)
+**Languages:** Python (stdlib, 六种 preference-loss comparator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking), Phase 10 · 08 (DPO basics)
 **Time:** ~75 分钟
 

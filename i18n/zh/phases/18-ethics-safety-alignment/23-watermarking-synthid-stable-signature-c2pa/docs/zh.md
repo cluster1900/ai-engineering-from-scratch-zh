@@ -3,7 +3,7 @@
 > 三项技术构成了2026年 AI 生产内容来源追踪的基础.SynthID (Google DeepMind) 图像水标 于2023年8月推出,文字+视频 于2024年5月推出.Gemini + Veo),文字 于2024年10月通过负责任的GAI工具包开源,统一的多媒体探测器 于2025年11月发布.随着Gemini 3 Pro 一次发布.文本水标将在很难的时间内调整下一个标签采样概率;图像/视频水标可以承受压缩,缩,变化,框-过.稳定签名 (Fernandez等., ICCV 2023, arXiv:2303.15435) 丰富的信息源,但可在不定码中进行解散,每个标准包含输入信息; 文本信息的质量可在2024年中保持下降; 标可以在2024年中被加密化,加密化,加密化,加密化,加密化,加密化,加密化,加密化,加密化,加密化等.
 
 **Type:** Build
-**Languages:** Python (stdlib, token-watermark embed + detect)
+**Languages:** Python (stdlib, token-watermark embed + detect), TypeScript
 **Prerequisites:** Phase 10 · 04 (sampling), Phase 01 · 09 (information theory)
 **Time:** ~75 分钟
 

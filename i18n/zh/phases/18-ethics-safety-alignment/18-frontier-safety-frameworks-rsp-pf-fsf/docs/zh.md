@@ -3,7 +3,7 @@
 > 三个主要实验室框架定义了2026年行业对边界能力的管理.2026年2月的人类责任规模化政策 v3.0(2026年2月) 引入了分层的AI安全水平(ASL-1到ASL-5+),仿照生物安全等级;其中ASL-3于2025年5月启动针对CBRN相关模型.2025年4月的开放AI准备框架 v2 ((OpenAI Preparedness Framework)) 定义了被追踪能力的标准,将将能力报告与保障报告分开.2026年2月的深思边界安全框架 v3.0:"2025年9月) 引入了关键能力水平,包括新的不有害操纵CCL.三者现在包含类似的竞争对策条款:如果实验室没有结构性标准,则允许"Capability Standards"的发布,并表示"Capability Standards"仍然存在,如果"Capability Standards"的结构性要求,则"Capability Standards"的要求是:"Capability Standards"的要求,但"Capability Standards"仍然存在.
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **Prerequisites:** Phase 18 · 17 (WMDP), Phase 18 · 07-09 (deception failures)
 **Time:** ~75 分钟
 

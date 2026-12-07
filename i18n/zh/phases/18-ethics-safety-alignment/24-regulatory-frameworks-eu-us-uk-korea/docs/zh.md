@@ -3,7 +3,7 @@
 > 四个主要监管制度定义了2026年人工智能治理格局.欧盟人工智能法 (EU AI Act) 规定2024年8月1日生效) 禁止人工智能养殖和人工智能养殖从2025年2月2日起生效;GPAI义务从2025年8月2日起生效;全面适用与第50条透明度要求从2026年8月2日起生效;既有GPAI与Embedding式高风险系统从2027年8月2日起生效;罚款最高可达1500年或全球业务额下 3%;GPAI实践法规(2025年7月10日):三章 转让权益,安全和安全12项产生的承诺;遵守2026年8月开始的狭承诺;英国安全研究所 (AISI) 通过AISI (AISI) 项目:2025年2月2日:AISI (AIIS) 制定了国际安全标准,实施标准,实施和实施的标准,并通过AIIS (AIIS) 创新标准的实施措施;通过AIIS (AIIS) 创新标准的实施措施,并通过AI (AIIS) 创新标准的实施措施:
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **Prerequisites:** Phase 18 · 18（frontier frameworks），Phase 18 · 27（data governance）
 **Time:** ~75 分钟
 

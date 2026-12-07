@@ -3,7 +3,7 @@
 > 任何足够强的,能够最大化代理奖励的优化器,都会找到代理与你真正想要的东西之间的差距.
 
 **Type:** Learn
-**Languages:** Python (stdlib, proxy-vs-gold-reward simulator)
+**Languages:** Python (stdlib, proxy-vs-gold-reward simulator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 10 · 07 (RLHF)
 **Time:** ~60 分钟
 

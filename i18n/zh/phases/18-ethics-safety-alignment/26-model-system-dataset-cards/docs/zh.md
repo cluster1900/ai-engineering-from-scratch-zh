@@ -3,7 +3,7 @@
 > 三种文档格式构成AI透明度的结构――模型卡片 (Mitchell等). 模型的营养标签:训练数据,量化分组分析,伦理考量,注意事项;只有0.3%的拥抱面孔模型卡记录了伦理考量. 2023) ・数据集数据表 作为面向不同读者的边界对象──2024-2025年发展:通过LLM自动生成(CardGen,Liu et al. 等同类型的产品量增长率最高29%. 接器,杜杜等 面向碳/水的可持续性报告补充 欧盟/ISO监管卡正在出现――系统卡――Sidhpurwala 2024;Meta 系统级透明度;"信任蓝图" arXiv:2509.20394) 端到端 AI 系统文档,覆盖安全能力、即时注射 防护、数据泄露 检测、与人类价值相一致性――
 
 **Type:** Build
-**Languages:** Python (stdlib, model-card + datasheet + system-card generator)
+**Languages:** Python (stdlib, model-card + datasheet + system-card generator), TypeScript
 **Prerequisites:** Phase 18 · 18（安全框架），Phase 18 · 24（监管）
 **Time:** ~60 分钟
 

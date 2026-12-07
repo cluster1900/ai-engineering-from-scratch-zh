@@ -3,7 +3,7 @@
 > 之后每个对RLHF的批评都反对这一管道. 在研究优化压力时,你必须先看清这个代理. 之前,你必须先看清这个代理. 导向GPT(Ouyang等, 2022) 定义了参考架构:在命令响应对对上进行监督细节调整;在对称优先级上进行训练奖励模型;然后使用带有 KL罚款的PPO对奖励模型 优化,并约束于SFT政策. 一个1.3B 导向GPT被偏好超过175B GPT-3年.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy three-stage pipeline)
+**Languages:** Python (stdlib, toy three-stage pipeline), TypeScript
 **Prerequisites:** Phase 10 · 06 (SFT), Phase 10 · 07 (RLHF), Phase 10 · 08 (DPO)
 **Time:** ~45 分钟
 
