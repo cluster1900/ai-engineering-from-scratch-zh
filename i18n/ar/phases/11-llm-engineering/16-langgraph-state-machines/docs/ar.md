@@ -31,7 +31,7 @@
 
 **Checkpointing.**كل مرة تنتقل فيها العقدة ستضع حالة جديدة في المتجر`thread_id`إعادة استخدام الرسم البياني 即可恢复── الرسم البياني 会从暂停的位置继续──
 
-**Interrupts.**استخدام`interrupt_before=["human_review"]`标记一个节点,执行 会在该节点 运行前停止――状态 会被持久化――你的API向用户 返回等批准──之后对同一个 `thread_id`发起带有 `Command(resume=...)`طلب استئناف الإنفاذ
+**Interrupts.**استخدام`interrupt_before=["human_review"]`标记一个节点,执行 会在该节点 运行前停止――状态 会被持久化――你的API向用户 返回等批准──之后对同一个 `thread_id`发起带有 `Command(resume=...)`طلب استئناف التنفيذ. الملفات الحالية من LangGraph أيضا توفر حركة التنفيذ داخل النقطة.`interrupt()`接口,并将内存检查点保存器命名为 `InMemorySaver`;下文使用的 `MemorySaver`هو نفس النوع من الاسم القديم
 
 **Streaming.** `graph.stream(state, mode="updates")`في الدول الديلتية تحدث تسليمة`mode="messages"`أعمال النموذج التدفق 内部的LLM tokens──`mode="values"`سوف تُعطي صورًا كاملة. يمكنك اختيار أي نوع من هذه الصور يمكن عرضها في واجهة المستخدم.
 
