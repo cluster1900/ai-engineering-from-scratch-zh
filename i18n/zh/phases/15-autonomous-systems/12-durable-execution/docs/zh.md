@@ -3,7 +3,7 @@
 > 生产阶级长周期 代理 不会运行`while True`中──每次LLM调用都将成为一个带有检查点、退休和重播的活动──暂时的OpenAI代理SDK 集成已于2026年3月 GA──Claude Code 程序 (人类) 可以运行定时的Claude Code 调用,不需要持续的本地进程──会议会在等待人工输入暂停,能在部署后继续存在,并从`thread_id`为关键的最新检查点 恢复. 新的易用性背后,是一种旧模式. 工作流量 编排. 只是一个新的输入.
 
 **Type:** Learn
-**Languages:** Python (stdlib, minimal durable-execution state machine)
+**Languages:** Python (stdlib, minimal durable-execution state machine), TypeScript
 **先修要求：**阶段15·10 (许可模式),阶段15·01 (长视线剂)
 **Time:** ~60 minutes
 

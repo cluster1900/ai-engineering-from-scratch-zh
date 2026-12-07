@@ -3,7 +3,7 @@
 > 杀号开关是一个维持存在代理 编辑面外的布尔伦  Redis 关键、功能旗、签署配置  用于完全禁用代理。电路打断器 粒度更细:它会在特定模式下触发 (例如连续五次相同的工具调用),暂停有问题的路径,并升级到人工。加拿大代币继承经典欺骗技术:一个假凭证或蜂记录,代理没有任何正当理由触摸它;一旦访问就会触摸警告── eBPF的数据库 (例如 Cilium) 可以在内核层中将被隔离的 pod 的输出重量进行检查; 漂移的 Cilium 基准报告称,在负载数据库的 P99 延迟低 1 秒,基于它们的传播政策,如何将数据库的硬盘检测器与其基本数据库进行更新,可以接受使用.
 
 **Type:** Learn
-**Languages:** Python (stdlib, three-detector simulator: kill switch, circuit breaker, canary)
+**Languages:** Python (stdlib, three-detector simulator: kill switch, circuit breaker, canary), TypeScript
 **先修要求：**阶段15·13 (成本管理),阶段15·10 (许可模式)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > 循环自我改善 (RSI) 已不再是猜测. 里约ICLR 2026 RSI 研讨会 (月23-27日) 将其定义为具有具体工具的工程问题. 德米斯·哈萨比斯在2026年WEF上公开提出,循环是否可以在没有人的情况下关闭. 迈尔斯·布伦达奇和贾里德·卡普兰将RSI称为最终风险.
 
 **Type:** Learn
-**Languages:** Python (stdlib, capability-vs-alignment race simulator)
+**Languages:** Python (stdlib, capability-vs-alignment race simulator), TypeScript
 **Prerequisites:** Phase 15 · 04 (DGM), Phase 15 · 06 (AAR)
 **Time:** ~60 分钟
 

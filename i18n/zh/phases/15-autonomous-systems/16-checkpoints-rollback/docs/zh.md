@@ -3,7 +3,7 @@
 > 每次图形状态 转换都会持续化――当工人崩时,租会过期,另一个工人会从最新的检查点接接接――Cloudflare 耐用物体会跨数小时或数周保存状态――建议-然后承诺――15课) 规划――每次行动定义反弹.
 
 **Type:** 学习
-**Languages:** Python（stdlib，checkpoint 与 rollback state machine）
+**Languages:** Python（stdlib，checkpoint 与 rollback state machine）, TypeScript
 **Prerequisites:** Phase 15 · 12（Durable execution），Phase 15 · 15（Propose-then-commit）
 **Time:** ~60 分钟
 

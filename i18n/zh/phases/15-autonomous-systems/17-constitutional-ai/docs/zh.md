@@ -3,7 +3,7 @@
 > 基于规则的对齐转向基于推理的对齐,并建立了四个级别的优先级级别: 1) 安全与支持人类监督, 2) 伦理, 3) 人类指导, 4) 有用性.行为分为硬码禁令, 3) 生物武器能力升级, CSAM) 和软码默认:前者操作方式和用户都无法覆盖,后者操作方式可以在定义边界调整.
 
 **Type:** Learn
-**Languages:** Python (stdlib, four-tier priority resolver)
+**Languages:** Python (stdlib, four-tier priority resolver), TypeScript
 **前置要求：**阶段15 · 06 (自动化调整研究),阶段15 · 10 (权限模式)
 **Time:** ~60 minutes
 

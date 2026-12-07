@@ -3,7 +3,7 @@
 > 通过将一个边界编码模型与演化循环和可机器检查的评估者配对. 让循环运行足够久. 它会发现一种4x4复数矩阵乘法过程,只使用48次标量乘法,这是56年来首次超越Strassen. 它还发现了一个谷歌范围内的波格调节的论,在生产环境中恢复了约0.7%的集群计算资源.
 
 **Type:** Learn
-**Languages:** Python (stdlib, evolutionary-loop toy)
+**Languages:** Python (stdlib, evolutionary-loop toy), TypeScript
 **Prerequisites:** Phase 15 · 01（长周期 framing），Phase 15 · 02（self-taught reasoning）
 **Time:** 约 60 分钟
 

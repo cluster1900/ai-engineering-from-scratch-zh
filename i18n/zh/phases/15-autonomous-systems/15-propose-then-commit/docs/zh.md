@@ -3,7 +3,7 @@
 > 2026年关于HITL的共识是具体的.它不是代理发问,用户点击 批准.它是提出-然后-承诺:拟议行动会连接与无权关键 持久化到持久的存储;以意图,数据谱系、许可触摸,爆炸射线和滚动计划 呈现给评论家;只有在明确确认后才承诺;执行后再验证,确认副作用 确实发生.`interrupt()`加 PostgreSQL 检查点,微软代理框架的`RequestInfoEvent`云的`waitForApproval()`通过了 没有经过审查就被点击了 文档化缓解是带明确的检查清单的挑战和反应
 
 **Type:** 学习
-**Languages:** Python (stdlib，带 idempotency 的 propose-then-commit state machine)
+**Languages:** Python (stdlib，带 idempotency 的 propose-then-commit state machine), TypeScript
 **前置要求：**阶段15·12 (可持续执行),阶段15·14 (三线)
 **Time:** ~60 分钟
 

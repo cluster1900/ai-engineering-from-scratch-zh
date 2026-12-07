@@ -3,7 +3,7 @@
 > 根据MLCommons13种语言中的LLM输入和输出分类进行分类. 一个1B-INT4量化变体可以在移动CPU上运行速度超过30代币/秒. 拉马卫 4是多模特的(图像+文本),扩展到S1S14类别的集,包括S14代码解释器滥用),并且是L Guard 3 8B/11B的下降替代.
 
 **Type:** Learn
-**Languages:** Python (stdlib, category-tagged classifier simulator)
+**Languages:** Python (stdlib, category-tagged classifier simulator), TypeScript
 **前置要求：**十五期 (权限模式),十五期 (宪法)
 **Time:** ~45 minutes
 

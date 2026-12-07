@@ -3,7 +3,7 @@
 > 现在,SWE-bench Verified 在不到三年内从4%升级到80.9%的比分.同一个Cloade Sonnet 4.5 在SWE-agent v1上得分43.2%,在Cline自主上得分59.8%的比分.如今,围绕模型的架架和模型本身一样重要.OpenHands (前身为OpenDevin) 是最活跃的MIT许可平台,它的CodeAct循环会直接在沙盒中执行Python的操作,而不是JSON的调用.
 
 **类型：**学习 课程
-**语言：**果版的数据,
+**语言：**编程工具:Python,CodeAct与JSON
 **先修要求：**阶段14 · 07(工具使用),阶段15 · 01(长视线剂)
 **时间：**约45分钟
 

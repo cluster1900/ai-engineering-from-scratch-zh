@@ -3,7 +3,7 @@
 > 开放AI准备框架v2(2025年4月) 引入了研究类别:长途自主制、沙包行、自主复制和适应、破坏保障,它们与跟踪类别不同.跟踪类别会触发能力报告以及保障报告,并由安全咨询组审查.深思维的FSF v3 ((2025年9月,跟踪能力水平 于2026年4月17日加入) 将自主制 纳入ML网络研发领域 ML研发自主制级1以对人类+有工具的竞争成本,完全自动化 R&D管道) 通过FSF 明三 v3 针对自动化工具的长期调整,对欺骗性处理的原因进行监测.如果有自动化工具的监测,也将包括强有力的监测措施.
 
 **Type:** Learn
-**Languages:** Python (stdlib, three-framework decision-table diff tool)
+**Languages:** Python (stdlib, three-framework decision-table diff tool), TypeScript
 **Prerequisites:** Phase 15 · 19 (Anthropic RSP)
 **Time:** ~45 minutes
 

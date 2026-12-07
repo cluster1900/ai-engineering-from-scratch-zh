@@ -3,7 +3,7 @@
 > 通过一个共享论坛协调;该论坛的日志位于任何沙盒之外 (因此代理无法删除自己的记录) ◊在弱到强训练问题上,AAR的表现超过了人类研究员――人类的总结指出,规定的工作流程往往会限制AAR的灵活性并降低性能――自动化调整研究会压缩时间线,而且压缩的正是RSP本来检测的那些错误调整风险.
 
 **Type:** Learn
-**Languages:** Python (stdlib, parallel-research-forum simulator)
+**Languages:** Python (stdlib, parallel-research-forum simulator), TypeScript
 **前置要求：**阶段15 · 05 (AI科学家v2),阶段15 · 04 (DGM)
 **Time:** ~60 minutes
 

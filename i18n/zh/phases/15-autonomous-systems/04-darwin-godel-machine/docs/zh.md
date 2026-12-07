@@ -3,7 +3,7 @@
 > 施密德伯 2003年 Godel Machine 要求在接受任何自修之前,必须有一个正式的证据证明该修改有益. 这证据在实践中不可行.
 
 **Type:** Learn
-**Languages:** Python (stdlib, archive-based self-modification toy)
+**Languages:** Python (stdlib, archive-based self-modification toy), TypeScript
 **先修要求：**阶段15 · 03 (进化编码),阶段14 · 01 (代理循环)
 **Time:** ~60 minutes
 

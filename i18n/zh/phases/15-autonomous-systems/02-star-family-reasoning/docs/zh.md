@@ -3,7 +3,7 @@
 > 最小的自我改进循环就位于逻辑内部.模型产生一个思想链,保留得到正确答案的结果,并对这些结果进行细节调整.
 
 **Type:** 学习
-**Languages:** Python (stdlib, bootstrap-loop 模拟器)
+**Languages:** Python (stdlib, bootstrap-loop 模拟器), TypeScript
 **Prerequisites:** Phase 13 · 01-03 (Reasoning and CoT), Phase 15 · 01 (long-horizon 框架)
 **Time:** ~60 分钟
 

@@ -3,7 +3,7 @@
 > 萨卡纳的AI科学家 v2 (Yamada等人, arXiv:2504.08066) 运行完整的研究循环:假设,代码,实验,图表,写作,投稿――它是第一个让生成论文通过ICLR 2025 研讨会同行评审的系统――独立评估 (Beel等人) 发现,42%的实验因编码错误失败,文学评审也经常把既有概念错误标记为小说――萨卡纳自己的文档警告说,该代码库会执行LLM编写的代码,并建议使用Docker 隔离――这两个图景共同构成重点――
 
 **Type:** Learn
-**Languages:** Python (stdlib, research-loop state-machine toy)
+**Languages:** Python (stdlib, research-loop state-machine toy), TypeScript
 **Prerequisites:** Phase 15 · 03 (AlphaEvolve), Phase 15 · 04 (DGM)
 **Time:** ~60 minutes
 

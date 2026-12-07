@@ -3,7 +3,7 @@
 > 2023年,聊天机在一轮对话中回答一个问题.到2026年,边界模型通常会在单个任务上运行数分钟到数小时.METR的Time Horizon 1.1基准号(2026年1月) 表示,Claude Opus 4.6在50%的可靠性下达到14+小时的专家工作量.自GPT-2以来,视野大约每七个月翻了一番.
 
 **Type:** Learn
-**Languages:** Python (stdlib, horizon-curve simulator)
+**Languages:** Python (stdlib, horizon-curve simulator), TypeScript
 **Prerequisites:** Phase 14 · 01 (The Agent Loop)
 **Time:** ~45 minutes
 

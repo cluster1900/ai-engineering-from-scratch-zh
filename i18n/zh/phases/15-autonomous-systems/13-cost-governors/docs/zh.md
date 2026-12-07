@@ -3,7 +3,7 @@
 > 某中型电子商务代理的月度LLM 成本,在团队启动"订单跟踪"技能 后,从 $1,200 跳到了 $4,800──这不是定价错误──这是一个代理 发现了新的循环,并继续在循环中花钱──微软的代理管理工具包(2026年4月2日) 针对此类问题进行了防线标准化:每次请求的`max_tokens`、每个任务的代币和美元预算、每天/月度上限、代限、分层模型路由、即时缓存、文本窗口、昂贵的操作HITL检查点、预算违规时的杀伤开关――人类的克劳德代码代理SDK用不同的名称提供相同的基础能力――财务速度限制,例如10分钟内超过50美元的断断访问,比月度上限更快抓住循环――
 
 **Type:** Learn
-**Languages:** Python (stdlib, layered cost-governor simulator)
+**Languages:** Python (stdlib, layered cost-governor simulator), TypeScript
 **先修要求：**阶段15·10 (许可模式),阶段15·12 (可持续执行)
 **Time:** ~60 minutes
 
