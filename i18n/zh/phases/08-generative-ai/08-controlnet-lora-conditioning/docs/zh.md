@@ -3,7 +3,7 @@
 > 仅靠文本是一种拙的控制信号――ControlNet 让你建立一个预先训练的扩散模型,并使用深度地图,姿势骨架,脚本或边缘图像来引导它――LoRA 让你通过训练1000万个参数来调整一个2B参数模型――二者结合,将稳定扩散从玩具变成2026年各机构都在交付的图像管道――
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 07 (Latent Diffusion), Phase 10 (LLMs from Scratch — LoRA 基础)
 **Time:** ~75 minutes
 

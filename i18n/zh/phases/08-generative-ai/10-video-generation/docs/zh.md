@@ -3,7 +3,7 @@
 > 图像是一个2D光.视频是一个3D光.理论相同;计算难度高出10-100x.OpenAI的声音(2024年2月) 证明这是可行的.到2026年,Veo 2、Kling 1.5、跑道Gen-3、Pika 2.0 和 WAN 2.2 已经能够从文本生成1080p的生产级视频,而开放权重堆(CogVideoX、HunyuanVideo、Mochi-1、WAN 2.2)落后约12个月.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求:**八期07 (暗散),七期09 (ViT),八期06 (DDPM)
 **Time:** ~45 minutes
 

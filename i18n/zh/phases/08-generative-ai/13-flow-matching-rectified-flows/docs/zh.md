@@ -3,7 +3,7 @@
 > 扩散模型需要20-50个采样步骤,因为它们会沿着从噪音到数据的曲路径走走走.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 06 (DDPM), Phase 1 · Calculus
 **Time:** ~45 minutes
 

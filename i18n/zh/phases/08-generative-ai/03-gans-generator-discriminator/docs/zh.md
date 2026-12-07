@@ -3,7 +3,7 @@
 > 善良的朋友,2014年的技巧是完全跳过密度――两个网络――一个制造假冒――一个抓住它们――它们相互对抗,直到假冒与真实样本无法区分――它本不应该奏效――它也经常不奏效――但一旦奏效,对于狭窄领域,它生成的样本仍然是文献中最利的――
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 3 · 08 (Optimizers), Phase 8 · 02 (VAE)
 **Time:** ~75 minutes
 

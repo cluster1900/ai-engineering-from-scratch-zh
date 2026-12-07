@@ -3,7 +3,7 @@
 > 在512×512图像上做像素空间扩散,在计算上堪称战争罪.罗姆巴赫等 (2022) 指出,生成一个图像不需要全部786k维度,你需要足够的东西来捕捉语义结构的维度,以及一个单独的解码器来处理其余部分.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 02 (VAE), Phase 8 · 06 (DDPM), Phase 7 · 09 (ViT)
 **Time:** ~75 minutes
 

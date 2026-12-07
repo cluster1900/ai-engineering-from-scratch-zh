@@ -3,7 +3,7 @@
 > 3D是2D到3D的最强大的模式.2023年的突破是3D高斯分光.2024-2026年的生成式推进,在此上叠加多视觉扩散+3D重建,从单个提示或照片生成物体和场景.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求:**光 (光) 转移
 **Time:** ~45 minutes
 

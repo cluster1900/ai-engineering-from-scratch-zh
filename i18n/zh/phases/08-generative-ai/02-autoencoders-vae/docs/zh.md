@@ -3,7 +3,7 @@
 > 简单的自动编码器先压缩重构――它会记忆――它不会产生――加入一个技巧 强制代码看起来像高斯人你得到一个样本――这个单一技巧,也就是说$z = \mu + \sigma \cdot \epsilon$对于 2026 年使用的每一个隐形扩散和流量相匹配图像模型,
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 3 · 07 (CNNs), Phase 8 · 01 (Taxonomy)
 **Time:** ~75 分钟
 

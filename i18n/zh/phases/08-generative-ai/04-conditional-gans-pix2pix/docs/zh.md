@@ -3,7 +3,7 @@
 > 2014-2017年第一大突破是控制GAN 生成什么──附加一个标签、一张图像,或一个句子──Pix2Pix是图像版本,而且在狭窄的图像到图像任务上,它至今仍然胜过了每个通用的文本到图像模型──
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 03 (GANs), Phase 4 · 06 (U-Net), Phase 3 · 07 (CNNs)
 **Time:** ~75 分钟
 
