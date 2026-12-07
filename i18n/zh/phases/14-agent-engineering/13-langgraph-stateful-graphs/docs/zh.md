@@ -88,7 +88,7 @@ python3 code/main.py
 
 ## 使用它
 
-- **LangGraph**为了实现,生产准备――使用`create_react_agent`,我知道.`create_supervisor`构建自己的图表.
+- **LangGraph**为了实现,生产准备――使用`create_react_agent`(自LangGraph 1.0起已被废弃,推使用`langchain.agents.create_agent`) `create_supervisor`构建自己的图表.
 - **AutoGen v0.4**(课14):适用于高竞争情形的演员模式替代方案.
 - **Claude Agent SDK**课程17:带内置的会议商店的管理套装.
 - **Custom**您需要对状态形状或检查点后端进行精确控制时使用.
