@@ -3,7 +3,7 @@
 > RAG básica se encuentra en el top-k más similar. Esto es válido para un simple problema. Pero en el caso de la racionalización multi-hop, la pregunta está en la mala dirección.
 
 **类型：**Construcción
-**语言：**Python
+**语言：**Python, Tipo de escritura
 **前置要求：**Fase 11, Lección 06 (RAG)
 **时间：**- 90 minutos
 **相关：**La fase 5 · 23 (Estrategias de descomposición para RAG)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            

@@ -3,7 +3,7 @@
 > Ya has construido los implantes, embebedos, tuberías de RAG, llamadas de funciones, capas de caché y barandillas. Pero son separadas, aisladas. Como si estuvieras practicando el guitarra, nunca has saltado una canción.
 
 **类型：**构建(Capstone)
-**语言：**Python
+**语言：**Python, Tipo de escritura
 **前置要求：**Fase 11 Lecciones 01-15
 **时间：** 120 minutos
 **相关：**Fase 11 · 14(MCP), para utilizar el protocolo de compartir en sustitución de esquemas de herramientas de autodeterminación;Fase 11 · 15(Caching rápido), para utilizarse en un nivel de 50-90% de la producción en la fase de estabilización.

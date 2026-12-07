@@ -3,7 +3,7 @@
 > MCP para AI Host ha proporcionado un protocolo unificado, utilizado para el movimiento de descubrimiento y la utilización de herramientas ( herramientas) 资源 (resursos) 资源 (s) 提示模板 (prompts) ⋅2026-07-28 修订版使该协议彻底无化:能力声明与版本状态下文随着每一个请求独立传递,不再依赖连接绑定的握手──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 · 09 (函数调用), Phase 11 · 03 (结构化输出)
 **Time:** ~75 分钟
 

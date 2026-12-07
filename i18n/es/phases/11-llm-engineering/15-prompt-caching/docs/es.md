@@ -3,7 +3,7 @@
 > Tu sistema de caché rápido tiene 4.000 Tokens. Tu contexto RAG tiene 20.000 Tokens. Por cada vez que lo hagas, envíe dos Tokens. También te dará dos para pagarlos. Por cada vez que lo hagas.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **前置要求:**Fase 11 · 01 (Ingeniería de la Pronta), Fase 11 · 05 (Ingeniería del Contexto), Fase 11 · 11 (Caching y Costo)
 **Time:** ~60 分钟
 

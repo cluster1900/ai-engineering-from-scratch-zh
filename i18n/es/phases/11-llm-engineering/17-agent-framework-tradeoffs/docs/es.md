@@ -3,7 +3,7 @@
 > Cada marco está en venta con una misma demostración, un agente de investigación, un informe de construcción, también hay un mismo error, un esquema de estado y una capa de orquestación, uno contra el otro.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 · 09 (Function Calling), Phase 11 · 16 (LangGraph)
 **Time:** ~45 minutes
 

@@ -3,7 +3,7 @@
 > Nunca implementará una aplicación web sin un ensayo. Nunca publicará una migración de base de datos sin un plan de vuelta. Pero ahora, la mayoría de los equipos publican una aplicación de LLM, es como leer 10 artículos de salida y luego decir, parece no equivocado. Esto no es evaluación. Esta no es una práctica de ingeniería. Cada vez que se mueve un cambio, cada vez que se cambia un modelo, cada vez que se ajusta la temperatura, todo lo que no puedes hacer es cambiar la distribución de salida de manera que no puedas leer una pequeña cantidad de ejemplos previos. La evaluación es la única línea de defensa entre tu aplicación y la inmortalidad.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 Lesson 01 (Prompt Engineering), Lesson 09 (Function Calling)
 **Time:** ~45 minutes
 **Related:**Fase 5 · 27 (Evaluación de LLM  RAGAS, DeepEval, G-Eval) 覆盖框架 层面的概念(basado en la fidelidad de NLI, calibración de jueces, RAG cuatro)  Fase 5 · 28 (Evaluación de contexto largo) 覆盖用于背景-length regression de NIAH / RULER / LongBench / MRCR──本课聚焦 LLM engineering 特有内容:CI/CD integración、成本-gated eval runs、regression dashboards──
