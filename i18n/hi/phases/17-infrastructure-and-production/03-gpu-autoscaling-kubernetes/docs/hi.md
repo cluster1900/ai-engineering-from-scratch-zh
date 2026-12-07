@@ -3,7 +3,7 @@
 > यह तीन स्तरों पर है, एक स्तर पर नहीं है। कार्पेंट 动态供应节点(不到一分钟,比 Cluster Autoscaler 快 40%) ∙KAI शेड्यूलर 处理帮派调度、拓感知和分层队列  यह एक GPU की कमी के कारण 7 से 8 भागों के वितरण की फंसी से बच सकता हैः सात节点而等并烧钱──应用层 ऑटोस्केलर(NVIDIA Dynamo Planner, llm-d Workload Variant Autoscaler) पर आधारित है विशेष संकेत विस्तार क्षमता  队列 गहराई  केवी कैश उपयोग दर  बजाय CPU / DCGM कार्य चक्र  क्लासिक HPA 陷 में है।`DCGM_FI_DEV_GPU_UTIL`यह ड्यूटी-साइकल माप है: 100 प्रतिशत हो सकता है 10 अनुरोध, या हो सकता है 100 个.`WhenEmptyOrUnderutilized`策略, क्योंकि यह विचार प्रक्रिया के दौरान चल रहे GPU काम को समाप्त कर देगा.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy queue-depth autoscaler simulator)
+**Languages:** Python (stdlib, toy queue-depth autoscaler simulator), TypeScript
 **前置要求：**चरण 17 · 02 (उपयोग मंच अर्थव्यवस्था), चरण 17 · 04 (vLLM सेवा आंतरिक)
 **Time:** ~75 minutes
 

@@ -3,7 +3,7 @@
 > vLLM 2026 में वर्चस्व तीन परस्पर ओवरले वाले डिफ़ॉल्ट सेटिंग्स पर निर्भर करता है, न कि किसी एक एकल तकनीक पर। पेजएटेंशन 始终开启. निरंतर बैचिंग बैठक में डिकोड इटेरेंस 之间将新请求注入活跃批量.`code/main.py`एक खिलौना निरंतर बैचर  समाप्त, यह vLLM की तरह होगा एक तरह से विन्यास पूर्वभरण और डिकोड 
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy continuous batching scheduler)
+**Languages:** Python (stdlib, toy continuous batching scheduler), TypeScript
 **前置要求：**चरण 17 · 01 (मॉडल सर्विसिंग), चरण 11 (एलएलएम इंजीनियरिंग)
 **Time:** ~75 minutes
 

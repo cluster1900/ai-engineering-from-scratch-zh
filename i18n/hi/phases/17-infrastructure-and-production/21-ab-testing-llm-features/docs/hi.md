@@ -3,7 +3,7 @@
 > 傳統 A/B Testing is not for uncertain LLM 构建的──关键区别:evals 回答模型能完成这项工作吗?A/B tests 回答用户意意吗?两者都必不可少;基于氛围检查 发布已结束.2026 साल में क्या परीक्षण किया जाना चाहिए: शीघ्र इंजीनियरिंग 措辞) 模型选择(GPT-4 vs GPT-3.5 vs OSS;确准率 vs 成本 vs 延迟) 代码参数(温度、顶p) ⋅ वास्तविक उदाहरण: एक चैटबॉट इनाम मॉडल 变体 变体 带来 +70%对话长度和 +30% 留存; अगला विषय-लाइन प्रयोग 奖励-功能 优化 后带来 +1% CTR Academy;Khanmigo 绕延迟 代码的数学与 轴线  断分:**Statsig**(OpenAI द्वारा $1.1B 收购)**GrowthBook** ओपन सोर्स √ गोदाम-देशी √ बेयशियन + फ्रीक्वेंसिस्ट + अनुक्रमिक  इंजन √CUPED、SRM 检查 √Benjamini-Hochberg + Bonferroni 校正── आपकी पसंद इस बात पर निर्भर करती है कि क्या आप गोदाम-SQL को प्राथमिकता देते हैं, तथा  OpenAI 收购 आपके संगठन के लिए महत्वपूर्ण है या नहीं―
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy sequential test simulator)
+**Languages:** Python (stdlib, toy sequential test simulator), TypeScript
 **Prerequisites:** Phase 17 · 13 (Observability), Phase 17 · 20 (Progressive Deployment)
 **Time:** ~60 minutes
 

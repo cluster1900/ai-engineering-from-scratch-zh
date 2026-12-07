@@ -3,7 +3,7 @@
 > 2026 तक, एलएलएम के लिए उन्मुख अराजकता इंजीनियरिंग 已成为一门独立实践──在生产中运行实验前置条件:已定义的SLI/SLO、trace+metric+log observability、自动滚动、runbooks、on-call。 आर्किटेक्चर चार विमान हैंः नियंत्रण(प्रयोग अनुसूचक) 、 लक्ष्य  सेवाएँ、 इन्फ्रा、 डेटा स्टोर)  सुरक्षा गार्ड्स + निरस्त + ट्रैफिक फ़िल्टर)  अवलोकन क्षमता  मापदंड + ट्रैक + लॉग्स)  फीडबैक में प्रवेश SLO  सुरक्षा  आवश्यकता  यदि ChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaChaCha
 
 **类型：**学习
-**语言：**Python(stdlib, खिलौना अराजकता प्रयोग धावक)
+**语言：**पायथन, स्ट्डलिब, खिलौना अराजकता प्रयोग रनर), टाइपस्क्रिप्ट
 **前置条件：**चरण 17 · 23(एआई के लिए एसआरई),चरण 17 · 13(निरीक्षण)
 **时间：**≈ 60 मिनट
 

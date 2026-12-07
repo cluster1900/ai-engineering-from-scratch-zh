@@ -3,7 +3,7 @@
 > 传统 लोडटेस्टर स्ट्रीमिंग प्रतिक्रियाओं के लिए नहीं हैं 可变输出长度、Token 级 मेट्रिक्स या GPU 和而设计的── अधिकांश टीमों को दो फंदे में काट दिया जाएगा  GIL 陷:Locust के टोकन 级 माप Python GIL में नीचे चलना टोकनकरण, 竞争; टोकनकरण बैकलॉग 竞争; 竞争; टोकनकरण बैकलॉग 高并发时会与请求生成 竞争; 竞争; टोकनकरण बैकलॉग 随后会升高报告的间 टोकन विलंबता  瓶在您的客户端,而不是服务器──快速- एकरूपता 陷:循环中的相同提示只测试 टोकन वितरण上一个点; वास्तविक प्रवाह में भिन्नता है लंबाई और कई प्रकार के मैचों के साथ LLMPerf`--mean-input-tokens`+ `--stddev-input-tokens`修复这一点──2026年工具映射:LLM 专用工具(GenAI-Perf、LLMPerf、LLM-Locust、guidellm) को टोकन 级准确性 के लिए उपयोग किया जाता है;**k6 v2026.1.0**+ **k6 Operator 1.0 GA（2025 年 9 月）** स्ट्रीमिंग-जागरूक、Kubernetes-नेटिव, टेस्ट रन/प्राईवेटलोडज़ोन सीआरडी के माध्यम से किया गया वितरण 测试, सबसे उपयुक्त CI/CD गेट;Vegeta उपयोग के लिए Go निरंतर दर संतृप्ति;Locust 2.43.3  केवल संगत LLM-Locust विस्तार 才适用于 स्ट्रीमिंग──负载模式:steady-state、ramp、spike(autoscaling test)、soak(memory leaks)。
 
 **Type:** Build
-**Languages:** Python (stdlib, toy realistic-prompt generator + latency collector)
+**Languages:** Python (stdlib, toy realistic-prompt generator + latency collector), TypeScript
 **前置要求：**चरण 17 · 08 (उपयोग मेट्रिक्स), चरण 17 · 03 (जीपीयू ऑटोस्केलिंग)
 **Time:** ~75 minutes
 

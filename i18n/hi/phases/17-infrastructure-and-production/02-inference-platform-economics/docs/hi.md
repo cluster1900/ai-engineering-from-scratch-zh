@@ -3,7 +3,7 @@
 > 2026 के अंत में बाजार सिर्फ GPU  समय किराये 🏼 के लिए विभाजित नहीं होगा। यह कस्टम सिलिकॉन के लिए विभाजित होगा।$1/hr，而 $4B  मूल्यांकन एवं प्रति दिन 10T+ टोकन के प्रसंस्करण की मात्रा मात्रा मात्रा-चालित  मॉडल  व्यवहार्य $5B 估值完成了 $300M सीरीज ई。竞争定位规则很简单:फायरवर्क 优化延迟,Together 优化目录宽度,Baseten 优化企业抛光,Modal 优化Python-native DX,Replicate 优化多模范围,Anyscale 优化分布式Python──本课会给你一个可以直接交给创始人的矩阵──
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy per-call economics comparator)
+**Languages:** Python (stdlib, toy per-call economics comparator), TypeScript
 **前置要求:**चरण 17 · 01 (प्रबंधित LLM प्लेटफार्म), चरण 17 · 04 (vLLM सर्विंग इंटर्न)
 **Time:** ~60 minutes
 

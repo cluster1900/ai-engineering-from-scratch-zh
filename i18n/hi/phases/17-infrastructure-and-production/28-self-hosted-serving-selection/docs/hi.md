@@ -3,7 +3,7 @@
 > 引擎选择取决于硬件、规模与生态系统,而不是单排名──2026 साल, चार इंजन主导自托管推断:llama.cpp、Ollama、vLLM、SGLang, जबकि TGI 则处于维护模式──**llama.cpp**                                                                                                                                                                                                                                                              **Ollama**यह एक आदेश है कि एक कंप्यूटर पर एक आदेश स्थापित किया गया है; पहले इसे अपने हार्डवेयर पर प्रयोग करके इसे llama.cpp、vLLM के प्रदर्शन के साथ तुलना करें।**TGI 于 2025 年 12 月 11 日进入维护模式** केवल बग फिक्स किए जाते हैं, कच्चे उत्पादन vLLM से लगभग 10% धीमा होता है, लेकिन अतीत में अवलोकन और HF पारिस्थितिकी तंत्र के एकीकरण के मामले में आमतौर पर शीर्ष स्तर पर होता है।**vLLM** 版本代频繁:v0.15.1(2026 साल 2 月)                                                                                                                                                                                                                                                     **SGLang**                                                                                                                                                                                                                                                              
 
 **Type:** Learn
-**Languages:** Python (stdlib, engine-decision tree walker)
+**Languages:** Python (stdlib, engine-decision tree walker), TypeScript
 **Prerequisites:** 覆盖 engines 的所有 Phase 17 课程（04、06、07、09、18）
 **Time:** ~45 分钟
 

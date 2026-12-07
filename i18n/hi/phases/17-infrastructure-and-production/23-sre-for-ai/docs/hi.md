@@ -3,7 +3,7 @@
 > एआई एसआरई ाराग के माध्यम से बुनियादी ढांचे के डेटा पर आधारित एलएलएम (LLCs) का उपयोग करके, गतिशीलता सर्वेक्षण, दस्तावेज रिकॉर्ड और समन्वय चरण से आता है। 2026 के लिए, एआई एसआरई ाराग के माध्यम से बुनियादी ढांचे के डेटा पर आधारित एलएलएम (LLCs) का उपयोग करके, एआई एसआरई ाराग के माध्यम से कई एजेंटों के साथ समन्वय (Multi-agent orchestration)                                                                                                                                                                                                         
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy multi-agent incident triage simulator)
+**Languages:** Python (stdlib, toy multi-agent incident triage simulator), TypeScript
 **Prerequisites:** Phase 17 · 13 (Observability), Phase 17 · 24 (Chaos Engineering)
 **Time:** ~60 minutes
 

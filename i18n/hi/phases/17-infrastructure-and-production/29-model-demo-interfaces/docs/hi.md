@@ -3,7 +3,7 @@
 > 模型演示 एक नियम हैः输入、模型调用和输出── पहले प्रत्येक भाग के लिए सीमाएँ निर्धारित करें।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 · 13（构建生产级 LLM 应用）、Phase 17 · 08（推理指标）、Phase 17 · 19（AI 网关）
 **Time:** ~90 分钟
 

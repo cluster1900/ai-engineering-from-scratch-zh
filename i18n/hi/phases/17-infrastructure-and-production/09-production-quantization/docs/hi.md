@@ -3,7 +3,7 @@
 > क्वांटिज़ेशन प्रारूप एक सामान्य विकल्प नहीं है, बल्कि हार्डवेयर, सर्विसिंग इंजन और वर्कलोड के फ़ंक्शन हैं। GGUF Q4_K_M या Q5_K_M 通过 llama.cpp 和 Ollama 交付, कब्जा CPU और किनारे 场景。 GPTQ vLLM में 内部胜出, अनुकूल आप एक ही आधार पर ऊपर चलाने के लिए एक बहु-LoRA की स्थिति में, 适合 आप की जरूरत है। 带 Marlin-AWQ खजाने के AWQ 7B श्रेणी मॉडल पर लगभग 741 टोक / से प्राप्त कर सकते हैं, और INT4 में सबसे अच्छा पास है @ 1, 2026 वर्ष डेटा सेंटर उत्पादन डिफ़ॉल्ट चयन है।  FFP8 में Adaper  कैश और ब्लैकवेल के ऊपर मध्यवर्ती, निकटता और व्यापक समर्थन बनाए रखा गया है।  NVFP4 और MXFP4 ब्लैक माइक्रोसॉफ्टिंग)                                                                                                                                                     
 
 **Type:** 学习
-**Languages:** Python（stdlib，用于跨格式的 toy memory 和 throughput 比较）
+**Languages:** Python（stdlib，用于跨格式的 toy memory 和 throughput 比较）, TypeScript
 **Prerequisites:** Phase 10 · 13（Quantization 基础），Phase 17 · 04（vLLM Serving Internals）
 **Time:** 约 75 分钟
 

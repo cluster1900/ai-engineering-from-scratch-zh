@@ -3,7 +3,7 @@
 > 五个指标决定一次推断部署 是否正常工作──TTFT 是预填 加队加网络──TPOT(经常被报告为ITL,但各工具对ITL 是否计入第一代令牌 看法不一) 是每个令牌的内存-绑定解码 成本──端到端延迟 是TTFT加上TPOT 乘以输出长度──通过输出是整个机队 聚合后每秒的令牌 数――但对产品真正重要的是好的输出:同时满足每个SLO请求的比例下面──在好输出中高出的高出中意味着正在处理中无法按时到达用户的令牌──2026年TRT-LLM 上面 Llama-3.1B-Instruct 的参考数字:中低TT,中低T,中低T,中低T,中低T,中低T,中低T,中低T,中低T,中低T,中低T,中低T,中低T,中低T,中低T,中低T,中低T,中低T,中低T,中低T,中低T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T,中T
 
 **Type:** 学习
-**Languages:** Python（stdlib，玩具版 percentile calculator 和 goodput reporter）
+**Languages:** Python（stdlib，玩具版 percentile calculator 和 goodput reporter）, TypeScript
 **Prerequisites:** Phase 17 · 04（vLLM Serving Internals）
 **Time:** 约 60 分钟
 

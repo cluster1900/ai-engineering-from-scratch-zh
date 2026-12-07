@@ -3,7 +3,7 @@
 > बड़े मॉडल से ठंडा से सेवा करने के लिए 需要数分钟: एक 70B मॉडल 在全新节点上大约需要 3-8分钟才能产出第一个代币──在真正的无服务器世界里,这不是热升,而是停机──Mitigations 作用在五层:预种种节点图像(AWS 上的瓶块、双体积弧) 模型流播(NVIDIA Run:ai Model Streamer,vLL、M 生命支持)`min_workers=1`)、स्तरबद्ध लोडिंग(सर्वरलेसLLM का NVMe→DRAM→HBM पाइपलाइन,लैटेंसी  घटा 10-200x),外加一个额外的第六种模式:传输输输输入 टोकन(KB) के बजाय KV कैश(GB) का लाइव माइग्रेशन。 मॉडल 发布的 2-4s ठंड शुरू होती है 低限;Baseten 默认 5-10s,配合预热可达子秒──本课教你五测量预算、并叠加这个层──
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy cold-start path simulator)
+**Languages:** Python (stdlib, toy cold-start path simulator), TypeScript
 **前置要求：**चरण 17 · 02 (इन्फरेंस प्लेटफॉर्म इकोनॉमिक्स), चरण 17 · 03 (जीपीयू ऑटोस्केलिंग)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > काशविन वाले LLM के निष्कर्षों के लिए, राउंड-रोबिन लोड बैलेंसिंग हानिकारक है। एक अनुरोध यदि इसके पूर्वावलोकन के नोड पर नहीं गिरता है, तो पूर्ण पूर्वावलोकन का भुगतान करना होगा।
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy prefix-cache-aware router simulator)
+**Languages:** Python (stdlib, toy prefix-cache-aware router simulator), TypeScript
 **Prerequisites:** Phase 17 · 04 (vLLM Serving), Phase 17 · 06 (SGLang RadixAttention)
 **Time:** ~60 minutes
 
