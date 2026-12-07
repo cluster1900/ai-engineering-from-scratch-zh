@@ -70,7 +70,7 @@ Cada cabeza 输出自己的logits. Inferencia 时, usted de cada cabeza 采样�
 
 ### ÁGuila                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
 
-EAGLE-1/2/3 (Li et al., 20242025) diseñará un modelo de proyecto diseñado para un transformador muy pequeño, generalmente de 1 capa, para ingresar a estados ocultos de última capa del verificador.
+EAGLE-1/2/3 (Li et al., 20242025) diseñará el modelo de proyecto para un transformador muy pequeño (normalmente 1 nivel), los estados ocultos de última capa del verificador de entrada. Debido a que el proyecto puede ver la representación de las características del verificador, su predicción y la distribución de salida del verificador están altamente relacionadas. La tasa de aceptación de aproximadamente 0.6 (vanilla) aumenta a 0.85+. Estos valores se mezclan en el proyecto de entrenamiento de datos, después de la evaluación de la tasa de aceptación de tokens en el análisis de datos de chat.
 
 EAGLE-3 (2025)  se ha incorporado a la búsqueda de árboles para la continuación de los candidatos.
 

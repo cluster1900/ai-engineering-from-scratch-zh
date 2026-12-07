@@ -1,6 +1,6 @@
 # Desde el 0o de la autoatención
 
-> La atención es una hoja de preguntas, cada palabra de la cual se pregunta: ¿Quién es importante para mí?
+> Autó atención mecanismo (Self-Attention) hacer que cada token en la serie puedan ver el resto de todos los tokens, y decidir su importancia: cada palabra todos se preguntará quién es importante para mí?
 
 **类型：**Construcción
 **语言：**Python
