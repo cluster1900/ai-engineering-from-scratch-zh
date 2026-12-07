@@ -3,7 +3,7 @@
 > 50 स्तरों पर भी तीन स्तरों की तरह ही प्रशिक्षण शुरू हो सकता है।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.04 (Activation Functions), Lesson 03.07 (Regularization)
 **Time:** ~90 minutes
 

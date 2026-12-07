@@ -3,7 +3,7 @@
 > बैकप्रॉपेगेशन एक संभव एल्गोरिथ्म है। इसके बिना, न्यूरल नेटवर्क केवल एक महंगा आकस्मिक संख्या जनरेटर है।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust, Julia
 **Prerequisites:** Lesson 03.02 (Multi-Layer Networks)
 **Time:** ~120 minutes
 

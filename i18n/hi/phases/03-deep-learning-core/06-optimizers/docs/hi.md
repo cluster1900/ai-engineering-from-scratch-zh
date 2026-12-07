@@ -3,7 +3,7 @@
 > ग्रेडिएंट डेसेंट  आपको बताता है कि आपको किस दिशा में चलना चाहिए। यह बहुत दूर जाने का कोई संकेत नहीं देता है, न ही बहुत तेजी से जाने का कोई संकेत देता है।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.05 (Loss Functions)
 **Time:** ~75 minutes
 
