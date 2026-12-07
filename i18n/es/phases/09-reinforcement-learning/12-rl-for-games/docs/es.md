@@ -3,7 +3,7 @@
 > 1992:TD-Gammon utiliza puramente TD en backgammon en el que derrotó a la humanidad.2016:AlphaGo Vita Lee Sedol.2017:AlphaZero desde cero comienza a gobernar el ajedrez, shogi y Go.2025:DeepSeek-R1 Prove el mismo juego en el razonamiento 上也有效, simplemente con GRPO 替代 PPO── juego es impulsar esta etapa cada vez más de la ruptura de referencia──
 
 **类型：**Construir
-**语言：**Python
+**语言：**Python, Tipo de escritura
 **先修要求：**Fase 9 · 05 (DQN) Fase 9 · 08 (PPO) Fase 9 · 09 (RLHF) Fase 9 · 10 (MARL)
 **时间：** 120 minutos
 

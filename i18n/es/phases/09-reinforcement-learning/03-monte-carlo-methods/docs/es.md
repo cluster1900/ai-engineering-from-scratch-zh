@@ -3,7 +3,7 @@
 > La programación dinámica  necesita modelo. Además de los episodios 什么都不需要.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 01 (MDPs), Phase 9 · 02 (Dynamic Programming)
 **Time:** ~75 minutes
 

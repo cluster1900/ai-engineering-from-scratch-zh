@@ -3,7 +3,7 @@
 > Monte Carlo 会一直等到集结.TD 通过bootstrap 下一个价值估计,在每一步后更新.Q-learning es fuera de política y prejuicio de la política.SARSA es en política y prejuicio de la prudencia.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **前置要求:**Fase 9 · 01 (MDPs), Fase 9 · 02 (Dynamic Programming), Fase 9 · 03 (Monte Carlo)
 **Time:** ~75 minutes
 

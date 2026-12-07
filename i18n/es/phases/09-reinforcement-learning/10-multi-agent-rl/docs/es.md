@@ -3,7 +3,7 @@
 > El agente único RL 假设环境是静止的──把两个 agentes que están aprendiendo 放入同一个世界,这个假设就会失效: cada agente es parte de otro agente 环境, y ambos están en cambio──Multi-agent RL es un grupo de hacer aprender en la suposición de Markov 没有再成立时仍能收取技巧──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 04 (Q-learning), Phase 9 · 06 (REINFORCE), Phase 9 · 07 (Actor-Critic)
 **Time:** ~45 minutes
 

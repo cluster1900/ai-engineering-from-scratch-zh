@@ -3,7 +3,7 @@
 > La gente no puede hacer una buena respuesta de asistente por la función de recompensa de escritura, pero pueden comparar dos respuestas, y escoger una mejor.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 05 (Sentiment), Phase 9 · 08 (PPO)
 **Time:** ~45 分钟
 

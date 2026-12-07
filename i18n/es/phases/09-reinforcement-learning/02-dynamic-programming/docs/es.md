@@ -3,7 +3,7 @@
 > La programación dinámica es la RL de la contagia. Ya sabes las funciones de transición y recompensa. Sólo necesitas repetir la ecuación de Bellman hasta que$V$O $\pi$No se vuelve a cambiar. Es un método basado en muestras que se trata de acercarse a la base.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 01 (MDPs)
 **Time:** ~75 minutes
 

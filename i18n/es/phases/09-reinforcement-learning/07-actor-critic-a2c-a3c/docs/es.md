@@ -3,7 +3,7 @@
 > ReINFORCE  Muy ruidoso。添加一个学习 $\hat{V}(s)$El crítico, desde el retorno en el medio, lo elimina, te da una expectativa similar pero con variación de ventaja mucho menor.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 04 (TD Learning), Phase 9 · 06 (REINFORCE)
 **Time:** ~75 分钟
 

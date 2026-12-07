@@ -3,7 +3,7 @@
 > A2C en una actualización deja cada implementación. APPO utiliza una proporción de importancia reducida para incluir un gradiente de política, de modo que puede hacer más de 10 épocas en el mismo grupo de datos, sin dejar que la política explote. Schulman et al. (2017);; hasta 2026 años, sigue siendo un algoritmo de gradiente de política estándar.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 06 (REINFORCE), Phase 9 · 07 (Actor-Critic)
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > 2013:Mnih en los píxeles primitivos 上 entrenó una red de Q-learning, en siete juegos Atari  derrotó a todos los agentes RL clásicos. 2015: expandió a 49 juegos, publicado en Nature 上,点燃了深度RL时代.
 
 **类型：**Construir
-**语言：**Python
+**语言：**Python, Tipo de escritura
 **前置要求：**Fase 3 · 03 (repropagación), Fase 9 · 04 (aprendizaje Q, SARSA)
 **时间：**~ 75 minutos
 

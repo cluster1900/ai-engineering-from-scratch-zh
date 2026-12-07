@@ -3,7 +3,7 @@
 > Una política que entraña en un simulador, pero falla en el hardware, es en esencia recordar el simulador. La aleatorización de dominios, la adaptación de dominios y la identificación del sistema, es permitir que los controladores aprendieran tres tipos de herramientas que cruzan la brecha de realidad.
 
 **Type:** 学习
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 08 (PPO), Phase 2 · 10 (Bias/Variance)
 **Time:** ~45 分钟
 
