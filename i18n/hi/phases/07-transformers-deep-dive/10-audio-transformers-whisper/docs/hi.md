@@ -3,7 +3,7 @@
 > ऑडियो आवृत्ति है समय के साथ छवि का परिवर्तन है। चुप्पी एक खाए हुए स्पेक्ट्रोग्राम है और शब्दों का विटोटोटोटोटो है।
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, Rust
 **Prerequisites:** Phase 7 · 05 (Full Transformer), Phase 7 · 08 (Encoder-Decoder), Phase 7 · 09 (ViT)
 **Time:** ~45 分钟
 

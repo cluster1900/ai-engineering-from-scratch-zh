@@ -3,7 +3,7 @@
 >  प्रशिक्षण                                                                                                                                                                                                                                                              
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求：**चरण 7 · 02 (स्व-ध्यान), चरण 7 · 05 (पूर्ण ट्रांसफार्मर), चरण 7 · 07 (जीपीटी)
 **Time:** ~75 minutes
 
