@@ -85,7 +85,7 @@ A mudança de Eagle-1:
 
 EAGLE-2(2024) 加入动态树拓科:在草案不确定位置,树变宽;在草案自信的位置,树保持较窄──在不增加验证成本的情况下提高 `α_effective`- Não.
 
-EAGLE-3(Li et al. 2025,EAGLE-3: Escalada de aceleração de inferência de grandes modelos de linguagem através de treinamento-tempo Test) removeu a dependência de recursos de camada superior fixa,并用新test-time simulation loss 训练草案,也就是让在匹配的目标试题时间分布的输出上训练,而不是在教师强制训分配上训练──接受率从0.75(EAGLE-2)升至0.82(EAGLE-3),mean tokens/verificar 3.0 从升至4.5:
+AEGLE-3 ((Li et al. 2025,EAGLE-3: Aumenta a aceleração de inferência de grandes modelos de linguagem através do Training-Time Test) removeu a dependência de recursos de camada superior fixa, e usou um novo projeto de treinamento de simulação de tempo de teste perda, ou seja, fazer o projeto se exercitar na saída da distribuição de tempo de teste alvo, em vez de se exercitar na distribuição de treinamento forçado por professores. A taxa de aceitação foi aumentada de 0,75 ((EAGLE-2) para 0,82 ((EAGLE-3)), a média de tokens / verificação foi aumentada para 4,5 (((Os números provêm de uma única configuração de referência.
 
 ### Verificação da Atenção à Árvore
 

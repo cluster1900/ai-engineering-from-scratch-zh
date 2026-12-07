@@ -69,7 +69,7 @@ stages:
     cost_usd: 12
 ```
 
-阶段 N 阶段 N 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶
+阶段 N 阶段 N 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N + 1 阶段 N 阶段 N + 1 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶段 N 阶 阶段 N 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶 阶
 
 Na prática, a equipe usará um pequeno esquema YAML, adicionado a um chequeiro manifesto, para fazer diferença na operação de sucesso da última vez. Qualquer coisa que apareça no delta fora do esperado (cost ≈ clock) é uma bandeira vermelha.
 
@@ -147,7 +147,7 @@ Llama 3  relatório custo $61M。DeepSeek-V3 报告 main pre-training run 为 $5
 
 O segundo é diferente. *Reproducible* significa o mesmo manifesto, o mesmo código e a mesma infraestrutura, produzir um ponto de controle em métricas de baixa corrente, acima do preço.
 
-现代 LLM training é reprodutivo, mas não determinista. O treinamento distribuído de redução de ordem, não-determinismo do kernel de GPU (cuBLAS, flash-attn) e redondamento de precisão mista irá produzir um conjunto de operações entre 1e-5 quantidades diferentes de flutuação.
+O treinamento de LLM moderno é reprodutivo, mas não determinista. O treinamento distribuído de redução de ordem, não determinação do kernel de GPU (cuBLAS, flash-attn) e de redondação de precisão mista irá gerar um conjunto de operações entre 1e-5 quantidades diferentes flutuantes.
 
 ```mermaid
 graph LR

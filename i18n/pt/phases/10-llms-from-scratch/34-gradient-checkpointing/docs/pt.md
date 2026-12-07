@@ -1,6 +1,6 @@
 # Gradiente de controlo e recomputação de ativação
 
-> A retropropagação irá manter cada valor de ativação intermediário. Em parâmetros 70B e 128K, cada ranking pode ser ativado em até 3 TB.
+> 梯度检查点(Gradient Checkpointing) é uma técnica de economia de treinamento de atividade: em frente à divulgação apenas retém parte do valor ativo intermediário, e em contra-direção à divulgação recalcula o valor ativo restante. Nesta aula, você vai usar NumPy para implementar o ponto de verificação de gradiente, combinando o modelo de custo com o estimador de evidência, analisando quais segmentos devem ser reelevados.
 
 **Type:** Build
 **语言:**Python (com tocha de tocha)

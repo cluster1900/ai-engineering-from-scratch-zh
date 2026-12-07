@@ -211,10 +211,10 @@ def pre_tokenize(text):
 
 ```python
 print(pre_tokenize("Hello, world! Don't stop."))
-# [' Hello', ',', ' world', '!', " Don", "'t", ' stop', '.']
+# ['Hello', ',', ' world', '!', ' Don', "'t", ' stop', '.']
 ```
 
-A pontuação se tornará sua própria peça. BPE nunca atravessará essas fronteiras.
+A primeira palavra anterior não tem espaço, portanto, o seu pedaço é`Hello` As contratações vão ser feitas em uma mesma forma.
 
 ### Passo 3: BPE em sequências de byte
 
