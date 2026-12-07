@@ -1,6 +1,6 @@
-# CAIS、CAISI et la taille sociale
+# CAIS、CAISSI(original CAISI) et les risques sociaux
 
-> Le Centre pour la sécurité de l'IA (Centre for AI Safety, CAIS, San Francisco, fondé en 2022) a publié quatre types de cadres de risque: utilisation malveillante de l'IA, courses d'IA, organisation de risque, Rogue AI, ainsi que la déclaration de l'extinction de risque de mai 2023, signée par des centaines de professeurs et de dirigeants d'entreprises. Ce document publié en 2026 comprend: Dashboard d'évaluation de l'IA sur le modèle frontalier, Index du travail à distance, évaluation de l'IA avec l'IA à grande échelle, document de stratégie de cyberintelligence, newsletter de Frontiers. Un autre organisme: NIST Center for AI Standards and Innovation (Centrepreneur de l'IA) a été créé en Californie.
+> CAISSI (Centre for Advancing Innovation and Standards for Super Intelligence) est un centre gouvernemental du ministère américain du Commerce, NIST, chargé d'élaborer des accords volontaires et une évaluation des capacités non impliquées avec l'IA. Avant le renom de 2026 de NIST, il s'appelait CAISI (Centre for Advancing Innovation and Innovation) et a fréquemment étudié la société CAIS (Centre for AI Safety) et l'organisation de l'AI. Ce cours définira la distinction entre les deux et comprendra leurs propres responsabilités.
 
 **类型：**Apprendre à apprendre
 **语言：**Python (stdlib, four classe de mesures de réparation et de réparation)
@@ -11,7 +11,7 @@
 
 Les cours 19 et 20 présentent les politiques d'échelle de l'intérieur du laboratoire. Les cours 21 présentent l'évaluation des capacités indépendantes.
 
-Il y a deux entités différentes qui sont importantes. Le CAIS est une organisation de recherche à but non lucratif, qui a publié un cadre pour réfléchir à la risque d'IA, et coordonne les déclarations publiques. Le CAISI est le centre du gouvernement américain à l'intérieur du NIST, responsable de l'accord volontaire de fonctionnement du laboratoire et de l'évaluation des capacités non impliquées. Ces deux noms sont similaires, mais leur mission ne se chevauchent pas. Les praticiens devraient en même temps les comprendre.
+Il y a deux entités différentes importantes. Le CAIS est une organisation de recherche à but non lucratif, qui a publié un cadre pour réfléchir à la risque d'IA, et coordonne les déclarations publiques. Le CAISSI est le centre gouvernemental américain de l'intérieur du NIST, responsable de l'accord volontaire de fonctionnement du laboratoire et de l'évaluation des capacités non impliquées. Ces deux noms sont similaires, mais leur mission ne se chevauchent pas. Les praticiens devraient en même temps les comprendre.
 
 Le cadre de gestion des risques de catastrophe de l'État de Californie est le premier règlement américain de surveillance des risques de catastrophe de l'État. La description de ce projet de loi est importante, car dans la politique technologique américaine, la surveillance des États est souvent préalable à l'action fédérale.
 
@@ -46,14 +46,14 @@ Parmi les quatre catégories, le risque d'organisation est le plus pratique pour
 - **多层防御**Il n'y a pas assez de couches.
 - **信息安全**: les poids du modèle  fuite  données évaluables  fuite  surveillance  détournement  fuite technique  RAND SL-4 de la section 19  cours est un critère spécifique 
 
-### CAISI  Centre de Normes et d'innovation en matière d'IA
+### CAISSI  Centre pour la promotion de l'innovation et des normes en matière de superintelligence
 
-- Dans le NIST, il y a une opération.
+- Dans le cadre de la mise en œuvre de la nouvelle loi, le NIST a été créé en 2026 et a été appelé le Centre des normes et de l'innovation en IA (CAI), jusqu'à ce que le NIST adopte la superintelligence en 2026 et l'appelle en 2026 en vertu du code 14434 du NIST.
 - Avec les laboratoires frontaliers, l'accord est en vigueur.
 -                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              
 - Il est également possible de lire le texte de la page d'accueil de l'éditeur.
 
-Le rôle de CAISI est de fournir des informations publiques et gouvernementales aux METR privées de laboratoires de coopération (§ 21).
+Le rôle du CAISSI est de fournir des informations non confidentielles sur les réactions publiques et gouvernementales du METR à des laboratoires privés (article 21).
 
 ### Californie SB-53
 
@@ -107,7 +107,7 @@ a5-four-risks
 | 术语 | 人们的说法 | 实际含义 |
 |---|---|---|
 | CAIS | “Center for AI Safety” | 非营利组织；四类风险框架；2023 年灭绝声明 |
-| CAISI | “US government AI safety” | NIST Center；自愿协议；非涉密 evals |
+| CAISSI | “US government AI safety” | NIST 中心（2026 年前称 CAISI）；自愿协议；非涉密 evals |
 | Four-risk framework | “CAIS 的分类法” | 恶意使用、AI races、组织风险、Rogue AIs |
 | Malicious use | “恶意行为者使用 AI” | Bioweapons、disinformation、cyberattacks |
 | AI races | “竞争压力” | 实验室/公司/国家推动部署越过安全边界 |
@@ -120,5 +120,5 @@ a5-four-risks
 - [Center for AI Safety](https://safe.ai/) Quatre catégories de cadres de risque
 - [CAIS — AI Risks that Could Lead to Catastrophe](https://safe.ai/ai-risk) 四类风险论文──
 - [CAIS — May 2023 statement on extinction risk](https://safe.ai/statement-on-ai-risk) 简短的联合声明。
-- [NIST CAISI](https://www.nist.gov/caisi) 面向政府的AI standards and innovation center──
+- [NIST CAISSI](https://www.nist.gov/caissi) 面向政府的超级智能标准与评估中心 (原 CAISI) 
 - [Anthropic — Measuring agent autonomy in practice](https://www.anthropic.com/research/measuring-agent-autonomy) Connecter les engagements au niveau du laboratoire au cadre social de la dimension sociale.
