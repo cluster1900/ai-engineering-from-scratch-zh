@@ -54,7 +54,7 @@ O ECE, por causa do tamanho das caixas e das amostras, tem uma diferença. Usand
 
 ## Brier 分数是 ECE 没有的
 
-O ECE só se preocupa com a diferença média. Se o modelo tem muita confiança em metade das caixas de dados, e falta de confiança na outra metade, então a sua ECE pode ser menor, ao mesmo tempo que a calibração local também é muito ruim.
+A ECE apenas se preocupa com a diferença média dentro de cada caixa de divisão. Como ela assume uma diferença absoluta em cada caixa de divisão, as diferências entre as diferentes caixas não se compensam entre si. Mas dentro de uma única caixa de divisão, elas compensam: se uma parte da mesma caixa de divisão prevê excesso de confiança, a outra parte prevê falta de confiança, o valor médio da caixa pode coincidir, de modo que quase não corresponde ao erro da contribuição da ECE, mas a própria classificação de cada previsão é muito ruim.
 
 Para o resultado, o Brier é.`mean((p_i - y_i)^2)` Ele se descompõe em confiabilidade, resolução e incerteza.
 

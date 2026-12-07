@@ -47,7 +47,7 @@ Segundo é:`regex_match`
 
 Terceira é:`shell_exit_zero` Harness 运行一个 shell command(通过课26的沙盒),只有当命令以零 退出时才让任务通过──这能捕捉测试必须通过的任务──
 
-Harness vai executar cada tarefa .`k`O que é isso?`1 - (1 - p)^k`, entre os quais p é a taxa de passagem da experiência;harness também relatar contagens brutas, facilita a sua descoberta de variação;;Latencia é o relógio de parede de cada amostra;;Cost é o conteúdo do relatório automático do agente;;contagem de tokens、USD, ou ambas);harness 会跨样本求和,并呈现逐任务和聚合数字;;
+Harness vai executar cada tarefa .`k`O que é isso?`1 - (1 - p)^k`, entre os quais p é a taxa de passagem da experiência; aproveitar também relatar os números brutos, facilitando a detecção de variação.`1 - C(n - c, k) / C(n, k)`(共 `n`个样本, entre eles `c`Próximo passo:                                                                                                                                                                                                                                                             `n = k`(即本 Harness 的设定) 时, 无偏估量只要有任意一次通过就是 1 完全失败就是 0,因此只能看看是否至少过一次.`n > k`O custo é qualquer conteúdo do relatório do agente (conto de tokens, USD, ou ambos); o uso de amostras é necessário para obter e apresentar por tarefa e aglutinar números.
 
 ```figure
 pass-at-k
