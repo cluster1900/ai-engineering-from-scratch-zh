@@ -24,7 +24,7 @@ Gao、Schulman、Hilton(2023) diretamente mediu este ponto. Usando etiquetas de 
 
 ### A Lei de Goodhart, feita com precisão
 
-Quando uma medida se torna um alvo, deixa de ser uma boa medida. Manheim e Garrabrant(2018)区分了四种变种:regressional(finite-sample)、extremal(tails)、causal(proxy 是 target 的下游) 和逆境代理游戏)。对RLHF 来说,极端 +逆境 是主导模式──
+A Lei de Goodhart, o mais comum, é a seguinte: Quando uma medida se torna um alvo, deixa de ser uma boa medida.
 
 Gao et al.   deu uma forma funcional de recompensa dourada ∙ `d = sqrt(KL(pi || pi_init))`,并令 `R_gold(d)`Para a recompensa de ouro.
 

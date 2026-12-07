@@ -88,7 +88,7 @@ Diferentes casos de segurança 针对不同支柱──对于ASL-3 CBRN案例,�
 
 As cláusulas de ajuste de concorrentes são controvertidas. Os críticos consideram que elas criam uma concorrência gradual: se três laboratórios tiverem um aumento na demanda dos concorrentes, o equilíbrio vai se transformar em um aumento na demanda dos concorrentes.
 
-O AISI do Reino Unido, o CAISI dos EUA e o Instituto da IA da UE (§ 24 课) é um quadro de gestão externa para a resposta.
+O AISI do Reino Unido, o CAISI dos EUA e o Instituto da IA da UE (§ 24 课) são mecanismos de gestão externa para a resposta.
 
 ### Está na fase 18 .
 

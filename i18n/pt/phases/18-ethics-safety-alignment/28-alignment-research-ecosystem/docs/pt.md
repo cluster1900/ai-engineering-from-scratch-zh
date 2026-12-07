@@ -58,7 +58,7 @@ O modelo de bem-estar 部署前評価── conduziu avaliação de bem-estar do
 
 ### O fluxo
 
-MATS 培养研究人员──毕业生进入人类、DeepMind、OpenAI(实验室安全团队),或进入 Redwood、Apollo、METR、Eleos(evaluação externa)── avaliadores externos 与实验室以及 UK AISI / CAISI 合作──出版物再反回 MATS 生态系统,为下一队 服务──
+MATS 培养研究人员──毕业生进入人类、DeepMind、OpenAI(实验室安全团队),或进入 Redwood、Apollo、METR、Eleos(evaluação externa)── external evaluators与实验室以及 UK AISI / CAISSI(原 CAISI)合作──出版再反回 MATS 生态系统,为下一队 服务──
 
 ### Por que essa camada importa
 
