@@ -34,7 +34,7 @@ La descifrado especulativo aprovechó esta diferencia. Utilizó un modelo de pro
 
 Los Tokens rechazados no desaparecerán, se obligarán a que el primer Token rechazado realice un segundo objetivo adelante. En la carga de trabajo de alfa  disminuye a 0.4, debes pagar el proyecto de gastos generales, así como la revisión, así como la re-rollación. Por ejemplo, 256 concurrencias), el lote de decodificación  ya es suficiente, el objetivo solo  y el objetivo con verificación  la diferencia entre el ancho de banda de memoria  se reducirá                                                                                                                                                                                                        
 
-Alpha 会随着工作负载变化──在 ShareGPT 风格的通用聊天天天, con ShareGPT 训练的 EAGLE-3 能达到0.6-0.8──在域特定流量(code、medical、legal) 上,使用通用数据训练的草案头 会降至0.4-0.6──训练域特定草案头可以恢复 alfa;相比,与目标细节调整,这是一个轻量、快速的训练任务──
+Alpha 会随着工作负载的变化. En el estilo de trabajo de ShareGPT 风格的通用聊天天天, con ShareGPT 训练的 EAGLE-3 能达到 0.6-0.8──在域特定流量(code、medical、legal) 上, con el proyecto de entrenamiento de datos general cabeza de entrenamiento de datos general 会降至 0.4-0.6──训练域特定草案头可以恢复 alfa; Comparado con la meta fineetuning, es una tarea de entrenamiento de la cantidad más alta 快速的任务──Phase 7 · 16 和Phase 10 · 15 及以上) es el porcentaje de entrenamiento de datos de los proyectos .
 
 ### ÁGuila 代际一览
 

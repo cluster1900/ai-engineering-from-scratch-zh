@@ -81,7 +81,7 @@ Puertas Canarias Cada 5-15 minutos de inspección una vez, dependiendo de la can
 
 ### A/B 步骤是可选的
 
-Si el nuevo modelo 明显不同( diferente comportamiento、 diferente curva de costos、 diferente tono), en canario 通過後以 50% hacer A/B test──如果它只是一个改进版本,当加拿大门 通過后直接到100%──
+Si el nuevo modelo 明显不同(不同行为、不同成本曲线、不同调), en canary 通过后以 50% hacer A/B test。 si es simplemente una versión mejorada del mismo comportamiento, en canary gates 通过后可直接推进到100%。
 
 ### Debes recordar el número
 

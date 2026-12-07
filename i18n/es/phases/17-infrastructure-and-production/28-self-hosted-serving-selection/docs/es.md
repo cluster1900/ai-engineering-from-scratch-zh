@@ -1,6 +1,6 @@
 # Servicio de auto-acogida 选择  llama.cpp, Ollama, TGI, vLLM, SGLang
 
-> En 2026 cuatro motores se basaron en la inferencia de la autosuficiencia.**llama.cpp**En el modelo de CPU 支持最广, en cuanto a cuantización y threading 拥有完全控制──**Ollama**Es un programa de instalación de orden en el desarrollo de notas, comparado con llama.cpp 慢约15-30% ((Go + CGo + HTTP serialization), en la clase de producción 差分3x下载**TGI 于 2025 年 12 月 11 日进入维护模式** Sólo se hacen correcciones de errores, el rendimiento bruto es de aproximadamente un 10%, pero en el pasado en materia de observabilidad y integración de sistemas de HF es generalmente de alto nivel.**vLLM**Es la primera versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de la versión de PiToría.**SGLang**Es un sistema de procesamiento de datos de base de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de la red de datos de datos de la red de datos de la red de datos de datos de la red de datos de datos de la red de datos de datos de la red de datos de datos de datos de la red de datos de datos de datos de la red de datos de datos de la red de datos de datos de datos de datos de la red de datos de datos de datos de la red de datos de datos de la red de datos de datos de datos de la red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red de red
+> La selección de motores depende de los hardware, la escala y el ecosistema, y no de la clasificación de la lista.**llama.cpp**En el modelo de CPU 支持最广, en cuanto a cuantización y threading 拥有完全控制──**Ollama**Es una orden de instalación en el libro de desarrollo; antes de la carga de producción de la clase de entrada, por favor primero comparar en su hardware con el rendimiento de llama.cpp、vLLM.**TGI 于 2025 年 12 月 11 日进入维护模式** Sólo se hacen correcciones de errores, el rendimiento bruto es de aproximadamente un 10%, pero en el pasado en materia de observabilidad y integración de sistemas de HF es generalmente de alto nivel.**vLLM**Es una versión de la versión de RTX Blackwell, que fue publicada en noviembre de 2026 en la versión 0.34.0 .**SGLang**Es un proceso de desarrollo de la tecnología de la información y de la información. Es un proceso de desarrollo de la tecnología de la información y de la información. Es un proceso de desarrollo de la información y de la información.
 
 **Type:** Learn
 **Languages:** Python (stdlib, engine-decision tree walker)
@@ -24,9 +24,9 @@ En 2026 la selección de árboles es importante: primero ver el hardware, despu�
 | Engine | Best for | Notes |
 |--------|----------|-------|
 | **llama.cpp** | CPU / edge / minimal deps / 最广 model 支持 | CPU 上最快，完全控制 |
-| **Ollama** | Dev laptops、单用户、一条命令安装 | 比 llama.cpp 慢 15-30%；生产 throughput 差距 3x |
+| **Ollama** | Dev laptops、单用户、一条命令安装 | 面向单机设计；投入类生产负载前请先实测基准 |
 | **TGI** | HF ecosystem、regulated industries | **2025 年 12 月 11 日维护模式** |
-| **vLLM** | 通用生产、100+ 用户 | 广泛的生产默认选择；v0.15.1 2026 年 2 月 |
+| **vLLM** | 通用生产、100+ 用户 | 广泛的生产默认选择；v0.34.0（2026 年 11 月） |
 | **SGLang** | Agentic 多轮、prefix-heavy workloads | 生产中有 400,000+ GPUs |
 
 ### 硬件 decisión de prioridad
@@ -39,7 +39,7 @@ En 2026 la selección de árboles es importante: primero ver el hardware, despu�
 
 **NVIDIA Blackwell (B200 / GB200)**→ TRT-LLM es el líder de rendimiento (Fase 17 · 07)。vLLM 和 SGLang 紧随其后。
 
-**Apple Silicon (M-series)**→ llama.cpp(Metal) ――Ollama ha realizado un envase en su contra.
+**Apple Silicon (M-series)**→ llama.cpp(Metal) ――Ollama ha sido envasado en el mismo modo.
 
 ###  tamaño de la decisión
 
@@ -84,9 +84,9 @@ Fase 17 · 01(hiperscalers administrados) 、· 02(plataformas de inferencia) �
 ### Debes recordar el número
 
 - TGI 维护模式:2025 年 12 月 11 日。
-- VLLM v0.15.1:2026 年 2 月;PyTorch 2.10;Blackwell SM120 支持──
+- VLLM v0.15.1:2026 年 2 月,包含 RTX Blackwell(SM120)修复;v0.34.0:2026 年 11 月。
 - SGLang 生产足迹: 400.000+ GPUs
-- El rendimiento de Ollama 相对 llama.cpp 的差距:慢 15-30%;生产负载下 3x。
+- Ollama 相对 llama.cpp o vLLM: no hay un solo número de base, por favor, prueba en tu propio hardware.
 
 
 ```figure

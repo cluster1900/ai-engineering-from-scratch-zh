@@ -1,6 +1,6 @@
-# 面向 Prefijo-Tornos de trabajo pesados de SGLang y RadixAttención
+# Prefijo-Cache Servir  RadixAttention 与 KV 复用
 
-> SGLang va a almacenar el cache KV 视为一等、可复用资源,并存储在基根树中──vLLM 根据FCFS(first-come, first-served)调度请求, mientras que el cronista consciente de caché de SGLang va a priorizar el procesamiento con un requisito de prefijos compartidos más largos, en esencia es la primera profundidad de la travesía de radix, dejar que las ramas calientes 保持在 HBM ⋅ en Llama 3.1 8B 配合GPT-like 1K GPU ⋅ en el campo de las instrucciones de la Llama 3.1 ⋅ GPT ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ Gp ⋅ G ⋅ G ⋅ G ⋅ G ⋅ G ⋅ G ⋅ G ⋅ G ⋅ G ⋅ G ⋅ G ⋅ G ⋅ G ⋅ G ⋅ G ⋅ G ⋅ G                                                   
+> Para que el caché KV se vea como un almacenaje en el árbol de radix, un recurso de igual calidad, el modo de regulación también cambiará con ello: diferente al de vLLM 默认的FCFS(first-come, first-served) estrategia, cronista consciente de caché 会优先处理的请求具有更长共享预先本质上是深度第一射线穿越,让热分支保持留在HBM中.`fcfs`, para activar la mayor cantidad de correlaciones se necesita una especificación clara`--schedule-policy lpm`(según SGLang v1.0.0 验证,2026年12月) ⋅ su artículo en las diferentes tareas de base de datos en comparación con el año 2023 el sistema de base de datos logró una elevación de 6,4x de la producción, tasa de caché de entre el 50% y el 99% ⋅ según SGLang 官方文档, su funcionamiento en más de 400,000 bloques de GPU ⋅ en el punto de que, cuando el prefijo de orden no coincide, el beneficio de la orden es el eje de los ingenieros ⋅
 
 **Type:** Learn
 **Languages:** Python (stdlib, toy radix-tree cache + cache-aware scheduler)
@@ -14,7 +14,7 @@
 - Para decir que 6.4x este número es real, no es una disciplina de orden de errores.
 
 ##  problemas
-经典服务 会把每个请求的提示 当作不透明──即使5000个RAG请求都用同一个2000-Token系统提示加同一个检索序言 开头,vLLM也会对这个2000-Token预写填写5000次──GPU 一次又一次地做同一个工作──
+ sin prefijo de caché  motor de servicio va a tomar cada solicitud de la solicitud de la misma manera que no es transparente en su totalidad. Incluso 5,000 RAG peticiones se utilizan con el mismo 2,000-Token sistema de la misma manera que un prefijo de recuperación de 2000-Token  preambla de inicio, también se aplicará a este prefijo de 2000-Token preemplazo de 5.000 veces, dejar que la GPU una y otra vez hacer el mismo trabajo.
 
 观察结论是:agentic 和 RAG workloads 中的提示 几乎总是共享长久的预写.
 
@@ -27,7 +27,7 @@ El reto está en la programación. Si dos solicitudes comparten prefijo de 2,000
 
 árbol radix(trie compacto) almacenamiento Secuencias de Token。 cada nodo 拥有一个 Token range,以及为该范围 计算出的 KV blocks。Children 会把 secuencia 扩展一个或多个 Token。
 
-```
+```text
 root
  |- "You are a helpful assistant..."  (2,000 tokens, 124 KV blocks)
       |- "Context: <doc A>..."        (500 tokens, 31 blocks)
@@ -49,19 +49,23 @@ FCFS  violaron estos dos puntos  Compartir la solicitud de 2,000 Tokens  C
 
 ### Debes recordar el índice de referencia
 
-- Llama 3.1 8B、H100、ShareGPT 1K solicitudes:SGLang ~ 16,200 tok/s,对比 vLLM ~ 12,500(aproximadamente 29% 优势) ⋅
-- Prefijo RAG pesado ((seme sistema + 相同 doc, variación pregunta):SGLang 上最高可达6.4x。
-- Cargas de trabajo de clonación de voz: 86,4% de prefijos y tasas de caché de acceso.
-- Las tasas de éxito de producción de los clientes de SGLang: depende de la disciplina inmediata, por el 50-99%.
-- 2026 años ya se ha desplegado en 400.000+ GPUs.
+Además de la última, los siguientes datos provienen de SGLang 论文(arXiv:2312.07104), que se han evaluado en relación con los resultados comparativos del sistema de base de 2023:
+
+- En el trabajo que cubre las tareas de los agentes control 逻辑推理 基准  JSON 解码 RAG 流水线与多轮对话) se logró un máximo de 6.4x 吞吐提升──
+- La tasa de éxito de caché en estas tareas de base es del 50% al 99%.
+- En Chatbot Arena durante un mes en línea de servicio: LaVA-NeXT-34B el índice de vida alcanzó el 52.4%, Vicuna-33B alcanzó el 74.1%, lo que hace que la primera ficha de Vicuna-33B se retrase de 1,7 veces en promedio.
+- En comparación con la versión actual de VLLM, no hay un solo número de base de datos que vale la pena recordar.
+- Según SGLang 文档(2026年 12月查阅), ya hay más de 400,000 bloques de GPU 运行 SGLang。
 
 ### ordenando 陷
 
-6.4x Este número depende de la orden de plantilla de pedidos. Si su cliente en ciertas peticiones se compone de pedidos.`[system, tools, context, history, question]`, entre otras peticiones`[system, context, tools, history, question]`, árbol no puede encontrar prefijo compartido. Para humanos parece algo como prefijo compartido, para árbol radix, dos secuencias diferentes.
+Para obtener los beneficios de esta escala, el requisito es mantener un orden de plantilla de pedido coherente. Si su cliente en ciertas peticiones crea las instrucciones.`[system, tools, context, history, question]`, entre otras peticiones`[system, context, tools, history, question]`, árbol no puede encontrar prefijo compartido. Para humanos parece algo como prefijo compartido, para árbol radix, dos secuencias diferentes.
 
 工程师的杆: tu plantilla de solicitud es la clave de caché.
 
-En el caso actual de la investigación: mover el contenido dinámico  mover el prefijo cachéable, hacer una vez la tasa de éxito de la implementación de caché  a través de una modificación de 7%  aumentar a 74% ⋅
+La experimentación de descomposición en el artículo explica las razones: una tasa de caché más alta traerá un mayor tamaño de lote válido, una mayor descomposición y un menor retraso.
+
+Un caso público: ProjectDiscovery 发文称, sólo mediante la transformación de los contenidos en movimiento de almacenamiento, la tasa de caché de su implementación aumentó del 7% al 74%.
 
 ### RadixAttention Win en donde,输 en donde
 
@@ -71,7 +75,7 @@ Las ganancias:
 - 带长系统提示的聊天──
 - 具有重复 preámbulos de la voz / visión cargas de trabajo。
 
-Perderes( Volver a la capacidad de nivel VLLM):
+Perde ((no hay prefijo compartido de repetición):
 - Utiliza las instrucciones únicas de generación de un solo disparo de código completado, no hay un sistema de instrucciones de chat abierto.
 - Cada solicitud tiene contenido único 交错插入 prefijo de las instrucciones dinámicas.
 
@@ -81,7 +85,7 @@ Se puede hacer reutilizar KV en un truco del núcleo. Solo cuando el regulador h
 
 ### Interacciones con el VLLM
 
-Estos dos sistemas no son una competencia estricta.`--enable-prefix-caching`La diferencia se ha reducido, pero no ha desaparecido por completo, toda la pila de SGLang es radix-first; vLLM es posterior a la siguiente.
+Estos dos sistemas no son una competencia estricta, y ambos apoyan el pre缓存.`--enable-prefix-caching` introdujo el caché automático de prefijos; en la versión actual, sólo si el modelo se apoya se abre en forma de memoria según v0.34.0 验证,2026 年 11 月;`--no-enable-prefix-caching`Puede cerrarse) ―― Diferente en el diseño de ambos: vLLM pondrá cada bloque KV en cadena con todo el contenido de su anterior.`--schedule-policy`Así mismo.`fcfs`(according v1.0.0 验证,2026 年 12 月), mientras que `--schedule-policy lpm`Las solicitudes de modificación se aplican a las cargas de trabajo reutilizadas por prefijos.`--schedule-policy lpm`测试 SGLang; para los modelos de prefijos no fuertes, vLLM suele ser una opción común.
 
 
 ```figure
@@ -89,7 +93,7 @@ roofline
 ```
 
 ## Usalo
-`code/main.py` Implementar una caché KV de árbol radix de juguete, así como un cronista con dos estrategias:FCFS y caché-consciente.  Permitirá que la misma carga de trabajo se dividan a través de ambos.  Report prefijo-cache hit rate y delta de rendimiento.  Luego ejecutará una ordenada con problemas  carga de trabajo, mostrando 6.4x  cómo se derrumbe.
+`code/main.py` Implementar una caché KV de árbol radix de juguete, así como un cronista con dos estrategias:FCFS y caché-consciente.  Permitirá que la misma carga de trabajo se separe a través de ambos.  Report prefijo-cache hit rate y delta de rendimiento.  Luego ejecutará una carga de trabajo de orden desorganizada, mostrando cómo se derrumbarán los beneficios de la utilización de la caché.
 
 El [Inside an LLM Serving GPU](https://aiengineeringfromscratch.com/inside-an-llm-serving-gpu?workload=shared&shared=4096)La máquina mostró la caché de radix en una versión real de L4 . Cuatro grupos cada uno tiene un prompt de sistema de 4,096 tokens. La primera solicitud de un grupo calcula su prompt.
 
@@ -120,4 +124,4 @@ El [Inside an LLM Serving GPU](https://aiengineeringfromscratch.com/inside-an-ll
 - [SGLang documentation](https://sgl-project.github.io/) RadixAttención y programación 细节──
 - [SGLang paper — 高效编程 Large Language Models (arXiv:2312.07104)](https://arxiv.org/abs/2312.07104) 设计参考──
 - [LMSYS blog — SGLang with RadixAttention](https://www.lmsys.org/blog/2024-01-17-sglang/) referencia numeral y razonamiento del programador。
-- [vLLM — Prefix Caching](https://docs.vllm.ai/en/latest/features/prefix_caching.html) vLLM  propia realidad de tipo radix, para comparar 
+- [vLLM — Automatic Prefix Caching](https://docs.vllm.ai/en/latest/features/automatic_prefix_caching/) vLLM 基于哈希的前缓存实现(cada bloque KV 生成一个与其前链式关联的哈希), para ser comparado。

@@ -25,9 +25,9 @@ El valor predeterminado de producción para el año 2026 es el primero en todo. 
 
 KV cache para cada secuencia para decir que es`num_layers × 2 × num_heads × head_dim × seq_len × bytes_per_element` Para los 8192 tokens de Llama 3.3 70B, en BF16 abajo cada secuencia ≈ 1.25 GB── si para cada solicitud 预留 8192 槽, pero en promedio la solicitud sólo utiliza 1500 tokens, entonces usted perderá alrededor del 82% de los HBM previamente reservados── clásico lotes 会付出这个部分浪费──
 
-PagedAttention 借鉴了 OS virtual memory的思想──KV cache no se basa en secuencia 连续存放的──它以固定大小的块 分配(默认16代币)──cada secuencia tiene una tabla de bloque, que se proyecta en su posición lógica de token 映射到物理块 ID──cuando una secuencia 超越分配的块 时,会再添加一个块──cuando termine, sus bloques volverán a la piscina──
+PagedAttention 借鉴了 OS virtual memory的思想──KV cache no es por secuencia 连续存储的──它以固定大小的块 分配(在 vLLM v0.34.0 中默认为64代币;使用ROCm`ROCM_ATTN`后端时为16 tokens) ―― cada secuencia tiene una tabla de bloques, que se mapeará sus posiciones lógicas de tokens 映射到物理块IDs── cuando una secuencia 超越已分配的块──, volverá a añadir un bloque── cuando termine, sus bloques volverán a la piscina──
 
-碎片化 de 60-80% (clásico modo) bajará al 4% (en inglés):`--gpu-memory-utilization`(默认 0.9), dice que vLLM en carga de pesas y activaciones 后, para KV bloques 预留多少HBM──
+碎片化 de 60-80% (clásico modo) bajará al 4% (en inglés):`--gpu-memory-utilization`, especifica un solo ejemplo de vLLM  HBM de GPU de uso total Ejemplo: la parte restante de carga y el valor de activación después de la carga se distribuye a bloques de KV, por lo que se establece como 0.5 se limitará todo el ejemplo en el caché de KV de la mitad de la tarjeta. En vLLM v0.34.0, se activa el caché KV extensible ((CUDA y ROCm) en forma predeterminada, según la prueba de almacenamiento disponible para calcular la capacidad de la capacidad) en forma predeterminada como 1.0, mientras que en la versión anterior se establece como 0.92; en el modo de cálculo de la capacidad de la versión predefinida se basa en la estimación de la capacidad de la versión de 0.92; en el caso de la caché de caché de expansión regular, se mantiene no establecida.`--kv-cache-memory-bytes`时,vLLM 会按该字节数分配 KV cache并忽略 `--gpu-memory-utilization`En este caso, 0,5 no volverá a limitar los casos a medio tiempo.
 
 ### Iteración 层面的 Batchamiento continuo
 
@@ -126,7 +126,7 @@ tensor-parallel
 | ITL | “inter-token latency” | 连续 decode tokens 之间的时间；由 batch size 主导 |
 | Goodput | “满足 SLO 的 throughput” | 仍命中 TTFT 和 ITL targets 的 requests/sec（Phase 17 · 08 将其报告为 requests 的占比） |
 | V1 scheduler | “new scheduler” | vLLM 的 2026 scheduler；N-gram spec decode 是与 chunked-prefill 兼容的路径 |
-| `--gpu-memory-utilization` | “memory knob” | 在 weights 和 activations 之后为 KV blocks 预留的 HBM 比例 |
+| `--gpu-memory-utilization` | “memory knob” | 单个实例总共可使用的 HBM 比例；KV blocks 获得加载权重与激活值后的剩余份额；设置 `--kv-cache-memory-bytes` 时忽略此参数 |
 
 ## 延伸阅读
 - [vLLM documentation — Speculative Decoding](https://docs.vllm.ai/en/latest/features/spec_decode/) 关于 关于 碎片预填与 兼容性的官方来源
