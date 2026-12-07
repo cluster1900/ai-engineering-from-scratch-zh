@@ -47,7 +47,7 @@ Birincisi:`file_equals`◊ ajan  çalıştırıldıktan sonra, belirlenen dosya 
 
 Üçüncü:`shell_exit_zero`◊ harness 运行一个 shell命令(通过课26的沙盒),只有当命令以零 退出时才让任务通过──这能捕捉测试必须通过的任务──
 
-Harness her görevi yürütmek için`k`İkinci. Geçit.`1 - (1 - p)^k`, içinden p is experience pass rate;harness ayrıca raw counts rapor eder, facilitate you find variance;; latency is each sample's wall-clock;; Cost is agent 自行報告的任何内容;;token count、USD,或两者);harness 会跨样品 求和,并呈现逐任务和聚合数字──
+Harness her görevi yürütmek için`k`İkinci. Geçit.`1 - (1 - p)^k`Bu, bir ekleme  tahminidir: gerçek test geçiş oranını p  doğrudan gerçek geçiş oranı olarak kullanır.`1 - C(n - c, k) / C(n, k)`(共 `n`个样本,                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         `c`İkinci geçiş:                                                                                                                                                                                                                                                             `n = k`(即本 Harness 设定) 时,偏见估算量只要有任意一次通过就是1、全失败就是0,因此只能看看是否至少通过一次──如果要对外公布通过@k指标,请采样`n > k`İkinci并 72 课的无偏估计量――延迟是每个样品的墙-clock――成本是代理自行报告的任何内容――token count、USD,或两者);harness 会跨样品 求和,并呈现逐任务和聚合数字――
 
 ```figure
 pass-at-k

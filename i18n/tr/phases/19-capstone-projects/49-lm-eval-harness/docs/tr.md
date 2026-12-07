@@ -1,6 +1,6 @@
 # 语言模型评测 Harness
 
-> Eğer bir model tanımlanamayan görev üzerinde iyi performans gösterirse, o zaman tesadüf olarak iyi performans gösterir.
+> 语言模型评测框架 (HEL) sabit görev işletim modeli ve kıyaslanabilir sonuçlar üreten bir grup için tasarlanmış bir programdır: görev tanımını, değerlendirme göstergesini, uygulayıcını ve sıralamayı, kısa bir üniforma yapı içine yerleştiriyor. Bu dersde, EleutherAI'nin lm değerlendirme harnesine benzer bir yapı oluşturursunuz.
 
 **Type:** Build
 **Languages:** Python

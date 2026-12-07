@@ -69,7 +69,7 @@ emb[p, 2k]     = sin(angle)
 emb[p, 2k + 1] = cos(angle)
 ```
 
-Bu işlevin parametre yoktur. Her pozisyonda tek bir vektör vardır. Dalga uzunluğu, özellik boyutları arasında değişir.
+Bu işlevin parametre yoktur. Her pozisyonda tek bir vektör vardır. Dalga uzunluğu.
 
 Zamanında seçim`sin`和 `cos`- Ne var ki? - Ne var ki?`p + k`处的 vektör position `p`处 Vector'ın 线性函数── bu dikkat katmanı 提供一个学习相对位置抵消的简单路径──模型 不需要单独参数来表达向后看五个代币──
 

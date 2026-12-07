@@ -54,7 +54,7 @@ ECE'nin kutu sayısı ve örnek büyüklüğü arasında bir fark vardır. 10 ku
 
 ## Brier 分数 is ECE  没有的
 
-ECE sadece ortalama farkla ilgilenir. Eğer modelin bir yarısı veri kutularına karşı fazla güvenli ve diğer yarısı veri kutularına karşı güvensizse, ECE'si daha düşük olabilir ve yerel kalibrasyon da çok kötü olacaktır.
+ECE sadece her bir kutu içindeki ortalama farkı önemsiyor. Çünkü her bir kutu için mutlak fark vardır, farklı kutular arasındaki fark birbirini karşılamıyor. Ancak tek bir kutu içi karşılamıyor: Eğer aynı kutu içindeki bir bölüm aşırı güvensizlik öngörüyorsa, diğer bir bölüm de güven eksikliği öngörüyorsa, kutu ortalama değeri tam olarak uyum sağlayabilir, bu nedenle neredeyse ECE'ye katkı sağlamaz. Ancak her bir tahminin kendiliğinden kurulması çok farklıdır.
 
 Bu iki değerli sonuç için, Brier`mean((p_i - y_i)^2)`△ Bu, güvenilirliğe, çözünürlük ve belirsizlik olarak ayrılır.
 

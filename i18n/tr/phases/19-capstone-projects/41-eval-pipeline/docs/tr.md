@@ -47,7 +47,7 @@ Kafası karışıklıklı .`exp(mean negative log-likelihood per token)`❖ ger�
 -  mean  gerçek Token pozisyonlarına dayalı olmalıdır, seri * sırası değil.
 - model 预测下一个 Token,所以位置 `i`预测位置 `i+1`Bu birer birer  hata                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
 
-The evaluation will be per batch  hesaplama pad olmayan pozisyonlar   `-log p(token)`总和与Token count,最后再相除── This is compared to average per-batch perplexities 更数值安全(后者会低估短序列的权重),并且符合教科书的定义──
+The evaluation will be per batch  hesaplama pad olmayan pozisyonlar   `-log p(token)`总和与Token count,最后再相除── This is compared to average per batch perplexities 更数值安全(bundan sonraki olanlar her partiye  aynı ağırlık verir, böylece kısa parti içindeki her token uzun parti içindeki token 占比更高权重) ve kurikulum definisiye uygun olur.
 
 ## Normalleşme ile tam eşleşme
 
