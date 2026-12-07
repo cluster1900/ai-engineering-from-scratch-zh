@@ -34,7 +34,7 @@ Le décoding spéculatif a utilisé cette différence. Il utilise un modèle de 
 
 Les jetons rejetés ne disparaîtront pas, ils seront obligés de poursuivre la deuxième cible pour le premier jeton rejeté. Dans la plupart des appareils de 2026 alpha est inférieur à 0,55 heures, le décodage spécifique est en pratique un net résultat négatif.
 
-Alpha 会随着工作负载变化──在 ShareGPT 风格的通用聊天天天,使用 ShareGPT 训练的EAGLE-3 能达到0.6-0.8──在域特定流量(code、medical、legal) 上,使用通用数据训练的草案头 会降至0.4-0.6──训练域特定草案头可以恢复 alfa;相比于目标细节调整,这是一个轻量、快速的训练任务──
+Alpha 会随着工作负载变化──在 ShareGPT 风格的通用聊天天天,使用 ShareGPT 训练的EAGLE-3 能达到0.6-0.8──在域特定流量中,使用通用数据训练的草案头会降至0.4-0.6──训练域特定草案头可以恢复 alpha;与目标细节调整相比,这是一个轻量、快速的训练任务──Phase 7 · 16 和Phase 10 · 15 及以上)  0.85 及以上)                                                                                                                                                                                                  
 
 ### L'AIGLE 代际一览
 

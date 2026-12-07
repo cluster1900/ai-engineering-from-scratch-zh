@@ -25,9 +25,9 @@ La production par défaut de 2026 est un processus complet. Vous devez comprendr
 
 Le cache KV pour chaque séquence`num_layers × 2 × num_heads × head_dim × seq_len × bytes_per_element`Pour les 8192 jetons, le Llama 3.3 70B, dans BF16 en bas de chaque séquence, est d'environ 1,25 Go. Si vous réservez 8192 slots pour chaque demande, mais en moyenne, vous ne pouvez utiliser que 1500 jetons, alors vous perdrez environ 82% de votre HBM réservé.
 
-PagedAttention  emprunte l'idée de la mémoire virtuelle du système d'exploitation. Le cache KV n'est pas en séquence. Il est fixé en blocs de taille partagée.
+PagedAttention 借鉴了 OS 虚拟内存的思想──KV cache 连续存储的不是按顺序──它以固定大小的块 分配(在 vLLM v0.34.0 中默认为64代币;使用ROCm`ROCM_ATTN`后端时为16 tokens) ―― chaque séquence a une table de blocs, qui va refléter ses positions logiques de jetons 映射到物理块IDs──当一个序列 超过已分配的块──时,会再添加一个块──当它结束时,它的块会返回池──
 
-碎片化 de 60-80% (traduction classique) à 4% (voir ci-dessous)`--gpu-memory-utilization`(默认 0.9), il dit à VLLM dans la charge des poids et des activations 后, pour les blocs KV 预留多少HBM──
+碎片化 de 60-80% (traduction classique) à 4% (voir ci-dessous)`--gpu-memory-utilization`, il spécifie un seul exemple de vLLM HBM de GPU communément utilisable. Par exemple: la part restante du poids de chargement et de la valeur d'activation après la mise en œuvre est seulement répartie aux blocs KV, donc en 0.5 sera mise en place pour limiter l'ensemble de l'exemple à la cache visible de la carte. Dans vLLM v0.34.0, l'activation du cache KV extensible (CUDA et ROCm) est activée par défaut, en fonction de la capacité de stockage disponible pour estimer la valeur) apparaît par défaut à 1.0, alors que dans l'ancienne version basée sur la capacité de calcul de la capacité prévue par défaut à 0.92; dans le cas de la caisse de cache d'expansion ordinaire, la situation de conservation de la cache reste non configurée.`--kv-cache-memory-bytes`时,vLLM 会根据该字节数分配 KV cache并忽略 `--gpu-memory-utilization`, à ce moment-là 0,5 n'aura plus de cas limités à la moitié de la carte.
 
 ### Iteration de niveau de lotage continu
 
@@ -126,7 +126,7 @@ tensor-parallel
 | ITL | “inter-token latency” | 连续 decode tokens 之间的时间；由 batch size 主导 |
 | Goodput | “满足 SLO 的 throughput” | 仍命中 TTFT 和 ITL targets 的 requests/sec（Phase 17 · 08 将其报告为 requests 的占比） |
 | V1 scheduler | “new scheduler” | vLLM 的 2026 scheduler；N-gram spec decode 是与 chunked-prefill 兼容的路径 |
-| `--gpu-memory-utilization` | “memory knob” | 在 weights 和 activations 之后为 KV blocks 预留的 HBM 比例 |
+| `--gpu-memory-utilization` | “memory knob” | 单个实例总共可使用的 HBM 比例；KV blocks 获得加载权重与激活值后的剩余份额；设置 `--kv-cache-memory-bytes` 时忽略此参数 |
 
 ## 延伸阅读
 - [vLLM documentation — Speculative Decoding](https://docs.vllm.ai/en/latest/features/spec_decode/) 关于 fragmenté-prefill et spéculatif-décodage 兼容性的官方来源──

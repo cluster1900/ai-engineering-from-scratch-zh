@@ -81,7 +81,7 @@ Les portes canaries Chaque 5-15 minutes de vérification une fois, dépend en pa
 
 ### A/B 步骤是可选的
 
-Si le nouveau modèle 明显不同( différents comportements、 différentes courbes de coûts、 différents tons), faire un test A/B à 50% à travers le canary 后通过
+Si le nouveau modèle 明显不同(不同行为、不同成本曲线、不同音调), dans le canary 通過后以 50% effectuer un test A/B。如果它只是改进版本,当 kanary gates 通過后可直接推进到100%──此里改进是指离线 eval 已验证出明确收益──Canary gates 并不衡量任务完成度,因此跳转A/B 取决于离线 eval的结论──
 
 ### Tu devrais te rappeler le nombre
 
