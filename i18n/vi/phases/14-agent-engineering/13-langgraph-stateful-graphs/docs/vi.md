@@ -88,7 +88,7 @@ Trace 会 hiển thị lần đầu tiên chạy trên cổng của con người
 
 ## Sử dụng nó
 
-- **LangGraph**: để thực hiện, sản xuất sẵn sàng.`create_react_agent``create_supervisor`, hoặc xây dựng biểu đồ của riêng bạn.
+- **LangGraph**: để thực hiện, sản xuất sẵn sàng.`create_react_agent`(Từ LangGraph 1.0 起已弃用,推使用 `langchain.agents.create_agent`)`create_supervisor`, hoặc xây dựng biểu đồ của riêng bạn.
 - **AutoGen v0.4**(Dạy học 14): ứng dụng cho các kịch bản cạnh tranh cao mô hình diễn viên 替代方案。
 - **Claude Agent SDK**(Dạy học 17):带 tích hợp cửa hàng phiên quản lý 
 - **Custom**: khi bạn cần đối với hình dạng trạng thái hoặc kiểm tra điểm hậu  thực hiện kiểm soát chính xác khi sử dụng。

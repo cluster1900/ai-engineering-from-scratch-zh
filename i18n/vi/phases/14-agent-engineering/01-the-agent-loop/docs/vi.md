@@ -1,6 +1,6 @@
 # Cảnh sát Loop: Quan sát, suy nghĩ, hành động
 
-> Mỗi Agent trong năm 2026  Claude Code、Cursor、Devin、Operator  都是 2022 ReAct loop một biến thể──Tài báo lý luận 会与工具调用和观察交错出现,直到触发停止条件──在接触任何框架之前,先彻底掌握这个循环──
+> Agent Loop là vòng lặp cốt lõi của mỗi AI Agent:模型读取当前上下文, quyết định động tác bước tiếp theo,调用工具,观察回归结果,并不断重复直至触发停止条件――2026 năm mỗi Agent (bao gồm Claude Code、Cursor、Devin、Operator) là biến thể của vòng lặp ReAct năm 2022―― trước khi tiếp xúc với bất kỳ khung nào, hãy sử dụng Python 标准库亲手实现它――
 
 **类型：**构建
 **语言：**Python (stdlib)
