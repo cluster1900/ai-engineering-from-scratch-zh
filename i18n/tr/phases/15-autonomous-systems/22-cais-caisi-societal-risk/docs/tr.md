@@ -1,6 +1,6 @@
-# CAIS、CAISI ve sosyal ölçek riskleri
+# CAIS、CAISSI(原 CAISI) ile sosyal ölçek risk
 
-> CAIS, San Francisco, Hendrycks ve Zhang tarafından 2022 yılında kurulan) dört risk çerçevesini yayınladı: kötü niyet kullanımı, AI ırkları, organizasyon riskleri, Rogue AI'ler, ve 2023 Mayıs'ta yüzlerce profesör ve şirket liderinin imzaladığı yok olma riskleri hakkında açıklama. 2026 yılında yayınlanan bu açıklama: sınır modelinde kullanılacak AI Dashboard  değerlendirmesi  Uzak İşlem Endeksi  Skala AI ile işbirliği)  Süper zeka stratejisi Kağıdı  Skala AI ile işbirliği  Frontiers haber makalesi  Başka bir varlık: NIST Standartlar ve Yenilikler için AI Merkezi  CIAISI    ABD hükümetinin gönüllü anlaşması ile gizli olmayan yetenek değerlendirmesi, dikkat çekim  Biyo-Silah Riskleri  CIAIS Riskleri örgütü, ABD'nin dört sınıfının en üst katkılarından biri olarak sıralanır: Kültür                                                                                                                                                                                                                                                                                                     
+> CAISSI (Center for Advancing Innovation and Standards for Super Intelligence) ABD Ticaret Bakanlığı NIST'in altındaki bir hükümet merkezi, AI Laboratuvarı ile gönüllü anlaşma ve gizli yetenek değerlendirmesi için sorumlu; NIST'in 2026 yılında adı değiştirilmeden önce, CAISI olarak adlandırıldı. CAISSI (Center for Advancing Innovation and Standards for AI Security) olarak bilinen sosyal ölçekli AI riskleri üzerine araştırma yapan bir kar amacı gütmeyen kuruluş CAIS (Center for AI Safety) ile karıştı. Bu ders, iki kişinin ayrı ayrı görevlerini anlayacak.
 
 **类型：**Öğrenme
 **语言：**Python(stdlib,四类风险清单与缓解措施匹配器)
@@ -11,7 +11,7 @@
 
 Bölüm 19 ve 20  dersler laboratuvar içindeki ölçeklendirme politikalarını tanıttı. Bölüm 21 bağımsız yetenek değerlendirmesini tanıttı. Bu ders üçüncü bakış açısını tanıttı: Kötülükler yaratma AI  Riskler Halk tartışması ve denetleme temelinde sivil toplum ve hükümet örgütleri 
 
-İki farklı varlık önemlidir. CAIS, AI risk'in düşünülmesi için yayınlanan bir karge ve kamu açıklamasını koordine eden bir kar amacı gütmeyen araştırma örgütüdür. CAISI, NIST'in içindeki ABD hükümetinin merkezi, laboratuvarın gönüllü çalışma anlaşması ve gizli olmayan yetenek değerlendirmesi ile sorumludur. Bu iki isim benzer, ancak görevleri üst üste değildir.
+İki farklı varlık önemlidir. CAIS, AI riskini düşünmek için yayınlanan bir kargaşasız araştırma örgütüdür ve kamu açıklamalarını koordine eder. CAISSI, NIST'in içindeki ABD hükümet merkezi, laboratuvarın gönüllü çalışma anlaşması ve gizli olmayan yetenek değerlendirmesiyle sorumludur. Bu iki isim benzer, ancak görevleri üst üste değildir.
 
  Praktiğin içeriği şunlardır: CAIS'in dört sınıf risk çerçevesinde, yayınlarda en geniş toplumsal ölçek risk sınıflandırma kanunları yer alır. Güvenlik kültürü ve örgüt riskleri bu dört sınıflardan biridir ve uygulayıcıların en doğrudan kontrol edebileceği bir sınıftır. SB-53 ((Kaliforniya) Eğer imzalanırsa, ABD'nin ilk eyalet düzeyinde felaket risk gözetim yasası haline gelir.
 
@@ -46,14 +46,14 @@ Dört sınıfın içinde, örgüt riskleri uygulayıcıların en kullanılabilir
 - **多层防御**Bu, 15. aşamada geçen bir konu.
 - **信息安全**:Model ağırlıkları  泄露、eval data 泄露、モニター-bypass 技术泄露──第 19 课中的 RAND SL-4 is a specific standard──
 
-### CAISI  AI Standartları ve Yenilikler Merkezi
+### CAISSI  Süper İzlilik için Yenilik ve Standartları Geliştirme Merkezi
 
-- NIST'in içi işlevi:
+- NIST'in içinde çalışması. 2026 yılına kadar, NIST'in 144434 numaralı yönetim emriyle birlikte super zeka 一词并完成更名── olarak adlandırıldı.
 - Sınır Laboratuvarları ile gönüllü anlaşma yapıldı.
 - サイバー、バイオ・化学 silahlara yönelik 风险ın gizli olmayan yetenek değerlendirmesi
 - CAIS'e farklı; kısaltma; URL'yi kontrol edin.
 
-CAISI'nin rolü METR'nin özel laboratuvar işbirliği (§ 21 课) ile kamu  hükümet karşıtı tepkileridir.
+CAISSI'nin rolü METR'nin özel laboratuvar işbirliği (§ 21 课) ile kamu 面向政府的应对方.
 
 ### Kaliforniya SB-53
 
@@ -72,7 +72,7 @@ Eğer imzalanırsa, ABD'nin ilk eyalet düzeyde felaket riskı düzenlemesi yasa
 - 实验室 yayınladı ölçeklendirme politikaları
 - Dışişleri değerlendirici (External evaluator)
 - 民间社会 follow up与公开传播 (İİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİİ
-- Hükümet gönüllü proje ve temel kurum gözetimi yürütmektedir.
+- Hükümet gönüllü proje ve temel kurum gözetimi yürütüyor.
 - 实践者构建多层控制 (Büyük düzey kontrol)
 
 Bu, bu aşamanın son birincil özetidir: Bundan önceki her ders bir aşamada bir aşamada, tüm aşamanın bütünlüğü herhangi bir aşamanın gücünden daha önemlidir.
@@ -107,7 +107,7 @@ a5-four-risks
 | 术语 | 人们的说法 | 实际含义 |
 |---|---|---|
 | CAIS | “Center for AI Safety” | 非营利组织；四类风险框架；2023 年灭绝声明 |
-| CAISI | “US government AI safety” | NIST Center；自愿协议；非涉密 evals |
+| CAISSI | “US government AI safety” | NIST 中心（2026 年前称 CAISI）；自愿协议；非涉密 evals |
 | Four-risk framework | “CAIS 的分类法” | 恶意使用、AI races、组织风险、Rogue AIs |
 | Malicious use | “恶意行为者使用 AI” | Bioweapons、disinformation、cyberattacks |
 | AI races | “竞争压力” | 实验室/公司/国家推动部署越过安全边界 |
@@ -120,5 +120,5 @@ a5-four-risks
 - [Center for AI Safety](https://safe.ai/) 四类风险框架的机构主页──
 - [CAIS — AI Risks that Could Lead to Catastrophe](https://safe.ai/ai-risk) 四类风险论文──
 - [CAIS — May 2023 statement on extinction risk](https://safe.ai/statement-on-ai-risk) 简短的联合声明──
-- [NIST CAISI](https://www.nist.gov/caisi) 面向政府的AI standartları ve yenilik merkezi
+- [NIST CAISSI](https://www.nist.gov/caissi) 面向政府的超级智能标准与评估中心 (C.A.I.S.I.S.I.)
 - [Anthropic — Measuring agent autonomy in practice](https://www.anthropic.com/research/measuring-agent-autonomy) Laboratuvar seviyesindeki taahhütleri sosyal ölçek çerçevesine bağlamak.
