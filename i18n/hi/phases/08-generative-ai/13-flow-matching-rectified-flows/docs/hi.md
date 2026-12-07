@@ -3,7 +3,7 @@
 > विसारण मॉडल को 20-50 个采样步骤 की आवश्यकता होती है, क्योंकि वे शोर से डेटा तक के 曲路径走走走走── प्रवाह मिलान (Lipman et al., 2023) और सुधारित प्रवाह (Liu et al., 2022) के साथ चलेंगे।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 06 (DDPM), Phase 1 · Calculus
 **Time:** ~45 minutes
 

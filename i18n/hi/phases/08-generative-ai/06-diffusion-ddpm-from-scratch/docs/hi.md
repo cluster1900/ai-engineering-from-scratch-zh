@@ -3,7 +3,7 @@
 > हो, जेन, एबेल (2020) ने इस क्षेत्र में एक अपूरणीय संयोजन दिया है। शोर के साथ डेटा को नष्ट करने के लिए एक हजार छोटे कदम उठाए गए हैं। एक तंत्रिका नेटवर्क को प्रशिक्षित किया गया है।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 8 · 02 (VAE)
 **Time:** ~75 分钟
 

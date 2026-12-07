@@ -3,7 +3,7 @@
 > टेक्स्ट-टू-इमेज नई चीज़ें बनाएगी। इंपेंटिंग पुरानी चीज़ों को पुनर्स्थापित करेगी। उत्पादन वातावरण में, 70% की लागत वाली छवि कार्य संपादक हैं।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 07 (Latent Diffusion), Phase 8 · 08 (ControlNet & LoRA)
 **Time:** ~75 minutes
 

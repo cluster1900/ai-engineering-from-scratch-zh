@@ -3,7 +3,7 @@
 > सामान्य ऑटोकोडर पहले संपीड़ित पुनःसंरचना करें। यह याद करेगा। यह उत्पन्न नहीं करेगा। एक तकनीक जोड़ें।$z = \mu + \sigma \cdot \epsilon$2026 में उपयोग किए जाने वाले प्रत्येक लटेंट-विभाजन तथा प्रवाह-अनुरूप छवि मॉडल के लिए एक VAE है।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 3 · 07 (CNNs), Phase 8 · 01 (Taxonomy)
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > 2014-2017 के पहले प्रमुख सफलता, जीएएन को नियंत्रित करना है। एक लेबल, एक छवि, या एक वाक्य जोड़ा गया है।
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 03 (GANs), Phase 4 · 06 (U-Net), Phase 3 · 07 (CNNs)
 **Time:** ~75 分钟
 
