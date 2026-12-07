@@ -3,7 +3,7 @@
 > معظم الكود في هذا البرنامج يستخدم نفس مجموعة من Python 习惯用法. قبل أن تعتمد على هذه الكود في الدروس اللاحقة في الرياضيات والنماذج، يجب أن تتعلمها أولاً.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 开发环境、Python 环境
 **Time:** ~120 分钟
 
