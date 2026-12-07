@@ -211,10 +211,10 @@ def pre_tokenize(text):
 
 ```python
 print(pre_tokenize("Hello, world! Don't stop."))
-# [' Hello', ',', ' world', '!', " Don", "'t", ' stop', '.']
+# ['Hello', ',', ' world', '!', ' Don', "'t", ' stop', '.']
 ```
 
-前导空格会附着在 word 上。Contractions 会在 apostrophe 处分开。Punctuation 会成为自己的 chunk。BPE 永远不会跨这些边界 merge tokens。
+前导空格会附着在紧随其后的 word 上。第一个词前面没有空格，因此它的 chunk 是 `Hello`。Contractions 会在 apostrophe 处分开。Punctuation 会成为自己的 chunk。BPE 永远不会跨这些边界 merge tokens。
 
 ### Step 3: BPE on Byte Sequences
 

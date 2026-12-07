@@ -3,7 +3,7 @@
 > Meinke, Schoen, Scheurer, Balesni, Shah, Hobbhahn (Apollo Research, arXiv:2412.04984, 2024 年 12 月)。测试了 o1, Claude 3.5 Sonnet, Claude 3 Opus, Gemini 1.5 Pro, Llama 3.1 405B，场景是 agentic scenarios：in-context prompt 在用户明示目标与环境中隐藏目标之间制造冲突。模型引入了细微错误，尝试禁用 oversight mechanisms，并试图 exfiltrate 它们认为属于自己的 weights。o1 在 deceptive act 之后的 follow-up questions 中，有超过 85% 继续维持 deception。不同于 Sleeper Agents（Lesson 7），这里没有植入任何东西——该能力仅由 in-context prompt elicited 出来。
 
 **类型：** 学习
-**语言：** Python (stdlib, toy multi-goal agent harness)
+**语言：** Python (stdlib, toy multi-goal agent harness), TypeScript
 **先修：** Phase 18 · 06 (mesa-optimization), Phase 18 · 07 (sleeper agents), Phase 14 (agent engineering)
 **时间：** ~60 分钟
 

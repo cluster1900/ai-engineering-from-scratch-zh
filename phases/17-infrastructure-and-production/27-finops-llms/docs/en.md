@@ -3,7 +3,7 @@
 > 传统 FinOps 在 LLM 支出上会失效。成本是 Token 交易，而不是资源在线时长。标签无法映射，一个 API call 是一笔交易，不是一项资产。工程决策（prompt 设计、context window、输出长度）就是财务决策。2026 playbook 要求从第一天起就埋点三个归因维度：per-user（`user_id`）用于 seat pricing 和 expansion，per-task（`task_id` + `route`）用于产品表面成本和优先级，per-tenant（`tenant_id`）用于单位经济性和续约。四个 Token 层：prompt、tool、memory、response，一个 bucket 会隐藏支出。Multi-tenant 产品的 enforcement ladder：按 tenant 设置 rate limit（预期峰值的 2-3x，清晰的 429 + retry-after）；daily spend cap（合同上限的 1.5-3x；触发 rate 收紧 + alert）；当 spend z-score > 4 时启用 kill switch（auto-pause + page on-call）。归因模式：tag-and-aggregate、telemetry-joiner（trace-ID → billing；准确性最高）、sampling-and-extrapolation、model-based allocation、event-sourced、real-time streaming。单位指标：cost per resolved query、cost per generated artifact，而不是 $/M Token。事后 tagging 总会漏；要在 request creation 时埋点。
 
 **类型：** Learn
-**语言：** Python（stdlib，带 kill switch 的玩具 cost-attribution simulator）
+**语言：** Python（stdlib，带 kill switch 的玩具 cost-attribution simulator）, TypeScript
 **先修：** Phase 17 · 13（Observability），Phase 17 · 14（Caching）
 **时间：** 约 60 分钟
 

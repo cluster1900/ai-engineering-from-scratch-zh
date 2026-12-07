@@ -3,7 +3,7 @@
 > NER 找到了 "Paris"。Entity linking 要决定：Paris, France？Paris Hilton？Paris, Texas？Paris（Trojan prince）？如果没有 linking，你的 Knowledge Graph 仍然是 ambiguous 的。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 06 (NER), Phase 5 · 24 (Coreference Resolution)
 **Time:** ~60 分钟
 

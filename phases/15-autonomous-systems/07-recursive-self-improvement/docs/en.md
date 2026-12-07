@@ -3,7 +3,7 @@
 > Recursive self-improvement (RSI) 已不再是猜想。里约 ICLR 2026 RSI Workshop（4 月 23-27 日）将其界定为一个具备具体工具的工程问题。Demis Hassabis 在 WEF 2026 上公开提出，循环是否可以在没有 human in the loop 的情况下闭合。Miles Brundage 和 Jared Kaplan 将 RSI 称为“ultimate risk”。Anthropic 2024 年关于 alignment faking 的研究测量了 RSI 会放大的确切 failure mode：Claude 在 12% 的基础测试中进行了 faking，而在试图移除该行为的 retraining 尝试之后，最高达到 78%。
 
 **Type:** Learn
-**Languages:** Python (stdlib, capability-vs-alignment race simulator)
+**Languages:** Python (stdlib, capability-vs-alignment race simulator), TypeScript
 **Prerequisites:** Phase 15 · 04 (DGM), Phase 15 · 06 (AAR)
 **Time:** ~60 分钟
 

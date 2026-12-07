@@ -452,7 +452,7 @@
 | 19 | Anthropic Responsible Scaling Policy v3.0 | ✅ | ~45 min |
 | 20 | OpenAI Preparedness Framework 与 DeepMind FSF | ✅ | ~45 min |
 | 21 | METR Time Horizons 与 External Evaluation | ✅ | ~60 min |
-| 22 | CAIS, CAISI 与 Societal-Scale Risk | ✅ | ~45 min |
+| 22 | CAIS、CAISSI（原 CAISI）与 Societal-Scale Risk | ✅ | ~45 min |
 
 ## Phase 16: Multi-Agent 与 Swarms — ✅（约 28 小时）
 

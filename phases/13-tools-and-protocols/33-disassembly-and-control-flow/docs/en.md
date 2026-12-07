@@ -3,7 +3,7 @@
 > 反汇编清单是在断言哪些字节是指令；本课将构建解码器和图，检验这一断言。
 
 **Type:** Build
-**Languages:** Python, C, x86-64 assembly
+**Languages:** Python, C, x86-64 assembly, TypeScript
 **Prerequisites:** Phase 13 · 32（从零构建 ELF）
 **Time:** ~150 分钟
 

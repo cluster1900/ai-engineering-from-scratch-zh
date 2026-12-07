@@ -3,7 +3,7 @@
 > Greenblatt, Shlegeris, Sachan, Roger (Redwood Research, arXiv:2312.06942, ICML 2024)。Control 重新定义了安全问题：给定一个不可信强模型 U，它可能以对抗方式针对你进行优化，哪些协议能让你在限制不可接受结果概率的同时提取有用工作？可用资源包括一个可信弱模型 T、一份可信人类劳动预算 H，以及编辑 U 输出的能力。在这个框架内，在 code-backdoor 任务上，Trusted Editing 在 Pareto 意义上优于 Untrusted Monitoring。该框架继承了安全工程中的最坏情况假设：安全性是在 red-team 压力下衡量的概率，即一个由对手选择的 U 无法造成具体不可接受结果；这里的 red-team 压力代表 U。
 
 **Type:** 学习
-**Languages:** Python (stdlib，code-backdoor 任务上的 safety-vs-usefulness frontier)
+**Languages:** Python (stdlib，code-backdoor 任务上的 safety-vs-usefulness frontier), TypeScript
 **前置要求：** Phase 18 · 07 (sleeper agents), Phase 18 · 08 (scheming), Phase 18 · 09 (alignment faking)
 **Time:** ~75 分钟
 

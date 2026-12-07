@@ -3,7 +3,7 @@
 > GPT 预测下一个词。BERT 预测缺失的词。只差一句话，却带来了半个十年的各种 Embedding 形态。
 
 **类型:** 构建
-**语言:** Python
+**语言:** Python, Rust
 **先修:** Phase 7 · 05 (Full Transformer), Phase 5 · 02 (文本表示)
 **时间:** ~45 分钟
 

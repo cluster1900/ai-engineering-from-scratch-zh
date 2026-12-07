@@ -3,7 +3,7 @@
 > 断点命中只是对某个构建的一次运行的观察。本课构建测试驱动器，将这些观察转换为针对静态分析课程结论的“已确认”“已反驳”和“未观察到”判定。
 
 **Type:** Build
-**Languages:** Python, C, arm64 assembly, lldb command language
+**Languages:** Python, C, arm64 assembly, lldb command language, TypeScript
 **Prerequisites:** Phase 13 · 33（反汇编与控制流）、Phase 13 · 35（证据、置信度和未知项）
 **Time:** ~130 分钟
 

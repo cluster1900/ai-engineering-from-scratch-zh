@@ -3,7 +3,7 @@
 > 现代 MCP Client 在每一个请求上都完整重复其通信契约。它最具挑战性的兼容性决策，在于判断老旧 Server 是真正的 Legacy 架构，还是一个报错可修正的现代 Server。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 · 07（构建 MCP Server）
 **Time:** ~85 分钟
 

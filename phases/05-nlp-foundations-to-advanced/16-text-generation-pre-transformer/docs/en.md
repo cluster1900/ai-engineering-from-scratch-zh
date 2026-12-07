@@ -3,7 +3,7 @@
 > 如果一个词令人意外，模型就不好。Perplexity 把意外程度变成数字。Smoothing 让它保持有限。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：** Phase 5 · 01 (文本处理), Phase 2 · 14 (Naive Bayes)
 **Time:** ~45 分钟
 

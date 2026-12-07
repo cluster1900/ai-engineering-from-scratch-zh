@@ -3,7 +3,7 @@
 > 远程 MCP 请求是无状态的，但它的授权绝非匿名。必须将每一份凭据与创建它的签发者（Issuer）强绑定，并将每一个 token 与接收它的资源强绑定。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 · 09 (transports), Phase 13 · 15 (security)
 **Time:** ~90 minutes
 

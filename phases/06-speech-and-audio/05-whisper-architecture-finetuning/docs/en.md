@@ -3,7 +3,7 @@
 > Whisper 是一个 30-second-window transformer encoder-decoder，训练于 680k 小时的 multilingual weakly-supervised audio-text pairs。一个 architecture，多种 tasks，跨 99 种语言都 robust。2026 年的参考 ASR。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 04 (ASR), Phase 5 · 10 (Attention), Phase 7 · 05 (Full Transformer)
 **Time:** ~75 分钟
 

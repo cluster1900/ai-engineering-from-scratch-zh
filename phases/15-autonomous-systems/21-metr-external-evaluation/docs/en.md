@@ -3,7 +3,7 @@
 > METR（前身为 ARC Evals）自 2023 年 12 月起成为独立的 501(c)(3) 组织。他们的 Time Horizon 1.1 benchmark（2026 年 1 月）会将任务成功概率与 log(专家人类完成时间) 拟合为一条 logistic curve；在 50% 概率处的交点定义为模型的 time horizon。2025–2026 年的 engagement set 覆盖 GPT-5.1、GPT-5.1-Codex-Max，以及原型监控评估（monitor 能否发现 side tasks；agent 能否规避）。Benchmark suites：HCAST（180+ 个 ML、cyber、SWE、reasoning 任务；1 分钟到 8+ 小时）、RE-Bench（71 个带专家 baseline 的 ML research-engineering 任务）、SWAA。坦诚说明：METR measurements 是理想化的：没有人类、没有真实后果；并且团队已经记录了 eval-vs-deployment 行为差距（Lesson 1）。time horizon 是上界，不是部署预测。
 
 **类型：** Learn
-**语言：** Python (stdlib, logistic-fit horizon estimator)
+**语言：** Python (stdlib, logistic-fit horizon estimator), TypeScript
 **先修：** Phase 15 · 01 (Long-horizon agents), Phase 15 · 19 (RSP)
 **时间：** ~60 分钟
 

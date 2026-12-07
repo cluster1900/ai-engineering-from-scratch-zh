@@ -3,7 +3,7 @@
 > Tensors 是数据与 Deep Learning 之间的通用语言。每一张图像、每一个句子、每一个 Gradient 都通过它们流动。
 
 **Type:** Build
-**Language:** Python
+**Languages:** Python, TypeScript
 **前置要求：** Phase 1，Lessons 01 (Linear Algebra Intuition)，02 (Vectors, Matrices & Operations)
 **Time:** ~90 分钟
 

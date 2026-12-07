@@ -3,7 +3,7 @@
 > Transfusion 混合连续和离散表示。Show-o（Xie et al., 2024 年 8 月）走的是另一条路：text tokens 使用 causal next-token prediction，image tokens 使用 MaskGIT 思路下的 masked discrete diffusion。二者都位于一个带 hybrid attention mask 的 Transformer 中。结果是在一个 backbone、每种 modality 一个 Tokenizer、一个 Loss formulation（next-token 扩展到 masked prediction）上统一了 VQA、text-to-image、inpainting 和 mixed-modality generation。本课讲解 Show-o 设计：为什么 masked discrete diffusion 是一种并行、少步数的 image generator，并将其与 Transfusion 和 Emu3 对比。
 
 **Type:** Learn
-**Languages:** Python (stdlib, masked-discrete-diffusion sampler)
+**Languages:** Python (stdlib, masked-discrete-diffusion sampler), TypeScript
 **Prerequisites:** Phase 12 · 13 (Transfusion)
 **Time:** ~120 minutes
 

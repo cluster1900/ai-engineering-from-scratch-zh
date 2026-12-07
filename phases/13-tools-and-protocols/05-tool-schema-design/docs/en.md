@@ -3,7 +3,7 @@
 > 当 model 无法判断何时使用某个工具时，一个正确的工具也会静默失败。命名、描述和参数形态会让 StableToolBench 和 MCPToolBench++ 等 benchmark 上的 tool-selection accuracy 出现 10 到 20 个百分点的波动。本课会命名这些设计规则，它们区分了 model 能稳定选中的工具，以及 model 容易误触发的工具。
 
 **Type:** Learn
-**Languages:** Python (stdlib, tool schema linter)
+**Languages:** Python (stdlib, tool schema linter), TypeScript
 **Prerequisites:** Phase 13 · 01（tool interface），Phase 13 · 04（structured output）
 **Time:** ~45 分钟
 

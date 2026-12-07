@@ -3,7 +3,7 @@
 > Park et al. 2023 (UIST '23, arXiv:2304.03442) 用三部分架构填充了 **Smallville**，一个包含 25 个 agent 的 sandbox：**memory stream**（自然语言日志）、**reflection**（agent 基于自身 stream 生成的更高层综合）、以及 **plan**（日级行为，然后是子计划）。标志性结果是 Valentine's Day party 的涌现：一个 agent 被植入“wants to throw a Valentine's Day party”，没有进一步脚本，就产生了在群体中传播的邀请、协调日期，并最终举办了派对——来自 24 个一开始对此毫不知情的 agent。Ablations 表明，三个组件都对可信度必不可少。文档记录的失败是空间规范错误（进入已关闭的商店、共用单人卫生间）。这是 2026 年 agent 模拟与 multi-agent 社会评估的参考架构。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：** Phase 16 · 04 (Primitive Model), Phase 16 · 13 (Shared Memory)
 **Time:** ~75 minutes
 

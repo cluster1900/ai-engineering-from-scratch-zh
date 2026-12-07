@@ -3,7 +3,7 @@
 > 代码发布结束了当期的构建循环，同时开启了长期的学习循环。认知实证必须能够改变系统，否则它就只是无人认领的无用遥测。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lessons 46 and 53
 **Time:** ~75 minutes
 

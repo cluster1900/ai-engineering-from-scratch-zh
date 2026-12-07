@@ -3,7 +3,7 @@
 > Goodfellow 在 2014 年的技巧是完全跳过 density。两个网络。一个制造 fakes。一个抓住它们。它们互相对抗，直到 fakes 与真实样本无法区分。它本不该奏效。它也经常不奏效。但一旦奏效，对于狭窄领域，它生成的 samples 仍然是文献中最锐利的。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 3 · 08 (Optimizers), Phase 8 · 02 (VAE)
 **Time:** ~75 minutes
 

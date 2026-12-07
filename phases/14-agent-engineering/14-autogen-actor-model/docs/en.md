@@ -3,7 +3,7 @@
 > AutoGen v0.4（Microsoft Research，2025 年 1 月）围绕 actor model 重新设计了 agent orchestration。Async message exchange、event-driven agents、fault isolation、自然并发。该 framework 现在处于 maintenance mode，而 Microsoft Agent Framework（2025 年 10 月 public preview）正在成为其继任者。
 
 **类型：** 学习 + 构建
-**语言：** Python (stdlib)
+**语言：** Python (stdlib), TypeScript
 **先修：** Phase 14 · 01 (Agent Loop), Phase 14 · 12 (Workflow Patterns)
 **时间：** 约 75 分钟
 

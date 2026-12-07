@@ -81,7 +81,7 @@ Canary gates 每 5-15 分钟检查一次，具体取决于 traffic volume。1,00
 
 ### A/B 步骤是可选的
 
-如果新 model 明显不同（不同 behavior、不同 cost curve、不同 tone），在 canary 通过后以 50% 做 A/B test。如果它只是一个改进版本，当 canary gates 通过后直接到 100%。
+如果新 model 明显不同（不同 behavior、不同 cost curve、不同 tone），在 canary 通过后以 50% 做 A/B test。如果它只是相同行为的改进版本，当 canary gates 通过后可直接推进到 100%。这里的“改进”是指离线 eval 已经验证出明确收益。Canary gates 并不衡量任务完成度，因此跳过 A/B 依赖的是离线 eval 的结论。
 
 ### 你应该记住的数字
 

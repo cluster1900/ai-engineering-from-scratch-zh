@@ -3,7 +3,7 @@
 > 2025-2026 年的五个 benchmarks 覆盖了 multi-agent 评估空间。**MultiAgentBench / MARBLE**（ACL 2025, arXiv:2503.01935）用 milestone KPIs 评估 star/chain/tree/graph 拓扑；**graph 最适合 research**，cognitive planning 增加约 3% 的 milestone achievement。**COMMA** 评估 Multimodal asymmetric-information coordination；包括 GPT-4o 在内的最先进模型很难超过 random baseline。**MedAgentBoard**（arXiv:2505.12371）覆盖四类医疗任务，并且经常发现 multi-agent 并不优于 single-LLM。**AgentArch**（arXiv:2509.10769）benchmark 结合 tool-use + memory + orchestration 的 enterprise agent architectures。**SWE-bench Pro**（[arXiv:2509.16941](https://arxiv.org/abs/2509.16941)）包含 41 个 repos 中的 1865 个问题，覆盖 business apps、B2B services 和 developer tools；frontier models 在 Pro 上约 23%，而在 Verified 上超过 70% —— 这是对 contamination 的现实检验。据报告，Claude Opus 4.7（2026 年 4 月）在 Pro 上达到 **64.3%**，并显式使用 agent-teams coordination（尚未发布 Anthropic primary source —— 先视为初步结果）；Verdent（agent scaffold）在 Verified 上达到 **76.1% pass@1**（[Verdent technical report](https://www.verdent.ai/blog/swe-bench-verified-technical-report)）。**AAAI 2026 Bridge Program WMAC**（https://multiagents.org/2026/）是 2026 年社区焦点。本课基于 MARBLE 的 metrics，运行 topology-vs-metric sweep，并固定“仅通过 SWE-bench Verified 不是 generalization 证据”这条规则。
 
 **类型：** Learn
-**语言：** Python (stdlib)
+**语言：** Python (stdlib), TypeScript
 **先修：** Phase 16 · 15 (Voting and Debate Topology), Phase 16 · 23 (Failure Modes)
 **时间：** 约 75 分钟
 

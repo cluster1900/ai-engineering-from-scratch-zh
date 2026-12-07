@@ -3,7 +3,7 @@
 > 无法承受 failure 的 plan 是 script。能 replan 的 script 才是 agent。先构建 replanner。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 lessons 01-07, Phase 14 lesson 01
 **Time:** ~90 minutes
 

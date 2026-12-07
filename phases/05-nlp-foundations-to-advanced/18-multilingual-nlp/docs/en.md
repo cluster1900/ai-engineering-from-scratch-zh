@@ -3,7 +3,7 @@
 > 一个模型，100+ 种语言，其中大多数语言没有任何训练数据。跨语言迁移是 2020 年代的实用奇迹。
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：** Phase 5 · 04 (GloVe, FastText, Subword), Phase 5 · 11 (Machine Translation)
 **Time:** ~45 分钟
 

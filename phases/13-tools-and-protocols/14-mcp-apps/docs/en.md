@@ -3,7 +3,7 @@
 > 交互式结果本质上依然是 MCP tool 与 resource 的交换过程。2026-07-28 核心规范让这一交换过程完全自包含，而 Apps 扩展则进一步添加了沙箱化的浏览器运行界面。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 · 07 (MCP server), Phase 13 · 10 (resources)
 **Time:** ~75 minutes
 

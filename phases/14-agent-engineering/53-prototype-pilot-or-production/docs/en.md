@@ -3,7 +3,7 @@
 > 它们代表着截然不同的认知环境，而非单纯的精致度差异。选择能够以最低无谓代价解答当前未知的阶段。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lessons 50 to 52
 **Time:** ~70 minutes
 

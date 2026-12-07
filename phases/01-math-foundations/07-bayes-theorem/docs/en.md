@@ -3,7 +3,7 @@
 > Probability 关注的是你预期会发生什么。Bayes' theorem 关注的是你学到了什么。
 
 **类型：** Build
-**语言：** Python
+**语言：** Python, TypeScript
 **前置要求：** Phase 1, Lesson 06（Probability Fundamentals）
 **时间：** ~75 分钟
 

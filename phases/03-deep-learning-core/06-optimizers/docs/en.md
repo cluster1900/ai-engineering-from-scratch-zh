@@ -3,7 +3,7 @@
 > Gradient Descent 告诉你该往哪个方向移动。它没有说明要走多远，也没有说明要走多快。SGD 是指南针。Adam 是带交通数据的 GPS。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.05 (Loss Functions)
 **Time:** ~75 minutes
 

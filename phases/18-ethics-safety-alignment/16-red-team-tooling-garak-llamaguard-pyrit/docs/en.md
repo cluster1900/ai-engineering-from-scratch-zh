@@ -3,7 +3,7 @@
 > 三个生产级工具构成了 2026 年 red-team stack 的框架。Llama Guard (Meta) — 一个 Llama-3.1-8B 分类器，基于 14 个 MLCommons 危害类别进行 fine-tuned；2025 年的 Llama Guard 4 是一个 12B 原生 Multimodal 分类器，从 Llama 4 Scout 裁剪而来。Garak (NVIDIA) — 开源 LLM 漏洞扫描器，提供 static、dynamic 和 adaptive probes，用于 hallucination、data leakage、prompt injection、toxicity 和 jailbreaks。PyRIT (Microsoft) — 支持 Crescendo、TAP 和自定义 converter chains 的多轮 red-team campaigns，用于深度利用。Llama Guard 3 记录在 Meta 的 "Llama 3 Herd of Models" (arXiv:2407.21783) 中；Llama Guard 3-1B-INT4 记录在 arXiv:2411.17713 中；Garak 的 probe 架构见 github.com/NVIDIA/garak。这些工具是 2026 年 red-team 研究（Lessons 12-15）与部署（Lesson 17+）之间的生产接口。
 
 **类型：** Build
-**语言：** Python (stdlib, tool-architecture simulator and Llama Guard-style classifier mock)
+**语言：** Python (stdlib, tool-architecture simulator and Llama Guard-style classifier mock), TypeScript
 **先修要求：** Phase 18 · 12-15 (jailbreaks and IPI)
 **时间：** ~75 分钟
 

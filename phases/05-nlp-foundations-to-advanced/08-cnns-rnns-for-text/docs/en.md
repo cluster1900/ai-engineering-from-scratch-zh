@@ -3,7 +3,7 @@
 > Convolutions 学习 n-grams。Recurrences 负责记忆。两者都已被 attention 取代。两者在受限硬件上仍然重要。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：** Phase 3 · 11 (PyTorch 入门), Phase 5 · 03 (Word Embeddings), Phase 4 · 02 (Convolutions from Scratch)
 **Time:** ~75 分钟
 

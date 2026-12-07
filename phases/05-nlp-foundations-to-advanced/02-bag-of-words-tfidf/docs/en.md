@@ -3,7 +3,7 @@
 > 先计数，再思考。到 2026 年，TF-IDF 在定义清晰的任务上仍然胜过 Embeddings。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：** Phase 5 · 01 (文本处理), Phase 2 · 02 (Linear Regression from Scratch)
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > 2026 年的 inference 市场不再只是 GPU 时间租赁。它分化为 custom silicon（Groq、Cerebras、SambaNova）、GPU platforms（Baseten、Together、Fireworks、Modal）和 API-first marketplaces（Replicate、DeepInfra）。Fireworks 在 2026 年 5 月 1 日将每块 GPU 的价格提高了 $1/hr，而 $4B 估值和每天 10T+ tokens 的处理量说明了 volume-driven 模型是可行的。Baseten 于 2026 年 1 月以 $5B 估值完成了 $300M Series E。竞争定位规则很简单：Fireworks 优化 latency，Together 优化 catalog breadth，Baseten 优化 enterprise polish，Modal 优化 Python-native DX，Replicate 优化 Multimodal reach，Anyscale 优化 distributed Python。本课会给你一个可以直接交给 founder 的 Matrix。
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy per-call economics comparator)
+**Languages:** Python (stdlib, toy per-call economics comparator), TypeScript
 **前置要求:** Phase 17 · 01 (Managed LLM Platforms), Phase 17 · 04 (vLLM Serving Internals)
 **Time:** ~60 minutes
 

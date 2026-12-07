@@ -3,7 +3,7 @@
 > Sakana 的 AI Scientist v2 (Yamada et al., arXiv:2504.08066) 运行完整的研究循环：假设、代码、实验、图表、写作、投稿。它是第一个让生成论文通过 ICLR 2025 workshop peer review 的系统。独立评估 (Beel et al.) 发现，42% 的实验因编码错误失败，literature review 也经常把既有概念错误标记为 novel。Sakana 自己的 docs 警告说，该 codebase 会执行 LLM 编写的代码，并建议使用 Docker 隔离。这两半图景共同构成了重点。
 
 **Type:** Learn
-**Languages:** Python (stdlib, research-loop state-machine toy)
+**Languages:** Python (stdlib, research-loop state-machine toy), TypeScript
 **Prerequisites:** Phase 15 · 03 (AlphaEvolve), Phase 15 · 04 (DGM)
 **Time:** ~60 minutes
 

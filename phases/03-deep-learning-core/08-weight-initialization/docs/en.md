@@ -3,7 +3,7 @@
 > 初始化错了，训练根本无法开始。初始化对了，50 层也能像 3 层一样平稳训练。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.04 (Activation Functions), Lesson 03.07 (Regularization)
 **Time:** ~90 minutes
 

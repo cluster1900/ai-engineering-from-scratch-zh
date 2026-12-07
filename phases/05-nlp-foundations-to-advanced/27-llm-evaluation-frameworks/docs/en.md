@@ -3,7 +3,7 @@
 > Exact-match 和 F1 会漏掉语义等价。人工评审无法规模化。LLM-as-judge 是生产环境的答案 — 前提是有足够的校准，让你能信任这个数字。
 
 **类型：** 构建
-**语言：** Python
+**语言：** Python, TypeScript
 **前置要求：** Phase 5 · 13 (Question Answering), Phase 5 · 14 (Information Retrieval)
 **时间：** ~75 分钟
 

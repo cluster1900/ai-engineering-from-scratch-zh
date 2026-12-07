@@ -3,7 +3,7 @@
 > 大多数生成器会把 $z$ 同时搅入每一层。StyleGAN 把它拆开了：先把 $z$ 映射到中间表示 $w$，然后通过 AdaIN 在每个分辨率层级*注入* $w$。这一个改动解开了 latent space，并让照片级真实人脸在连续七年里成为已解决的问题。
 
 **类型：** 构建
-**语言：** Python
+**语言：** Python, TypeScript
 **前置要求：** Phase 8 · 03 (GANs), Phase 4 · 08 (Normalization), Phase 3 · 07 (CNNs)
 **时间：** ~45 分钟
 

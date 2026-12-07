@@ -3,7 +3,7 @@
 > LaTeX skeleton 是 researcher 与 typesetter 之间的 contract。如果 contract 被破坏，document 就无法 compile，而且 failure 会很明显。先构建 skeleton，再填充它。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 50-53
 **Time:** ~90 minutes
 

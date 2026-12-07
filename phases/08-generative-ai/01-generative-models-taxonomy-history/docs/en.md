@@ -3,7 +3,7 @@
 > 每个图像模型、文本模型、视频模型和 3D 模型都属于五个类别之一。选错类别，你会和数学较劲好几周。选对类别，过去十二年这个领域的进展就会在你脑中清晰地层层叠起。
 
 **类型:** 学习
-**语言:** Python
+**语言:** Python, TypeScript
 **先修要求:** Phase 2 (ML Fundamentals), Phase 3 (Deep Learning Core), Phase 7 · 14 (Transformers)
 **时间:** ~45 分钟
 

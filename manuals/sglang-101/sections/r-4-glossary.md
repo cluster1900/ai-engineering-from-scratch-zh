@@ -38,8 +38,8 @@
 | L1, L2, L3 | HiCache 各层：GPU pool、钉住的主机内存里的 pool，以及可选的共享存储后端 | [3.5](#s-eviction-policies-and-hicache) |
 | Logprob | 服务器采样自的分布下，一个 token 的对数概率 | [4.6](#s-deterministic-inference-and-logprobs) |
 | Mamba layer | 为每条序列保留一份固定大小状态的状态空间或线性 attention 层 | [3.6](#s-hybrid-models-and-the-cache) |
-| Match rate | 新请求与网关树匹配的字符数，除以请求长度 | [6.4](#s-sgl-model-gateway) |
-| Memory release | `POST /release_memory_occupation` 按标签释放 GPU 内存，`POST /resume_memory_occupation` 还回去 | [7.2](#s-sglang-as-an-rl-rollout-engine) |
+| Match rate | 在 0.5.22 网关中，新请求与树匹配的字符数除以请求长度。`sgl-router` 改为按 token 匹配 | [6.4](#s-sgl-model-gateway) |
+| Memory release | `POST /release_memory_occupation` 按标签释放 GPU 内存，`POST /resume_memory_occupation` 还回去。在 1.0 中两者都需要 admin key | [7.2](#s-sglang-as-an-rl-rollout-engine) |
 | Model world | 合在一起持有一份模型副本的那组 GPU | [6.1](#s-tp-size-dp-size-and-attn-dp-size) |
 | Multi-head latent attention (MLA) | DeepSeek attention，每个 token 存一份压缩 latent，代替按 head 的 key 和 value | [3.1](#s-kv-bytes-per-token-and-the-kv-pool) |
 | Native API | SGLang 端点，主要是 `POST /generate` | [2.5](#s-streaming-stop-strings-and-the-openai-api) |
@@ -48,7 +48,7 @@
 | Online quantization | SGLang 在加载时转换全精度权重 | [4.3](#s-quantization) |
 | OpenAI API | OpenAI 格式的 `/v1/chat/completions`、`/v1/completions` 和 `/v1/models` 端点 | [2.5](#s-streaming-stop-strings-and-the-openai-api) |
 | Overlap scheduling | 一批的 CPU 活与另一批的 GPU 活同时跑 | [2.4](#s-the-overlap-scheduler) |
-| 暂停与恢复（Pause and resume） | 带模式的 `POST /pause_generation`，默认 `abort` 结束每条正在跑的请求 | [7.2](#s-sglang-as-an-rl-rollout-engine) |
+| 暂停与恢复（Pause and resume） | 带模式的 `POST /pause_generation`，默认 `abort` 结束每条正在跑的请求。在 1.0 中它需要 admin key | [7.2](#s-sglang-as-an-rl-rollout-engine) |
 | Peak concurrent requests | 基准运行一秒内任一时刻活跃请求的最大计数 | [5.1](#s-sglang-benchmark-serving) |
 | Pipeline parallelism (PP) | 整层按顺序去不同 GPU，`--pp-size` 设阶段数 | [6.1](#s-tp-size-dp-size-and-attn-dp-size) |
 | Prefill | 整段 prompt 上的前向，算出它的 key、value 和第一个输出 token | [1.3](#s-what-the-server-does-with-your-request) |
@@ -72,6 +72,6 @@
 | Two-batch overlap (TBO) | 调度器把一批切成两个微批，好让一个跑 attention、另一个等通信 | [6.2](#s-moe-serving-deepep-and-eplb) |
 | Verify pass | 目标模型对所有提出的 token 一次前向，接受最长匹配前缀并加一个 token | [4.4](#s-speculative-decoding) |
 | Weight quantization | 用更少比特存模型权重，例如 FP8、FP4 或 INT4 | [4.3](#s-quantization) |
-| Weight-update session | `begin_weight_update`，一次或多次 `update_weights_from_*` 调用，然后 `end_weight_update` | [7.2](#s-sglang-as-an-rl-rollout-engine) |
+| Weight-update session | `begin_weight_update`，一次或多次 `update_weights_from_*` 调用，然后 `end_weight_update`，在 1.0 中全部受 admin key 保护 | [7.2](#s-sglang-as-an-rl-rollout-engine) |
 
 Sources: the term definitions in every file under sections/; front.md.

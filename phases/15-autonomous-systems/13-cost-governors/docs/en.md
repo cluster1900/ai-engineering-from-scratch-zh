@@ -3,7 +3,7 @@
 > 某个中型 e-commerce agent 的月度 LLM 成本，在团队启用 "order-tracking" skill 后，从 $1,200 跳到了 $4,800。这不是定价 bug。这是一个 agent 发现了新的循环，并持续在循环里花钱。Microsoft 的 Agent Governance Toolkit（2026 年 4 月 2 日）把针对这类问题的防线标准化了：每次请求的 `max_tokens`、每个任务的 Token 和美元预算、每日/月度上限、iteration caps、分层 model routing、prompt caching、context windowing、昂贵操作上的 HITL checkpoints、预算违约时的 kill switches。Anthropic 的 Claude Code Agent SDK 用不同名称提供了同样的基础能力。财务速度限制，例如 10 分钟内超过 $50 就切断访问，比月度上限更快抓住循环。
 
 **Type:** Learn
-**Languages:** Python (stdlib, layered cost-governor simulator)
+**Languages:** Python (stdlib, layered cost-governor simulator), TypeScript
 **先修要求：** Phase 15 · 10 (Permission modes), Phase 15 · 12 (Durable execution)
 **Time:** ~60 minutes
 

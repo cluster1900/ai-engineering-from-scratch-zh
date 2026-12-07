@@ -3,7 +3,7 @@
 > Voice cloning 的上线速度快过了防御手段。2026 年的生产级语音系统需要两样东西：一个将真实语音与伪造语音分类的检测器（AASIST, RawNet2），以及一个能经受压缩和编辑的 watermark（AudioSeal）。两者都要上线，否则就不要上线 voice cloning。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：** Phase 6 · 06 (Speaker Recognition), Phase 6 · 08 (Voice Cloning)
 **Time:** ~75 minutes
 

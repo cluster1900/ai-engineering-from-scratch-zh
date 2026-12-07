@@ -3,7 +3,7 @@
 > ASR 问的是“他们说了什么？”Speaker recognition 问的是“是谁说的？”数学形式看起来一样，即 Embedding 加 Cosine，但每一个生产决策都取决于单个 EER 数字。
 
 **类型：** Build
-**语言：** Python
+**语言：** Python, TypeScript
 **先修要求：** Phase 6 · 02 (Spectrograms & Mel), Phase 5 · 22 (Embedding Models)
 **时间：** ~45 分钟
 

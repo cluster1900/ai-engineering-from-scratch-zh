@@ -44,14 +44,14 @@ Abbreviations: P13 = phases/13-tools-and-protocols. D32 = P13/32-program-anatomy
 
 ## 用 Python 读一个目标文件 (annotated-code)
 - import ElfFile, MachOFile, FIXTURES: D32:323, D32:359
-- ElfFile.from_path(FIXTURES / "ledger-x86_64-O1.o"): M32:876
+- ElfFile.from_path(FIXTURES / "ledger-x86_64-O1.o"): M32:882
 - e_shoff 0x428 (1064) and 11 headers: D32:70, D32:328, D32:331
 - function_span: M32:377, 16 bytes at 0x40: D32:426
-- function_bytes, 85 ff 74 09: M32:389, D32:160, D32:283
+- function_bytes, 85 ff 74 09: M32:391, D32:160, D32:283
 - relocations_for(".text"), 3 records: D32:304, D32:266
-- file_offset_map, three gaps of alignment: M32:407, D32:125
-- tiny ElfFile.from_path(FIXTURES / "tiny-x86_64"): M32:878
-- address_to_file_offset(0x4000b0) gives 0xb0 through PT_LOAD: M32:393, M32:887, D32:208
+- file_offset_map, three gaps of alignment: M32:409, D32:125
+- tiny ElfFile.from_path(FIXTURES / "tiny-x86_64"): M32:884
+- address_to_file_offset(0x4000b0) gives 0xb0 through PT_LOAD: M32:395, M32:893, D32:208
 - MachOFile.from_path and function_span("_percent_change"), 24 bytes at 648: D32:360-366
 
 ## 扫描或下降：-O0 下的 grade (comparison)

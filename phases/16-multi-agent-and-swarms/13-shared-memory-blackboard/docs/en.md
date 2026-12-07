@@ -3,7 +3,7 @@
 > 2026 年的 Multi-Agent 系统中并存两种方法：**message pool**（所有人都能看到所有人的消息，如 AutoGen GroupChat 或 MetaGPT）和**带 subscription 的 blackboard**（Agent 订阅相关事件，如 Context-Aware MCP 或 Matrix framework）。两者都是 Multi-Agent 系统中唯一有状态的部分 — 这意味着有趣的 bug 也都藏在这里。参考故障模式是 **memory poisoning**：一个 Agent 幻觉出一个“事实”，其他 Agent 把它当作已验证内容，准确性逐渐衰减，而且这种衰减比立即崩溃更难 debug。本课会用 stdlib 构建这两种结构，注入一次 poisoning attack，并展示三种在生产中真正有效的缓解措施。
 
 **类型：** Learn + Build
-**语言：** Python（stdlib，`threading`）
+**语言：** Python（stdlib，`threading`）, TypeScript
 **先修：** Phase 16 · 04（Primitive Model），Phase 16 · 09（Parallel Swarm Networks）
 **时间：** 约 75 分钟
 

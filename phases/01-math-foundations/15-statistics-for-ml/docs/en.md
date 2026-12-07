@@ -3,7 +3,7 @@
 > Statistics 让你知道你的模型是真的有效，还是只是碰巧走运。
 
 **Type:** Build
-**Language:** Python
+**Languages:** Python, TypeScript
 **前置要求：** Phase 1，Lessons 06 (Probability and Distributions)，07 (Bayes' Theorem)
 **Time:** ~120 分钟
 

@@ -3,7 +3,7 @@
 > Minsky 在 1986 年的前提，即 intelligence 是一个由专家组成的 society，每隔十年都会被重新发现一次。2023 年，Du et al. 将它变成了一个具体算法：多个 LLM instances 提出答案，阅读彼此的答案，critique，并更新。经过 N 轮后，它们收敛到一个 consensus，在六个 reasoning 与 factuality 任务上超过 zero-shot CoT 和 reflection。有两个发现很重要：**multiple agents** 和 **multiple rounds** 都独立贡献效果。society 胜过 single-agent monologue；multi-round exchange 胜过 one-shot voting。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~60 minutes
 

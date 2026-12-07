@@ -3,7 +3,7 @@
 > 编译后的程序是一组相互指向的表。自己编写的读取器能给出可以逐字节核对的输出。
 
 **Type:** Build
-**Languages:** Python（标准库）、C（仅用于测试夹具）
+**Languages:** Python（标准库）、C（仅用于测试夹具）, TypeScript
 **Prerequisites:** Phase 0 · 01（开发环境），已安装 clang；Python 3.10 或更高版本；十六进制运算
 **Time:** ~120 分钟
 

@@ -3,7 +3,7 @@
 > MASFT (Berkeley, 2025) 将 14 种多 Agent failure modes 归纳为 3 个类别。Microsoft 的 Taxonomy 记录了现有 AI failures 如何在 agentic 场景中被放大。行业现场数据收敛到五种反复出现的模式：hallucinated actions、scope creep、cascading errors、context loss、tool misuse。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：** Phase 14 · 05 (Self-Refine and CRITIC), Phase 14 · 24 (Observability)
 **Time:** ~60 minutes
 

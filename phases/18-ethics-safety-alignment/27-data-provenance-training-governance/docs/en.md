@@ -3,7 +3,7 @@
 > EU AI Act 要求在 2025 年 8 月前为 GPAI 建立机器可读的 opt-out 标准（通过 EU Copyright Directive TDM exception）。California AB 2013（2024 年签署）——Generative AI 训练数据透明度要求开发者发布包含 12 个强制字段的数据集摘要。2025 年 DPA 关于 legitimate interest 的趋同：Irish DPC（2025 年 5 月 21 日）在 EDPB 意见之后，接受 Meta 在有保障措施的前提下，使用第一方公开 EU/EEA 成年用户内容进行 LLM 训练；Cologne Higher Regional Court（2025 年 5 月 23 日）驳回禁令；Hamburg DPA 放弃紧急程序；UK ICO（2025 年 9 月 23 日）对 LinkedIn 的 AI 训练保障措施（透明度、简化 opt-out、延长异议窗口）发布积极监管回应，并继续监测——这不是正式批准。Brazilian ANPD（2024 年 7 月 2 日）因信息透明度不足暂停 Meta 的处理；在 Meta 提交合规计划后，该预防性措施于 2024 年 8 月 30 日解除。关键不可逆问题：cookie-consent 框架是为实时、可逆的跟踪而设计的；一旦数据进入 model weights，就不可能进行外科式删除——对已训练的 Neural Network 没有实际可行的 GDPR 删除权。合规窗口在采集时。Data Provenance Initiative（dataprovenance.org，Longpre、Mahari、Lee 等，“Consent in Crisis”，2024 年 7 月）：大规模审计显示，随着发布者添加 robots.txt 限制，AI 数据 commons 正在快速收缩。
 
 **类型：** 学习
-**语言：** Python（stdlib，12 字段 California AB 2013 脚手架生成器）
+**语言：** Python（stdlib，12 字段 California AB 2013 脚手架生成器）, TypeScript
 **先修要求：** Phase 18 · 24（监管），Phase 18 · 26（cards）
 **时间：** ~60 分钟
 

@@ -3,7 +3,7 @@
 > 统一 Multimodal 模型存在一种无法避免的张力。理解需要语义特征，即 SigLIP 或 DINOv2 输出的 Vectors，富含概念级信息。生成需要有利于重建的 codes，即能够重新组合成清晰 pixels 的 VQ Tokens。这两个目标在单个 Encoder 中并不兼容。Janus（DeepSeek，2024 年 10 月）和 Janus-Pro（DeepSeek，2025 年 1 月）认为修复方式是停止强行统一：解耦两个 Encoder。任务之间共享 Transformer body，但理解通过 SigLIP 路由，生成通过 VQ Tokenizer 路由。在 7B 规模下，Janus-Pro 在 GenEval 上超过 DALL-E 3，同时在 MMMU 上匹配 LLaVA。本课会解释为什么两个 Encoder 能在单个 Encoder 失败的地方奏效。
 
 **类型：** Build
-**语言：** Python（stdlib，dual-encoder routing + shared-body signal）
+**语言：** Python（stdlib，dual-encoder routing + shared-body signal）, TypeScript
 **先修：** Phase 12 · 13（Transfusion），Phase 12 · 14（Show-o）
 **时间：** 约 120 分钟
 

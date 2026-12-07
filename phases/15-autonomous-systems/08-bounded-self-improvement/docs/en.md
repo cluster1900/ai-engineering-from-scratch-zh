@@ -3,7 +3,7 @@
 > 研究已经收敛到四个用于约束 self-improvement loop 的 primitives。formal invariants 必须在每一次编辑前后都成立。alignment anchors 不可被修改。multi-objective constraints 要求每个维度（safety、fairness、robustness）都必须成立，而不只是 performance。regression detection 会在历史 metrics 显示 capability loss 时暂停 loop。它们都不是 safety 的证明——信息论结果（Kolmogorov complexity、Lob's theorem）限制了任何系统能够证明其自身后继系统性质的范围。它们是 mitigation，用来提高 silent failure 的成本。
 
 **Type:** Learn
-**语言：** Python (stdlib, bounded-loop with invariant check)
+**语言：** Python (stdlib, bounded-loop with invariant check), TypeScript
 **Prerequisites:** Phase 15 · 07 (RSI), Phase 15 · 04 (DGM)
 **Time:** ~60 minutes
 

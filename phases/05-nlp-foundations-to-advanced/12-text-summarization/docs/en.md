@@ -3,7 +3,7 @@
 > Extractive 系统告诉你文档说了什么。Abstractive 系统告诉你作者想表达什么。任务不同，陷阱也不同。
 
 **类型：** Build
-**语言：** Python
+**语言：** Python, TypeScript
 **先修：** Phase 5 · 02 (BoW + TF-IDF), Phase 5 · 11 (Machine Translation)
 **时间：** ~75 分钟
 

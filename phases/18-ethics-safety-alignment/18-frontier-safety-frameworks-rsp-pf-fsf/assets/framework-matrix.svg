@@ -68,6 +68,6 @@
 
   <rect x="40" y="420" width="880" height="70" class="box"/>
   <text x="60" y="445" class="small">安全论证（三支柱）：监控（能检测吗？）、不可读性（U 能执行计划吗？）、无能力（U 有该能力吗？）。</text>
-  <text x="60" y="465" class="small">外部：UK AISI（2025 年 2 月更名）、US CAISI（2025 年 6 月更名）、EU AI Office + GPAI Code of Practice（2025 年 8 月）。</text>
+  <text x="60" y="465" class="small">外部：UK AISI（2025 年 2 月更名）、US CAISSI（2026 年更名）、EU AI Office + GPAI Code of Practice（2025 年 8 月）。</text>
   <text x="60" y="483" class="small">跨实验室术语不同（“ASL” vs “High” vs “CCL”）；结构对齐：三层能力条。</text>
 </svg>

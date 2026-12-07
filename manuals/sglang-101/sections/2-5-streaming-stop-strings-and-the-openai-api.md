@@ -6,6 +6,8 @@
 
 读完本节后，你能在原生 `/generate` 端点和 OpenAI 端点之间做选择。你能读懂原生响应里的每一项计时字段，并解释为什么流式文本有时会等。
 
+**实测版本：SGLang 0.5.22。** 本节中的日志和数字来自我们在 SGLang 0.5.22 上的运行。正文描述的命令与行为均以 SGLang 1.0.0 为准。
+
 ## 一台服务器上的两套 API {#s-streaming-stop-strings-and-the-openai-api-two-apis-on-one-server}
 
 **原生 API：** SGLang 自己的端点，主要是 `POST /generate`。它接受文本或 token id 以及 `sampling_params`，并返回带 SGLang 自有数据的 `meta_info` 对象。
@@ -103,7 +105,9 @@ note: id、created 时间和 metadata 块已截去。
 
 `cached_tokens` 字段之所以在，只因为我们的服务器带着 `--enable-cache-report` 跑。没有这个旗标，SGLang 会从 OpenAI usage 里省略缓存细节，即便它为每条请求都算过 {{code}}。原生 `meta_info` 不论怎样都报告 `cached_tokens`。
 
-给 Mac 读者的一条说明。在 v0.5.22 的 MLX 上，除非你传 `--mlx-enable-sampling`，否则 decode 是贪心的，因此 `temperature`、grammar mask 和输出 logprobs 在那里不起作用。`sglang serve` 的帮助文本这么说。我们的 kit 用 temperature 0，所以输出两种方式都一样。[第 4.6 节](#s-deterministic-inference-and-logprobs) 覆盖 GPU 上的采样与 logprobs。
+在 1.0.0 中，OpenAI 的 usage 块也总会包含 `completion_tokens_details`，当模型没有思考时，其中的 `reasoning_tokens` 为 0。0.5.22 版本省去了该字段，因此我们的 listing 里没有显示它 {{code}}。
+
+给 Mac 读者的一条说明。在 1.0.0 的 MLX 上，除非你传 `--mlx-enable-sampling`，否则 decode 是贪心的，因此 `temperature`、grammar mask 和输出 logprobs 在那里不起作用。`sglang serve` 的帮助文本这么说。我们的 kit 用 temperature 0，所以输出两种方式都一样。[第 4.6 节](#s-deterministic-inference-and-logprobs) 覆盖 GPU 上的采样与 logprobs。
 
 ## Stop string 在哪里检查 {#s-streaming-stop-strings-and-the-openai-api-where-stop-strings-are-checked}
 
@@ -116,7 +120,7 @@ id: fig-2-5
 kind: sequence
 title: 一条带 stop 字符串的流式请求
 claim: scheduler 决定请求何时停下，detokenizer 把 id 变成文本，output streamer 扣住可能是 stop 字符串开头的文本.
-caption: 从上往下读。蓝色生命线是 SGLang 进程，橄榄色生命线是客户端，靛蓝色点线箭头是流式块。行为来自 v0.5.22 的 schedule_batch.py、output_streamer.py 和 detokenizer_manager.py。
+caption: 从上往下读。蓝色生命线是 SGLang 进程，橄榄色生命线是客户端，靛蓝色点线箭头是流式块。行为来自 v1.0.0 的 schedule_batch.py、output_streamer.py 和 detokenizer_manager.py。
 ```
 
 ## 为什么流式文本会等 {#s-streaming-stop-strings-and-the-openai-api-why-streamed-text-waits}
@@ -145,4 +149,4 @@ caption: 从上往下读。蓝色生命线是 SGLang 进程，橄榄色生命线
 - 小模型答错时，把引擎和模型分开评判。
 ```
 
-Sources: python/sglang/srt/entrypoints/http_server.py (warm-up prompt, /generate), python/sglang/srt/entrypoints/openai/serving_chat.py (enable_cache_report), python/sglang/srt/managers/schedule_batch.py (update_finish_state, check_match_stop_str_prefix), python/sglang/srt/managers/scheduler_components/output_streamer.py, python/sglang/srt/managers/detokenizer_manager.py, python/sglang/srt/environ.py (SGLANG_FORCE_STREAM_INTERVAL), python/sglang/srt/arg_groups/fields/serving.py at v0.5.22; capture/out/generate.txt and capture/one_request.py; capture/out/serve-help.txt for --mlx-enable-sampling; issue https://github.com/sgl-project/sglang/issues/34740.
+Sources: python/sglang/srt/entrypoints/http_server.py (warm-up prompt, /generate), python/sglang/srt/entrypoints/openai/serving_chat.py (enable_cache_report), python/sglang/srt/managers/schedule_batch.py (update_finish_state, check_match_stop_str_prefix), python/sglang/srt/managers/scheduler_components/output_streamer.py, python/sglang/srt/managers/detokenizer_manager.py, python/sglang/srt/environ.py (SGLANG_FORCE_STREAM_INTERVAL), python/sglang/srt/arg_groups/fields/serving.py at v1.0.0; capture/out/generate.txt and capture/one_request.py; capture/out/serve-help.txt for --mlx-enable-sampling; issue https://github.com/sgl-project/sglang/issues/34740; capture files recorded on SGLang 0.5.22; where the text names 0.5.22 behaviour, the same files at v0.5.22; the SGLang v1.0.0 release notes.

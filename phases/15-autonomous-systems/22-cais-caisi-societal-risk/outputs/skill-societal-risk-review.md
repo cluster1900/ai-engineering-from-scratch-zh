@@ -1,10 +1,10 @@
 ---
 name: societal-risk-review
-description: 使用 CAIS 四类风险框架以及 CAISI / SB-53 监管语境，审查一个部署的社会规模风险姿态。
+description: 使用 CAIS 四类风险框架以及 CAISSI（原 CAISI）/ SB-53 监管语境，审查一个部署的社会规模风险姿态。
 version: 1.0.0
 phase: 15
 lesson: 22
-tags: [cais, caisi, four-risk-framework, organizational-risk, sb-53, societal-risk]
+tags: [cais, caissi, caisi, four-risk-framework, organizational-risk, sb-53, societal-risk]
 ---
 
 给定一个拟议或正在运行的 AI 部署，生成一份社会规模风险审查，根据 CAIS 四类风险框架标记该部署，盘点组织风险子杠杆，并指出监管接触面。
@@ -13,8 +13,8 @@ tags: [cais, caisi, four-risk-framework, organizational-risk, sb-53, societal-ri
 
 1. **四类风险标记。** 对四个类别中的每一类（恶意使用、AI races、组织风险、Rogue AIs），说明该部署是否触及它以及如何触及。一个部署可以触及多个类别；“不适用”必须用一句话说明理由。
 2. **组织风险清单。** 根据四个子杠杆为该部署评分：安全文化、审计严格程度、多层防御、信息安全。任何被评分为“缺失”的杠杆都是标记出的缺口。
-3. **监管接触面。** 列出适用的监管框架：EU AI Act（如果在 EU 或服务 EU 用户）、California SB-53（如果已签署且适用）、CAISI 自愿协议（如果该实验室已签署）。合规是部署关口，不是部署加分项。
-4. **外部评估姿态。** 列出该部署或其 base model 已经历的外部评估（METR、CAISI、Apollo、Gray Swan 等）。对于 long-horizon autonomous deployments，没有外部评估是一个标记出的缺口。
+3. **监管接触面。** 列出适用的监管框架：EU AI Act（如果在 EU 或服务 EU 用户）、California SB-53（如果已签署且适用）、CAISSI 自愿协议（如果该实验室已签署）。合规是部署关口，不是部署加分项。
+4. **外部评估姿态。** 列出该部署或其 base model 已经历的外部评估（METR、CAISSI、Apollo、Gray Swan 等）。对于 long-horizon autonomous deployments，没有外部评估是一个标记出的缺口。
 5. **结构性力量暴露。** 估计该组织承受的竞争性部署压力有多大，以及这种压力如何与组织风险杠杆相权衡。处于沉重竞赛压力下的团队会首先降低审计优先级；这是 CAIS 的发现。
 
 硬性拒绝：

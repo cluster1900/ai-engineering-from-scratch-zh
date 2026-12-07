@@ -5,11 +5,11 @@ P09 = phases/09-reinforcement-learning. L01 = P09/01-mdps-states-actions-rewards
 ## Architecture: PPO 训练循环 (7 nodes)
 - envs "N parallel envs, T steps each": L08/docs/en.md:57; L08/code/main.py:67 (n_envs, horizon)
 - actor "Actor, softmax policy": L08/code/main.py:34-42, 73; L07/docs/en.md:28
-- buf "Rollout buffer, s, a, r, log_pi_old": L08/docs/en.md:60, 77-90; L08/code/main.py:76-83
+- buf "Rollout buffer, s, a, r, log_pi_old": L08/docs/en.md:60, 77-90; L08/code/main.py:76-85
 - critic "Critic, v_old per state": L08/code/main.py:81; L07/docs/en.md:29
-- gae "GAE, advantages, returns": L08/docs/en.md:58, 94-96; L08/code/main.py:90-100
-- clip "Clipped surrogate, K epochs, minibatches": L08/docs/en.md:60-63, 66; L08/code/main.py:123-127
-- diag "Diagnostics, mean KL, clip fraction": L08/docs/en.md:132-135; L08/code/main.py:157-158
+- gae "GAE, advantages, returns": L08/docs/en.md:58, 94-96; L08/code/main.py:92-104
+- clip "Clipped surrogate, K epochs, minibatches": L08/docs/en.md:60-63, 66; L08/code/main.py:127-131
+- diag "Diagnostics, mean KL, clip fraction": L08/docs/en.md:132-135; L08/code/main.py:161-162
 - edges action, transition, value, advantage, update: L08/docs/en.md:57-64
 
 ## Flow: RLHF 的三个阶段 (flow, 7 steps)
@@ -62,8 +62,8 @@ P09 = phases/09-reinforcement-learning. L01 = P09/01-mdps-states-actions-rewards
 - GRPO advantage: L12/docs/en.md:124
 
 ## Annotated code: PPO 裁剪更新 (14 lines)
-- condensed from L08/code/main.py:130-155. Keeps 130-134, 136, 148-155. Lines 143-146 (if not clipped ... else 0.0) joined into one conditional expression. clip_hits and kl lines 137-141 dropped.
-- comment "advantages normalized per minibatch": L08/code/main.py:128
+- condensed from L08/code/main.py:134-159. Keeps 130-134, 136, 148-155. Lines 143-146 (if not clipped ... else 0.0) joined into one conditional expression. clip_hits and kl lines 137-141 dropped.
+- comment "advantages normalized per minibatch": L08/code/main.py:132
 - comment "clipped means zero gradient": L08/docs/en.md:124
 - comment "new over old probability": L08/docs/en.md:30
 

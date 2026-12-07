@@ -3,7 +3,7 @@
 > BAAI 的 Emu3（Wang et al.，2024 年 9 月）是 2024 年本应终结 Diffusion 与 autoregressive 之争的结果。一个单一的 Llama-style decoder-only Transformer，只在 next-token-prediction 目标上训练，覆盖 text + VQ image tokens + 3D VQ video tokens 的统一 vocabulary，在图像生成上击败 SDXL，在感知上击败 LLaVA-1.6。没有 CLIP loss。没有 Diffusion schedule。Classifier-free guidance 在推理时用于提升质量，但核心训练目标是带 teacher forcing 的 next-token prediction。发表于 Nature。本课阅读 Emu3 的论点，即为什么一个更好的 Tokenizer 加上规模就是你所需要的一切，并将其与 Diffusion 方法进行对比。
 
 **Type:** Learn
-**语言：** Python（stdlib，3D video tokenizer math + autoregressive sampler skeleton）
+**语言：** Python（stdlib，3D video tokenizer math + autoregressive sampler skeleton）, TypeScript
 **Prerequisites:** Phase 12 · 11（Chameleon）
 **Time:** ~120 分钟
 

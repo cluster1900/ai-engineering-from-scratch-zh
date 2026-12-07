@@ -3,7 +3,7 @@
 > 生产级长周期 Agents 不会运行在 `while True` 中。每一次 LLM 调用都会成为一个带有 checkpoint、retry 和 replay 的 Activity。Temporal 的 OpenAI Agents SDK 集成已于 2026 年 3 月 GA。Claude Code Routines (Anthropic) 可以运行定时的 Claude Code 调用，而不需要持久的本地进程。Sessions 会在等待人工输入时暂停，能在部署后继续存在，并从以 `thread_id` 为 key 的最新 checkpoint 恢复。新的易用性背后，是一种旧模式——Workflow 编排——只是多了一个新的输入：LLM 调用作为非确定性的 Activities，必须在恢复时被确定性地 replay。
 
 **Type:** Learn
-**Languages:** Python (stdlib, minimal durable-execution state machine)
+**Languages:** Python (stdlib, minimal durable-execution state machine), TypeScript
 **先修要求：** Phase 15 · 10 (Permission modes), Phase 15 · 01 (Long-horizon agents)
 **Time:** ~60 minutes
 

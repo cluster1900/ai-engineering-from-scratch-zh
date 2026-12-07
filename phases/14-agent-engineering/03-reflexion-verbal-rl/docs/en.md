@@ -3,7 +3,7 @@
 > 基于 Gradient 的 RL 需要数千次试验和一个 GPU cluster 才能修复一种 failure mode。Reflexion（Shinn et al., NeurIPS 2023）用自然语言完成这件事：每次失败试验后，agent 写下一段 reflection，将其存入 episodic memory，并让下一次试验基于这段 memory。这就是 Letta 的 sleep-time compute、Claude Code 的 CLAUDE.md learnings，以及 pro-workflow 的 learn-rule 背后的模式。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 02 (ReWOO)
 **Time:** ~60 minutes
 

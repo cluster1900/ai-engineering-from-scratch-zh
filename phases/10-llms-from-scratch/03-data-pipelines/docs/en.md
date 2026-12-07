@@ -3,7 +3,7 @@
 > 模型是一面镜子。它会反映你喂给它的任何数据。喂给它垃圾，它就会以完美的流畅度反映出垃圾。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **Prerequisites:** Phase 10, Lessons 01-02 (Tokenizers, Building a Tokenizer)
 **Time:** ~90 minutes
 

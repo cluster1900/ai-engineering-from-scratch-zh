@@ -7,7 +7,7 @@ Abbreviations: P10 = phases/10-llms-from-scratch/10-evaluation, P11 = phases/11-
 - ModelAdapter generate(prompt, task): L75/d:51-54, L75/c:56-59
 - post_process: L75/d:30, L70/c:241
 - score, metric_name dispatch: L75/d:31-32, L71/c:146
-- run_candidate subprocess, 3 s: L75/d:33, L72/c:30, 151
+- run_candidate subprocess, 3 s: L75/d:33, L72/c:30, 155
 - EvalRun per (model, task): L75/d:34, L74/d:37
 - CalibrationReport ece, brier: L75/d:36-37, L73/c:189-199
 - aggregate, JSON + markdown: L75/d:38-40, L74/c:169, 241, 254
@@ -35,8 +35,8 @@ Abbreviations: P10 = phases/10-llms-from-scratch/10-evaluation, P11 = phases/11-
 ## Harness API (annotated-code, 9 lines)
 - validate_file returns validated, errors. Runner refuses with errors: L70/c:192-194, L70/d:87
 - score(metric_name, prediction, targets), best F1 over targets: L71/c:146, L71/d:66, 124
-- score_code_exec(prediction, assertions, timeout_s=DEFAULT_TIMEOUT_S), passed / total: L72/c:246, L72/d:42
-- pass_at_k(n, c, k), unbiased estimator: L72/c:253, L72/d:81
+- score_code_exec(prediction, assertions, timeout_s=DEFAULT_TIMEOUT_S), passed / total: L72/c:256, L72/d:42
+- pass_at_k(n, c, k), unbiased estimator: L72/c:263, L72/d:81
 - CalibrationReport.from_predictions(confidences, correct, bins=10), ece, brier, populated_bins: L73/c:189-199
 - perplexity(neg_log_probs, token_counts), exp(total nll / tokens): L73/c:53, L73/d:30-33
 - aggregate(runs, b=500, alpha=0.05): L74/c:169-173. Mean, CI, win rate: L74/d:55

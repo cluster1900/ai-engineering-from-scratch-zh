@@ -3,7 +3,7 @@
 > ELIZA 用 pattern matches 回复。DialogFlow 映射 intents。GPT 从 weights 中作答。Claude 运行 tools 并进行验证。每个时代都解决了上一代最严重的失败。
 
 **类型：** 学习
-**语言：** Python
+**语言：** Python, TypeScript
 **先修要求：** Phase 5 · 13 (Question Answering), Phase 5 · 14 (Information Retrieval)
 **时间：** 约 75 分钟
 

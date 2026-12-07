@@ -3,7 +3,7 @@
 > 三个值得端到端学习的 production-grade 参考案例，每个都展示了 multi-agent engineering 的不同切面。**Anthropic's Research system**（orchestrator-worker、15x tokens、相较 single-agent Opus 4 +90.2%、rainbow deployments）是典型的 supervisor 案例。**MetaGPT / ChatDev**（面向 software engineering 的 SOP-encoded role specialization；ChatDev 的 “communicative dehallucination”；MacNet 通过 DAGs 扩展到 >1000 agents，arXiv:2406.07155）是典型的 role-decomposition 案例。**OpenClaw / Moltbook**（最初是 Peter Steinberger 的 Clawdbot，2025 年 11 月；两次更名；到 2026 年 3 月 GitHub stars 达 247k；本地 ReAct-loop agents；Moltbook 作为 agent-only social network，上线数日内约有 2.3M agent accounts，2026-03-10 被 Meta 收购）展示了 population scale 下会发生什么：emergent economic activity、prompt-injection 风险、state-level regulation（中国于 2026 年 3 月限制政府计算机使用 OpenClaw）。**Framework landscape April 2026:** LangGraph 和 CrewAI 领先 production；AG2 是社区延续的 AutoGen；Microsoft AutoGen 进入 maintenance mode（并入 Microsoft Agent Framework，2026 年 2 月 RC）；OpenAI Agents SDK 是 production Swarm successor；Google ADK（2025 年 4 月）是 A2A-native entrant。现在每个主流 framework 都提供 MCP support；大多数提供 A2A。本课将端到端阅读每个案例并提炼共同模式，帮助你为下一个 production system 选择正确参考。
 
 **Type:** 学习（capstone）
-**Languages:** —
+**Languages:** —, Python, TypeScript
 **Prerequisites:** Phase 16 全部内容（Lessons 01-24）
 **Time:** 约 90 分钟
 

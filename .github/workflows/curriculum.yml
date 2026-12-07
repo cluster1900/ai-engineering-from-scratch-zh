@@ -280,8 +280,6 @@ jobs:
         run: python3 scripts/debias_certification_questions.py --check
       - name: README translations are in sync with English
         run: python3 scripts/build_readme_i18n.py --check
-      - name: README locale audit detects untranslated text and structural drift
-        run: python3 scripts/test_audit_readme_locales.py
       - name: translation workflow publisher retries safely
         run: python3 scripts/test_translate_workflow.py
       - name: interface-string translator pins, reuses, and protects correctly

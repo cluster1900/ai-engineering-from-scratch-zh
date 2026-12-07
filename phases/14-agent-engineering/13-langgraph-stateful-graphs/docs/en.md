@@ -88,7 +88,7 @@ Trace 会显示第一次运行在 human gate 失败、完成持久化，然后 r
 
 ## 使用它
 
-- **LangGraph**：参考实现，production-ready。使用 `create_react_agent`、`create_supervisor`，或构建你自己的 graph。
+- **LangGraph**：参考实现，production-ready。使用 `create_react_agent`（自 LangGraph 1.0 起已弃用，推荐使用 `langchain.agents.create_agent`）、`create_supervisor`，或构建你自己的 graph。
 - **AutoGen v0.4**（Lesson 14）：适用于 high-concurrency scenarios 的 actor model 替代方案。
 - **Claude Agent SDK**（Lesson 17）：带 built-in session store 的 managed harness。
 - **Custom**：当你需要对 state shape 或 checkpointer backend 进行精确控制时使用。

@@ -6,6 +6,8 @@
 
 读完本节后，你能从模型 config 算出 KV 代价。你能在启动日志里找到同一个数字，并解释为什么 SGLang 用 token 计容量。
 
+**实测版本：SGLang 0.5.22 与 1.0.0。** 本节中的 Mac 日志和数字来自我们在 SGLang 0.5.22 上的运行。L4 的 pool 和速度来自 SGLang 1.0.0，并与我们的 0.5.22 L4 运行一致。正文描述的命令与行为均以 SGLang 1.0.0 为准。
+
 ## 缓存为什么存在 {#s-kv-bytes-per-token-and-the-kv-pool-why-the-cache-exists}
 
 **KV cache：** 为每一层保存的、更早每个 token 的 key 和 value，好让 decode 不用再算一遍。一步 decode 产出一个新 token。那个 token 要 attend 到它前面所有 token 的 key 和 value。没有缓存，每个新 token 都会把整段对话的 prefill 再做一遍。
@@ -69,7 +71,7 @@ id: fig-3-1b
 kind: structure
 title: 请求行指向同一个槽 pool
 claim: 两条共享 system prompt 的请求把各自的第一行指到同一批 KV 槽，所以这段前缀在内存里只存在一份.
-caption: 从上往下读。每一行是一条 ReqToTokenPool 记录，下面的条是 KV pool。机制来自 v0.5.22 代码，尺寸是示意。
+caption: 从上往下读。每一行是一条 ReqToTokenPool 记录，下面的条是 KV pool。机制来自 v1.0.0 代码，尺寸是示意。
 ```
 
 ## 缓存就是 pool {#s-kv-bytes-per-token-and-the-kv-pool-the-cache-is-the-pool}
@@ -86,7 +88,7 @@ SGLang 没有单独的缓存大小设置。SGLang 论文把这当成设计选择
 
 一份现场报告展示了那个杠杆有多大。Cloudflare 报告说，FP8 KV 把 Kimi K2.6 能装进内存的上下文从大约 686,000 抬到大约 137 万个 token {{field Cloudflare 2026-08}}。同一份报告在低并发下测到每请求吞吐少了几个百分点。在并发 64 时，BF16 配置内存不足，FP8 配置达到每秒 2,192 个 token。在那份报告里，FP8 KV 用每个 token 稍慢一点，换来两倍的用户。
 
-我们自己的 FP8 运行同时改了权重和 KV cache，并且每个用户更快。在 L4 上，1 个用户时是每秒 24.5 对 13.4 个 token，如 [第 4.3 节](#s-quantization) 所示。复制这个改动之前，先读 [Cloudflare 的帖子](https://blog.cloudflare.com/smaller-faster-safer-models/) 里的准确率检查。
+我们自己的 FP8 运行同时改了权重和 KV cache，并且每个用户更快。在 L4 上用 SGLang 1.0.0，1 个用户时是每秒 24.6 对 13.6 个 token，如 [第 4.3 节](#s-quantization) 所示。复制这个改动之前，先读 [Cloudflare 的帖子](https://blog.cloudflare.com/smaller-faster-safer-models/) 里的准确率检查。
 
 [Inside an LLM Serving GPU](https://aiengineeringfromscratch.com/inside-an-llm-serving-gpu?users=64) 这台机器把 KV pool 画成 L4 六个 GDDR6 封装上的格子。这个链接打开 64 用户的 BF16 运行：24,094 token 的 pool 装着 37 条各 640 token 的请求，另外 27 条在等。把权重和 KV cache 都切到 FP8，会看到 pool 长到 142,369 个 token。
 
@@ -106,4 +108,4 @@ SGLang 没有单独的缓存大小设置。SGLang 论文把这当成设计选择
 - 买更多 GPU 之前先试 FP8 KV，并在你自己的数据上检查准确率。
 ```
 
-Sources: python/sglang/srt/model_executor/pool_configurator.py (_compute_cell_size, calculate_pool_sizes), python/sglang/srt/mem_cache/memory_pool.py (ReqToTokenPool), python/sglang/srt/mem_cache/allocator/token.py (TokenToKVPoolAllocator), python/sglang/srt/hardware_backend/mlx/model_runner.py (_compute_pool_size), python/sglang/srt/arg_groups/fields/model.py (kv_cache_dtype) at v0.5.22, capture/out/server-default.log, the SGLang paper (arXiv 2312.07104), the Cloudflare report of 2026-08-03, capture/gpu/out-l4/server-load-default.log and capture/gpu/out-l4/server-load-fp8.log for the L4 pools.
+Sources: python/sglang/srt/model_executor/pool_configurator.py (_compute_cell_size, calculate_pool_sizes), python/sglang/srt/mem_cache/memory_pool.py (ReqToTokenPool), python/sglang/srt/mem_cache/allocator/token.py (TokenToKVPoolAllocator), python/sglang/srt/hardware_backend/mlx/model_runner.py (_compute_pool_size), python/sglang/srt/arg_groups/fields/model.py (kv_cache_dtype) at v1.0.0, capture/out/server-default.log, the SGLang paper (arXiv 2312.07104), the Cloudflare report of 2026-08-03, capture/gpu/out-l4/server-load-default.log and capture/gpu/out-l4/server-load-fp8.log for the L4 pools; Mac capture files recorded on SGLang 0.5.22 and L4 capture files recorded on SGLang 1.0.0; where the text names 0.5.22 behaviour, the same files at v0.5.22; the SGLang v1.0.0 release notes.

@@ -32,7 +32,7 @@ Abbreviations: L21 = phases/12-multimodal-ai/21-embodied-vlas-openvla-pi0-groot,
 2. Parse screenshot + URL + goal into a plan: L25/d:22
 3. One structured action per step, JSON: L25/d:23, 28, 63
 4. Per-step safety service rejects unsafe actions: A21/d:43
-5. apply_action(state, action): L25/c:66, 92
+5. apply_action(state, action): L25/c:66, 94
 6. Observe next screenshot, repeat until done: L25/d:25-26, L25/c:24
 
 ## GUI 动作 schema (task-table)

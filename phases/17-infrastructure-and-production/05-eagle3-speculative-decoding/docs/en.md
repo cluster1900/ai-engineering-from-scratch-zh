@@ -3,7 +3,7 @@
 > Speculative decoding 将一个快速 draft model 与 target model 配对。draft 提出 K 个 Token；target 在一次 forward 中验证；被接受的 Token 是免费的。到 2026 年，EAGLE-3 是生产级变体，它在 target model 的 hidden states 上训练 draft head，而不是在原始 Token 上训练，从而在通用聊天中把 acceptance rate alpha 推到 0.6-0.8 区间。正确的问题不是“draft 有多快”，而是“我的流量上的 alpha 是多少？”如果 alpha 低于约 0.55，在高并发下 speculative decoding 会变成净负收益，因为每个被拒绝的 draft 都会消耗第二次 target forward pass。本课教你先测量 alpha，再打开开关。
 
 **类型：** 学习
-**语言：** Python（stdlib，玩具 acceptance-rate simulator）
+**语言：** Python（stdlib，玩具 acceptance-rate simulator）, TypeScript
 **先修要求：** Phase 17 · 04（vLLM Serving Internals），Phase 10 · 18（Multi-Token Prediction）
 **时间：** 约 60 分钟
 
@@ -34,7 +34,7 @@ Speculative decoding 利用了这个差距。用便宜的 draft model 生成 K �
 
 被拒绝的 Token 不会消失，它们会强制为第一个被拒绝的 Token 进行第二次 target forward。在 alpha 降到 0.4 的 workload 上，你要支付 draft overhead、verification，以及 re-roll。高并发下（例如 256 concurrent），decode batch 已经足够大，“target alone”和“target with verify”之间的 memory-bandwidth 差距会缩小。在大多数 2026 硬件上，alpha 低于 0.55 时，spec decode 在实践中是净负收益。
 
-Alpha 会随 workload 变化。在 ShareGPT 风格的通用聊天上，用 ShareGPT 训练的 EAGLE-3 能达到 0.6-0.8。在 domain-specific traffic（code、medical、legal）上，用通用数据训练的 draft head 会降到 0.4-0.6。训练 domain-specific draft head 可以恢复 alpha；与 target finetuning 相比，这是一个轻量、快速的训练任务。
+Alpha 会随 workload 变化。在 ShareGPT 风格的通用聊天上，用 ShareGPT 训练的 EAGLE-3 能达到 0.6-0.8。在 domain-specific traffic（code、medical、legal）上，用通用数据训练的 draft head 会降到 0.4-0.6。训练 domain-specific draft head 可以恢复 alpha；与 target finetuning 相比，这是一个轻量、快速的训练任务。Phase 7 · 16 和 Phase 10 · 15 给出的更高数值（0.85 及以上）是在与 draft 训练数据匹配的聊天基准测试上测得的逐 Token 接受率。上线规划请以本页区间为准，并在自己的真实流量上实测 alpha。
 
 ### EAGLE 代际一览
 

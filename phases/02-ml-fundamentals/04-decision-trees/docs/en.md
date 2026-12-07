@@ -3,7 +3,7 @@
 > Decision tree 只是一个流程图。但由许多 tree 组成的 forest，是 ML 中最强大的工具之一。
 
 **类型：** Build
-**语言：** Python
+**语言：** Python, TypeScript
 **先修要求：** Phase 1（Lessons 09 Information Theory, 06 Probability）
 **时间：** 约 90 分钟
 

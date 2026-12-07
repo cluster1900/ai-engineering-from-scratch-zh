@@ -3,7 +3,7 @@
 > 每个冷启动的 session 都要付出代价。Agent 会读取同样的文件，重试同样的探查，并重新发现同样的路径。init script 只付一次代价，并把答案写入 state。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：** Phase 14 · 32 (Minimal Workbench), Phase 14 · 34 (Repo Memory)
 **Time:** ~45 分钟
 

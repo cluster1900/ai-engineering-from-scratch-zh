@@ -3,7 +3,7 @@
 > 测试通过只能证明在这些测试上结果一致；要支持等价性，需要覆盖每个边界的输入网格，以及屏蔽重定位后仍匹配的字节。
 
 **Type:** Build
-**Languages:** Python, C
+**Languages:** Python, C, TypeScript
 **Prerequisites:** Phase 13 · 34（提升为伪代码）、Phase 13 · 35（证据、置信度与未知项）
 **Time:** ~110 分钟
 

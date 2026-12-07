@@ -3,7 +3,7 @@
 > Phase 7 · Lesson 16 证明了数学：Leviathan 拒绝规则会精确保留验证器的分布。本课从训练栈视角审视 2026 年生产级 Speculative Decoding。EAGLE-3 将 draft model 从廉价近似变成了一个专门设计的微型网络，它基于验证器自身的 hidden states 进行训练，并加入了 training-time test 循环，使训练分布与推理分布对齐。结果：端到端速度提升 3× 到 6.5×，聊天场景中每 Token 接受率超过 0.9，并且没有分布层面的取舍。2026 年每个生产推理栈都会默认提供它。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 7 · 16（speculative decoding math），Phase 10 · 12（inference optimization）
 **Time:** ~75 minutes
 
@@ -65,8 +65,10 @@ Phase 7 · Lesson 16 给你的是数学。本课给你的是训练栈。一个�
 | Medusa | 验证器上的额外 LM heads | 0.65-0.75 | 2-3× | ~1B SFT tokens |
 | EAGLE-1 | hidden states 上的 1-layer transformer | 0.70-0.80 | 2.5-3× | ~60B tokens |
 | EAGLE-2 | EAGLE-1 + dynamic draft tree | 0.80-0.88 | 3-4× | ~60B tokens |
-| EAGLE-3 | Multi-layer feature fusion + TTT | 0.88-0.92 | 3.5-6.5× | ~60-200B tokens |
+| EAGLE-3 | Multi-layer feature fusion + TTT | 0.88-0.92 | 3.0-6.5× | ~60-200B tokens |
 | Lookahead | 无 draft（Jacobi iteration） | N/A | 1.3-1.6× | 无 |
+
+`α` 列表示在聊天基准测试中、使用匹配聊天数据训练 draft 时，沿被接受路径测得的逐 Token 接受率，属于上限区间。Phase 10 · 25 在另一组实验配置下给出 EAGLE-3 的 0.82，而 Phase 17 · 05 在生产通用聊天上线规划中使用 0.6 到 0.8。在选择 `N` 之前，请务必在自己的真实流量上实测 `α`。
 
 2026 年生产环境中：vLLM 和 SGLang 在可用时默认使用 EAGLE-3，否则使用 EAGLE-2。TensorRT-LLM 为 Meta 和 NVIDIA 公开模型提供最快的 Medusa 路径。llama.cpp 为 CPU 部署提供 vanilla draft。
 

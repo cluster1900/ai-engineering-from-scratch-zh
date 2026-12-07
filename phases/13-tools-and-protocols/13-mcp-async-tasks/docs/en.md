@@ -3,7 +3,7 @@
 > 无状态的 MCP 并不意味着每项操作都必须在单个请求内完成。官方 Tasks 扩展为长生命周期工作提供了显式的持久化句柄（durable handle）。Server 可以从 `tools/call` 中返回该句柄，任何实例都能响应 `tasks/get`，而 client 的输入则通过 `tasks/update` 送达，无需复活任何协议会话。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 · 09 (transports), Phase 13 · 11 (stateless MRTR), Phase 13 · 12 (elicitation)
 **Time:** ~90 minutes
 

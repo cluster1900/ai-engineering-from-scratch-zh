@@ -3,7 +3,7 @@
 > 最便宜的 aggregation：采样 N 个 independent agents，然后 majority-vote。Wang et al. 2022 的 self-consistency 用一个 model 采样 N 次来做这件事。Multi-agent 通过 **heterogeneous** agents 扩展它，以逃离 monoculture，不同 models、不同 prompts、不同 temperatures、不同 contexts。除了 majority vote，debate topology 也很重要：MultiAgentBench（arXiv:2503.01935, ACL 2025）评估了 star / chain / tree / graph coordination，发现 **graph 最适合 research**，并且超过约 4 个 agents 后会出现“coordination tax”。AgentVerse（ICLR 2024）记录了两种 emergent patterns，volunteer behaviors 和 conformity behaviors，而 conformity 既是一个特性（找到 consensus），也是一个风险（groupthink，Lesson 24）。本课会绘制 topology space，构建每种变体，并测量 coordination tax。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：** Phase 16 · 07 (Society of Mind and Debate), Phase 16 · 14 (Consensus and BFT)
 **Time:** ~75 minutes
 

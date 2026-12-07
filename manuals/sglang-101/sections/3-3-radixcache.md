@@ -6,6 +6,8 @@
 
 读完本节后，你能解释树如何找到前缀，以及为什么正在跑的请求会保住自己的前缀。你也能说出逐出如何删掉缓存的 token。你还能读证明命中的调度器日志行。
 
+**实测版本：SGLang 0.5.22 与 1.0.0。** Mac 运行和 GB10 扫描来自 SGLang 0.5.22。L4 扫描及其日志来自 SGLang 1.0.0。正文描述的命令与行为均以 SGLang 1.0.0 为准。
+
 ## 有树和没有树的同一工作负载 {#s-radixcache-the-same-workload-with-and-without-the-tree}
 
 Capture kit 把 SGLang 自己的共享前缀基准跑两遍。四组各 16 条 prompt，每组共享一段 2,048 token 的 system prompt，每条再加 128 token 的问题。第二台服务器用 `--disable-radix-cache` 启动。
@@ -51,7 +53,7 @@ caption: 每对条从左到右读。两次跑在同一台 Mac 上用了同样的
 
 ## 在 24 GB L4 上的同一测试 {#s-radixcache-the-same-test-on-a-24-gb-l4}
 
-Mac 会让每次 prefill 都慢，所以我们在一块 NVIDIA L4 上用 `Qwen/Qwen3-8B` 重跑了测试。这次我们把共享 system prompt 的长度从 0 变到 4,096 个 token。每次运行有四组各 16 条 prompt、128 token 的问题、64 个输出 token，以及最多八条并发请求。每个长度跑三个种子。
+Mac 会让每次 prefill 都慢，所以我们在一块 NVIDIA L4 上用 `Qwen/Qwen3-8B` 重跑了测试。这次我们把共享 system prompt 的长度从 0 变到 4,096 个 token。每次运行有四组各 16 条 prompt、128 token 的问题、64 个输出 token，以及最多八条并发请求。每个长度跑三个种子，用的是 SGLang 1.0.0。
 
 ```listing
 title: L4 上带 radix cache 的 prefill
@@ -59,8 +61,8 @@ source: capture/gpu/out-l4/server-prefix-default.log
 lang: text
 note: 共享 prompt 为 2,048 token 的那次跑里的两行。时间戳已截去。
 ---
-… Prefill batch, #new-seq: 3, #new-token: 405, #cached-token: 12952, token usage: 0.58, #running-req: 1, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 1452.28
-… Prefill batch, #new-seq: 4, #new-token: 546, #cached-token: 17269, token usage: 0.58, #running-req: 4, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 2532.09
+… Prefill batch, #new-seq: 6, #new-token: 814, #cached-token: 12965, token usage: 0.31, #running-req: 2, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 3093.99
+… Prefill batch, #new-seq: 7, #new-token: 936, #cached-token: 15107, token usage: 0.31, #running-req: 1, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 2430.56
 ```
 
 ```listing
@@ -69,31 +71,31 @@ source: capture/gpu/out-l4/server-prefix-no-radix-cache.log
 lang: text
 note: 共享 prompt 为 4,096 token 的那次跑里的两行。时间戳已截去。
 ---
-… Prefill batch, #new-seq: 2, #new-token: 4096, #cached-token: 0, token usage: 0.68, #running-req: 1, #queue-req: 0, #pending-token: 5527, cuda graph: True, input throughput (token/s): 1632.42
-… Prefill batch, #new-seq: 2, #new-token: 4096, #cached-token: 0, token usage: 0.74, #running-req: 2, #queue-req: 0, #pending-token: 1431, cuda graph: True, input throughput (token/s): 1634.70
+… Prefill batch, #new-seq: 2, #new-token: 4096, #cached-token: 0, token usage: 0.44, #running-req: 1, #queue-req: 3, #pending-token: 11987, cuda graph: True, input throughput (token/s): 3278.65
+… Prefill batch, #new-seq: 2, #new-token: 4096, #cached-token: 0, token usage: 0.44, #running-req: 1, #queue-req: 3, #pending-token: 11967, cuda graph: True, input throughput (token/s): 3247.53
 ```
 
-有树时，L4 大约每秒 prefill 1,600 个 token，卡还在节流。每批 4,096 token 大约要 2.5 秒，没有树时每条请求都要为整段 prompt 付钱。
+在这几行里，L4 大约每秒 prefill 3,200 个 token，因此每批 4,096 token 大约要 1.3 秒。运行后期卡发生了节流。没有树时，每条请求都要为整段 prompt 买单。
 
 ```figure
 id: fig-3-3c
 kind: chart
 title: 共享 prompt 越长，这棵树省得越多
-claim: 在 L4 上，共享 prompt 为 4,096 token 时，radix cache 把中位 TTFT 从 14,706 ms 降到 479 ms.
+claim: 在 L4 上，共享 prompt 为 4,096 token 时，radix cache 把中位 TTFT 从 14,537 ms 降到 486 ms.
 caption: 中位 TTFT 对上共享 prompt 长度，每个点三个种子，对数刻度。绿色是默认，玫瑰色是 --disable-radix-cache。 From capture/gpu/summary/l4.json.
 ```
 
 | 共享提示 | 中位 TTFT，缓存开 | 中位 TTFT，缓存关 | 输出 tok/s，缓存开 | 输出 tok/s，缓存关 |
 |---|---|---|---|---|
-| 0 | 349 ms | 379 ms | 113.56 | 113.33 |
-| 1,024 | 462 ms | 2,202 ms | 105.76 | 70.15 |
-| 4,096 | 479 ms | 14,706 ms | 88.87 | 20.80 |
+| 0 | 361 ms | 444 ms | 113.16 | 112.88 |
+| 1,024 | 473 ms | 2,092 ms | 105.39 | 69.82 |
+| 4,096 | 486 ms | 14,537 ms | 88.13 | 23.59 |
 
-有缓存时中位 SM 时钟是 1,440 MHz，没有缓存、共享 4,096 token 时是 930 MHz。没有缓存的运行每个种子都停在我们 1,000 MHz 的地板之下。
+有缓存时中位 SM 时钟是 1,410 MHz，没有缓存、共享 4,096 token 时是 975 MHz。没有缓存的运行每个种子都停在我们 1,000 MHz 的地板之下。
 
-**我们测到** 在 4,096 共享 token 时，中位等待短了 30.7 倍，吞吐是 4.3 倍。把两个倍数都当成上界。没有缓存的运行有 62% 的样本带热节流旗标，时钟低 35%。凉快的卡会缩小倍数，但 35% 的时钟差距解释不了 30 倍。没有共享 prompt 时，中位 TTFT 差 8%，在种子散布内，吞吐相同。
+**我们测到** 在 4,096 共享 token 时，中位等待短了 29.9 倍，吞吐是 3.7 倍。把两个倍数都当成上界。没有缓存的运行有 37% 的样本带热节流旗标，时钟低 31%。凉快的卡会缩小倍数，但 31% 的时钟差距解释不了 30 倍。没有共享 prompt 时，中位 TTFT 差 23%，在种子散布内，吞吐相同。在 SGLang 0.5.22 上，同样的扫描测得 14,706 和 479 ms，相差 30.7 倍。
 
-在 GB10 上用 `Qwen/Qwen3-30B-A3B-Instruct-2507` 做同样的扫描，倍数更小。在 4,096 共享 token 时，有树的中位 TTFT 是 589 ms，没有是 5,208 ms，8.8 倍。输出速率是 120.66 对 49.73 tok/s。没有树的服务器比另一台晚一天跑。它的中位时钟是 2,376 MHz，37% 的样本有节流旗标。有树的服务器跑在 2,496 MHz。
+在 SGLang 0.5.22 上，GB10 用 `Qwen/Qwen3-30B-A3B-Instruct-2507` 做同样的扫描，倍数更小。在 4,096 共享 token 时，有树的中位 TTFT 是 589 ms，没有是 5,208 ms，8.8 倍。输出速率是 120.66 对 49.73 tok/s。没有树的服务器比另一台晚一天跑。它的中位时钟是 2,376 MHz，37% 的样本有节流旗标。有树的服务器跑在 2,496 MHz。
 
 我们对这两块卡的假设是：GB10 上 prefill 更便宜。那个模型每个 token 大约激活 30 亿参数，所以每条重复的 prompt 再算一遍代价更小。还有两个混淆：没有缓存时被节流的 L4 运行抬高了 L4 的倍数，GB10 那一对在两天、不同时钟上跑。
 
@@ -117,12 +119,12 @@ id: fig-3-3b
 kind: tree
 title: 共享前缀基准的两组，在同一棵树里
 claim: 两条正在跑的请求共享一个 system-prompt 节点，树正好在它们的问题开始处分开.
-caption: 从根往下读。节点上的数字是第 1 组两条请求在跑时的锁计数。机制来自 v0.5.22 的 RadixCache，token 数来自我们共享前缀基准的设置。
+caption: 从根往下读。节点上的数字是第 1 组两条请求在跑时的锁计数。机制来自 v1.0.0 的 RadixCache，token 数来自我们共享前缀基准的设置。
 ```
 
-## 在 v0.5.22 你拿到哪棵树 {#s-radixcache-which-tree-you-get-at-v0-5-22}
+## 在 1.0 你拿到哪棵树 {#s-radixcache-which-tree-you-get-at-v0-5-22}
 
-旧博客和 issue 里的类名是 `RadixCache`。在 v0.5.22 默认是 `UnifiedRadixCache`，一棵也处理 sliding-window 和 Mamba 状态的树 {{code}}。从 v0.5.21 起，树的行走默认在 Rust 核心里跑。我们 Mac 上的日志展示了例外。
+旧博客和 issue 里的类名是 `RadixCache`。在 1.0.0，默认仍然是 `UnifiedRadixCache`，一棵也处理 sliding-window 和 Mamba 状态的树 {{code}}。从 v0.5.21 起，树的行走默认在 Rust 核心里跑。我们 Mac 上的日志展示了例外。
 
 ```listing
 title: capture 那台 Mac 上的树
@@ -160,4 +162,4 @@ note: 默认配置的启动日志里的三行。
 - 加了 speculative decoding 之后再测一次命中率。
 ```
 
-Sources: python/sglang/srt/mem_cache/radix_cache.py (TreeNode, match_prefix, insert, evict, inc_lock_ref), python/sglang/srt/mem_cache/unified_radix_cache.py, python/sglang/srt/mem_cache/unified_cache/tree_core_registry.py, python/sglang/srt/mem_cache/registry.py, python/sglang/srt/managers/schedule_batch.py (_compute_max_prefix_len), python/sglang/srt/managers/schedule_policy.py, python/sglang/srt/arg_groups/fields/schedule.py at v0.5.22, capture/out/bench-shared-prefix.txt, capture/out/no-radix-cache-bench-shared-prefix.txt, capture/out/server-default.log, capture/out/server-no-radix-cache.log, capture/out/cache-experiment.txt, the SGLang paper (arXiv 2312.07104), issues #32459 and #43201, the RunPod report of 2025-06-15, the Varad More benchmark of 2026-04-22. capture/gpu/out-l4/server-prefix-default.log, capture/gpu/out-l4/server-prefix-no-radix-cache.log, capture/gpu/summary/l4.json. capture/gpu/summary/gb10.json.
+Sources: python/sglang/srt/mem_cache/radix_cache.py (TreeNode, match_prefix, insert, evict, inc_lock_ref), python/sglang/srt/mem_cache/unified_radix_cache.py, python/sglang/srt/mem_cache/unified_cache/tree_core_registry.py, python/sglang/srt/mem_cache/registry.py, python/sglang/srt/managers/schedule_batch.py (_compute_max_prefix_len), python/sglang/srt/managers/schedule_policy.py, python/sglang/srt/arg_groups/fields/schedule.py at v1.0.0, capture/out/bench-shared-prefix.txt, capture/out/no-radix-cache-bench-shared-prefix.txt, capture/out/server-default.log, capture/out/server-no-radix-cache.log, capture/out/cache-experiment.txt, the SGLang paper (arXiv 2312.07104), issues #32459 and #43201, the RunPod report of 2025-06-15, the Varad More benchmark of 2026-04-22. capture/gpu/out-l4/server-prefix-default.log, capture/gpu/out-l4/server-prefix-no-radix-cache.log, capture/gpu/summary/l4.json. capture/gpu/summary/gb10.json; Mac and GB10 capture files recorded on SGLang 0.5.22 and L4 capture files recorded on SGLang 1.0.0; where the text names 0.5.22 behaviour, the same files at v0.5.22; the SGLang v1.0.0 release notes.

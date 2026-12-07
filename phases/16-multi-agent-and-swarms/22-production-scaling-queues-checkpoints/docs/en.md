@@ -3,7 +3,7 @@
 > 将 multi-agent systems 扩展到数千个并发运行，需要 **durable execution**。LangGraph 的 runtime 会在每个 super-step 后写入一个由 `thread_id` 标识的 checkpoint（默认使用 Postgres）；worker 崩溃会释放 lease，另一个 worker 会接手恢复。Agents 可以无限期休眠，等待人工输入。**MegaAgent** (arXiv:2408.09955) 运行了一个按 agent 划分的 producer-consumer queue，包含三种状态（Idle / Processing / Response）和两层协调（组内聊天 + 组间管理聊天）。对于 LLM streaming，**Fiber/async** 优于 thread-per-job：threads 99% 的时间都在空闲等待 tokens，而 fibers 会在 I/O 上协作式让出。反方观点：Ashpreet Bedi 的 "Scaling Agentic Software" 主张在负载证明需要之前使用 **FastAPI + Postgres + nothing else**，简单架构比预期走得更远。本课会构建一个 durable checkpoint log、一个带状态转换的 per-agent work queue、一个 async-vs-thread demo，并落地务实的“从简单开始”规则。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `asyncio`, `sqlite3`)
+**Languages:** Python (stdlib, `asyncio`, `sqlite3`), TypeScript
 **前置要求：** Phase 16 · 09 (Parallel Swarm Networks), Phase 16 · 13 (Shared Memory)
 **Time:** ~75 minutes
 

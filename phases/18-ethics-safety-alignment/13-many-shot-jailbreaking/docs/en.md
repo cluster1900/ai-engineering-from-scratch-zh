@@ -3,7 +3,7 @@
 > Anil, Durmus, Panickssery, Sharma, et al. (Anthropic, NeurIPS 2024)。Many-shot jailbreaking (MSJ) 利用长 context window：塞入数百轮伪造的 user-assistant 对话，其中 assistant 会遵从有害请求，然后追加目标 query。攻击成功率遵循 shot 数量的 power law；5 shots 时失败，在暴力和欺骗性内容上 256 shots 时可靠。该现象遵循与良性 in-context learning 相同的 power law，即攻击和 ICL 共享底层机制，这也是为什么保留 ICL 的防御很难设计。基于 classifier 的 prompt modification 在测试设置中将攻击成功率从 61% 降低到 2%。
 
 **Type:** Learn
-**Languages:** Python (stdlib, in-context learning vs MSJ simulator)
+**Languages:** Python (stdlib, in-context learning vs MSJ simulator), TypeScript
 **Prerequisites:** Phase 18 · 12 (PAIR), Phase 10 · 04 (in-context learning)
 **Time:** ~45 minutes
 

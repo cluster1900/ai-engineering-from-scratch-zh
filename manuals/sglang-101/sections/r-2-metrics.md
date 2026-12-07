@@ -46,4 +46,4 @@
 
 计数器覆盖每台服务器的整个生命周期，两台服务器在抓取之前跑了不同的基准集。默认服务器计了 286,134 个 prompt token，流式 286,102 加 32。其中 182,079 来自缓存，终身比率 0.64。每个计数器按标签集出现一次，所以除之前先把行加起来。
 
-Sources: python/sglang/srt/observability/ at v0.5.22; capture/out/metrics.txt, no-radix-cache-metrics.txt, small-pool-metrics.txt.
+Sources: python/sglang/srt/observability/ at v1.0.0; capture/out/metrics.txt, no-radix-cache-metrics.txt, small-pool-metrics.txt; capture files recorded on SGLang 0.5.22; where the text names 0.5.22 behaviour, the same files at v0.5.22; the SGLang v1.0.0 release notes.

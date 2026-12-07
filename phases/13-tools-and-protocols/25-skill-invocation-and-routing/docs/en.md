@@ -3,7 +3,7 @@
 > 调用（Invocation）是一个先权限决策后相关性决策的过程。好的描述有助于模型做出选择；好的策略则决定这种选择是否被允许。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 13 · 24 (Skill Discovery and Progressive Disclosure)
 **Time:** ~105 minutes
 

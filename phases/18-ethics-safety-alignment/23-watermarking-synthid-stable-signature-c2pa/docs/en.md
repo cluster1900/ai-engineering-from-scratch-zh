@@ -3,7 +3,7 @@
 > 三项技术构成了 2026 年 AI 生成内容来源追踪的基础。SynthID (Google DeepMind) — image watermarking 于 2023 年 8 月推出，text+video 于 2024 年 5 月推出（Gemini + Veo），text 于 2024 年 10 月通过 Responsible GenAI Toolkit 开源，统一的 multi-media detector 于 2025 年 11 月随 Gemini 3 Pro 一同发布。Text watermarking 会以难以察觉的方式调整 next-token sampling probabilities；image/video watermarks 可以经受 compression、cropping、filters、frame-rate changes。Stable Signature (Fernandez et al., ICCV 2023, arXiv:2303.15435) — fine-tune latent diffusion decoder，使每个输出都包含固定消息；对 cropped（保留 10% 内容）的生成图像，在 FPR<1e-6 时检测率 >90%。后续研究 "Stable Signature is Unstable" (arXiv:2405.07145, 2024 年 5 月) — fine-tuning 可以在保持质量的同时移除 watermark。C2PA — cryptographically signed、tamper-evident metadata standard（C2PA 2.2 Explainer 2025）。Watermarking 与 C2PA 是互补的：metadata 可以被剥离但承载更丰富的来源信息；watermarks 可以在 transcoding 后保留，但承载的信息更少。
 
 **Type:** Build
-**Languages:** Python (stdlib, token-watermark embed + detect)
+**Languages:** Python (stdlib, token-watermark embed + detect), TypeScript
 **Prerequisites:** Phase 10 · 04 (sampling), Phase 01 · 09 (information theory)
 **Time:** ~75 分钟
 

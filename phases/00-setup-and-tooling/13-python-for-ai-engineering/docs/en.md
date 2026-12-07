@@ -3,7 +3,7 @@
 > 本课程的大多数代码都使用同一小组 Python 习惯用法。在后续数学与模型课程依赖它们之前，先在这里掌握它们。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 开发环境、Python 环境
 **Time:** ~120 分钟
 

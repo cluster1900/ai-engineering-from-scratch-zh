@@ -3,7 +3,7 @@
 > Phase 10 · Lesson 14 命名了每个开放模型都会调节的六个架构旋钮。DeepSeek-V3（2024 年 12 月，总参数 671B，活跃参数 37B）调节了全部六个旋钮，并额外加入四项：Multi-Head Latent Attention、无 auxiliary Loss 的负载均衡、Multi-Token Prediction，以及 DualPipe training。本课会从上到下阅读 DeepSeek-V3 的架构，并根据已发布 config 推导每一项参数量。学完后，你将能够解释为什么 671B/37B 这个比例是正确押注，以及为什么 MLA + MoE 组合在前沿模型中胜过二者单独使用。
 
 **类型：** 学习
-**语言：** Python（stdlib，参数计算器）
+**语言：** Python（stdlib，参数计算器）, Rust
 **先修要求：** Phase 10 · 14（开放模型讲解）、Phase 10 · 17（NSA）、Phase 10 · 18（MTP）、Phase 10 · 19（DualPipe）
 **时间：** 约 75 分钟
 

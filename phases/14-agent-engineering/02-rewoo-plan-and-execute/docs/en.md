@@ -3,7 +3,7 @@
 > ReAct 在一个 stream 中交错 thought 和 action。ReWOO 将它们分离：先制定一个完整的大计划，然后执行。Token 减少 5x，在 HotpotQA 上 accuracy 提升 +4%，并且你可以把 planner distill 到一个 7B model。Plan-and-Execute 将其泛化；Plan-and-Act 将其扩展到 web navigation。
 
 **类型：** 构建
-**语言：** Python (stdlib)
+**语言：** Python (stdlib), TypeScript
 **先修要求：** Phase 14 · 01 (Agent Loop)
 **时间：** ~60 分钟
 

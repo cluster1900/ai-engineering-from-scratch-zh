@@ -3,7 +3,7 @@
 > 三个 benchmarks 构成了 2026 年 agent evaluation 的锚点。SWE-bench 测试代码 patching。GAIA 测试 generalist tool use。AgentBench 测试 multi-environment reasoning。要了解它们的组成、contamination 叙事，以及它们不衡量什么。
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 06 (Tool Use)
 **Time:** ~60 minutes
 

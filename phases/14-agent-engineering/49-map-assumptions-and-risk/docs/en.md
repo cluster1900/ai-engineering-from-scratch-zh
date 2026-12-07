@@ -3,7 +3,7 @@
 > 产品路线图（Roadmap）往往把不确定性掩盖在功能列表之中；而假设图谱（Assumption Map）则会揭示：在这些功能值得被构建之前，必须先证实哪些前提条件成立。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 48
 **Time:** ~65 minutes
 

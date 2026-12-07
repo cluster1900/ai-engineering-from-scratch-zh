@@ -3,7 +3,7 @@
 > Provider lock-in 代价高昂。不同的 tool-calling 工作负载适合不同模型。Routing gateway 提供统一的 API 表面、重试、failover、成本跟踪和 guardrails。2026 年有三种主流形态：LiteLLM（开源、自托管）、OpenRouter（托管 SaaS）、Portkey（生产级，2026 年 3 月开源）。本课会说明决策标准，并演示一个 stdlib routing gateway。
 
 **Type:** Learn
-**Languages:** Python (stdlib, routing + failover + cost tracker)
+**Languages:** Python (stdlib, routing + failover + cost tracker), TypeScript
 **Prerequisites:** Phase 13 · 02 (function calling), Phase 13 · 17 (gateways)
 **Time:** ~45 分钟
 

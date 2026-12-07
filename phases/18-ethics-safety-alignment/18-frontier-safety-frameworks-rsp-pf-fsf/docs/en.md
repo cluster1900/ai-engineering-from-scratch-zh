@@ -3,7 +3,7 @@
 > 三个主要实验室框架定义了 2026 年行业对 frontier capability 的治理。Anthropic Responsible Scaling Policy v3.0（2026 年 2 月）引入了分层的 AI Safety Levels（ASL-1 到 ASL-5+），仿照生物安全等级；其中 ASL-3 于 2025 年 5 月针对 CBRN 相关模型启动。OpenAI Preparedness Framework v2（2025 年 4 月）为被追踪能力定义了五项标准，并将 Capabilities Reports 与 Safeguards Reports 分离。DeepMind Frontier Safety Framework v3.0（2025 年 9 月）引入了 Critical Capability Levels，包括新的 Harmful Manipulation CCL。三者现在都包含 competitor-adjustment clauses：如果同业实验室在没有可比 safeguards 的情况下发布，则允许推迟要求。跨实验室 alignment 仍然是结构性的，而不是术语性的："Capability Thresholds," "High Capability thresholds," 和 "Critical Capability Levels" 表示类似的构造。
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **Prerequisites:** Phase 18 · 17 (WMDP), Phase 18 · 07-09 (deception failures)
 **Time:** ~75 分钟
 
@@ -88,7 +88,7 @@ Safety case 是一种书面论证，用来说明在 worst-case assumptions 下�
 
 Competitor-adjustment clauses 具有争议。批评者认为它们会制造逐底竞争：如果三个实验室都会在竞争对手背离时降低要求，均衡就会转向背离。支持者认为，如果背离的实验室更不重视安全，那么另一种选择（单边 safeguards）会产生更糟糕的结果。
 
-UK AISI、US CAISI 和 EU AI Office（第 24 课）是外部治理对应方。实验室框架是自愿性的；监管框架正在形成。
+UK AISI、US CAISSI（原 CAISI）和 EU AI Office（第 24 课）是外部治理对应方。实验室框架是自愿性的；监管框架正在形成。
 
 ### 它在 Phase 18 中的位置
 

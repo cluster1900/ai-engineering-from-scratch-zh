@@ -3,7 +3,7 @@
 > Chat history 是易失的。repo 是持久的。workbench 将 agent state 存储在带版本的文件中，这样下一个 session、下一个 agent、下一个 reviewer 都能从同一个 source of truth 读取。
 
 **Type:** Build
-**Languages:** Python (stdlib + `jsonschema` optional)
+**Languages:** Python (stdlib + `jsonschema` optional), TypeScript
 **Prerequisites:** Phase 14 · 32 (Minimal Workbench)
 **Time:** ~60 minutes
 

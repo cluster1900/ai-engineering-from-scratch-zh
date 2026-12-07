@@ -3,7 +3,7 @@
 > 只有当一个 skill 组件包经受住静态检查、在正确请求上精准路由、切实提升所度量的任务表现、严守策略边界，并在其他宿主上诚实降级时，它才算真正完工。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 13 · 22, 24, 25, and 26
 **Time:** ~150 minutes
 

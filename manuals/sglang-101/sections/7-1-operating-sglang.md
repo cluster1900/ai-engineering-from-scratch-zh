@@ -6,9 +6,13 @@
 
 读完本节后，你能选一个镜像标签并让启动保持短。你能把健康探针接到正确的端点，并在不丢工作的情况下停掉服务器。你也能按本手册测过的顺序改设置，并读三份生产报告，看每一份教什么。
 
+**实测版本：SGLang 0.5.22 与 1.0.0。** 事故日志、排空测试与 Mac 启动时间来自 SGLang 0.5.22。1.0 工具链修补、L4 启动时间、强制关闭检查与 graph 标志报错来自我们在 L4 上使用 SGLang 1.0.0 的运行。正文描述的命令与行为均以 SGLang 1.0.0 为准。
+
 ## 钉死你跑的镜像 {#s-operating-sglang-pin-the-image-you-run}
 
-SGLang 团队在 Docker Hub 上以 `lmsysorg/sglang` 发布镜像。在 v0.5.22，`latest` 标签持有最新稳定发布，`latest-runtime` 持有同一发布的更小镜像 {{docs}}。Nightly 标签跟随 `main`。这些镜像只含 CUDA 13。文档把 `lmsysorg/sglang:v0.5.19-cu129` 点名为最后一个 CUDA 12 标签，所以驱动较旧的主机需要那个标签或升级驱动。
+SGLang 团队在 Docker Hub 上以 `lmsysorg/sglang` 发布镜像。`latest` 标签持有最新稳定发布 {{docs}}。2026-12-05 时，`latest` 与 `v1.0.0` 是同一个镜像。
+
+0.5.22 版还曾记录过更小的 `latest-runtime` 镜像，而 1.0 的安装页不再列出它。Nightly 标签跟随 `main`。这些镜像只含 CUDA 13。文档把 `lmsysorg/sglang:v0.5.19-cu129` 点名为最后一个 CUDA 12 标签，所以驱动较旧的主机需要那个标签或升级驱动。
 
 文档里的启动命令给容器一大块共享内存与主机 IPC 命名空间：
 
@@ -21,7 +25,7 @@ docker run -it --gpus all \
   lmsysorg/sglang:latest bash
 ```
 
-**我们的立场：** 永远不要部署 `latest`。SGLang 在四周内打了 v0.5.20、v0.5.21 与 v0.5.22，从 2026-09-18 到 2026-10-13，每一次发布都改了本手册测量的那些默认。像 `v0.5.22` 这样钉死的标签，让一次回归成为你做过的选择。标签 `latest` 则让它变成重启时发生在你身上的事。
+**我们的立场：** 永远不要部署 `latest`。SGLang 在四周内打了 v0.5.20、v0.5.21 与 v0.5.22，从 2026-09-18 到 2026-10-13，每一次发布都改了本手册测量的那些默认。接着 1.0.0 又移除了 0.5 系列版本曾接受的标志。像 `v1.0.0` 这样钉死的标签，让一次回归成为你做过的选择。标签 `latest` 则让它变成重启时发生在你身上的事。
 
 ## pip install 漏掉了什么 {#s-operating-sglang-what-pip-install-leaves-out}
 
@@ -56,6 +60,8 @@ note: 每次尝试的第一行错误。重复的行和进度条已截去。
 
 第五次启动开始服务请求。我们的 GB10 从未有过这个问题，因为它的 DGX 操作系统在 `/usr/local/cuda` 里有完整 toolkit。
 
+SGLang 1.0.0 需要同样的修补。在同一台 L4 主机上，用系统 Python 在新环境里执行 `sglang==1.0.0` 的 pip 安装时，依然在 `Python.h` 上失败。找到头文件之后，FlashInfer 0.7.4 停在同样的头文件版本不匹配上。我们把 `C_INCLUDE_PATH` 指向 `uv` Python 构建的头文件，并沿用同一个 `CUDA_HOME`。接着我们从 CUDA 13.0 的 FlashInfer wheel 索引安装了 `flashinfer-jit-cache` 0.7.4 及其 253 MB 的 SM 8.9 包。我们在 L4 上的 1.0 sweep 就是带着这些修补跑完的。
+
 基准客户端还有一个防火墙会暴露的依赖。它的 `random` 数据集从 ShareGPT 取文本，并从 Hugging Face Hub 下载那个文件 {{code}}。开着 `HF_HUB_OFFLINE=1` 时，我们第一次 GPU 基准失败了，尽管每个模型都在磁盘上。我们没有保留那份日志。在没有网络的机器上用 `--dataset-name random-ids`，或用 `--dataset-path` 传本地 ShareGPT 文件。
 
 **我们的立场：** 从钉死的镜像跑 SGLang，或在有完整 CUDA toolkit 的主机上跑。只装了驱动的主机上的 pip 安装，在我们四次修补之后能工作。每一次 SGLang 升级都可能再需要它们。
@@ -75,7 +81,9 @@ note: 启动日志里的一行。CUDA graph 字段全是 0.00，因为 MLX 路�
 
 **我们测到**从第一条日志行到 "The server is fired up and ready to roll!"，在 Mac 上对一个 0.6B 模型是 18 秒。GPU 上的大模型是另一个问题。**一份现场报告**来自 Doubleword，一篇工程师博客标在 2026-04，给 SGLang v0.5.10 配 Qwen3.5-122B-A10B-FP8、在 8 块 B200 上计时 {{field Doubleword 2026-04}}。冷启动花了 695 秒，其中 531 秒是权重加载。在运行之间保留内核缓存时，热启动花 88 秒。用进程检查点并把权重暂存在主机内存里，花 9.6 秒。
 
-代码帮的是那份工作里便宜的部分。当 Python 导入 `sglang` 时，它把 Triton、TorchInductor、CUDA、TileLang 与 FlashInfer 的缓存指到一个目录 `SGLANG_CACHE_DIR`，默认是 `~/.cache/sglang` {{code}}。把那个目录与 Hugging Face 缓存挂到能活过 pod 的卷上。然后一次重启会复用已编译内核与已下载权重。
+代码帮的是那份工作里便宜的部分。当 Python 导入 `sglang` 时，它把 Triton、TorchInductor、CUDA、TileLang 与 FlashInfer 的缓存指到一个目录 `SGLANG_CACHE_DIR`，默认是 `~/.cache/sglang` {{code}}。把那个目录与 Hugging Face 缓存挂到能活过 pod 的卷上。然后一次重启会复用已编译内核与已下载权重。在 1.0.0 的 L4 上，有两样东西留在自定义 `SGLANG_CACHE_DIR` 之外：`~/.cache/sglang/jit/sm89` 里的 sglang-kernel JIT 缓存，以及 `/tmp` 里的 `sglang_temp_file_*.sh` 脚本。把 `~/.cache/sglang` 也留在卷上，并保持 `/tmp` 可写。
+
+**我们测到**在 L4 上使用 SGLang 1.0.0、且 Qwen3-8B 权重已在磁盘上时的两种启动时间。第一次启动时内核缓存为空，从命令启动到日志出现就绪行花了 148 秒，仅 prefill graph 捕获就占了 95.91 秒。保留缓存后的第二次启动只花 65 秒，其中捕获占 29.44 秒。
 
 同一份现场报告为慢启动辩护。对他们来说，每秒多 10% 的 token 比启动快 10 秒更值钱 {{field Doubleword 2026-04}}。对跑很多天的机群我们同意。对每晚缩到零的机群，启动时间是真实成本，而持久缓存是第一道修复。
 
@@ -102,7 +110,7 @@ id: fig-7-1
 kind: state
 title: 一台 SGLang 服务器停下的三种方式
 claim: 只有发给主进程的 SIGTERM 会排空正在跑的请求，强制退出或发给进程组的信号会停掉进行中的活.
-caption: 沿顶部从左到右读优雅退出那条路径，再往下读另外两条。数字与图例相符。 From capture/out/shutdown-exploratory.log, capture/out/server-default.log, and the shutdown code at v0.5.22.
+caption: 沿顶部从左到右读优雅退出那条路径，再往下读另外两条。数字与图例相符。日志来自 0.5.22，强制退出变量采用 1.0 的名称。 From capture/out/shutdown-exploratory.log, capture/out/server-default.log, and the shutdown code at v1.0.0.
 ```
 
 **我们测过** Mac 上的两种情况。我们的抓取套件通过向整个进程组发 SIGTERM 停掉每一台服务器。调度器子进程也收到信号并先死：
@@ -154,9 +162,9 @@ server exit code: 0
 
 请求带着全部 3,000 个 token 结束，排空期间 `/health` 返回 503。服务器以退出码 0 退出，在信号后十三秒。`docker stop` 与 Kubernetes 向容器的主进程发 SIGTERM。当 `sglang serve` 是主进程时，那就是正确的目标，所以用 `exec` 启动它，或把它当作 entrypoint。上面的交互命令让 `bash` 成为主进程，而 `bash` 不会把信号传下去。一个把信号转发给进程组的包装脚本，或一个杀掉该组的监督器，会给你第一份日志。
 
-代码有两条跳过排空的出口。如果服务器已经是 `UnHealthy`，看门狗立刻退出。如果环境变量 `SGL_FORCE_SHUTDOWN` 为 true，它也立刻退出。在 v0.5.22，看门狗直接读那个旧名字 {{code}}。
+代码有两条跳过排空的出口。如果服务器已经是 `UnHealthy`，看门狗立刻退出。如果环境变量 `SGLANG_FORCE_SHUTDOWN` 为 true，它也立刻退出 {{code}}。如果你需要强制停止，设 `SGLANG_FORCE_SHUTDOWN=1`。
 
-环境模块声明新名字 `SGLANG_FORCE_SHUTDOWN`。其兼容代码把 `SGL_` 变量复制到 `SGLANG_` 名字，从不反过来。**代码显示**只设 `SGLANG_FORCE_SHUTDOWN` 到不了看门狗。我们是在代码里读到的，没有跑过，所以我们把它叫作很可能的 bug。如果你需要强制停止，设 `SGL_FORCE_SHUTDOWN=1`。
+不要设 `SGL_FORCE_SHUTDOWN`。在 1.0.0 中，任何有 `SGLANG_` 对应名的 `SGL_` 变量都会在启动时中止服务器，且错误会点名新拼法 {{code}}。在 1.0.0 的 L4 上，`SGL_FORCE_SHUTDOWN=1` 以 `Environment variable SGL_FORCE_SHUTDOWN was removed in SGLang 1.0; use SGLANG_FORCE_SHUTDOWN.` 中止启动，而 `SGLANG_FORCE_SHUTDOWN=1` 正常启动。0.5.22 版正好相反：它的看门狗只读 `SGL_FORCE_SHUTDOWN` {{code}}。
 
 **我们的立场：** 把终止宽限期设得比你在输出上限下最长的那条请求更长。一条 32K token 的答案、每秒 30 个 token，需要超过 18 分钟。在设宽限期之前先限制 `max_tokens`，否则排空永远赶不上时间。
 
@@ -194,7 +202,9 @@ lru, HiCache, CUDA_LAUNCH_BLOCKING=1             2      0        0       2
 
 我们没有找到出错的那个内核，因为阻塞启动时故障没有发生。上游没有提交任何东西。
 
-**变通办法：** 加上 `--disable-cuda-graph`。在我们的 L4 上配 8B 模型时，graph 大约省下每个 decode 步的 1%，如[第 4.1 节](#s-forwardmode-and-cuda-graphs)所示。小模型把更大份额的每一步花在启动上，所以在你的模型上测代价。`CUDA_LAUNCH_BLOCKING=1` 也藏起了故障，但它让每一次内核启动都等前一次。用它来调试，永远不要拿它来服务。
+**变通办法：** 用 `--disable-decode-cuda-graph --disable-prefill-cuda-graph` 关掉 CUDA graph。我们当初的运行用的是 0.5.22 接受的 `--disable-cuda-graph`。在 1.0.0 中，它会以 `--disable-cuda-graph was removed in SGLang 1.0; use --disable-decode-cuda-graph --disable-prefill-cuda-graph.` 中止启动。在我们的 L4 上，`--cuda-graph-backend-decode disabled --cuda-graph-backend-prefill disabled` 同样能在不启用 graph 的情况下启动。1.0 发布说明修复了多处调度器与内存 bug，因此在为这一变通办法付代价之前，先检查该故障在 1.0 上是否仍会发生。
+
+在我们的 L4 上配 8B 模型时，graph 大约省下每个 decode 步的 1%，如[第 4.1 节](#s-forwardmode-and-cuda-graphs)所示。小模型把更大份额的每一步花在启动上，所以在你的模型上测代价。`CUDA_LAUNCH_BLOCKING=1` 也藏起了故障，但它让每一次内核启动都等前一次。用它来调试，永远不要拿它来服务。
 
 **也要测：** 更大的池。池有 16,384 个 token 或更多时，同一条轨迹停止 thrashing，如第 3.5 节所示。我们没有在更大的池上统计崩溃，所以这不是已证明的修复。
 
@@ -214,7 +224,7 @@ caption: 从上往下读。每一行是一项设置或动作，旁边是证明�
 2. 为你共享的那台机器设 `--mem-fraction-static`，如[第 3.2 节](#s-mem-fraction-static-and-startup-sizing)。在我们的 Mac 上，自动值在并发 32 时让服务器崩溃。
 3. 把共享文本放在每一条提示的最前面，如[第 3.4 节](#s-prefix-friendly-prompts)。系统提示开头的一个请求 id 让我们的到第一个 token 的时间大约贵 14 倍。
 4. 把 `--max-running-requests` 限制在你测到的拐点。在我们的 L4 上过了拐点，吞吐下降而到第一个 token 的时间上升。我们的 GB10 一直升到 64 个用户，我们没有单独测上限本身。
-5. 现在才改 CUDA graph 设置与 `--attention-backend`，每次跑改一个，如[第 4.1 节](#s-forwardmode-and-cuda-graphs)与[第 4.2 节](#s-attention-backend)。在 v0.5.22，`--disable-cuda-graph` 已弃用，改用 `--cuda-graph-backend-decode` 与 `--cuda-graph-backend-prefill`。
+5. 现在才改 CUDA graph 设置与 `--attention-backend`，每次跑改一个，如[第 4.1 节](#s-forwardmode-and-cuda-graphs)与[第 4.2 节](#s-attention-backend)。在 1.0.0 中，对应标志是 `--disable-decode-cuda-graph` 与 `--disable-prefill-cuda-graph`，或者 `--cuda-graph-backend-decode` 与 `--cuda-graph-backend-prefill` 这对标志。
 6. 在一份副本饱和时，再加张量、数据或注意力数据并行，如[第 6.1 节](#s-tp-size-dp-size-and-attn-dp-size)。
 7. 最后才拆开 prefill 与 decode，且只有在你测到 prefill 拖延了 decode 之后，如[第 6.3 节](#s-prefill-decode-disaggregation)。
 
@@ -233,16 +243,16 @@ caption: 从上往下读。每一行是一项设置或动作，旁边是证明�
 **我们的立场：** 读生产报告要看它的流量形状与修复顺序，永远不要看它的吞吐数字。LinkedIn 在 GPU 工作之前先修 CPU 工作。CERIT-SC 在调任何东西之前先限制输出。蚂蚁集团选更小的专家组，因为故障半径与它卖的 batch 大小比峰值吞吐更要紧。
 
 ```takeaways
-- 钉死像 `lmsysorg/sglang:v0.5.22` 这样的镜像标签，并有意地升级。
+- 钉死像 `lmsysorg/sglang:v1.0.0` 这样的镜像标签，并有意地升级。
 - 只在有完整 CUDA toolkit 的主机上在镜像外跑。
 - 把 `~/.cache/sglang` 与 Hugging Face 缓存挂到持久卷上。
 - 用 `/ready` 做就绪探针，用关掉生成的 `/health` 做存活探针。
 - 只向主进程发 SIGTERM，并在日志里检查排空行。
-- 在 v0.5.22 要强制停止时设 `SGL_FORCE_SHUTDOWN`，永远不要只设 `SGLANG_FORCE_SHUTDOWN`。
+- 要强制停止时设 `SGLANG_FORCE_SHUTDOWN`，并在升级前移除所有 `SGL_` 变量。
 - 在选终止宽限期之前先限制输出长度。
 - 按图 7.1b 的顺序改设置，每次测过的跑只改一个。
 - 在每一次你要比较的跑之前冲洗前缀缓存并记下时钟。
-- 在重度驱逐下出现非法内存访问时，加大池或加上 --disable-cuda-graph。
+- 在重度驱逐下出现非法内存访问时，加大池或关掉 CUDA graph。
 ```
 
-Sources: python/sglang/srt/entrypoints/http_server.py (ready, health_generate, HEALTH_CHECK_TIMEOUT), python/sglang/srt/managers/tokenizer_manager.py (sigterm_watchdog, _SCHEDULER_EXIT_TIMEOUT_SECS), python/sglang/srt/environ.py (SGLANG_FORCE_SHUTDOWN, SGLANG_ENABLE_HEALTH_ENDPOINT_GENERATION, SGLANG_CACHE_DIR, redirect_third_party_caches, _handle_deprecated_envs) and python/sglang/__init__.py at v0.5.22; docs/docs/get-started/install.mdx at v0.5.22; capture/out/server-default.log, capture/out/server-default.command.txt, capture/out/shutdown-exploratory.log, capture/out/shutdown-exploratory.txt, capture/shutdown_probe.py, capture/gpu/incidents/l4-toolchain-failures.txt; python/sglang/benchmark/datasets/random.py at v0.5.22; issues #22511 and #35884; field reports: Doubleword, fergusfinn.com/blog/fast-sglang-starts (2026-04-06), LinkedIn Engineering, linkedin.com/blog/engineering/ai/scaling-llm-based-ranking-systems-with-sglang-at-linkedin (2026-02-20), CERIT-SC, blog.cerit.io/blog/run-llm2 (2025-10-19) and blog-dev.cerit.io/blog/llm3 (2026-04-27), Ant Group on the LMSYS blog, lmsys.org/blog/2025-09-26-sglang-ant-group (2025-09-26), capture/gpu/out-l4/os-release.txt, sections 3.2, 4.6, and 5.1 of this manual (the cache, clock, and memory checks), capture/gpu/out-l4/prefix-cache-flush.txt, capture/gpu/out-l4/greedy-output-cache-batch-dtype.txt, capture/gpu/out-l4/small-pool-crash.txt, capture/gpu/out-l4/eviction-multiturn.txt, section 4.1 of this manual (the cost of CUDA graphs on the L4).
+Sources: capture/gpu/out-l4/smoke-1.0/starts.txt, capture/gpu/out-l4/smoke-1.0/removed-flags.txt, python/sglang/srt/entrypoints/http_server.py (ready, health_generate, HEALTH_CHECK_TIMEOUT), python/sglang/srt/managers/tokenizer_manager.py (sigterm_watchdog, _SCHEDULER_EXIT_TIMEOUT_SECS), python/sglang/srt/environ.py (SGLANG_FORCE_SHUTDOWN, SGLANG_ENABLE_HEALTH_ENDPOINT_GENERATION, SGLANG_CACHE_DIR, redirect_third_party_caches, _handle_deprecated_envs) and python/sglang/__init__.py at v1.0.0; docs/docs/get-started/install.mdx at v1.0.0; capture/out/server-default.log, capture/out/server-default.command.txt, capture/out/shutdown-exploratory.log, capture/out/shutdown-exploratory.txt, capture/shutdown_probe.py, capture/gpu/incidents/l4-toolchain-failures.txt; python/sglang/benchmark/datasets/random.py at v1.0.0; issues #22511 and #35884; field reports: Doubleword, fergusfinn.com/blog/fast-sglang-starts (2026-04-06), LinkedIn Engineering, linkedin.com/blog/engineering/ai/scaling-llm-based-ranking-systems-with-sglang-at-linkedin (2026-02-20), CERIT-SC, blog.cerit.io/blog/run-llm2 (2025-10-19) and blog-dev.cerit.io/blog/llm3 (2026-04-27), Ant Group on the LMSYS blog, lmsys.org/blog/2025-09-26-sglang-ant-group (2025-09-26), capture/gpu/out-l4/os-release.txt, sections 3.2, 4.6, and 5.1 of this manual (the cache, clock, and memory checks), capture/gpu/out-l4/prefix-cache-flush.txt, capture/gpu/out-l4/greedy-output-cache-batch-dtype.txt, capture/gpu/out-l4/small-pool-crash.txt, capture/gpu/out-l4/eviction-multiturn.txt, section 4.1 of this manual (the cost of CUDA graphs on the L4); capture files recorded on SGLang 0.5.22; where the text names 0.5.22 behaviour, the same files at v0.5.22; the SGLang v1.0.0 release notes.

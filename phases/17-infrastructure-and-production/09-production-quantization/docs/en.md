@@ -3,7 +3,7 @@
 > Quantization 格式不是一个通用选择，而是 hardware、serving engine 和 workload 的函数。GGUF Q4_K_M 或 Q5_K_M 通过 llama.cpp 和 Ollama 交付，占据 CPU 和 edge 场景。GPTQ 在 vLLM 内部胜出，适合你需要在同一个 base 上运行 multi-LoRA 的情况。带 Marlin-AWQ kernels 的 AWQ 在 7B 级模型上可达到约 741 tok/s，并在 INT4 下有最佳 Pass@1，是 2026 年 datacenter production 的默认选择。FP8 在 Hopper、Ada 和 Blackwell 上保持中间地带，近似无损且支持广泛。NVFP4 和 MXFP4（Blackwell microscaling）更激进，需要逐 block 验证。有两个陷阱会咬到团队：calibration dataset 必须匹配 deployment domain；KV cache 与 weight quantization 是分开的，AWQ 课里“我的模型现在是 4 GB 了”会忘记 production batch size 下 10-30 GB 的 KV cache。
 
 **Type:** 学习
-**Languages:** Python（stdlib，用于跨格式的 toy memory 和 throughput 比较）
+**Languages:** Python（stdlib，用于跨格式的 toy memory 和 throughput 比较）, TypeScript
 **Prerequisites:** Phase 10 · 13（Quantization 基础），Phase 17 · 04（vLLM Serving Internals）
 **Time:** 约 75 分钟
 

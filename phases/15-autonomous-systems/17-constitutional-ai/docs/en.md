@@ -3,7 +3,7 @@
 > Anthropic 于 2026 年 1 月 22 日发布的 Claude Constitution 共 79 页，采用 CC0 授权。它从基于规则的对齐转向基于推理的对齐，并建立了四级优先级层级：(1) 安全与支持人类监督，(2) 伦理，(3) Anthropic 指南，(4) 有用性。行为分为 hardcoded prohibition（生物武器能力提升、CSAM）和 soft-coded default：前者操作方和用户都不能覆盖，后者操作方可以在定义边界内调整。2022 年的原始版本（Bai et al.）通过针对一套 constitution 的自我批判和 RLAIF 训练 harmlessness。诚实的提醒是：基于推理的对齐依赖模型将原则泛化到未预见情境的能力。Anthropic 自己在 2023 年的参与式实验显示，公众来源原则与公司原则之间存在约 50% 的分歧；2026 年版本没有纳入这些发现。
 
 **Type:** Learn
-**Languages:** Python (stdlib, four-tier priority resolver)
+**Languages:** Python (stdlib, four-tier priority resolver), TypeScript
 **前置要求：** Phase 15 · 06 (自动化 alignment 研究), Phase 15 · 10 (权限模式)
 **Time:** ~60 minutes
 

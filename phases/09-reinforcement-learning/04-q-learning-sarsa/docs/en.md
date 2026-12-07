@@ -3,7 +3,7 @@
 > Monte Carlo 会一直等到 episode 结束。TD 通过 bootstrap 下一个 value estimate，在每一步之后更新。Q-learning 是 off-policy 且偏乐观；SARSA 是 on-policy 且偏谨慎。两者都只是一行代码。两者也支撑着本 Phase 中的每一种 deep-RL 方法。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **前置要求:** Phase 9 · 01 (MDPs), Phase 9 · 02 (Dynamic Programming), Phase 9 · 03 (Monte Carlo)
 **Time:** ~75 minutes
 

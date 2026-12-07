@@ -3,7 +3,7 @@
 > 一个 coding agent 的水平，取决于你用来衡量它的任务套件。本课会构建一个 evaluation harness：它接收一个 fixture tasks 文件夹，让候选 agent 逐个运行这些任务，通过确定性的 verifier 评定 pass 或 fail，并把结果聚合为 pass@1、pass@k、平均 latency 和平均 cost。harness 是事实来源，让你能区分 regression 和 refactor。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 25 (verification gates), Phase 19 · 26 (sandbox runner), Phase 14 · 30 (eval-driven agent development), Phase 14 · 19 (SWE-bench and GAIA benchmarks)
 **Time:** ~90 minutes
 
@@ -47,7 +47,7 @@ flowchart LR
 
 第三种是 `shell_exit_zero`。harness 运行一个 shell command（通过 lesson 26 的 sandbox），只有当命令以 zero 退出时才让任务 pass。这能捕捉“tests must pass”的任务。
 
-harness 将每个任务运行 `k` 次。Pass@k 是 `1 - (1 - p)^k`，其中 p 是经验 pass rate；harness 也报告 raw counts，方便你发现 variance。Latency 是每个 sample 的 wall-clock。Cost 是 agent 自行报告的任何内容（token count、USD，或两者）；harness 会跨 samples 求和，并呈现逐任务和聚合数字。
+harness 将每个任务运行 `k` 次。Pass@k 是 `1 - (1 - p)^k`，其中 p 是经验 pass rate；harness 也报告 raw counts，方便你发现 variance。这是一个 plug-in 估计量：它把实测通过率 p 直接当作真实通过率来代入。第 72 课使用无偏估计量 `1 - C(n - c, k) / C(n, k)`（共 `n` 个样本，其中 `c` 次通过）。Plug-in 估计量存在偏低偏差。当 `n = k`（即本 harness 的设定）时，无偏估计量只要有任意一次通过就是 1、全失败就是 0，因此只能看出是否至少通过过一次。如果要对外公布 pass@k 指标，请采样 `n > k` 次并使用第 72 课的无偏估计量。Latency 是每个 sample 的 wall-clock。Cost 是 agent 自行报告的任何内容（token count、USD，或两者）；harness 会跨 samples 求和，并呈现逐任务和聚合数字。
 
 ```figure
 pass-at-k

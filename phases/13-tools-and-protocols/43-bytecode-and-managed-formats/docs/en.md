@@ -3,7 +3,7 @@
 > 字节码文件既包含程序，也包含编译器对程序的记录；本课将构建读取器，揭示每种容器保留了哪些记录。
 
 **Type:** Build
-**Languages:** Python, Java, C#, WebAssembly text
+**Languages:** Python, Java, C#, WebAssembly text, TypeScript
 **Prerequisites:** 第 13 阶段 · 32（从零实现 ELF）、33（反汇编与控制流）
 **Time:** ~150 分钟
 

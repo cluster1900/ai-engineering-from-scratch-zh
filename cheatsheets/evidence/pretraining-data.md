@@ -7,7 +7,7 @@ Abbreviations: L03 = phases/10-llms-from-scratch/03-data-pipelines, L31 = phases
 - python3 -m unittest discover code/tests -v: L42/t/test_downloader.py:3, L43/t/test_hdf5_corpus.py:3
 - deduplicate(filtered_docs, threshold=0.8): L03/c:353
 - pack_sequences(token_ids, seq_length, pad_id=0): L03/c:167
-- process_shard(plan, downloader, dedup, manifest): L42/c:459-464, 526
+- process_shard(plan, downloader, dedup, manifest): L42/c:463-468, 530
 - pipeline.write_corpus(shards): L43/c:517
 - validate_corpus(entries): L43/c:523
 - store.get_slice(start, stop): L43/c:303
@@ -59,7 +59,7 @@ Abbreviations: L03 = phases/10-llms-from-scratch/03-data-pipelines, L31 = phases
 - threshold 0.8, Jaccard to drop a copy: L03/c:61, 90
 - num_hashes 128, signature length: L03/c:61, 37
 - bands 16: L03/c:61, 50. DEFAULT_BANDS = 32: L42/c:40
-- DEFAULT_SHINGLE_WIDTH 5: L42/c:41. shingle_width=3 in demo: L42/c:521
+- DEFAULT_SHINGLE_WIDTH 5: L42/c:41. shingle_width=3 in demo: L42/c:525
 - CHUNK_BYTES 1 << 16: L42/c:38
 
 ## 存储默认值 (defaults, 6)

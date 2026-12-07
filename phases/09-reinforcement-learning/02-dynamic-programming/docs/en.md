@@ -3,7 +3,7 @@
 > Dynamic programming 是带“作弊”的 RL。你已经知道 transition 和 reward functions；你只需要反复迭代 Bellman equation，直到 $V$ 或 $\pi$ 不再变化。它是每个 sampling-based method 都试图接近的基准。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 01 (MDPs)
 **Time:** ~75 minutes
 

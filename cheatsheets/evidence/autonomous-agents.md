@@ -8,7 +8,7 @@ Abbreviations: L01 = phases/15-autonomous-systems/01-long-horizon-agents, L10 = 
 - max_budget_usd, max_turns: L13/D:48-49
 - allowed_tools / disallowed_tools: L13/D:50
 - kubectl delete pod container kill: L14/D:31
-- CircuitBreaker(threshold=5): L14/C:72
+- CircuitBreaker(threshold=5): L14/C:74
 - replay with EventLog(path) and workflow(log, query): L12/C:91, 147-151
 - k = p.key() idempotency key: L15/C:34-37, 79
 
@@ -40,8 +40,8 @@ Abbreviations: L01 = phases/15-autonomous-systems/01-long-horizon-agents, L10 = 
 ## 调控器与熔断器 (annotated-code, 12 lines)
 - Governor fields max_turns 200, max_budget_usd 50.0: L13/C:37-38
 - iteration, session, velocity checks: L13/C:96-103
-- kill switch check: L14/C:79-82
-- breaker.record and break: L14/C:85-90, 37-46
+- kill switch check: L14/C:81-84
+- breaker.record and break: L14/C:87-92, 38-48
 
 ## 权限模式 (concepts, 6)
 - plan mode, user approves the plan: L10/D:24

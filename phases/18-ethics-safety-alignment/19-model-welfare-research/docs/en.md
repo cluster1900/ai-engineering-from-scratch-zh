@@ -3,7 +3,7 @@
 > Anthropic，《Exploring Model Welfare》（2025 年 4 月）。首个由大型实验室正式开展的 AI model welfare 研究项目。聘请 Kyle Fish 作为第一位专职 model-welfare 研究员。与外部机构合作，包括 David Chalmers 等人关于近期 AI consciousness 和 moral status 的专家报告。具体干预：Claude Opus 4 和 4.1 可以在极端边缘案例中结束对话（CSAM 请求、大规模暴力协助）；部署前测试显示，它对有害请求有“strong preference against”，并呈现“patterns of apparent distress”。Anthropic 明确不承诺进行 emotional-state attribution，而是把 model welfare 视为一种低成本的预防性投入。经验上的异常现象：Fish 的 “spiritual bliss attractor”——成对模型会稳定收敛到带有 Sanskrit 术语和长时间沉默的欣快冥想式对话，即使在对抗性初始设置中也是如此。来自 Eleos AI Research 的注意事项：模型关于 welfare 的 self-reports 对感知到的用户期望高度敏感；它们是证据，而不是 ground truth。
 
 **类型：** Learn
-**语言：** 无
+**语言：** 无, Python, TypeScript
 **先修：** Phase 18 · 05 (Constitutional AI), Phase 18 · 18 (safety frameworks)
 **时间：** ~45 分钟
 

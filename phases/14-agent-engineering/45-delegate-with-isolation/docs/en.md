@@ -3,7 +3,7 @@
 > 并行智能体只有在工作真正相互独立时才能节省物理时间。否则，它们只会把一个清晰的任务变成协调成本更高、失败速度更快的协同灾难。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 39 课与第 44 课
 **Time:** ~70 分钟
 

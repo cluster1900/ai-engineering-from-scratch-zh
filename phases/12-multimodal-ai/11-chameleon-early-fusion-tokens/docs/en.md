@@ -3,7 +3,7 @@
 > 到目前为止，我们见过的每个 VLM 都把图像和文本分开处理。视觉 Token 来自 vision encoder，流入 projector，然后在 LLM 内部与文本相遇。视觉词表和文本词表从不重叠。Chameleon（Meta，2024 年 5 月）提出了一个问题：如果它们重叠会怎样？训练一个 VQ-VAE，把图像转换为来自共享词表的一串离散 Token。现在，每个 Multimodal 文档都是一个序列：文本 Token 和图像 Token 交错排列，使用单一 autoregressive loss。副作用是：模型可以生成混合模态输出，也就是在一次 inference call 中交替生成文本和图像 Token。本课阅读 early-fusion thesis，并从头到尾构建一个 toy version。
 
 **类型：** Build
-**语言：** Python（stdlib, VQ-VAE tokenizer + interleaved decoder）
+**语言：** Python（stdlib, VQ-VAE tokenizer + interleaved decoder）, TypeScript
 **先修：** Phase 12 · 05, Phase 8 (Generative AI)
 **时间：** 约 180 分钟
 

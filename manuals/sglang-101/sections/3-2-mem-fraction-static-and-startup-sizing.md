@@ -6,6 +6,8 @@
 
 读完本节后，你能读懂 SGLang 启动时如何划分内存，并预测这种划分何时失败。你也能有意地设置 `--mem-fraction-static`。
 
+**实测版本：SGLang 0.5.22。** 本节中的日志和数字来自我们在 SGLang 0.5.22 上的运行。正文描述的命令与行为均以 SGLang 1.0.0 为准。
+
 ## 我们记下的那次崩溃 {#s-mem-fraction-static-and-startup-sizing-the-crash-we-recorded}
 
 在 capture kit 存在之前，我们用同一条命令、不带 `--mem-fraction-static` 启了两次服务器。两次启动给 pool 定的大小差很多。
@@ -141,7 +143,7 @@ NVRM: nvCheckOkFailedNoLog: Check failed: Out of memory [NV_ERR_NO_MEMORY] (0x00
 
 分数并不框住 SGLang 启动时拿走的全部内存。一位用户在 DGX Spark 上用 SGLang 服务 27B 模型。用户报告在 SGLang 的内存记账之外有 25 到 40 GB 的短命分配。FlashInfer autotuner 和 CUDA graph 捕获造出了它们。直接在宿主机上跑，服务器冻住了机器，需要断电重启。用户后来把它放进带内存上限的容器，并加了 `--mem-fraction-static 0.50`。
 
-那是 v0.5.22 之前的现场报告，也没有点名 SGLang 版本。把它当成警告，不要当成关于 v0.5.22 的事实。我们自己没测到。上面的守护日志显示启动时涨得很快，但没把 pool 和其他分配分开。
+那是 v0.5.22 之前的现场报告，也没有点名 SGLang 版本。把它当成警告，不要当成关于 0.5.22 或 1.0 的事实。我们自己没测到。上面的守护日志显示启动时涨得很快，但没把 pool 和其他分配分开。
 
 在其他程序共享的 GB10 上，把 SGLang 放进带内存限制的容器里启动。从低于我们 kit 用的 0.7 分数开始。启动期间每秒记一次机器的空闲内存。只有看到峰值之后再抬分数。
 
@@ -231,4 +233,4 @@ note: 每秒供给 16 条请求、分数 0.82 时，token usage 最高的那条 
 - 在共享的 GB10 上，用更低分数、有内存上限的容器跑 SGLang，并记录空闲内存。
 ```
 
-Sources: python/sglang/srt/arg_groups/memory_hook.py (handle_gpu_memory_settings), python/sglang/srt/mem_cache/kv_cache_configurator.py (_profile_available_bytes), python/sglang/srt/hardware_backend/mlx/model_runner.py (_compute_pool_size), python/sglang/srt/arg_groups/fields/schedule.py (mem_fraction_static) at v0.5.22, capture/out/oom-exploratory.log, capture/out/server-default.log, capture/out/metrics.txt, python/sglang/srt/utils/common.py (get_available_gpu_memory) at v0.5.22, capture/gpu/out-gb10/server-*.log, capture/gpu/out-gb10/environment.json, capture/gpu/incidents/gb10-memory-guard-pauses.txt, capture/gpu/incidents/gb10-driver-no-memory.txt, issues #39675, #42510, and #6027, the Rawlinson benchmark of 2025-12-05. capture/gpu/out-gb10/server-load-default-kv-max.log, capture/gpu/summary/gb10.json. capture/gpu/out-gb10/server-rate-default-full.log, capture/gpu/out-gb10/server-rate-default-kv-max.log, capture/gpu/out-gb10/server-default.log, capture/gpu/out-gb10/server-pools.log, basbunarhasan, Qwen3.8-27B at 34-38 tok/s on DGX Spark, open-source one-command setup (SGLang + NVFP4 + DSpark), NVIDIA developer forum (2026-08-15)
+Sources: python/sglang/srt/arg_groups/memory_hook.py (handle_gpu_memory_settings), python/sglang/srt/mem_cache/kv_cache_configurator.py (_profile_available_bytes), python/sglang/srt/hardware_backend/mlx/model_runner.py (_compute_pool_size), python/sglang/srt/arg_groups/fields/schedule.py (mem_fraction_static) at v1.0.0, capture/out/oom-exploratory.log, capture/out/server-default.log, capture/out/metrics.txt, python/sglang/srt/utils/common.py (get_available_gpu_memory) at v1.0.0, capture/gpu/out-gb10/server-*.log, capture/gpu/out-gb10/environment.json, capture/gpu/incidents/gb10-memory-guard-pauses.txt, capture/gpu/incidents/gb10-driver-no-memory.txt, issues #39675, #42510, and #6027, the Rawlinson benchmark of 2025-12-05. capture/gpu/out-gb10/server-load-default-kv-max.log, capture/gpu/summary/gb10.json. capture/gpu/out-gb10/server-rate-default-full.log, capture/gpu/out-gb10/server-rate-default-kv-max.log, capture/gpu/out-gb10/server-default.log, capture/gpu/out-gb10/server-pools.log, basbunarhasan, Qwen3.8-27B at 34-38 tok/s on DGX Spark, open-source one-command setup (SGLang + NVFP4 + DSpark), NVIDIA developer forum (2026-08-15); capture files recorded on SGLang 0.5.22; where the text names 0.5.22 behaviour, the same files at v0.5.22; the SGLang v1.0.0 release notes.

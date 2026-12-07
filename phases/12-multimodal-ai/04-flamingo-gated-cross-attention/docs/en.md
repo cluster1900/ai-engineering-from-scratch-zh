@@ -3,7 +3,7 @@
 > DeepMind 的 Flamingo（2022）比其他人更早完成了两件事。它证明单个模型可以处理图像、video 和文本任意交错的序列。它还证明 VLMs 可以进行 in-context 学习 — 给出包含三个（图像，caption）示例对的 few-shot prompt，模型就能在没有任何 Gradient step 的情况下为新图像生成 caption。机制是：gated cross-attention layers，插入到冻结 LLM 的现有 layers 之间，并带有一个 learned tanh gate，该 gate 从零开始，因此 LLM 的文本能力在初始化时得以保留。本课讲解 Flamingo 的 Perceiver resampler 和 gated cross-attention architecture — 它是 Gemini 交错输入和 Idefics2 visual tokens 的先祖。
 
 **Type:** Learn
-**Languages:** Python (stdlib, gated cross-attention + Perceiver resampler demo)
+**Languages:** Python (stdlib, gated cross-attention + Perceiver resampler demo), TypeScript
 **Prerequisites:** Phase 12 · 03 (BLIP-2 Q-Former)
 **Time:** ~120 minutes
 

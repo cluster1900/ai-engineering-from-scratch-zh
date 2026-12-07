@@ -3,7 +3,7 @@
 > Autoregressive decoding 是串行的。每个 Token 都要等待前一个 Token。Speculative Decoding 打破了这条链：一个便宜的模型先 draft N 个 Token，昂贵模型在一次 forward pass 中 verify 全部 N 个 Token。当 draft 正确时，你用一次大的 forward 就完成了 N 次生成。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:** Phase 7 · 07 (GPT Causal LM), Phase 7 · 12 (KV Cache & Flash Attention)
 **Time:** ~60 minutes
 
@@ -70,7 +70,7 @@ shared trunk → hidden h_t
 
 ### EAGLE — 通过复用 hidden states 获得更好的 draft
 
-EAGLE-1/2/3 (Li et al., 2024–2025) 将 draft model 设计为一个很小的 transformer（通常 1 层），输入 verifier 的 last-layer hidden states。因为 draft 能看到 verifier 的 feature representation，它的预测与 verifier 的输出分布高度相关。Acceptance rate 从约 0.6（vanilla）升到 0.85+。
+EAGLE-1/2/3 (Li et al., 2024–2025) 将 draft model 设计为一个很小的 transformer（通常 1 层），输入 verifier 的 last-layer hidden states。因为 draft 能看到 verifier 的 feature representation，它的预测与 verifier 的输出分布高度相关。Acceptance rate 从约 0.6（vanilla）升到 0.85+。这些数值是在匹配聊天数据上训练 draft 后，在聊天基准测试中测得的逐 Token 接受率。在混合生产流量下，Phase 17 · 05 对 EAGLE-3 的规划区间是 0.6 到 0.8，特定领域流量可能更低。
 
 EAGLE-3 (2025) 加入了对候选 continuation 的 tree search。vLLM 和 SGLang 将 EAGLE-2/3 作为 Llama 3/4 和 Qwen 3 的默认 spec pathway。
 

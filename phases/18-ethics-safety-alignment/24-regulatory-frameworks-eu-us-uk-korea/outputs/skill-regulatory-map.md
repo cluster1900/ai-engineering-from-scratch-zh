@@ -13,7 +13,7 @@ tags: [eu-ai-act, gpai-code, caisi, uk-aisi, korean-framework-act]
 
 1. EU 暴露。如果部署触及 EU 用户或基础设施，则适用 EU AI Act。识别风险分层（禁止、高风险、GPAI-systemic、GPAI-other、有限）。说明每类义务的期限。
 2. UK 暴露。如果有 UK 用户，说明 UK AI Security Institute 的评估预期。UK 没有综合性 AI 监管（2026）；适用行业规则。
-3. US 暴露。如果有 US 用户，识别联邦活动（CAISI、NIST standards）和州级规则（California AB 2013、Colorado AI Act 等）。联邦框架支持增长；州级规则设定底线。
+3. US 暴露。如果有 US 用户，识别联邦活动（CAISSI，原 CAISI；NIST standards）和州级规则（California AB 2013、Colorado AI Act 等）。联邦框架支持增长；州级规则设定底线。
 4. Korea 暴露。如果有 Korean 用户，则适用 Korean AI Framework Act；识别该部署是否属于高影响 AI 或生成式 AI；标记外国提供方的本地代表要求。
 5. 约束性规则判定。对每项实质性义务（透明度、风险评估、版权），识别各司法辖区中最严格的规则。那就是约束性规则。
 

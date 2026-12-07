@@ -3,7 +3,7 @@
 > Graph 是关系的数据结构。如果你的数据包含连接，你就需要 graph theory。
 
 **Type:** Build
-**Language:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-03（linear algebra, matrices）
 **Time:** ~90 分钟
 

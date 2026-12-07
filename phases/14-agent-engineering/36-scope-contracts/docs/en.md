@@ -3,7 +3,7 @@
 > model 不知道工作在哪里结束。scope contract 是一个 per-task file，用来说明工作从哪里开始、在哪里结束，以及一旦越界该如何 rollback。这个 contract 把“stay in scope”从愿望变成检查。
 
 **类型:** Build
-**语言:** Python (stdlib)
+**语言:** Python (stdlib), TypeScript
 **先修:** Phase 14 · 32 (Minimal Workbench), Phase 14 · 33 (Rules as Constraints)
 **时间:** ~50 分钟
 

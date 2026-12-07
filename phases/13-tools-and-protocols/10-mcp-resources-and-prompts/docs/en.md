@@ -3,7 +3,7 @@
 > Tool 用于执行操作。Resource 用于暴露可寻址内容。Prompt 用于封装用户选择的消息模板。一个优秀的 MCP server 会保持这些契约清晰分离且具有可预测性。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13, Lesson 07 (Building an MCP Server), Phase 13, Lesson 09 (MCP Transports)
 **Time:** ~60 minutes
 

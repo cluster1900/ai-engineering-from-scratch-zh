@@ -3,7 +3,7 @@
 > Lessons 01 到 12 的所有内容，都是同一个 pipeline 的一个阶段。本课是把这些阶段转成一次端到端运行的脚手架：tokenize、pre-train、scale、SFT、align、evaluate、quantize、serve。你不会在笔记本电脑上训练一个 70B 模型。你会产出 orchestration layer、manifest、eval gate 和 rollback plan，也就是 2026 年 frontier team 用来决定什么可以发布的那套机制。这是本阶段的 capstone。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** All Phase 10 lessons 01-12
 **Time:** ~120 minutes
 
@@ -69,7 +69,7 @@ stages:
     cost_usd: 12
 ```
 
-阶段 N 的 output hash 就是阶段 N+1 的 input hash。只要有任何偏差，pipeline 就会停止。这就是你尽早发现 data corruption 的方式。这也是不同大陆上的队友验证他们的 replay 是否产生了与你相同 artifact 的方式。
+阶段 N 的 output hash 就是阶段 N+1 的 input hash。只要有任何偏差，pipeline 就会停止。这就是你尽早发现 data corruption 的方式。这也是不同大陆上的队友验证他们对确定性阶段的 replay 是否产生了与你相同 artifact 的方式。
 
 实践中，团队会使用一个小型 YAML schema，加上一个 manifest checker，用于和上一次成功运行做 diff。任何出现在预期字段（cost、wall clock）之外的 delta 都是 red flag。
 
@@ -147,7 +147,7 @@ Llama 3 报告的 cost 是 $61M。DeepSeek-V3 报告 main pre-training run 为 $
 
 二者不同。*Reproducible* 意味着相同 manifest 加相同 code 加相同 infrastructure，会产生一个在 downstream metrics 上等价的 checkpoint。*Deterministic* 意味着 bit-identical output。
 
-现代 LLM training 是 reproducible，但不是 deterministic。Distributed training 的 reduce-order、GPU kernel non-determinism（cuBLAS、flash-attn）以及 mixed precision rounding 会共同产生运行之间在 1e-5 量级不同的 floats。对最终 metrics 来说这没问题，因为它们不会移动。但如果你试图用 bit-level diffs 调试，这就是致命的。解决办法是记录每个阶段的 input hash、output hash 和 headline metrics -- 如果这些匹配，即使 weights 不是 bit-identical，这次 run 也算“reproduced”。
+现代 LLM training 是 reproducible，但不是 deterministic。Distributed training 的 reduce-order、GPU kernel non-determinism（cuBLAS、flash-attn）以及 mixed precision rounding 会共同产生运行之间在 1e-5 量级不同的 floats。对最终 metrics 来说这没问题，因为它们不会移动。但如果你试图用 bit-level diffs 调试，这就是致命的。解决办法是记录每个阶段的 input hash、output hash 和 headline metrics。在 replay 时，只有确定性阶段（如数据处理和 tokenization）的哈希才会完全匹配；训练阶段会写出新权重，因此其 output hash 会改变。对于训练阶段，只要 headline metrics 匹配，即使权重不是 bit-identical，这次运行也算“已复现（reproduced）”。
 
 ```mermaid
 graph LR

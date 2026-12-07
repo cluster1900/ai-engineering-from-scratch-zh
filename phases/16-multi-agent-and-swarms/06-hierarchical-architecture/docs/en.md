@@ -3,7 +3,7 @@
 > Hierarchical 是嵌套的 supervisor。Manager agents 位于 sub-managers 之上，sub-managers 又位于 workers 之上。CrewAI `Process.hierarchical` 是教科书版本：一个 `manager_llm` 动态委派任务并验证输出。LangGraph 中的等价形式是 `create_supervisor(create_supervisor(...))`。当任务本身是真实的 org chart 时，这是自然的 pattern。它也是最容易坍塌为 managerial looping 的 pattern：manager agents 分配工作不佳、误解 sub-outputs，或无法达成 consensus。Sequential 往往胜过它。
 
 **类型：** 学习 + 构建
-**语言：** Python (stdlib)
+**语言：** Python (stdlib), TypeScript
 **前置要求：** Phase 16 · 05 (Supervisor Pattern)
 **时间：** ~60 分钟
 

@@ -3,7 +3,7 @@
 > CVE-2025-32711 "EchoLeak" (CVSS 9.3) 是生产 LLM 系统（Microsoft 365 Copilot）中首个公开记录的 zero-click prompt injection。由 Aim Labs (Aim Security) 发现，披露给 MSRC，并于 2025 年 6 月通过 server-side update 修复。攻击方式：攻击者向任意员工发送一封精心构造的 email；受害者的 Copilot 在一次常规查询中通过 RAG context 检索到该 email；隐藏指令被执行；Copilot 通过一个 CSP-approved Microsoft domain 外泄敏感组织数据。绕过了 XPIA prompt-injection filters 和 Copilot 的 link-redaction mechanisms。Aim Labs 的术语："LLM Scope Violation" — 外部不可信输入操纵模型访问并泄露机密数据。相关案例：CamoLeak (CVSS 9.6, GitHub Copilot Chat) 利用了 Camo image proxy；修复方式是完全禁用 image rendering。GitHub Copilot RCE CVE-2025-53773。NIST 将 indirect prompt injection 称为 "generative AI's greatest security flaw"；OWASP 2025 将其列为 LLM applications 的 #1 threat。
 
 **类型：** 学习
-**语言：** Python (stdlib, scope-violation trace reconstruction)
+**语言：** Python (stdlib, scope-violation trace reconstruction), TypeScript
 **先修要求：** Phase 18 · 15 (indirect prompt injection)
 **时间：** 约 45 分钟
 

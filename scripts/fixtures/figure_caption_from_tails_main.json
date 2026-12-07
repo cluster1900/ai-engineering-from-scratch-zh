@@ -92,7 +92,7 @@
   {
     "rel": "manuals/sglang-101/sections/1-3-what-the-server-does-with-your-request.md",
     "id": "fig-1-2",
-    "main_tail": "From the v0.5.22 source and capture/out/server-default.log."
+    "main_tail": "From the v1.0.0 source and capture/out/server-default.log."
   },
   {
     "rel": "manuals/sglang-101/sections/1-3-what-the-server-does-with-your-request.md",
@@ -142,17 +142,17 @@
   {
     "rel": "manuals/sglang-101/sections/4-1-forwardmode-and-cuda-graphs.md",
     "id": "fig-4-1",
-    "main_tail": "From the v0.5.22 decode CUDA graph runner."
+    "main_tail": "From the v1.0.0 decode CUDA graph runner."
   },
   {
     "rel": "manuals/sglang-101/sections/4-2-attention-backend.md",
     "id": "fig-4-3",
-    "main_tail": "From get_default_attn_backend at v0.5.22."
+    "main_tail": "From get_default_attn_backend at v1.0.0."
   },
   {
     "rel": "manuals/sglang-101/sections/4-3-quantization.md",
     "id": "fig-4-4",
-    "main_tail": "From _verify_quantization and the GPTQ Marlin override at v0.5.22."
+    "main_tail": "From _verify_quantization and the GPTQ Marlin override at v1.0.0."
   },
   {
     "rel": "manuals/sglang-101/sections/4-3-quantization.md",
@@ -167,7 +167,7 @@
   {
     "rel": "manuals/sglang-101/sections/4-4-speculative-decoding.md",
     "id": "fig-4-6",
-    "main_tail": "From EAGLEWorkerV2.forward_batch_generation at v0.5.22."
+    "main_tail": "From EAGLEWorkerV2.forward_batch_generation at v1.0.0."
   },
   {
     "rel": "manuals/sglang-101/sections/4-4-speculative-decoding.md",
@@ -182,17 +182,17 @@
   {
     "rel": "manuals/sglang-101/sections/4-5-structured-outputs-with-xgrammar.md",
     "id": "fig-4-8",
-    "main_tail": "From GrammarManager and ModelRunner._preprocess_logits at v0.5.22."
+    "main_tail": "From GrammarManager and ModelRunner._preprocess_logits at v1.0.0."
   },
   {
     "rel": "manuals/sglang-101/sections/4-6-deterministic-inference-and-logprobs.md",
     "id": "fig-4-9",
-    "main_tail": "From the batch-invariant operator overrides at v0.5.22."
+    "main_tail": "From the batch-invariant operator overrides at v1.0.0."
   },
   {
     "rel": "manuals/sglang-101/sections/5-1-sglang-benchmark-serving.md",
     "id": "fig-5-1b",
-    "main_tail": "From capture/out/bench-random-c8.txt and the benchmark module at v0.5.22."
+    "main_tail": "From capture/out/bench-random-c8.txt and the benchmark module at v1.0.0."
   },
   {
     "rel": "manuals/sglang-101/sections/5-1-sglang-benchmark-serving.md",
@@ -247,37 +247,37 @@
   {
     "rel": "manuals/sglang-101/sections/5-3-reading-other-peoples-benchmarks.md",
     "id": "fig-5-3c",
-    "main_tail": "From capture/gpu/summary/l4.json."
+    "main_tail": "From capture/gpu/summary/v0.5.22/l4.json."
   },
   {
     "rel": "manuals/sglang-101/sections/5-3-reading-other-peoples-benchmarks.md",
     "id": "fig-5-3d",
-    "main_tail": "From capture/gpu/summary/l4.json."
+    "main_tail": "From capture/gpu/summary/v0.5.22/l4.json."
   },
   {
     "rel": "manuals/sglang-101/sections/5-3-reading-other-peoples-benchmarks.md",
     "id": "fig-5-3e",
-    "main_tail": "From capture/gpu/summary/l4.json."
+    "main_tail": "From capture/gpu/summary/v0.5.22/l4.json."
   },
   {
     "rel": "manuals/sglang-101/sections/6-1-tp-size-dp-size-and-attn-dp-size.md",
     "id": "fig-6-1",
-    "main_tail": "From the group construction code at v0.5.22."
+    "main_tail": "From the group construction code at v1.0.0."
   },
   {
     "rel": "manuals/sglang-101/sections/6-1-tp-size-dp-size-and-attn-dp-size.md",
     "id": "fig-6-1b",
-    "main_tail": "From the data parallel controller and serving hook code at v0.5.22."
+    "main_tail": "From the data parallel controller and serving hook code at v1.0.0."
   },
   {
     "rel": "manuals/sglang-101/sections/6-1-tp-size-dp-size-and-attn-dp-size.md",
     "id": "fig-6-1c",
-    "main_tail": "From capture/gpu/summary/l4.json."
+    "main_tail": "From capture/gpu/summary/v0.5.22/l4.json."
   },
   {
     "rel": "manuals/sglang-101/sections/6-2-moe-serving-deepep-and-eplb.md",
     "id": "fig-6-2",
-    "main_tail": "From the MoE layer code and the expert parallelism docs at v0.5.22."
+    "main_tail": "From the MoE layer code and the expert parallelism docs at v1.0.0."
   },
   {
     "rel": "manuals/sglang-101/sections/6-2-moe-serving-deepep-and-eplb.md",
@@ -287,17 +287,17 @@
   {
     "rel": "manuals/sglang-101/sections/6-3-prefill-decode-disaggregation.md",
     "id": "fig-6-3",
-    "main_tail": "From the gateway PD router, the prefill and decode schedulers, and the Mooncake connection code at v0.5.22."
+    "main_tail": "From sgl-router, the prefill and decode schedulers, and the Mooncake connection code at v1.0.0."
   },
   {
     "rel": "manuals/sglang-101/sections/6-3-prefill-decode-disaggregation.md",
     "id": "fig-6-3b",
-    "main_tail": "From the base connection code at v0.5.22."
+    "main_tail": "From the base connection code at v1.0.0."
   },
   {
     "rel": "manuals/sglang-101/sections/7-1-operating-sglang.md",
     "id": "fig-7-1",
-    "main_tail": "From capture/out/shutdown-exploratory.log, capture/out/server-default.log, and the shutdown code at v0.5.22."
+    "main_tail": "From capture/out/shutdown-exploratory.log, capture/out/server-default.log, and the shutdown code at v1.0.0."
   },
   {
     "rel": "manuals/sglang-101/sections/7-2-sglang-as-an-rl-rollout-engine.md",

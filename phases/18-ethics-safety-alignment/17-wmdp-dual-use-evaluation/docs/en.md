@@ -3,7 +3,7 @@
 > Li et al., "The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning" (ICML 2024, arXiv:2403.03218)。涵盖 biosecurity (1,520)、cybersecurity (2,225) 和 chemistry (412) 的 4,157 道多项选择题。问题位于 "yellow zone" —— 接近可促成危害的知识，经过多位专家审查和 ITAR/EAR 法律合规筛选。双重用途：作为双用途能力的代理评估，以及 unlearning benchmark（配套的 RMU 方法在保留通用能力的同时降低 WMDP 表现）。2024-2025 领域叙事：OpenAI/Anthropic 早期 2024 评估报告称，相比 internet search 有 "轻微 uplift"；到 2025 年 4 月，OpenAI 的 Preparedness Framework v2 称模型 "处于有意义地帮助新手制造已知生物威胁的临界点"。Anthropic 的生物武器获取试验显示 2.53x uplift，不足以排除 ASL-3。
 
 **类型：** 学习
-**语言：** Python (stdlib, WMDP-shaped uplift evaluation harness)
+**语言：** Python (stdlib, WMDP-shaped uplift evaluation harness), TypeScript
 **先修要求：** Phase 18 · 16 (red-team tooling), Phase 14 (agent engineering)
 **时间：** ~60 分钟
 

@@ -3,7 +3,7 @@
 > 优化编译器会用成本更低的指令形态替换源码结构。每种形态都有推导依据，本课构建一个反向执行推导、并对照源码验证的识别器。
 
 **Type:** Build
-**Languages:** Python, C, x86-64 assembly, AArch64 assembly
+**Languages:** Python, C, x86-64 assembly, AArch64 assembly, TypeScript
 **Prerequisites:** Phase 13 · 33（反汇编与控制流）、Phase 13 · 34（提升为伪代码）、Phase 13 · 38（调用约定）
 **Time:** ~150 分钟
 

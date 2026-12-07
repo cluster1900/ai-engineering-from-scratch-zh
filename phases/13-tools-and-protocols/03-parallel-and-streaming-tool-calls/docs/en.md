@@ -3,7 +3,7 @@
 > 三个独立天气查询如果串行执行，就是三次往返。并行运行后，总耗时会降到最慢的单个调用。现在每个 frontier provider 都能在单个 turn 中发出多个 tool call。收益是真实的；管道细节很微妙。本课会讲清两部分：parallel fan-out 和 streamed-argument 重组，重点关注 id-correlation 陷阱。
 
 **类型：** Build
-**语言：** Python（stdlib，thread pool + streaming harness）
+**语言：** Python（stdlib，thread pool + streaming harness）, TypeScript
 **前置要求：** Phase 13 · 02（function calling deep dive）
 **时间：** 约 75 分钟
 

@@ -3,7 +3,7 @@
 > LLaVA（2023 年 4 月）是地球上被复制最多的 Multimodal 架构。它用 2-layer MLP 替代了 BLIP-2 的 Q-Former，用朴素的 Token concatenation 替代了 Flamingo 的 gated cross-attention，并在 158k 条 visual-instruction turns 上训练，这些数据由 GPT-4 从纯文本 captions 生成。任何在 2023 到 2026 年间构建 VLM 的实践者，都构建过某种 LLaVA 变体。LLaVA-1.5 换上了 MLP projector 和 336px encoder。LLaVA-NeXT 加入了 AnyRes tiling，用于高分辨率输入。LLaVA-OneVision 用一个 recipe 统一了 image、multi-image 和 video。本课会阅读这个 recipe，实现 projector，并解释为什么 “simpler won”。
 
 **类型：** 构建
-**语言：** Python（stdlib、projector + instruction-template builder）
+**语言：** Python（stdlib、projector + instruction-template builder）, TypeScript
 **先修：** Phase 12 · 02（CLIP），Phase 11（LLM Engineering — instruction tuning）
 **时间：** ~180 分钟
 
@@ -87,7 +87,7 @@ LLaVA-1.5（2023 年 10 月）加入：
 - 论文中的 grid-splitting HD 变体，后来由 LLaVA-NeXT 以 AnyRes 的形式发布。
 
 LLaVA-NeXT（2024 年 1 月）加入：
-- AnyRes：把高分辨率图像切成 2x2 或 1x3 网格的 336x336 crops，再加一个 global low-res thumbnail。每个 crop 变成 576 个 Token；每张图像总计约 2880 个 visual Token。OCR 和 chart 任务大幅提升。
+- AnyRes：把高分辨率图像切成 2x2 或 1x3 网格的 336x336 crops，再加一个 global low-res thumbnail。每个 crop 变成 576 个 Token。2x2 网格加上缩略图每张图像总计约 2880 个 visual Token；1x3 网格的 crop 数量更少，因此消耗的 Token 也更少。OCR 和 chart 任务大幅提升。
 - 使用 ShareGPT4V（高质量 GPT-4V captions）的更好 instruction data mixture。
 - 更强的 base LLMs（Mistral-7B、Yi-34B）。
 
@@ -99,7 +99,7 @@ Lesson 12.08 会深入讲 OneVision。简短版本：同一个 projector，但�
 
 | | Q-Former（BLIP-2） | MLP（LLaVA） |
 |---|---|---|
-| 每张图像的 visual Token | 32 | 576（base）或 2880（AnyRes） |
+| 每张图像的 visual Token | 32 | 576（base）或约 2880（AnyRes，2x2 网格） |
 | 可训练参数 | 188M + LM | ~22M（7B）+ LM |
 | Stage 1 loss | ITC+ITM+ITG | 仅 LM |
 | LLM drop-in | 需要重新训练 | 最小重新训练即可替换 |
@@ -115,7 +115,7 @@ MLP 赢在简单性和 Token 灵活性。Q-Former 赢在 Token budget。到 2023
 A chat between a curious human and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the human's questions. USER: <image> Describe this image in detail. ASSISTANT: The image shows ...
 ```
 
-`<image>` 是 placeholder Token。在 tokenization 之前，它会被替换为 576 个 visual Token（AnyRes 下为 2880 个）。Tokenizer 看到的序列会比它训练时稍长，但 LLM 能处理这种新输入，因为 stage 1 已经教会了它。
+`<image>` 是 placeholder Token。在 tokenization 之前，它会被替换为 576 个 visual Token（采用 2x2 AnyRes 网格时约为 2880 个）。Tokenizer 看到的序列会比它训练时稍长，但 LLM 能处理这种新输入，因为 stage 1 已经教会了它。
 
 ### 参数经济性
 
