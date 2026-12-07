@@ -3,7 +3,7 @@
 > 统计数据让你知道你的模型是真的有效的,还是只是偶然运行.
 
 **Type:** Build
-**Language:**字符串
+**Languages:** Python, TypeScript
 **前置要求：**阶段1课程06 (概率和分布)07 (贝斯定理)
 **Time:** ~120 分钟
 

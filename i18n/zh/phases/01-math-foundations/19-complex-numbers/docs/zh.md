@@ -3,7 +3,7 @@
 > 平方根不虚. 它是旋转频率和半信号处理领域的关键.
 
 **Type:** Learn
-**Language:**字符串
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04（linear algebra, calculus）
 **Time:** ~60 分钟
 

@@ -3,7 +3,7 @@
 > 每个信号都是弦波的叠加.
 
 **Type:** Build
-**Language:**字符串
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04, 19 (complex numbers)
 **Time:** ~90 分钟
 

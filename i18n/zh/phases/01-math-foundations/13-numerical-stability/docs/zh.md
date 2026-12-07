@@ -3,7 +3,7 @@
 > 浮点是漏洞的抽象. 它会在训练过程中咬你一口,
 
 **Type:** Build
-**Language:**字符串
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04
 **Time:** ~120 分钟
 

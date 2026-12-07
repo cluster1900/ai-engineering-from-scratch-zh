@@ -3,7 +3,7 @@
 > 信息理论 衡量惊喜――损失函数 建立在它之上――
 
 **Type:** Learn
-**Language:**字符串
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lesson 06 (Probability)
 **Time:** ~60 分钟
 

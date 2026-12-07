@@ -3,7 +3,7 @@
 > 高维数据有结构. 你需要从正确的角度观察它.
 
 **Type:** Build
-**Language:**字符串
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01（Linear Algebra Intuition）、02（Vectors, Matrices & Operations）、03（Eigenvalues & Eigenvectors）、06（Probability & Distributions）
 **Time:** ~90 分钟
 

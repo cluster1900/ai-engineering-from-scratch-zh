@@ -3,7 +3,7 @@
 > 求解$Ax = b$它是数学中最古老的问题之一,
 
 **Type:** Build
-**Language:**字符串
+**Languages:** Python, TypeScript
 **前置要求：**阶段1课程01 (线性代数直观),02 (向量和矩阵),03 (矩阵转变)
 **Time:** ~120 minutes
 
