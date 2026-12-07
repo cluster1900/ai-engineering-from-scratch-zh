@@ -3,7 +3,7 @@
 > 萨卡纳的AI-科学家-v2 发布完整论文――代理实验室 运行实验――艾伦AI 分享了痕迹――2026年的形态是实验上进行计划执行-验证树搜索,带有成本预算、沙箱化代码执行、视觉反拉特克斯作家,以及自动化的NeurIPS风格评论员组――这个基石是构建这样的系统,在每篇论文中,以30美元内端运行,并通过萨卡纳记录了沙箱逃走的红团队――
 
 **Type:** Capstone
-**Languages:** Python（agent + sandbox）、LaTeX（output）
+**Languages:** Python（agent + sandbox）、LaTeX（output）, TypeScript
 **Prerequisites:** Phase 2（ML）、Phase 3（Deep Learning）、Phase 7（transformers）、Phase 10（LLMs from scratch）、Phase 14（agents）、Phase 15（autonomous）、Phase 16（multi-agent）、Phase 18（safety）
 **Phases exercised:**子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子,子
 **Time:** 40 小时

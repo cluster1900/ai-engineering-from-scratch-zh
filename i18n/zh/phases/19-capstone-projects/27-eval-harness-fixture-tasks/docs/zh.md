@@ -3,7 +3,7 @@
 > 一个编码代理的水平取决于你用来衡量其任务套件. 本课程将构建一个评估链:它接收一个固定任务文件,让候选代理个别运行这些任务,通过确定性验证器评定通过或失败,并把结果聚合为pass@1、pass@k、平均延迟和平均成本.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 25 (verification gates), Phase 19 · 26 (sandbox runner), Phase 14 · 30 (eval-driven agent development), Phase 14 · 19 (SWE-bench and GAIA benchmarks)
 **Time:** ~90 minutes
 

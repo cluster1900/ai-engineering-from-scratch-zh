@@ -3,7 +3,7 @@
 > 验证门决定一次工具调用是否应该运行. 沙盒决定它运行时会发生什么. 本课程提供了一个子进程运行器,它会拒绝危险的执行,拒绝危险的 argv 形式,将每个文件路径 限制在项目根内,截断超大输出,并在墙钟时间内 杀死逃跑的进程. 它位于模型和操作系统之间的两个层中的第二层.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 25（verification gates and observation budget），Phase 14 · 33（instructions as constraints），Phase 14 · 38（verification gates）
 **Time:** ~90 minutes
 

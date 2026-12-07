@@ -3,7 +3,7 @@
 > 语言模型评测框架 (语言模型评测框架) 是针对一组固定任务运行模型并输出可比的成绩程序:它将任务定义,评测标志,执行器和排行列放进一个简短的可替换的统一结构里. 在本课程中,你将从零构建一个结构与 EleutherAI的LM评价-harness相似的小型语言模型评测框架.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 42 to 45
 **Time:** ~90 minutes
 

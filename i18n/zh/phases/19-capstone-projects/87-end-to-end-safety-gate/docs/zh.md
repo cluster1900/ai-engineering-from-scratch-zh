@@ -3,7 +3,7 @@
 > 每一个要求三个检查点,一个判决,一个审计跟踪.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第18期安全课程，第19期轨道A课程25-29
 **Time:** ~90 分钟
 

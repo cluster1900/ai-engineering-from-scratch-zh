@@ -3,7 +3,7 @@
 > 假设很便宜.知道有人已经证明了它,才是昂贵的部分.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 Track A lessons 20-29
 **Time:** ~90 分钟
 

@@ -3,7 +3,7 @@
 > 首先,回复"看起来很好"的批评者是坏的.永远回复"需要工作"的批评者也是坏的.有意的批评者是会收到的,而你必须工程化实现这种收到.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 50-53
 **Time:** ~90 minutes
 

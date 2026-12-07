@@ -3,7 +3,7 @@
 > 检测器是从提示到信任和类别的函数.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第18期安全课程，第19期轨道A课程25-29
 **Time:** ~90 分钟
 

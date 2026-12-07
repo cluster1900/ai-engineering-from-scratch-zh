@@ -3,7 +3,7 @@
 > 模型客户端和工具服务器之间的运输是基于工作室的JSON-RPC.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 lessons 01-07, Phase 14 lesson 01
 **Time:** ~90 minutes
 

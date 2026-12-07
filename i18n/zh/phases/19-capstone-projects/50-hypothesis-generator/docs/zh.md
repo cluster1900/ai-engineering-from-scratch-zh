@@ -3,7 +3,7 @@
 > 一个研究代理如果再问两次同样的问题,就是浪费的代币.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 Track A lessons 20-29
 **Time:** ~90 分钟
 

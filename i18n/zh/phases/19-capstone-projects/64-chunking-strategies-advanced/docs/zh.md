@@ -3,7 +3,7 @@
 > 区块决定检查器能看到什么. 一旦边界错了,没有嵌入模型,重排器或LLM能在下游修好坏.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第 11 阶段课程 04（嵌入）、06（RAG）、07（高级 RAG）；第 19 阶段 B 轨基础（第 20-29 课）
 **Time:** ~90 分钟
 

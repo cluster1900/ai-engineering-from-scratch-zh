@@ -3,7 +3,7 @@
 > 拉特克斯骨格是研究人员与类型设置者之间的合同. 如果合同被破坏,文档就无法编译,而且失败会很明显.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 50-53
 **Time:** ~90 minutes
 

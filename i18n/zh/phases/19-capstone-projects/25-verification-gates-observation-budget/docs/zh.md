@@ -3,7 +3,7 @@
 > 没有验证层的代理利用,只是按照外套的愿望. 本课程构建了确定性门链,用来决定是否允许一次工具调用. 触发. 代理可以看到多少输出,以及当代理已经读了太多内容时,循环何时必须停止.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 20-24（Track A1：agent loop、tool registry、message store、prompt builder、model router），Phase 14 · 33（instructions as constraints），Phase 14 · 36（scope contracts），Phase 14 · 38（verification gates）
 **Time:** ~90 minutes
 

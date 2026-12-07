@@ -3,7 +3,7 @@
 > 循环的诚实程度取决于它的测量――构建运行器:它接收一个规范,在沙盒子子中执行,并发出一个评估者 可以信任的 json测量器blob――
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 Track A lessons 20-29
 **Time:** ~90 分钟
 

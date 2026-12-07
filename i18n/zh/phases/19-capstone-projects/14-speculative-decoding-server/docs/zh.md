@@ -3,7 +3,7 @@
 > 在vLLM 0.7中,EAGLE-3在真流量上带来2.5-3x吞吐量──P-EAGLE (AWS 2026) 进一步推进了平行推测──SGLang的SpecForge大规模训练了草案负责人──Red Hat的推测中心为常见开放模型发布了一致的草案──TensorRT-LLM 让推测解码在NVIDIA上成为一流的能力──2026年生产服务堆是vLLM或SGLang,配合EAGLE家族的草案、FP8或INT4定量化,并基于排队做 HPA──这个顶尖的目标是使用完整的尾随机报告,为两个开放模型提供完整的尾随机报告, 达到基线量2.5+吞吐服务量──
 
 **Type:** Capstone
-**Languages:** Python (serving), C++ / CUDA (kernel inspection), YAML (configs)
+**Languages:** Python (serving), C++ / CUDA (kernel inspection), YAML (configs), TypeScript
 **Prerequisites:** Phase 3 (Deep Learning), Phase 7 (Transformers), Phase 10 (LLMs from scratch), Phase 17 (infrastructure)
 **Phases exercised:**子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子子
 **Time:** 30 小时

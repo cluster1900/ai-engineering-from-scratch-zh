@@ -3,7 +3,7 @@
 > 发送器是利用一个方案做出每个承诺的买单地方――时间缺失,退休,排放,错误映射――全部集中在一个接口边界上――
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 lessons 01-07, Phase 14 lesson 01
 **Time:** ~90 minutes
 
