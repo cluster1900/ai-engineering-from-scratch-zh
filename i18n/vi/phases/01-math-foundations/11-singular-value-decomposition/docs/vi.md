@@ -1,6 +1,6 @@
 # Sự phân hủy giá trị độc đáo
 
-> SVD là một trong những con số trên đường. Mỗi matrix đều có SVD.
+> 奇异值分解 (SVD) có thể phân chia bất kỳ矩阵 nào thành ba矩阵 đơn giản hơn: một lần xoay hoặc phản xạ, không giảm thiểu không giảm thiểu dọc theo các trục trục trục, cũng như lần thứ hai xoay hoặc phản xạ. SVD là một chiếc dao quân sự trong số số số tuyến tính, mỗi矩阵 có SVD. Trong bài học này, bạn sẽ thông qua lặp lại sức mạnh để thực hiện SVD, và sử dụng nó để nén hình ảnh, giảm tiếng ồn và tìm cách giải quyết sai trái ngược (pseudoinverse)
 
 **Type:** Build
 **Languages:** Python, Julia
