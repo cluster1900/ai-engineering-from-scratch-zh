@@ -31,7 +31,7 @@ LangGraph यह इस तरह के अमूर्तता की ला�
 
 **Checkpointing.**प्रत्येक नोड संक्रमण शहर में एक नया राज्य 写入店 测试用 in-memory,prod 用 Postgres/Redis/SQLite) ⋅ 用同一个 `thread_id`पुनः पुनः अनुसूची का प्रयोग करना 即可再起──graph 会从暂停的位置继续──
 
-**Interrupts.**उपयोग `interrupt_before=["human_review"]`标记一个节点,执行 会在该节点 运行前停止――状态 会被持久化――你的API向用户 返回等待批准──之后对同一个 `thread_id`发起带有 `Command(resume=...)`का अनुरोध है कि निष्पादन को फिर से शुरू किया जा सके।
+**Interrupts.**उपयोग `interrupt_before=["human_review"]`标记一个节点,执行 会在该节点 运行前停止――状态 会被持久化――你的API向用户 返回等待批准──之后对同一个 `thread_id`发起带有 `Command(resume=...)`                                                                                                                                                                                                                                                              `interrupt()`接口,并将内存检查点保存器命名为 `InMemorySaver`;下文使用的 `MemorySaver`यह एक ही प्रकार का पुराना नाम है।
 
 **Streaming.** `graph.stream(state, mode="updates")`                                                                                                                                                                                                                                                              `mode="messages"`会 धारा मॉडल नोड्स 内部的 LLM टोकन──`mode="values"`आप UI में किस प्रकार का प्रदर्शन कर सकते हैं।
 
