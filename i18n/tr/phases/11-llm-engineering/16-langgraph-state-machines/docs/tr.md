@@ -31,7 +31,7 @@ Bu grafiği birleştirir. Topolojiyi bir kontrol noktası ekler.`thread_id`调�
 
 **Checkpointing.**Her node geçişinde yeni bir durum oluşturulur.`thread_id`Yeniden düzenleme grafik 即可再開──graph 会从暂停的位置继续──
 
-**Interrupts.**Kullan .`interrupt_before=["human_review"]`标记一个节点,执行 会在该节点 运行前停止――状态 会被持久化――你的API向用户 返回等待批准──之后对同一个 `thread_id`发起带有 `Command(resume=...)`Çekilme işlemini yeniden başlatabilirsiniz.
+**Interrupts.**Kullan .`interrupt_before=["human_review"]`标记一个节点,执行 会在该节点 运行前停止――状态 会被持久化――你的API向用户 返回等待批准──之后对同一个 `thread_id`发起带有 `Command(resume=...)`LangGraph'in mevcut dosyası da bir noktayı içi düzenleme hareketini sağladı.`interrupt()`接口,并将内存检查点保存器命名为 `InMemorySaver`;下文使用的 `MemorySaver`Aynı eski isimlerden biri.
 
 **Streaming.** `graph.stream(state, mode="updates")`Bölgeye dönerken ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver ıver `mode="messages"`会 stream model düğümleri 内部的LLM tokens──`mode="values"`Uygulama süresinde hangi fotoğrafı göstereceğinizi seçebilirsiniz.
 
