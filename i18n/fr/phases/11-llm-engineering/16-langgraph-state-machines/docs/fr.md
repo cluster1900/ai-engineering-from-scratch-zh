@@ -31,7 +31,7 @@ Vous allez compiler ce graphique. Vous allez compiler une topologie de liaison, 
 
 **Checkpointing.**Chaque transition de nœud mettra en place un nouvel état de la mémoire, produit avec Postgres/Redis/SQLite.`thread_id`Re-adoutez le graphique 即可再起──graph 会从暂停的位置继续──
 
-**Interrupts.**- Je veux le faire .`interrupt_before=["human_review"]`标记一个节点,执行 会在该节点 运行前停止――状态 会被持久化――你的API向用户 返回等待批准──之后对同一个 `thread_id`- Je suis en train de faire ça .`Command(resume=...)`La demande est de reprendre l'exécution.
+**Interrupts.**- Je veux le faire .`interrupt_before=["human_review"]`标记一个节点,执行 会在该节点 运行前停止――状态 会被持久化――你的API向用户 返回等待批准──之后对同一个 `thread_id`- Je suis en train de faire ça .`Command(resume=...)`La requête est de reprendre l'exécution. Le document LangGraph actuel fournit également des motifs de mise en œuvre à l'intérieur du point.`interrupt()`接口,并将内存检查点保存器命名为 `InMemorySaver`;下文使用的 `MemorySaver`C'est le même type de vieux noms.
 
 **Streaming.** `graph.stream(state, mode="updates")`Les États du delta sont en train de produire des rendements.`mode="messages"`Nœuds de modèle de flux 内部的LLM tokens。`mode="values"`Vous pouvez choisir lequel de ces images apparaîtra dans l'interface utilisateur.
 
