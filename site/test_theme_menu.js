@@ -37,9 +37,9 @@ test('the shared header loads the theme menu on every page', () => {
   assert.match(header, /script\.src = 'theme-menu\.js\?v=' \+ THEME_MENU_VERSION/);
   assert.match(header, /ensureThemeMenu\(\);/);
   const pages = fs.readdirSync(__dirname).filter((name) => name.endsWith('.html') && read(name).includes('id="themeToggle"'));
-  assert.ok(pages.length >= 17, `found ${pages.length} pages with the theme button`);
+  assert.ok(pages.length >= 20, `found ${pages.length} pages with the theme button`);
   for (const page of pages) assert.match(read(page), /header\.js/, `${page} loads header.js`);
-  for (const builder of ['build-manuals.js', 'build-projects.js']) {
+  for (const builder of ['build-hubs.js', 'build-practice.js', 'build-manuals.js', 'build-cheatsheets.js', 'build-skills.js']) {
     const source = read(builder);
     if (source.includes('themeToggle')) assert.match(source, /header\.js/, `${builder} pages load header.js`);
   }

@@ -7,6 +7,8 @@ const { githubSourceUrl, sourceRepository } = require('./build.js');
 const { localPath, within } = require('./build-projects.js');
 const figkit = require('../manuals/_shared/figkit.js');
 const { validateSvg } = require('../manuals/_shared/svg.js');
+const code = require('./lib/code.js');
+const { documentMarkdown } = require('../lib/html-markdown');
 
 const ROOT = path.resolve(__dirname, '..');
 const MANUALS = path.join(ROOT, 'manuals');
@@ -298,6 +300,16 @@ function measuredEvidence(doc, manual) {
   const paths = new Set((sources.match(/capture\/[A-Za-z0-9_./-]*[A-Za-z0-9_-]/g) || []));
   const has = rel => paths.has(rel);
   const folder = prefix => [...paths].some(rel => rel.startsWith(prefix));
+  const labSummaries = text => String(text || '').match(/capture\/lab\/summary\/[A-Za-z0-9_.-]*[A-Za-z0-9_-]/g) || [];
+  const figureCaptions = new Map(doc.blocks.filter(block => block.type === 'figure').map(block => [block.id, block.caption]));
+  const underHeading = new Map();
+  let section = '';
+  for (const block of doc.blocks) {
+    if (block.type === 'heading') section = block.text;
+    if (block.type !== 'figure') continue;
+    if (!underHeading.has(section)) underHeading.set(section, new Set());
+    for (const rel of labSummaries(block.caption).filter(has)) underHeading.get(section).add(rel);
+  }
   let heading = '';
   for (const block of doc.blocks) {
     if (block.type === 'heading') heading = block.text;
@@ -309,6 +321,7 @@ function measuredEvidence(doc, manual) {
     let rel = null;
     if (/\breward\b/.test(block.text) && has('capture/gpu/summary/miles-gb10.json')) rel = 'capture/gpu/summary/miles-gb10.json';
     else if (l4 && !gb10 && !mac && /\bhot\b|throttl/i.test(context) && has('capture/gpu/summary/l4-throttled.json')) rel = 'capture/gpu/summary/l4-throttled.json';
+    else if (l4 && !gb10 && !mac && /^\*\*We measured\*\*[^.]*\bSGLang 0\.5\.22\b/.test(block.text) && has('capture/gpu/summary/v0.5.22/l4.json')) rel = 'capture/gpu/summary/v0.5.22/l4.json';
     else if (l4 && !gb10 && !mac) rel = has('capture/gpu/summary/l4.json') ? 'capture/gpu/summary/l4.json' : null;
     else if (gb10 && !l4 && !mac) {
       if (/Miles/.test(context) && has('capture/gpu/summary/miles-gb10.json')) rel = 'capture/gpu/summary/miles-gb10.json';
@@ -316,6 +329,16 @@ function measuredEvidence(doc, manual) {
     } else if (mac && !l4 && !gb10) rel = folder('capture/out/') ? 'capture/out' : null;
     if (!rel && (l4 || gb10) && folder('capture/gpu/')) rel = 'capture/gpu';
     if (!rel && !l4 && !gb10 && !mac) rel = folder('capture/gpu/') ? 'capture/gpu' : folder('capture/out/') ? 'capture/out' : null;
+    if (!rel && folder('capture/lab/')) {
+      const summaries = [...paths].filter(p => p.startsWith('capture/lab/summary/'));
+      const cited = new Set((block.text.match(/\(#fig-[a-z0-9-]+\)/g) || []).flatMap(link => labSummaries(figureCaptions.get(link.slice(2, -1)))).filter(has));
+      const nearby = underHeading.get(heading) || new Set();
+      if (cited.size === 1) rel = [...cited][0];
+      else if (!cited.size && !mac && nearby.size === 1) rel = [...nearby][0];
+      else if (mac) rel = [...paths].find(p => p.startsWith('capture/lab/') && /mac/i.test(p)) || null;
+      else if (summaries.length === 1) rel = summaries[0];
+      if (!rel) rel = summaries.length ? 'capture/lab/summary' : 'capture/lab';
+    }
     block.evidence = rel ? evidenceUrl(path.join(manual.dir, rel), docLine(doc, block.line)) : null;
   }
 }
@@ -386,37 +409,6 @@ function linkHtml(label, href, where, acc) {
   }
   const view = fs.existsSync(full) && fs.statSync(full).isFile() ? 'blob' : 'tree';
   return `<a href="${escapeHtml(githubSourceUrl(target, view) + (fragment ? `#${fragment}` : ''))}" rel="noopener">${label}</a>`;
-}
-
-function highlightJson(line) {
-  const pattern = /("(?:[^"\\]|\\.)*")(\s*:)?|(-?\b\d+(?:\.\d+)?(?:[eE][+-]?\d+)?\b)|\b(true|false|null)\b/g;
-  let out = '';
-  let last = 0;
-  let match;
-  while ((match = pattern.exec(line))) {
-    out += escapeHtml(line.slice(last, match.index));
-    if (match[1]) out += `<span class="${match[2] ? 'm-tok-key' : 'm-tok-str'}">${escapeHtml(match[1])}</span>${match[2] ? escapeHtml(match[2]) : ''}`;
-    else if (match[3]) out += `<span class="m-tok-num">${match[3]}</span>`;
-    else out += `<span class="m-tok-lit">${match[4]}</span>`;
-    last = pattern.lastIndex;
-  }
-  return out + escapeHtml(line.slice(last));
-}
-
-function highlightLine(line, lang) {
-  if (/^\s*…\s*$/.test(line)) return `<span class="m-tok-dim">${escapeHtml(line)}</span>`;
-  if (lang === 'json' || lang === 'jsonl') return highlightJson(line);
-  if (/^(GET|POST|PUT|PATCH|DELETE|HEAD|OPTIONS) \S+ HTTP\/\d(\.\d)?$|^HTTP\/\d(\.\d)? \d{3}.*$/.test(line)) return `<span class="m-tok-meta">${escapeHtml(line)}</span>`;
-  const field = /^(event|data|id|retry):(\s?)(.*)$/.exec(line);
-  if (field) return `<span class="m-tok-meta">${field[1]}:</span>${field[2]}${field[1] === 'data' ? highlightJson(field[3]) : escapeHtml(field[3])}`;
-  const header = /^([A-Za-z][A-Za-z0-9-]*):(\s.*)$/.exec(line);
-  if (header) return `<span class="m-tok-key">${escapeHtml(header[1])}</span>:${escapeHtml(header[2])}`;
-  return highlightJson(line);
-}
-
-function highlight(code, lang) {
-  if (!LISTING_LANGS.has(lang)) return escapeHtml(code);
-  return code.split('\n').map(line => highlightLine(line, lang)).join('\n');
 }
 
 function loadSvg(file, id, where) {
@@ -622,7 +614,7 @@ function blockHtml(block, doc, manual, acc) {
       return `<${tag}>${block.items.map(item => `<li>${inline(item)}</li>`).join('')}</${tag}>`;
     }
     case 'table': return tableHtml(block.head.map(inline), block.rows.map(row => ({ cells: row.map(inline) })));
-    case 'code': return `<pre class="m-code"><code>${highlight(block.code, block.lang)}</code></pre>`;
+    case 'code': return code.render(block.code, block.lang);
     case 'figure': return figureHtml(block);
     case 'palette': return `<table class="m-palette"><tbody>${manual.paletteHtml.map(entry => `<tr data-accent="${entry.hue}"><td><span class="m-swatch"></span><span class="m-kicker">${entry.hue}</span></td><td>${entry.html}</td></tr>`).join('')}</tbody></table>`;
     case 'parts': {
@@ -633,7 +625,7 @@ function blockHtml(block, doc, manual, acc) {
     case 'figure-index': return tableHtml(['Fig.', 'The claim it makes'], [...manual.figures.values()].map(figure => ({ accent: figure.accent, cells: [`<a class="m-xref" href="#${figure.id}">${figure.number}</a>`, figure.claimHtml] })));
     case 'contents': return tocHtml(manual, 'web');
     case 'lab-runs': return labRunsHtml(manual, where);
-    case 'listing': return `<figure class="m-listing"><div class="m-listing-head"><span class="m-listing-title">${inline(block.title)}</span><span>${escapeHtml(block.lang)}</span>${block.sourceFile ? evidenceLink(evidenceUrl(block.sourceFile, where), 'Full log' + (isResearchPath(block.sourceFile) || isResearchPath(block.source) ? RESEARCH_LINK_LABEL : '')) : ''}</div><pre><code>${highlight(block.code, block.lang)}</code></pre>${block.note ? `<figcaption class="m-listing-note">${inline(block.note)}</figcaption>` : ''}</figure>`;
+    case 'listing': return `<figure class="m-listing">${code.render(block.code, block.lang, { extra: ` <span class="m-listing-title">${inline(block.title)}</span> ${block.sourceFile ? evidenceLink(evidenceUrl(block.sourceFile, where), 'Full log' + (isResearchPath(block.sourceFile) || isResearchPath(block.source) ? RESEARCH_LINK_LABEL : '')) : ''}` })}${block.note ? `<figcaption class="m-listing-note">${inline(block.note)}</figcaption>` : ''}</figure>`;
     case 'takeaways': return `<aside class="m-takeaways"><div class="m-box-label">${TAKEAWAYS_LABEL}</div><ul>${block.items.map(item => `<li>${inline(item)}</li>`).join('')}</ul></aside>`;
     case 'rule': return `<aside class="m-rule"><div class="m-box-label">${escapeHtml(block.label)}</div><p>${inline(block.quote)}</p></aside>`;
     default: throw new Error(`${where}: unknown block ${block.type}`);
@@ -746,7 +738,7 @@ function manualArticle(manual, mode) {
   return `<article class="manual">${coverHtml(manual, mode)}${mode === 'print' ? tocHtml(manual, 'print') : ''}${body.join('\n')}\n${colophonHtml(manual)}</article>`;
 }
 
-const SITE_HEADER = '<header class="site-header"><div class="header-inner"><a href="index.html" class="logo"><span class="logo-icon" aria-hidden="true"></span> AI / FROM SCRATCH</a><nav class="header-nav"><a href="index.html#contents">Contents</a><a href="catalog.html">Catalog</a><a href="projects.html">Projects</a><a href="manuals.html">Manuals</a><a href="roadmap.html">Roadmap</a><a href="glossary.html">Glossary</a><a href="about.html">About</a><a href="https://github.com/cluster1900/ai-engineering-from-scratch-zh" target="_blank" rel="noopener" class="header-github"><span>GitHub</span><span class="star-count" data-loading="true">…</span></a></nav><button class="search-toggle" type="button" data-cmd-palette aria-label="Search"><span aria-hidden="true">⌕</span></button><button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" type="button"><span class="theme-icon" id="themeIcon">N</span></button></div></header>';
+const SITE_HEADER = '<header class="site-header"><div class="header-inner"><a href="index.html" class="logo"><span class="logo-icon" aria-hidden="true"></span> AI / FROM SCRATCH</a><nav class="header-nav"><a href="index.html#contents">Contents</a><a href="catalog.html">Catalog</a><a href="projects.html">Projects</a><a href="manuals.html">Manuals</a><a href="roadmap.html">Roadmap</a><a href="glossary.html">Glossary</a><a href="about.html">About</a><a href="https://github.com/cluster1900/ai-engineering-from-scratch-zh" target="_blank" rel="noopener" class="header-github"><span>GitHub</span><span class="star-count" data-loading="true">…</span></a></nav><button class="search-toggle" type="button" data-cmd-palette aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><line x1="15.5" y1="15.5" x2="20" y2="20"/></svg></button><button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" type="button"><span class="theme-icon" id="themeIcon">N</span></button></div></header>';
 
 function highlightsScripts(highlights) {
   if (!highlights) return '';
@@ -847,8 +839,10 @@ function dated(manual) {
   return manual;
 }
 
+function codeCss() { return fs.readFileSync(path.join(SITE, 'code.css'), 'utf8'); }
+
 function pageShell({ title, ogTitle, description, canonical, noindex, card, main, highlights, jsonld = [], rooted = false, self = '' }) {
-  const css = shared('tokens.css') + shared('manual.css') + shared('web.css');
+  const css = shared('tokens.css') + shared('manual.css') + shared('web.css') + codeCss();
   return `<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
@@ -876,8 +870,10 @@ ${SITE_HEADER}
 ${main}
 <footer class="site-footer"><div class="container footer-inner"><p>AI Engineering from Scratch · open source · free forever.</p><div class="footer-links"><a href="index.html">Home</a><a href="manuals.html">Manuals</a><a href="catalog.html">Course catalog</a><a href="https://github.com/cluster1900/ai-engineering-from-scratch-zh" target="_blank" rel="noopener">GitHub</a><a href="sponsors.html">Sponsor us</a></div></div></footer>
 <script src="data.js"></script>
+<script src="progress.js"></script>
 <script src="content-source.js"></script>
 <script src="header.js" defer></script>
+<script src="code-copy.js" defer></script>
 <script src="cmdpalette.js" defer></script>
 <script>${shared('dither.js')}</script>
 <script>${shared('motion.js')}</script>
@@ -903,7 +899,7 @@ function webPage(manual) {
     breadcrumbLd(url, [['Home', `${SITE_ORIGIN}/`], ['Manuals', `${SITE_ORIGIN}/manuals`], [manual.title, url]]),
   ] : [];
   return pageShell({
-    title: `${manual.title}: ${manual.subtitle} - AI Engineering from Scratch`,
+    title: fitTitle([`${manual.title}: ${manual.subtitle} - AI Engineering from Scratch`, `${manual.title}: ${manual.subtitle}`, `${manual.title} Manual - AI Engineering from Scratch`, `${manual.title} Manual | AI Engineering`, `${manual.title} Manual`]),
     ogTitle: `${manual.title} · AI Engineering from Scratch`,
     description: manual.summary,
     canonical: `${SITE_ORIGIN}/${pageName(manual.id)}`,
@@ -952,7 +948,7 @@ function sectionPage(manual, order, index, targets) {
   const trail = [['Home', `${SITE_ORIGIN}/`], ['Manuals', `${SITE_ORIGIN}/manuals`], [manual.title, manualUrl(manual)], [doc.title, url]];
   const article = `<article class="manual m-section-page"><div class="m-kicker m-crumbs">${crumbs.join(' / ')}</div>${retarget(docHtml(doc), manual, targets)}<nav class="m-cover-actions m-pager" aria-label="Sections">${pager.join('')}</nav><p class="m-kicker m-section-pin">${pinLine(manual)}</p></article>`;
   return pageShell({
-    title: `${doc.title} - ${manual.title} - AI Engineering from Scratch`,
+    title: fitTitle([`${doc.title} - ${manual.title} - AI Engineering from Scratch`, `${doc.title} - ${manual.title}`, doc.title]),
     ogTitle: `${doc.title} · ${manual.title}`,
     description,
     canonical: url,
@@ -970,14 +966,35 @@ function sectionPage(manual, order, index, targets) {
 
 function writeSections(manual, siteDir) {
   const dir = path.join(siteDir, 'manual', `manual-${manual.id}`);
+  const markdownDir = path.join(siteDir, 'agent-pages', 'manual', `manual-${manual.id}`);
   fs.rmSync(dir, { recursive: true, force: true });
+  fs.rmSync(markdownDir, { recursive: true, force: true });
+  fs.rmSync(path.join(siteDir, 'agent-pages', `manual-${manual.id}.md`), { force: true });
   if (manual.status !== 'ready') return 0;
   dated(manual);
   fs.mkdirSync(dir, { recursive: true });
   const order = readingOrder(manual);
   const targets = sectionTargets(manual);
-  order.forEach(({ doc }, index) => fs.writeFileSync(path.join(dir, `${sectionSlug(doc)}.html`), sectionPage(manual, order, index, targets), 'utf8'));
+  fs.mkdirSync(markdownDir, { recursive: true });
+  order.forEach(({ doc }, index) => {
+    const html = sectionPage(manual, order, index, targets);
+    fs.writeFileSync(path.join(dir, `${sectionSlug(doc)}.html`), html, 'utf8');
+    fs.writeFileSync(path.join(markdownDir, `${sectionSlug(doc)}.md`), documentMarkdown(html, `${SITE_ORIGIN}${sectionPath(manual, doc)}`), 'utf8');
+  });
+  fs.writeFileSync(path.join(siteDir, 'agent-pages', `manual-${manual.id}.md`), manualMarkdown(manual), 'utf8');
   return order.length;
+}
+
+function manualMarkdown(manual) {
+  const lines = [`# ${manual.title}: ${manual.subtitle}`, '', `Canonical page: ${manualUrl(manual)}`, '', `${manual.summary} Pinned to ${manual.pin.subject} ${manual.pin.version}.`, '',
+    'This Markdown page lists the sections of the manual. The HTML page holds the full text on one page. Each section below is also served as Markdown at its own URL.', '', '## Sections', ''];
+  for (const { doc } of readingOrder(manual)) lines.push(`- [${doc.kind === 'front' ? '' : `${doc.id} `}${doc.title}](${SITE_ORIGIN}${sectionPath(manual, doc)}): ${sectionDescription(doc)}`);
+  lines.push('', `[All manuals](${SITE_ORIGIN}/manuals) | [Curriculum index](${SITE_ORIGIN}/llms.txt)`, '');
+  return lines.join('\n');
+}
+
+function fitTitle(candidates, limit = 60) {
+  return candidates.find(title => title.length <= limit) || candidates[candidates.length - 1];
 }
 
 function sitemapXml(urls) {
@@ -1006,14 +1023,15 @@ function writeSitemap(ready, siteDir) {
   const index = path.join(siteDir, 'sitemap-index.xml');
   if (fs.existsSync(index)) {
     const text = fs.readFileSync(index, 'utf8');
-    const entry = `  <sitemap>\n    <loc>${SITE_ORIGIN}/sitemap-manuals.xml</loc>\n  </sitemap>\n`;
+    const lastmod = urls.map(url => url.lastmod).filter(date => /^\d{4}-\d{2}-\d{2}$/.test(date || '')).sort().pop();
+    const entry = `  <sitemap>\n    <loc>${SITE_ORIGIN}/sitemap-manuals.xml</loc>\n${lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ''}  </sitemap>\n`;
     if (!text.includes(`${SITE_ORIGIN}/sitemap-manuals.xml`)) fs.writeFileSync(index, text.replace('</sitemapindex>', `${entry}</sitemapindex>`), 'utf8');
   }
   return urls.length;
 }
 
 function llmsBlock(ready) {
-  let out = `## Manuals\nLong technical manuals. Each one explains one subject at one exact version, and each section also has its own page. [Manuals index](${SITE_ORIGIN}/manuals) [Manual sitemap](${SITE_ORIGIN}/sitemap-manuals.xml)\n\n`;
+  let out = `## Manuals\nLong technical manuals. Each one explains one subject at one exact version, and each section also has its own page. [Manuals index](${SITE_ORIGIN}/manuals) Sitemap: \`${SITE_ORIGIN}/sitemap-manuals.xml\`\n\n`;
   for (const manual of ready) {
     out += `### [${manual.title}](${manualUrl(manual)}): ${manual.subtitle}\n${manual.summary} Pinned to ${manual.pin.subject} ${manual.pin.version}.\n\n`;
     for (const { doc } of readingOrder(manual)) out += `- [${doc.kind === 'front' ? '' : `${doc.id} `}${doc.title}](${SITE_ORIGIN}${sectionPath(manual, doc)}): ${sectionDescription(doc)}\n`;
@@ -1083,7 +1101,7 @@ function stripMotion(html) {
 }
 
 function printPage(manual) {
-  const css = shared('tokens.css') + shared('manual.css') + shared('print.css');
+  const css = shared('tokens.css') + shared('manual.css') + codeCss() + shared('print.css');
   return `<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
@@ -1132,7 +1150,12 @@ function writeWeb(manuals, siteDir = SITE, options = {}) {
   if (!options.only) {
     for (const name of fs.readdirSync(siteDir).filter(file => /^manual-[a-z0-9-]+\.html$/.test(file))) fs.rmSync(path.join(siteDir, name));
   }
-  if (!options.only) fs.rmSync(path.join(siteDir, 'manual'), { recursive: true, force: true });
+  if (!options.only) {
+    fs.rmSync(path.join(siteDir, 'manual'), { recursive: true, force: true });
+    fs.rmSync(path.join(siteDir, 'agent-pages', 'manual'), { recursive: true, force: true });
+    const pages = path.join(siteDir, 'agent-pages');
+    for (const name of fs.existsSync(pages) ? fs.readdirSync(pages).filter(file => /^manual-[a-z0-9-]+\.md$/.test(file)) : []) fs.rmSync(path.join(pages, name));
+  }
   for (const manual of manuals) {
     fs.writeFileSync(path.join(siteDir, pageName(manual.id)), webPage(manual), 'utf8');
     writeSections(manual, siteDir);
@@ -1141,7 +1164,10 @@ function writeWeb(manuals, siteDir = SITE, options = {}) {
   const listed = manuals.filter(manual => options.drafts || manual.status === 'ready');
   const ready = manuals.filter(manual => manual.status === 'ready');
   fs.writeFileSync(path.join(siteDir, 'manuals-data.js'), `window.AIFS_MANUALS = ${JSON.stringify(listed.map(manualSummary), null, 2)};\n`, 'utf8');
-  fs.writeFileSync(path.join(siteDir, 'manuals.html'), indexPage(listed), 'utf8');
+  const index = indexPage(listed);
+  fs.writeFileSync(path.join(siteDir, 'manuals.html'), index, 'utf8');
+  fs.mkdirSync(path.join(siteDir, 'agent-pages'), { recursive: true });
+  fs.writeFileSync(path.join(siteDir, 'agent-pages', 'manuals.md'), documentMarkdown(index, `${SITE_ORIGIN}/manuals`), 'utf8');
   writeSitemap(ready, siteDir);
   writeLlms(ready, siteDir);
   return listed.length;
@@ -1155,7 +1181,8 @@ function writePrint(manuals, outDir) {
   }
 }
 
-function main(argv) {
+async function main(argv) {
+  await code.init();
   const args = argv.slice(2);
   const flag = name => args.includes(name);
   const value = name => { const index = args.indexOf(name); return index >= 0 ? args[index + 1] : undefined; };
@@ -1173,12 +1200,10 @@ function main(argv) {
 }
 
 if (require.main === module) {
-  try {
-    main(process.argv);
-  } catch (error) {
+  main(process.argv).catch(error => {
     console.error(`build-manuals: ${error.message}`);
     process.exit(1);
-  }
+  });
 }
 
 module.exports = {

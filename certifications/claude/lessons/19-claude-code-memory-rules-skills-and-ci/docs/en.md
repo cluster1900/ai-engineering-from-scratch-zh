@@ -298,7 +298,7 @@ python3 outputs/migration-review-skill/scripts/check_scope.py ../secrets.sql
 
 ## 交付产物
 
-本课交付的核心审查报告位于 [`outputs/configuration-scope-audit.md`](../outputs/configuration-scope-audit.md)，记录了经实测验证的 Glob 路径规则用例、显式放行与阻断边界、受控 Subagent 定义、插件分发策略、精确的 Hook 输出规范以及无头 CI 审查契约。随附的 [`outputs/migration-review-skill/`](../outputs/migration-review-skill/) 目录提供了完整的真实 `SKILL.md`、确定性校验脚本以及按需查阅的合规清单。
+本课交付的核心审查报告位于 [`outputs/configuration-scope-audit.md`](https://github.com/cluster1900/ai-engineering-from-scratch-zh/blob/main/certifications/claude/lessons/19-claude-code-memory-rules-skills-and-ci/outputs/configuration-scope-audit.md)，记录了经实测验证的 Glob 路径规则用例、显式放行与阻断边界、受控 Subagent 定义、插件分发策略、精确的 Hook 输出规范以及无头 CI 审查契约。随附的 [`outputs/migration-review-skill/`](../outputs/migration-review-skill/) 目录提供了完整的真实 `SKILL.md`、确定性校验脚本以及按需查阅的合规清单。
 
 ## 验证方法
 

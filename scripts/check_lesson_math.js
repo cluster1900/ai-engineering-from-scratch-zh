@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 const fs = require('node:fs');
 const path = require('node:path');
-const { extractMath } = require('../site/lesson-math');
+const { extractMath } = require('../site/lesson-markdown');
 
 const root = path.resolve(__dirname, '..');
 const args = process.argv.slice(2);
