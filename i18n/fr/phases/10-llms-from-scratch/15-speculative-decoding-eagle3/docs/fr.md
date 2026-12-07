@@ -65,8 +65,10 @@ Pour la recherche sur les arbres EAGLE-2, l'équipe de vérification utilisera l
 | Medusa | 验证器上的额外 LM heads | 0.65-0.75 | 2-3× | ~1B SFT tokens |
 | EAGLE-1 | hidden states 上的 1-layer transformer | 0.70-0.80 | 2.5-3× | ~60B tokens |
 | EAGLE-2 | EAGLE-1 + dynamic draft tree | 0.80-0.88 | 3-4× | ~60B tokens |
-| EAGLE-3 | Multi-layer feature fusion + TTT | 0.88-0.92 | 3.5-6.5× | ~60-200B tokens |
+| EAGLE-3 | Multi-layer feature fusion + TTT | 0.88-0.92 | 3.0-6.5× | ~60-200B tokens |
 | Lookahead | 无 draft（Jacobi iteration） | N/A | 1.3-1.6× | 无 |
+
+`α`列表示在聊天基准测试中、使用匹配聊天数据训练草案时,沿接受路径测得的每 token 接受率,属于上限区间──Phase 10 · 25 在另一组实验配置下给出EAGLE-3 的0.82,而Phase 17 · 05 在生产通用聊天线规划中使用0.6到0.8──在选择中.`N`之前, s'il vous plaît essayez de vous mettre à l'épreuve sur votre propre flux réel `α`Il y a une autre.
 
 2026 ann production environnement: vLLM 和 SGLang 在可用时默认使用EAGLE-3,否则使用EAGLE-2──TensorRT-LLM 为 Meta 和 NVIDIA 公开模型提供最快的Medusa 路径──llama.cpp 为CPU 部署提供香草草案──
 

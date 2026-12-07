@@ -69,7 +69,7 @@ stages:
     cost_usd: 12
 ```
 
-阶段 N's output hash 阶段 N+1's input hash ︎. Si il y a un décalage, le pipeline s'arrête. ︎ C'est la façon dont vous découvrez la corruption des données dès que possible. ︎ C'est aussi la façon dont les amis de l'équipe sur différents continents vérifient si leur répétition a produit le même artefact que vous.
+Le hash de sortie de la phase N est le hash de sortie de la phase N+1. Si vous avez des préjugés, la pipeline s'arrête. C'est la façon dont vous découvrez la corruption des données dès que possible.
 
 En pratique, le groupe utilise un petit schéma YAML, avec un vérificateur manifeste, pour effectuer une différence avec la dernière opération réussie.
 
@@ -147,7 +147,7 @@ Llama 3  rapport du coût est $61M。DeepSeek-V3 报告 main pre-training run �
 
 Deuxièmement, différent. *Reproduitable* signifie le même manifeste, le même code, la même infrastructure, produira un point de contrôle dans les métriques en aval de la valeur supérieure.
 
-La formation moderne de LLM est reproduisable, mais pas déterministe. La formation distribuée de la réduction de l'ordre, du non-déterminisme du noyau GPU, ainsi que le rondeur de précision mixte, produisent ensemble des opérations entre des floats de 1e à 5 dimensions différentes.
+La formation moderne de LLM est reproduisable, mais pas déterministe. La formation distribuée de la formation réduite-ordre, du noyau GPU non-determinisme (cuBLAS, flash-attn) ainsi que le rondeur de précision mixte vont produire des opérations entre 1e-5 floats de différentes dimensions. Pour les métriques finales, dire que ce n'est pas un problème, car elles ne bougent pas. Mais si vous essayez d'utiliser des différences de niveau de bits, c'est fatal.
 
 ```mermaid
 graph LR

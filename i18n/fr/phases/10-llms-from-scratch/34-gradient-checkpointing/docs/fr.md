@@ -1,6 +1,6 @@
 # Contrôle de degré et recomputation d'activation
 
-> La répartition arrière conservera chaque activation intermédiaire. Dans le contexte de 70B et 128K, chaque rang peut être activé jusqu'à 3 TB.
+> Le point de contrôle de la échelle (gradéent checkpointing) est une technique d'économie d'économie d'énergie: en avant, la propagation ne conserve que la valeur active intermédiaire, et en arrière, la valeur active restante est recalculée. Dans cette classe, vous utiliserez NumPy pour réaliser le point de contrôle de la échelle, en associant le modèle de coûts à un estimateur de stockage, pour analyser quels segments valent la peine de le relever.
 
 **Type:** Build
 **语言:**Python avec torche optionnelle

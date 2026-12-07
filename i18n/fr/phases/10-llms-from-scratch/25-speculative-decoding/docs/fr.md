@@ -85,7 +85,7 @@ Li、Wei、Zhang、Zhang(2024,AEGLE: L'échantillonnage spéculatif nécessite u
 
 EAGLE-2(2024) Addition 动态 arbre topologie: dans le projet position non déterminée, arbre 变宽; dans le projet position de confiance, arbre 保持较窄──在不增加验证成本的情况下提高 `α_effective`Il y a une autre.
 
-EAGLE-3(Li et coll. 2025,EAGLE-3: Accélération de l'inférence des grands modèles de langage via Training-Time Test) a éliminé la dépendance à la fonctionnalité de couche supérieure fixe, et a utilisé un nouveau projet de formation test-time simulation perte entraînement, qui consiste à faire correspondre les résultats de la distribution de temps de test cible au lieu de la distribution de formation forcée par les enseignants  प्रशिक्षण.
+L'AIGLE-3 (Li et al.) 2025,EAGLE-3: Amélioration de l'accélération de l'inference des grands modèles de langage via le test de formation-temps) a supprimé la dépendance de la fonctionnalité de couche supérieure fixe, et a utilisé un nouveau projet de formation de simulation de temps de test perte de formation, qui consiste à faire un projet de formation sur les sorties de la distribution de temps de test cible, plutôt que dans la distribution de formation forcée par les enseignants.
 
 ### Vérifie l'attention des arbres
 

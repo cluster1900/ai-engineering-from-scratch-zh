@@ -1,6 +1,6 @@
 # Les symboles: BPE, WordPiece, SentencePiece
 
-> Le Tokenizer décide que ces nombres entiers sont significatifs ou non.
+> Le mot-clé est un mot-clé qui est utilisé pour désigner un mot-clé. Le mot-clé est un mot-clé qui est utilisé pour désigner un mot-clé.
 
 **Type:** Build
 **Languages:** Python
@@ -8,7 +8,7 @@
 **Time:** ~90 minutes
 
 ## Objectif de l'apprentissage
-- De la réalisation de BPE, WordPiece et Unigram des algorithmes de symbolisation, et comparer leurs stratégies de fusion
+- De la mise en œuvre de l'algorithme de BPE, en formant une pratique de rédaction de WordPiece 合并规则, et comparer les deux avec un unigramme de 分词 qui fonctionne par la mise en page de la section de mots et non par la mise en œuvre.
 - 解释词汇大小会产生长序列, 过大会浪费嵌入参数 如何影响模型效率:过小会产生长序列,过大会浪费嵌入参数
 - 分析不同语言和代码中的 Tokenization artefacts, identifier des Tokenizers spécifiques Où sont-ils en panne
 - Utilisez des tokens et des bibliothèques de phrases pour sélectionner des tokens et vérifier les identifiants de jetons générés
