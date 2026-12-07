@@ -88,7 +88,7 @@ Trace 会 montre la première opération dans la porte humaine 失败、完成�
 
 ## Utilisez-le
 
-- **LangGraph**: pour réaliser, prêt à la production, usage`create_react_agent`- Je suis là.`create_supervisor`, ou construire votre propre graphique.
+- **LangGraph**: pour réaliser, prêt à la production, usage`create_react_agent`(depuis LangGraph 1.0 起已弃用,推使用 `langchain.agents.create_agent`)`create_supervisor`, ou construire votre propre graphique.
 - **AutoGen v0.4**(Létion 14): adapté aux scénarios de concurrence élevée.
 - **Claude Agent SDK**(Létion 17): Harness géré de la boutique de séances intégrée.
 - **Custom**: lorsque vous avez besoin de la forme de l'état ou de l'arrière-plan du point de contrôle  effectuer un contrôle précis en utilisant

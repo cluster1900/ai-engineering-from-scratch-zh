@@ -1,6 +1,6 @@
 # L'agent Loop: Observez, pensez, agissez
 
-> Chaque agent de 2026  Claude Code、Cursor、Devin、Operateur  都是2022 ReAct loop une variante.
+> L'agent loop est le cycle central de chaque agent d'IA: modèle read read current on below, décider de la prochaine étape, modifier les outils, observer le résultat, et continuer à répéter jusqu'à ce que le processus de mise à jour soit terminé. Chaque agent de l'année 2026 (incluant Claude Code, Cursor, Devine, Opérateur) est une variante de la boucle ReAct de l'année 2022.
 
 **类型：**Construction
 **语言：**Python (stdlib)
