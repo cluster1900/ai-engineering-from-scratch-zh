@@ -211,10 +211,10 @@ def pre_tokenize(text):
 
 ```python
 print(pre_tokenize("Hello, world! Don't stop."))
-# [' Hello', ',', ' world', '!', " Don", "'t", ' stop', '.']
+# ['Hello', ',', ' world', '!', ' Don', "'t", ' stop', '.']
 ```
 
-Antes de la apertura de la palabra, las contracciones se hacen un pedazo de la misma.
+Antes de la dirección, el espacio se agrega a la palabra siguiente.`Hello`◊ Contrataciones 会在 apostrophe 处分开――Punctuation 会成为自己的部分――BPE 永远不会跨这些边界合并代币――
 
 ### Paso 3: BPE en secuencias de byte
 

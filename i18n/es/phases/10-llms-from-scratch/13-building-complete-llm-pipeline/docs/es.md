@@ -69,7 +69,7 @@ stages:
     cost_usd: 12
 ```
 
-阶段 N's output hash 就是阶段 N+1's input hash── siempre y cuando haya algún desvio, la tubería se detendrá── ése es el modo en que descubres la corrupción de datos tan pronto como puedas── ése es el modo en que los compañeros de equipo de diferentes continentes comprueban si su repetición ha producido el mismo artefacto que tú──
+阶段 N's output hash 就是阶段 N+1's input hash── siempre y cuando haya algún desvio, la tubería se detendrá── ése es el modo en que descubres la corrupción de datos tan pronto como sea posible── ése es también el modo en que los compañeros de equipo de diferentes continentes comprueban si reproducen la fase de determinación o no producen el mismo artefacto que tú──
 
 En la práctica, el equipo usará un pequeño esquema YAML, además de un checker manifest, para hacer diferencias en la operación exitosa de la última vez.
 
@@ -147,7 +147,7 @@ El coste del informe de Llama 3 es$61M。DeepSeek-V3 报告 main pre-training ru
 
 Dos personas diferentes. *Reproducible* significa el mismo manifiesto, el mismo código y la misma infraestructura, generará un punto de control en las métricas de aguas abajo de precios superiores.
 
-现代 LLM training es reproducible, pero no determinista. La formación distribuida de reducción de orden, no-determinismo del kernel de GPU (cuBLAS, flash-attn) y redondeo de precisión mixta, se producen en conjunto entre 1e-5 y diferentes floats de la dimensión.
+La formación moderna de LLM es reproducible, pero no determinista. La formación distribuida de reducción de orden, el no-determinismo del kernel de GPU (cuBLAS, flash-attn) y el redondeo de precisión mixta generará un funcionamiento entre 1e-5 floats diferentes de la dimensión.
 
 ```mermaid
 graph LR

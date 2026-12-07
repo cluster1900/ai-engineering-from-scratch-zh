@@ -1,6 +1,6 @@
 # Los tokenizers: BPE, WordPiece, SentencePiece
 
-> Su LLM no se lee en inglés.
+> 分词器(Tokenizer) convertirá el texto en un modelo de lenguaje en el número completo de lectura, y decidirá si estos números son cargados de palabras y son causantes de pérdida.
 
 **Type:** Build
 **Languages:** Python
@@ -8,7 +8,7 @@
 **Time:** ~90 minutes
 
 ## El objetivo del aprendizaje
-- Desde la implementación de BPE, WordPiece y algoritmos de tokenización Unigram, y comparar sus estrategias de fusión
+- Desde la implementación de BPE 分词算法, en forma de práctica redactar WordPiece 合并规则, y compararlos con un Unigram 分词 que trabaja a través de un tablero de palabras cortadas y no combinadas
 - explicar el tamaño del vocabulario  Cómo influir en la eficiencia del modelo: 过小会产生长序列, 过大会浪费嵌入参数
 - 分析不同语言和代码中的代码化文物, identificando Tokenizers específicos en donde está en funcionamiento
 - Utiliza tickoken y librerías de piezas de oración para tokenizar el texto, y revisa los ID de tokens generados

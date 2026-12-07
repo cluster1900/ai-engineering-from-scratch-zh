@@ -85,7 +85,7 @@ Variaciones de EAGLE-1:
 
 EAGLE-2(2024) 加入动态 árbol topología: en el proyecto de posición no determinada, árbol 变宽; en el proyecto de posición de confianza, árbol 保持较窄──在不增加验证成本的情况下提高 `α_effective`¿Qué es eso?
 
-EAGLE-3(Li et al. 2025,EAGLE-3: Escalado de la aceleración de la inferencia de los modelos de lenguaje grande a través de la prueba de tiempo de entrenamiento) se ha eliminado la dependencia de la función de capa superior fija, y se ha utilizado un nuevo proyecto de entrenamiento simulación de tiempo de prueba pérdida , también se trata de hacer que en el proyecto de entrenamiento de la distribución de tiempo de prueba objetivo de la distribución de resultados, en lugar de en la distribución de entrenamiento forzado por el profesor ¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡
+EL 3 Li et al. 2025,EAGLE-3: Aumentar la aceleración de la inferencia de los modelos de lenguaje grande a través de la prueba de tiempo de entrenamiento) eliminó la dependencia de la función de capa superior fija, y utilizó un nuevo proyecto de entrenamiento de simulación de tiempo de prueba pérdida, es decir, hacer que el proyecto entren en la salida de la distribución de tiempo de prueba objetivo, en lugar de en la distribución de entrenamiento forzado por el profesor.
 
 ### Verificación de la atención de los árboles
 

@@ -1,6 +1,6 @@
 # Control de graduación y recomputada de activación
 
-> La retropropagación conservará cada uno de los valores activados intermedios. En los parámetros 70B y 128K, el valor activado de cada rango puede alcanzar 3 TB.
+> 梯度检查点(Gradient Checkpointing) es una técnica de ahorro de entrenamiento de mantenimiento: sólo se conserva la parte activa en el medio en el momento de la transmisión anterior, y se recalcula el valor activa restante en el contrario en la transmisión. En esta clase, se utilizará NumPy para implementar el punto de control de la escala, combinando el modelo de costo con un estimador de mantenimiento, para analizar qué segmentos son dignos de mantenimiento.
 
 **Type:** Build
 **语言:**Python (con antorcha opcional)
