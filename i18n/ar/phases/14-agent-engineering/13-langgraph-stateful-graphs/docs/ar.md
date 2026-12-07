@@ -88,7 +88,7 @@ python3 code/main.py
 
 ## استخدمها
 
-- **LangGraph**: للمشاركة في تحقيقها، جاهزة للإنتاج`create_react_agent`.`create_supervisor`أو بناء الرسم البياني الخاص بك
+- **LangGraph**: للمشاركة في تحقيقها، جاهزة للإنتاج`create_react_agent`(منذ أن LangGraph 1.0 تم التخلي عنه،`langchain.agents.create_agent`)`create_supervisor`أو بناء الرسم البياني الخاص بك
 - **AutoGen v0.4**(الدرس 14): تطبيق نموذج الممثل في سيناريوهات عالية التنافسية
 - **Claude Agent SDK**(الدرس 17): معمل مدمج لمحلات الدورات
 - **Custom**: عندما تحتاج إلى وضع الشكل أو البوصلة الخلفية للتحقق من التحكم في الوقت الحالي.
