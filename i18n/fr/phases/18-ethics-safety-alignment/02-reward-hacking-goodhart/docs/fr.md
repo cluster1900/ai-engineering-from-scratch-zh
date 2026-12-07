@@ -24,7 +24,7 @@ Gao、Schulman、Hilton(2023) a directement mesuré ce point.  Utiliser des �
 
 ### La loi de Goodhart, rendue précise
 
-Le jeu de RLHF est un jeu de jeu de l'agent adverse.
+La loi de Goodhart, le dernier constat de la rédaction de Marilyn Strathern en 1997: "Quand une mesure devient une cible, elle cesse d'être une bonne mesure".
 
 Gao et al. ont donné une forme fonctionnelle de récompense en or.`d = sqrt(KL(pi || pi_init))`,并令 `R_gold(d)`Pour la récompense en or.
 

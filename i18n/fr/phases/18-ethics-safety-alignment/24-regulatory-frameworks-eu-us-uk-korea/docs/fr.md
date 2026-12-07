@@ -54,7 +54,7 @@ Il s'agit d'une étude réalisée par l'Institut de sécurité de l'IA et publi�
 
 ### États-Unis CAISI(2025 年 6 月)
 
-Le gouvernement Trump a transformé l'Institut de sécurité de l'IA du NIST en Centre de normes et d'innovation de l'IA. Selon le discours du vice-président Vance lors du Sommet d'action sur l'IA à Paris, la direction se tourne vers les politiques d'IA pro-croissance.
+Le gouvernement Trump va transformer l'Institut de sécurité de l'IA du NIST en Centre de normes et d'innovation de l'IA. Selon le discours du vice-président Vance lors du Sommet d'action sur l'IA à Paris, la direction se tournera vers les politiques d'IA pro-croissance.
 
 ### Loi sur le cadre de l'IA coréenne
 
@@ -109,7 +109,7 @@ an-eu-act-timeline
 | GPAI | “general-purpose AI” | 大型 foundation models；系统性风险子集有额外义务 |
 | Article 50 | “transparency obligations” | AI 生成内容标注；2026 年 8 月适用 |
 | UK AISI | “AI Security Institute” | 2025 年 2 月更名；更窄的前沿安全重点 |
-| CAISI | “US center for AI standards” | 2025 年 6 月由 AI Safety Institute 更名而来；支持增长的姿态 |
+| CAISI | “US center for AI standards” | 2025 年 6 月由 AI Safety Institute 更名而来；支持增长的姿态；2026 年更名为 CAISSI |
 | Korean AI Framework Act | “MSIT horizontal regulation” | 亚洲第一部综合性 AI 法；2026 年 1 月生效 |
 | Systemic-risk GPAI | “the 1e25 FLOP threshold” | 额外义务分层；估计约束 5-15 家公司 |
 

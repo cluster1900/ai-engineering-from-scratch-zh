@@ -88,7 +88,7 @@ Différents cas de sécurité 针对不同支柱──对于ASL-3 CBRN, incapaci
 
 Les critiques estiment que les clauses d'ajustement des concurrents sont litigieuses. Les critiques estiment que ces dernières créent une concurrence progressive: si trois laboratoires sont à l'origine des concurrents et réduisent leurs exigences, l'équilibre se transforme en une situation de sécurité.
 
-Le Royaume-Uni AISI, les États-Unis CAISI et l'UE AI Office (§ 24 课) est un cadre de gestion externe à la réaction.
+Le Royaume-Uni AISI, les États-Unis CAISI et l'UE AI Office (article 24) sont des cadres de gestion extérieure à la réaction.
 
 ### Il est en phase 18 .
 
