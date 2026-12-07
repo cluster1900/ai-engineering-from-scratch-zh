@@ -47,7 +47,7 @@ La perplejidad es`exp(mean negative log-likelihood per token)`❖ Realizar uno d
 - Se debe eliminar los tokens de empate del denominador, de lo contrario la confusión se verá mejor que en realidad.
 - modelo 预测下一个 Token,所以位置 `i`预测位置                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          `i+1`Los símbolos de esto son los errores de silencio: la pérdida sigue entrenando, pero la métrica se vuelve inútil.
 
-La evaluación se realizará por lote  calcular las posiciones de los no-pads         `-log p(token)`总和与Token count,最后再相除──这比平均每批复杂性更数值安全(后者会低估短序列的权重),并且符合教科书的定义──
+La evaluación se realizará por lote  calcular las posiciones de los no-pads         `-log p(token)`总和与Token count,最后再相除──这比平均每批复杂性更数值安全(后者将给每批 赋予相同权重,从而使短批中每个Token比长批中的Token占更高权重),并符合教科书定义──
 
 ## Compatibilidad exacta con la normalización
 

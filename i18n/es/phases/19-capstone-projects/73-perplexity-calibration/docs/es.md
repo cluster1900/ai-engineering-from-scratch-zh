@@ -54,7 +54,7 @@ El ECE tiene una gran cantidad de cajas y muestras y existe una diferencia. Util
 
 ## Brier 分数是ECE 没有的
 
-La ECE sólo se preocupa por la diferencia media. Si el modelo tiene demasiada confianza en la mitad de las cajas de datos y la confianza en la otra mitad es insuficiente, entonces su ECE puede ser menor, y la calificación local también es muy mala.
+La ECE sólo se preocupa por la diferencia media dentro de cada cuadro de distribución. Debido a que toma una diferencia absoluta en cada cuadro, la diferencia entre diferentes cuartos no se opone mutuamente. Pero dentro de cada cuadro de distribución se opone: si una parte de la misma cuadro de distribución predice una confianza excesiva en la otra parte, el valor medio de la caja puede coincidir con la misma, por lo que casi no se ajusta a la ECE.
 
 Para el resultado de la segunda, Brier es`mean((p_i - y_i)^2)` Se descompone en fiabilidad, resolución e incertidumbre.  Se calcula la cantidad y la descomposición.
 

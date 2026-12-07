@@ -47,7 +47,7 @@ La segunda es:`regex_match`
 
 ¿ Qué es eso ?`shell_exit_zero` harness 运行一个 shell command (en inglés)  通过课26的沙盒), sólo cuando la orden es cero 退出时才让任务通过──
 
-Harness va a ejecutar cada tarea`k`Siguiente: Pas@k `1 - (1 - p)^k`, entre ellos p es la tasa de pasa de experiencia;harness también reportar recuentos crudos, facilita la detección de variaciones;.Latencia es el reloj de pared de cada muestra;.Costo es el contenido del informe automático del agente.
+Harness va a ejecutar cada tarea`k`Siguiente: Pas@k `1 - (1 - p)^k`, entre ellos p es la tasa de aprobación de la experiencia; aprovechamiento también reportar los números en bruto, facilitando la detección de variación.`1 - C(n - c, k) / C(n, k)`(共 `n`个样本, entre ellos `c`Siguiente paso:                                                                                                                                                                                                `n = k`(即本 Harness 的设定) Cuando, la estimación imparcial es que si hay una sola vez que pasa es 1 , todo el fracaso es 0, por lo que sólo se puede ver si al menos pasa una vez.`n > k`Se utiliza la cantidad de datos de la muestra de cada muestra. El tiempo de espera es el reloj de cada muestra.
 
 ```figure
 pass-at-k

@@ -69,7 +69,7 @@ emb[p, 2k]     = sin(angle)
 emb[p, 2k + 1] = cos(angle)
 ```
 
-Esta función no tiene parámetros. Cada posición tiene un único vector. La longitud de onda se transfiere a través de las dimensiones de las características.
+Esta función no tiene parámetros. Cada posición tiene un único vector. La longitud de onda se extiende a través de las dimensiones de las características.
 
 Por la misma elección`sin`Y `cos`La naturaleza de lo que se obtiene es, posición.`p + k`处的矢量是位置 `p`处 Vector's linear function── esto proporciona una capa de atención ▌ un método sencillo de aprendizaje de offsets de posición relativa──modelo no necesita un parámetro individual para expresar  hacia atrás 
 
