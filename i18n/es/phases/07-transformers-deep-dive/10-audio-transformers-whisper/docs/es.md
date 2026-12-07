@@ -3,7 +3,7 @@
 > El audio es la frecuencia de la imagen que cambia con el tiempo. El susurro es un espectro de la voz y el texto.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, Rust
 **Prerequisites:** Phase 7 · 05 (Full Transformer), Phase 7 · 08 (Encoder-Decoder), Phase 7 · 09 (ViT)
 **Time:** ~45 分钟
 

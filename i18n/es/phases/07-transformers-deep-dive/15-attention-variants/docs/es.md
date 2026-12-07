@@ -3,7 +3,7 @@
 > La atención total es un círculo. Cada token puede ver cada token, mientras que la memoria paga por ello.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**Fase 7 · 02 (Autopatia), Fase 7 · 03 (Multi-Head), Fase 7 · 12 (KV Cache / Atención Flash)
 **Time:** ~60 minutes
 

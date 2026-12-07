@@ -3,7 +3,7 @@
 > El codificador es responsable de entender. El decodificador es responsable de generar.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**Fase 7 · 05 (transformador completo), Fase 7 · 06 (BERT), Fase 7 · 07 (GPT)
 **Time:** ~45 minutes
 

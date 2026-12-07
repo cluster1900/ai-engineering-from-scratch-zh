@@ -3,7 +3,7 @@
 > El decodificación autoregressiva es una serie de acciones. Cada token tiene que esperar a que se produzca un token. El decodificación especulativa rompe esta cadena: un modelo barato primero se elabora un token, un modelo caro se verifica en un pase a la vista.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**Fase 7 · 07 (LM Causal de la GPT), Fase 7 · 12 (KV Cache & Flash Attention)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 >                                                                                                                                                                                                                                                               
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求：**Fase 7 · 02 (autoatención), Fase 7 · 05 (transformador completo), Fase 7 · 07 (GPT)
 **Time:** ~75 minutes
 

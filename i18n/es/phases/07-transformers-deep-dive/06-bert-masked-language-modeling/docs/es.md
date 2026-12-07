@@ -3,7 +3,7 @@
 > GPT 预测下一个词――BERT 预测缺失的词――只差一句话,却带来了半十年的各种嵌入式形――
 
 **类型:**Construcción
-**语言:**Python
+**语言:**Python, Rust
 **先修:**Fase 7 · 05 (Transformador completo), Fase 5 · 02 (文本表示)
 **时间:**- 45 minutos
 

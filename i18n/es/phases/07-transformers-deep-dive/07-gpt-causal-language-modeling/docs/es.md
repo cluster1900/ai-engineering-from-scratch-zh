@@ -3,7 +3,7 @@
 > BERT 能看到两侧──GPT 只有能看到过去──triángulo máscara es la más profunda influencia en la IA moderna en una línea de código──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**Fase 7 · 02 (autoatención), Fase 7 · 05 (transformador completo), Fase 7 · 06 (BERT)
 **Time:** ~75 分钟
 

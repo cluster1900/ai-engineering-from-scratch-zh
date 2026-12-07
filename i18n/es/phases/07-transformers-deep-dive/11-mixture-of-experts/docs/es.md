@@ -3,7 +3,7 @@
 > Un transformador 70B denso se ejecutará para cada token  activar todos los parámetros― un 671B MoE cada token sólo activará 37B parámetros, pero en todos los puntos de referencia 上胜过它──稀疏性是这个十年最重要的规模化思想──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**Fase 7 · 05 (transformador completo), Fase 7 · 07 (GPT)
 **Time:** ~45 minutes
 

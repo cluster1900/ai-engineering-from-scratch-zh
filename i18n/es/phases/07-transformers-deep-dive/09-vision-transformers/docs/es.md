@@ -3,7 +3,7 @@
 > Una imagen está compuesta por un parche 组成网格── una frase está compuesta por un token 组成网格──同一个变压器都能处理──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**Fase 7 · 05 (Transformador completo), Fase 4 · 03 (CNNs), Fase 4 · 14 (Introducción de Transformadores de visión)
 **Time:** ~45 minutes
 
