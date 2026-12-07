@@ -87,7 +87,7 @@ LLaVA-1.5(2023 年 10 月)加入:
 - 论文中的网格分分 HD 变体, mais tarde publicado pela LLaVA-NeXT 以 AnyRes形式──
 
 LLaVA-NEXT(2024 年 1 月)加入:
-- AnyRes:把高分辨率图像切成2x2或1x3 网格的336x336 crops,再加一个全球低分辨率小图片──每种 crop 变成576 个标签;每张图像总计约2880 个视觉标签──OCR和图表 任务大幅提升──
+- AnyRes: colocar imagens de alta resolução cortadas em 2x2 ou 1x3 网格 de 336x336 culturas, adicionar uma miniatura global de baixa resolução. Cada cultura se torna 576  Token.
 - Utilize ShareGPT4V ([[高质量GPT-4V captions) ]]) de melhor mistura de dados de instrução.
 - Mais forte do LLM base ((Mistral-7B、Yi-34B) ⋅
 
@@ -99,7 +99,7 @@ Lição 12.08 会深入讲 OneVision──简短版:同一个投影机,但用一
 
 | | Q-Former（BLIP-2） | MLP（LLaVA） |
 |---|---|---|
-| 每张图像的 visual Token | 32 | 576（base）或 2880（AnyRes） |
+| 每张图像的 visual Token | 32 | 576（base）或约 2880（AnyRes，2x2 网格） |
 | 可训练参数 | 188M + LM | ~22M（7B）+ LM |
 | Stage 1 loss | ITC+ITM+ITG | 仅 LM |
 | LLM drop-in | 需要重新训练 | 最小重新训练即可替换 |
@@ -115,7 +115,7 @@ MLP 赢在简单性和 Token 灵活性──Q-Anterior 赢在 Token orçamento�
 A chat between a curious human and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the human's questions. USER: <image> Describe this image in detail. ASSISTANT: The image shows ...
 ```
 
-`<image>`Antes da tokenização, ele será substituído por 576 Tokens visuais (AnyRes) para 2880 (Tokenizer) para que a sequência de tokenização seja um pouco mais longa do que a sua formação, mas o LLM pode processar essa nova entrada, pois a fase 1 já a ensinou.
+`<image>`Antes da tokenização, será substituído por 576 tokens visuais, que serão usados em 2x2 AnyRes 网格时约为2880 个).
 
 ### 参数经济性
 
