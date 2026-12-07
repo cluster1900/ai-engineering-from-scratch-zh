@@ -2,17 +2,17 @@
 
 > 手册按权威给源排序，本页列出各节引用的每一个外部源，以及用到它的那些节。
 
-排序与[这本手册是怎么做成的](#s-ref-how-this-manual-was-made)一致。两类源冲突时，更高的赢，节里也会说明。各节用到的 SGLang 源文件记在手册源里并由审计检查。这里不列。下面每一页都在 2026-10-16 读过。研究更新加进来的那些研究与报告在 2026-10-22 读过。
+排序与[这本手册是怎么做成的](#s-ref-how-this-manual-was-made)一致。两类源冲突时，更高的赢，节里也会说明。各节用到的 SGLang 源文件记在手册源里并由审计检查。这里不列。下面每一页都在 2026-10-16 读过，唯独 SGLang v1.0.0 发布说明与 1.0.0 源码是在 2026-12-05 核对的。研究更新加进来的那些研究与报告在 2026-10-22 读过。
 
 ## 排序后的源 {#s-ref-sources-the-ranked-sources}
 
 | 等级 | 源 | 手册从中取用 | 源键 |
 |---|---|---|---|
-| 1 | 钉住标签上的 SGLang 源码，`baa9befa` | 每一个默认值和每一种机制 | 各节源文件，在手册源里 |
+| 1 | 钉住标签上的 SGLang 源码（`168f85b3`）与 v1.0.0 发布说明 | 每一个默认值和每一种机制 | 各节源文件，在手册源里 |
 | 2 | [Mac 上](manuals/sglang-101/capture/out)和 [GPU 上](manuals/sglang-101/capture/gpu)的捕获运行 | 每一段 listing 和每一个标成测得的数字 | 捕获文件名 |
 | 3 | SGLang 的 issue 与 pull request | 事故，以及每个特性的设计史 | `issue` 及其编号 |
 | 4 | 论文 | RadixAttention 的原始设计，以及 SGLang 实现的方法 | `paper` 与标题 |
-| 5 | 钉住标签上的 SGLang 文档 | 文档行为，对照代码核实 | `docs` 与标题 |
+| 5 | 标签 `v1.0.0` 上的 SGLang 文档 | 文档行为，对照代码核实 | `docs` 与标题 |
 | 6 | 独立现场报告 | 本手册跑不了的 GPU 与规模 | `field`、作者与月份 |
 | 7 | SGLang 团队与厂商报告 | 主张，一律标成作者的主张 | `team` 或厂商，以及月份 |
 
@@ -20,10 +20,13 @@
 
 | 源 | 用于 |
 |---|---|
-| SGLang 0.5.22, tag `v0.5.22`, commit `baa9befa381511cd4d56f83980951e5a45fffc6d`, [github.com/sgl-project/sglang](https://github.com/sgl-project/sglang) | 每一节 |
+| SGLang 1.0.0，tag `v1.0.0`，commit `168f85b3a1d85935da845cef2dd7fdd777329db1`，[github.com/sgl-project/sglang](https://github.com/sgl-project/sglang)，配 `sgl-router` 0.1.0 | 每一节 |
+| [SGLang v1.0.0 发布说明](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)，2026-12-04 | 每一节提到 1.0 变更的地方 |
+| SGLang 0.5.22，tag `v0.5.22`，commit `baa9befa381511cd4d56f83980951e5a45fffc6d`，用于 Mac、GB10、vLLM、Miles 与事故运行的版本 | 每一节包含这些运行的地方 |
 | Miles 0.1.2, tag `v0.1.2`, commit `a22fd824`, [github.com/radixark/miles](https://github.com/radixark/miles) | [7.2](#s-sglang-as-an-rl-rollout-engine) |
-| 捕获套件及其 [Mac 运行](manuals/sglang-101/capture/out)，记于 2026-10-16 | 带 listing 的每一节 |
-| GPU 套件及其[运行](manuals/sglang-101/capture/gpu)，于 2026-10-16 至 2026-10-21 记在一台 NVIDIA L4 节点和一台 DGX Spark (GB10) 上 | 带 GPU 测量的每一节 |
+| 捕获套件及其 [Mac 运行](manuals/sglang-101/capture/out)，于 2026-10-16 记在 SGLang 0.5.22 上 | 带 listing 的每一节 |
+| GPU 套件及其[运行](manuals/sglang-101/capture/gpu)，于 2026-10-16 至 2026-10-21 记在 SGLang 0.5.22 上，机器为一台 NVIDIA L4 节点与一台 DGX Spark (GB10) | 每一节包含 GB10 测量、vLLM 对比与 L4 事故的地方 |
+| 同一台 L4 节点上的 GPU 套件，于 2026-12-05 与 2026-12-06 在 SGLang 1.0.0 上重新录制 | 每一节包含 L4 测量的地方 |
 | Miles 镜像 `radixark/miles:latest`，Miles 提交 `08752a12`，带 SGLang 0.5.22.dev46+g7b6993a | [7.2](#s-sglang-as-an-rl-rollout-engine) |
 
 ## 第 3 档：pull request {#s-ref-sources-rank-3-pull-requests}

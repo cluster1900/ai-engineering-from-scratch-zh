@@ -6,6 +6,8 @@
 
 读完本节后，你能描述一步以 SGLang 为 rollout 引擎的 RL，并点名每一阶段调用的 SGLang 端点。你也能选一种权重传输方法，并说出「true on-policy」覆盖什么、不覆盖什么。例子是 Miles v0.1.2（commit `a22fd824`），也就是 RadixArk 在 SGLang 旁边维护的那套 RL 框架。
 
+**实测版本：SGLang 0.5.22 与 1.0.0。** Miles 的运行及其数字来自 SGLang 0.5.22。管理端点（admin endpoint）的检查来自我们在 L4 上使用 SGLang 1.0.0 的运行。正文描述的命令与行为均以 SGLang 1.0.0 为准。
+
 ## 在过时数字上训练的收据 {#s-sglang-as-an-rl-rollout-engine-the-receipt-for-training-on-stale-numbers}
 
 Miles 是 slime 的一个 fork，slime 是 THUDM 的一套 RL 框架，并保留 slime 的历史。RadixArk 把它描述为 "Enterprise-Grade Reinforcement Learning for Large-Scale Model Post-Training"。文档从不定义 "enterprise"。在代码里它意味着三件事：rollout 与训练之间的正确性检查、从引擎故障恢复，以及可观测性。
@@ -52,9 +54,26 @@ caption: 从左到右读，train.py 的每个阶段一列。填了色的格子�
 
 ## 库存 SGLang 给训练器什么 {#s-sglang-as-an-rl-rollout-engine-what-stock-sglang-gives-the-trainer}
 
-这次租借通过库存 v0.5.22 里就有的 SGLang HTTP 端点工作 {{code}}。SGLang 的 RL 指南陈述了设计规则。SGLang 充当训练器调用的库，而不是拥有循环的框架 {{docs}}。Miles 把每个引擎当作普通的 `sglang serve` 进程、经 HTTP 驱动。
+这次租借通过库存 SGLang 的 HTTP 端点工作 {{code}}。SGLang 的 RL 指南陈述了设计规则。SGLang 充当训练器调用的库，而不是拥有循环的框架 {{docs}}。Miles 把每个引擎当作普通的 `sglang serve` 进程、经 HTTP 驱动。
 
-**内存释放：** `POST /release_memory_occupation` 按标签释放 GPU 内存，`POST /resume_memory_occupation` 把它交回。服务器需要 `--enable-memory-saver`，默认是关的。标签是 `kv_cache`、`weights` 与 `cuda_graph`。文档只列前两个，代码接受全部三个，所以以代码为准。内存节省器释放物理内存但保留虚拟地址，所以已捕获的 CUDA graph 在不必重新捕获的情况下仍然有效。该调用断言服务器空闲，所以先暂停生成。
+在 1.0.0 中，下面每一个端点都是管理端点（admin endpoint）{{code}}。在未设置 `--admin-api-key` 或 `SGLANG_ADMIN_API_KEY` 变量的服务器上，它们都会返回 403，错误消息提示你带上该密钥重启。在设置了密钥的服务器上，调用时不带 `Authorization: Bearer <key>` 请求头或密钥错误，都会返回 401。只设 `--api-key` 不再打开这些端点。
+
+我们在 L4 上用 SGLang 1.0.0 检查了全部六个端点：`pause_generation`、`continue_generation`、两个内存调用、`update_weights_from_disk` 和 `update_weight_version`。在 0.5.22 时，同样的端点在无密钥服务器上是对外开放的，我们跑的 Miles 镜像用的就是那个构建。1.0 上的训练器按下面这样启动并调用引擎：
+
+```bash
+sglang serve --model-path Qwen/Qwen3-8B --enable-memory-saver \
+  --admin-api-key "$SGLANG_ADMIN_API_KEY"
+curl -s -X POST http://127.0.0.1:30000/pause_generation \
+  -H "Authorization: Bearer $SGLANG_ADMIN_API_KEY" -H 'Content-Type: application/json' \
+  -d '{"mode": "retract"}'
+curl -s -X POST http://127.0.0.1:30000/release_memory_occupation \
+  -H "Authorization: Bearer $SGLANG_ADMIN_API_KEY" -H 'Content-Type: application/json' \
+  -d '{"tags": ["kv_cache"]}'
+```
+
+**内存释放：** `POST /release_memory_occupation` 按标签释放 GPU 内存，`POST /resume_memory_occupation` 把它交回。服务器需要 `--enable-memory-saver`，默认是关的。标签是 `kv_cache`、`weights` 与 `cuda_graph`。文档只列前两个，代码接受全部三个，所以以代码为准。内存节省器释放物理内存但保留虚拟地址，所以已捕获的 CUDA graph 在不必重新捕获的情况下仍然有效。
+
+在 1.0.0 中，只要还有请求在运行或等待，释放调用什么也不会释放，而是返回 `success: false` 并附带消息 {{code}}。以 `retract` 模式暂停的服务器算作空闲，因为被回撤的请求会等待恢复。使用 `abort` 模式时，这些请求则会直接结束。加载新权重之前，先检查响应中的 `success`。
 
 **暂停与恢复：** `POST /pause_generation` 接受一个模式。SGLang 的默认是 `abort`，它结束每一个在跑的请求。Miles 默认用 `retract`，它把在跑的请求放回等待队列，好让它们在更新后再做一次 prefill。第三种模式 `in_place` 保留它们来自旧权重的 KV 缓存。
 
@@ -65,7 +84,7 @@ id: fig-7-2
 kind: sequence
 title: Miles 和 SGLang 之间的一次权重更新
 claim: 一次权重更新是一个会话：暂停、开始、送出每一个 bucket、用一次 repack 结束、设上版本，然后恢复.
-caption: 从上往下读。第 3 行和第 4 行对默认 NCCL broadcast 传输的每个 bucket 重复一次。 From weight_update/session.py and protocols/broadcast.py in Miles at v0.1.2 and the endpoints in http_server.py at v0.5.22.
+caption: 从上往下读。第 3 行和第 4 行对默认 NCCL broadcast 传输的每个 bucket 重复一次。在 1.0 中，这些调用同样各自需要 admin key。 From weight_update/session.py and protocols/broadcast.py in Miles at v0.1.2 and the endpoints in http_server.py at v0.5.22.
 ```
 
 ## 移动权重的四种方式 {#s-sglang-as-an-rl-rollout-engine-four-ways-to-move-the-weights}
@@ -93,7 +112,7 @@ Miles 用 `--update-weight-transfer-mode` 挑选传输 {{code}}：
 
 两个 SGLang 事实先要紧。除非请求是贪心的或设了 `SGLANG_RETURN_ORIGINAL_LOGPROB`，SGLang 在温度缩放之后返回对数概率，如[第 4.6 节](#s-deterministic-inference-and-logprobs)所解释。有时 rollout 以不是 1 的温度采样，而训练器在温度 1 上计算对数概率。然后训练器看到的不匹配并不是任何内核造成的。
 
-第二，`--rl-on-policy-target` 在 v0.5.22 只接受一个值 `fsdp`，并且它强制确定性推理 {{code}}。该模式用 batch 不变的版本替换矩阵乘、softmax 与范数内核，并强制用 PyTorch 采样器。它也会关掉 radix 缓存，除非注意力后端是 `fa3`、`fa4`、`triton` 或 `ascend`。
+第二，`--rl-on-policy-target` 在 1.0.0 和 0.5.22 一样只接受一个值 `fsdp`，并且它强制确定性推理 {{code}}。该模式用 batch 不变的版本替换矩阵乘、softmax 与范数内核，并强制用 PyTorch 采样器。它也会关掉 radix 缓存，除非注意力后端是 `fa3`、`fa4`、`triton` 或 `ascend`。
 
 Miles 在此之上用一套启动计划，在两侧设匹配的标志。覆盖面很窄。在 v0.1.2，唯一的模型配置文件是 Qwen3 稠密：Qwen3-0.6B、Qwen3-4B、Qwen3-4B-Base 与 Qwen3-4B-Instruct-2507。Miles 仓库里的三个未决 issue 展示按位奇偶仍在哪里断裂：
 
@@ -235,7 +254,7 @@ SGLang 在启动 21 秒后停下。它的 FA3 后端接受从 SM 8.0 到 SM 9.0 
 
 Miles 不用本手册其余部分描述的那份 SGLang 发布。它的 Docker 镜像建在 `lmsysorg/sglang:v0.5.21` 上，并检出 `sglang-miles` 分支。v0.1.2 发布锁把 SGLang 钉在 commit `b84bec5761a6`。Miles 文档说得很直白：装在 Miles 旁边的库存 `sglang` 或上游 Megatron-LM 不能工作 {{docs}}。
 
-至少有四件 Miles 调用的东西在 v0.5.22 不存在：disk-delta 的 `/pull_weights` 端点、`register_lora_adapter`、`get_parallelism_info`，以及 `--true-on-policy-contract` 标志。
+至少有四件 Miles 调用的东西在 0.5.22 或 1.0.0 中都不存在：disk-delta 的 `/pull_weights` 端点、`register_lora_adapter`、`get_parallelism_info`，以及 `--true-on-policy-contract` 标志。
 
 那个分支是本节的一份公允摘要。RL 向服务引擎要服务用户从未要过的东西。它必须交回内存，并在一个会话里改权重。它必须报告哪些权重产出了每个 token，并与另一个程序按位对齐。其中一些请求现在已在库存 SGLang 里。其余的住在分支上，直到它们就绪。
 
@@ -255,4 +274,4 @@ Miles 不用本手册其余部分描述的那份 SGLang 发布。它的 Docker �
 - 对 rollout 服务器自己的错误报警，因为训练器可以在死掉的引擎上一直等。
 ```
 
-Sources: Miles at v0.1.2 (a22fd824): train.py, release-lock.json, docker/Dockerfile, docs/developer/versions.md, miles/ray/rollout/inference_controller.py, miles/backends/training_utils/weight_update/protocol.py, session.py, protocols/broadcast.py, protocols/cuda_ipc.py, protocols/p2p.py, protocols/delta.py, miles/true_on_policy/model_profiles.py, docs/advanced/p2p-weight-transfer.md; SGLang at v0.5.22: python/sglang/srt/entrypoints/http_server.py, python/sglang/srt/managers/io_struct.py (PauseGenerationReqInput), python/sglang/srt/managers/scheduler_components/weight_updater.py, python/sglang/srt/constants.py, python/sglang/srt/arg_groups/fields/exec_.py, python/sglang/srt/arg_groups/choices.py, python/sglang/srt/arg_groups/attention_hook.py, python/sglang/srt/layers/logprob_processor.py, docs/docs/advanced_features/sglang_for_rl.mdx; Miles issues #860, #1485, #3277, #3714; RadixArk and LMSYS posts: lmsys.org/blog/2025-11-19-miles and lmsys.org/blog/2026-08-18-miles-v0-1. Miles at 08752a12: miles/backends/fsdp_utils/actor.py, miles/true_on_policy/schema.py, examples/infra_features/true_on_policy/run_simple.py and run_simple_amd_triton.py. capture/gpu/miles_grpo.py, capture/gpu/miles_summary.py, capture/gpu/out-miles/plain-excerpt.log, capture/gpu/out-miles/plain-48-excerpt.log, capture/gpu/out-miles/plain-48-s2-excerpt.log, capture/gpu/out-miles/plain-48-s3-excerpt.log, capture/gpu/out-miles/plain-48-thermostat.log, capture/gpu/out-miles/true-on-policy-error.log, capture/gpu/summary/miles-gb10.json. capture/gpu/out-miles/true-on-policy-fa3-error.log, capture/gpu/incidents/gb10-boot-list.txt
+Sources: capture/gpu/out-l4/smoke-1.0/admin.txt, Miles at v0.1.2 (a22fd824): train.py, release-lock.json, docker/Dockerfile, docs/developer/versions.md, miles/ray/rollout/inference_controller.py, miles/backends/training_utils/weight_update/protocol.py, session.py, protocols/broadcast.py, protocols/cuda_ipc.py, protocols/p2p.py, protocols/delta.py, miles/true_on_policy/model_profiles.py, docs/advanced/p2p-weight-transfer.md; SGLang at v1.0.0: python/sglang/srt/utils/auth_levels.json, python/sglang/srt/utils/auth.py, python/sglang/srt/arg_groups/fields/serving.py (admin_api_key), python/sglang/srt/entrypoints/http_server.py, python/sglang/srt/managers/io_struct.py (PauseGenerationReqInput), python/sglang/srt/managers/scheduler_components/weight_updater.py, python/sglang/srt/constants.py, python/sglang/srt/arg_groups/fields/exec_.py, python/sglang/srt/arg_groups/choices.py, python/sglang/srt/arg_groups/attention_hook.py, python/sglang/srt/layers/logprob_processor.py, docs/docs/advanced_features/sglang_for_rl.mdx; Miles issues #860, #1485, #3277, #3714; RadixArk and LMSYS posts: lmsys.org/blog/2025-11-19-miles and lmsys.org/blog/2026-08-18-miles-v0-1. Miles at 08752a12: miles/backends/fsdp_utils/actor.py, miles/true_on_policy/schema.py, examples/infra_features/true_on_policy/run_simple.py and run_simple_amd_triton.py. capture/gpu/miles_grpo.py, capture/gpu/miles_summary.py, capture/gpu/out-miles/plain-excerpt.log, capture/gpu/out-miles/plain-48-excerpt.log, capture/gpu/out-miles/plain-48-s2-excerpt.log, capture/gpu/out-miles/plain-48-s3-excerpt.log, capture/gpu/out-miles/plain-48-thermostat.log, capture/gpu/out-miles/true-on-policy-error.log, capture/gpu/summary/miles-gb10.json. capture/gpu/out-miles/true-on-policy-fa3-error.log, capture/gpu/incidents/gb10-boot-list.txt; capture files recorded on SGLang 0.5.22; where the text names 0.5.22 behaviour, the same files at v0.5.22; the SGLang v1.0.0 release notes.

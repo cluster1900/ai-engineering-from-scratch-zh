@@ -6,6 +6,8 @@
 
 读完本节后，你能跟着一个 token 走过 SGLang 里的一个 MoE 层。你也能选择一个 all-to-all 后端与专家并行规模，并决定何时打开负载均衡与 batch overlap。
 
+**实测版本：SGLang 0.5.22。** 本节的日志与数字来自我们在 SGLang 0.5.22 上的运行。正文描述的命令与行为均以 SGLang 1.0.0 为准。
+
 ## 一个 MoE 层，五个阶段 {#s-moe-serving-deepep-and-eplb-one-moe-layer-five-stages}
 
 **专家并行（EP）：** 每个 MoE 层的专家分到各 GPU，token 移向专家。`--ep-size` 设定多少块 GPU 共享这些专家。其默认是 1 {{code}}。
@@ -17,14 +19,14 @@ id: fig-6-2
 kind: flow
 title: 一个 token 穿过一个 MoE 层
 claim: 分发和合并在每个 MoE 层把每个 token 跨 GPU 搬两次，夹在中间的分组矩阵乘法是唯一的专家计算.
-caption: 从左到右读。靛蓝色箭头是 GPU 之间的 token 流量。标签点名 SGLang 阶段和挑选实现的旗标。 From the MoE layer code and the expert parallelism docs at v0.5.22.
+caption: 从左到右读。靛蓝色箭头是 GPU 之间的 token 流量。标签点名 SGLang 阶段和挑选实现的旗标。 From the MoE layer code and the expert parallelism docs at v1.0.0.
 ```
 
 三个标志挑选实现 {{code}}：
 
 | 旗标 | 默认 | 选择 |
 |---|---|---|
-| `--moe-a2a-backend` | `none` | token 如何在 GPU 之间移动：`deepep`、`mooncake`、`nixl`、`mori`、`pplx`、`flashinfer` 以及其他 |
+| `--moe-a2a-backend` | `none` | token 如何在 GPU 之间移动：`deepep`、`mooncake`、`nixl`、`mori`、`pplx`、`flashinfer_nvlink_one_sided` 以及其他。在 1.0.0 中，旧值 `flashinfer` 会中止启动并提示改用 `flashinfer_nvlink_one_sided` |
 | `--moe-runner-backend` | `auto` | 哪个分组矩阵乘法内核跑这些专家 |
 | `--deepep-mode` | `auto` | 对 prefill batch 用 `normal` 分发，对 decode batch 用 `low_latency` 分发 |
 
@@ -126,4 +128,4 @@ caption: 每一列从上往下读。数字是 H20 上 DeepSeek-R1 的每秒 deco
 - 按满 batch 读到的专家字节为单机 MoE 服务器定尺寸。
 ```
 
-Sources: python/sglang/srt/arg_groups/fields/exec_.py, python/sglang/srt/arg_groups/overrides.py (_a2a_ep_size), python/sglang/srt/arg_groups/moe_hook.py, python/sglang/srt/eplb/eplb_manager.py, python/sglang/srt/batch_overlap/two_batch_overlap.py, python/sglang/srt/observability/metrics_collector.py, and docs/docs/advanced_features/expert_parallelism.mdx, all at v0.5.22. LMSYS, "Deploying DeepSeek with PD Disaggregation and Large-Scale Expert Parallelism on 96 H100 GPUs", 2025-05-05. Ant Group on the LMSYS blog, 2025-09-26. Crusoe, MLPerf Inference v6.1 results, 2026-09-16. Issue #9787. capture/gpu/summary/gb10.json, capture/gpu/sweep.py, and the config.json of Qwen/Qwen3-30B-A3B-Instruct-2507. python/sglang/benchmark/datasets/random.py (sample_random_requests) at v0.5.22. Abramovich and others, SPEED-Bench: A Unified and Diverse Benchmark for Speculative Decoding, arXiv 2604.09557 (2026-02, revised 2026-05).
+Sources: python/sglang/srt/arg_groups/fields/exec_.py, python/sglang/srt/arg_groups/overrides.py (_a2a_ep_size), python/sglang/srt/arg_groups/moe_hook.py, python/sglang/srt/eplb/eplb_manager.py, python/sglang/srt/batch_overlap/two_batch_overlap.py, python/sglang/srt/observability/metrics_collector.py, and docs/docs/advanced_features/expert_parallelism.mdx, all at v1.0.0. LMSYS, "Deploying DeepSeek with PD Disaggregation and Large-Scale Expert Parallelism on 96 H100 GPUs", 2025-05-05. Ant Group on the LMSYS blog, 2025-09-26. Crusoe, MLPerf Inference v6.1 results, 2026-09-16. Issue #9787. capture/gpu/summary/gb10.json, capture/gpu/sweep.py, and the config.json of Qwen/Qwen3-30B-A3B-Instruct-2507. python/sglang/benchmark/datasets/random.py (sample_random_requests) at v1.0.0. Abramovich and others, SPEED-Bench: A Unified and Diverse Benchmark for Speculative Decoding, arXiv 2604.09557 (2026-02, revised 2026-05); capture files recorded on SGLang 0.5.22; where the text names 0.5.22 behaviour, the same files at v0.5.22; the SGLang v1.0.0 release notes.

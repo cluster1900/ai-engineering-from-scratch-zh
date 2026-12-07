@@ -1,6 +1,6 @@
 # SGLang 101
 
-SGLang 0.5.22，从笔记本上的一次请求到一群 GPU，补上旗标列表没写明的判断。文档会告诉你 `sglang serve` 的 535 个选项各自做什么。本手册告诉你哪些才重要、每个功能为什么存在、哪些默认值假定了你并没有的机器，以及我们改动它们时测到了什么。网页版在 [aiengineeringfromscratch.com/manual-sglang-101.html](https://aiengineeringfromscratch.com/manual-sglang-101.html)。每个课程发行版会附上 PDF，文件名为 `aiefs-manual-sglang-101.pdf`。
+SGLang 1.0，从笔记本上的一次请求到一群 GPU，补上旗标列表没写明的判断。命令与行为以 SGLang 1.0.0 为准。L4 实测数据来自 SGLang 1.0.0 上的运行，而 DGX Spark、Mac、vLLM 以及事故记录来自 SGLang 0.5.22。文档会告诉你 1.0.0 版本 `sglang serve` 的 544 个选项各自做什么。本手册告诉你哪些才重要、每个功能为什么存在、哪些默认值假定了你并没有的机器，以及我们改动它们时测到了什么。网页版在 [aiengineeringfromscratch.com/manual-sglang-101.html](https://aiengineeringfromscratch.com/manual-sglang-101.html)。每个课程发行版会附上 PDF，文件名为 `aiefs-manual-sglang-101.pdf`。
 
 ## 里面有什么
 
@@ -25,9 +25,10 @@ SGLang 0.5.22，从笔记本上的一次请求到一群 GPU，补上旗标列表
 
 | 项 | 值 |
 |---|---|
-| SGLang | 0.5.22，标签 `v0.5.22`，提交 `baa9befa381511cd4d56f83980951e5a45fffc6d`，打标于 2026-10-13 |
+| SGLang | 1.0.0，标签 `v1.0.0`，提交 `168f85b3a1d85935da845cef2dd7fdd777329db1`，发布于 2026-12-04 |
+| 测量 | L4 跑在 SGLang 1.0.0，记录于 2026-12-05 与 2026-12-06。DGX Spark、Mac、vLLM、Miles 与事故记录跑在 SGLang 0.5.22（标签 `v0.5.22`，提交 `baa9befa381511cd4d56f83980951e5a45fffc6d`），记录于 2026 年 10 月 |
 | Miles | v0.1.2，提交 `a22fd824`，仅用于第 7.2 节 |
-| 已验证 | 2026-10-16 |
+| 已验证 | 2026-12-05，对照 1.0.0 源码与发行说明，并在 1.0.0 上重跑了 L4 |
 
 ## 录制主机
 
@@ -47,7 +48,7 @@ cd manuals/sglang-101
 python3 capture/run.py --check
 ```
 
-用 SGLang 环境里的 Python 来跑。检查会再次启动同样的四台服务器，记录到临时目录，并比较不得改变的事实：temperature 0 时的文本、token 与 cached-token 计数、请求计数、每个 token 的 KV 字节数、指标名，以及选项列表。如果没有 SGLang 0.5.22 和 Apple silicon 上的 MLX，检查会打印 `skipped` 及原因并以 0 退出。完整跑一遍要约 20 到 25 分钟，`capture/README.md` 列出它写入的每个文件。
+用 SGLang 环境里的 Python 来跑。检查会再次启动同样的四台服务器，记录到临时目录，并比较不得改变的事实：temperature 0 时的文本、token 与 cached-token 计数、请求计数、每个 token 的 KV 字节数、指标名，以及选项列表。如果没有 SGLang 1.0.0 和 Apple silicon 上的 MLX，检查会打印 `skipped` 及原因并以 0 退出。已录制文件来自 SGLang 0.5.22，因此在 1.0.0 上运行检查会报告漂移，直到你用 `python3 capture/run.py` 重新录制。完整跑一遍要约 20 到 25 分钟，`capture/README.md` 列出它写入的每个文件。
 
 ## 构建与检查
 

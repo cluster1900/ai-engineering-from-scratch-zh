@@ -6,6 +6,8 @@
 
 读完本节后，你能用 JSON schema、正则或 EBNF 语法约束输出。你也能解释掩码的代价、读语法队列，并决定生成之后还要检查什么。
 
+**实测版本：SGLang 0.5.22。** 本节中的日志和数字来自我们在 SGLang 0.5.22 上的运行。正文描述的命令和行为对应 SGLang 1.0.0。
+
 ## 显而易见的修法，以及它为何失败 {#s-structured-outputs-with-xgrammar-the-obvious-fix-and-why-it-fails}
 
 显而易见的修法是生成后再校验，失败就重试。那样能用，也一直慢。它在你最在乎的情形里也会失败。温度为 0 时，同一条 prompt 的重试给出同一条坏回复。
@@ -14,14 +16,14 @@
 
 ## SGLang 做什么 {#s-structured-outputs-with-xgrammar-what-sglang-does}
 
-一条请求在采样参数里带一个约束：`json_schema`、`regex`、`ebnf` 或 `structural_tag`。OpenAI chat API 把 `response_format` 映射到同样的字段。`--grammar-backend` 选编译它的引擎。v0.5.22 的默认是 `xgrammar`，其他选择是 `outlines`、`llguidance` 和 `none`。
+一条请求在采样参数里带一个约束：`json_schema`、`regex`、`ebnf` 或 `structural_tag`。OpenAI chat API 把 `response_format` 映射到同样的字段。`--grammar-backend` 选编译它的引擎。1.0.0 的默认是 `xgrammar`，其他选择是 `outlines`、`llguidance` 和 `none`。
 
 ```figure
 id: fig-4-8
 kind: flow
 title: 一条受约束的请求，从到达到采样
 claim: schema 在线程池里编译一次，请求在语法队列里等，然后在每一步 decode 给 logits 打掩码.
-caption: 从左到右读。缓存键是约束类型和它的文本。缓存命中就跳过线程池。 From GrammarManager and ModelRunner._preprocess_logits at v0.5.22.
+caption: 从左到右读。缓存键是约束类型和它的文本。缓存命中就跳过线程池。 From GrammarManager and ModelRunner._preprocess_logits at v1.0.0.
 ```
 
 1. **Look up.** 语法管理器用约束类型和它的文本建键，例如 `("json", schema)`。该键的已编译语法立刻从缓存回来。
@@ -34,9 +36,9 @@ caption: 从左到右读。缓存键是约束类型和它的文本。缓存命�
 
 **Grammar queue：** 语法仍在编译的请求列表。`/metrics` 把它的长度导出为 `sglang:num_grammar_queue_reqs`。
 
-## Jump-forward 在 v0.5.22 未启用 {#s-structured-outputs-with-xgrammar-jump-forward-is-not-active-at-v0-5-22}
+## Jump-forward 不在 SGLang 1.0 中 {#s-structured-outputs-with-xgrammar-jump-forward-is-not-active-at-v0-5-22}
 
-SGLang 论文描述了 jump-forward decoding。当语法只允许一种续写，例如固定文本 `{"name": "` 时，服务器不跑模型就写下去。v0.5.22 的语法类仍有 jump-forward 方法。对运行时的搜索在语法类之外找不到调用者。调度器不用它们，所以即便在固定文本里也预期每个 token 一次前向。我们是在代码里读到的，没有跑计时测试。
+SGLang 论文描述了 jump-forward decoding。当语法只允许一种续写，例如固定文本 `{"name": "` 时，服务器不跑模型就写下去。在 0.5.22，语法类仍有 jump-forward 方法，但这些类之外没有任何地方调用它们。1.0.0 版删掉了这些方法 {{code}}。即便在固定文本里也预期每个 token 一次前向。我们是在代码里读到的，没有跑计时测试。
 
 ## 要量什么 {#s-structured-outputs-with-xgrammar-what-to-measure}
 
@@ -83,4 +85,4 @@ schema 固定了形状，没有固定事实。受约束的回复点名 "NVIDIA A
 - 在负载下加新 schema 时，留意 sglang:num_grammar_queue_reqs。
 ```
 
-Sources: capture/out/serve-help.txt, capture/gpu/out-gb10/structured.txt, capture/gpu/structured_probe.py, python/sglang/srt/constrained/grammar_manager.py (process_req_with_grammar, get_ready_grammar_requests), constrained/base_grammar_backend.py, constrained/xgrammar_backend.py, model_executor/model_runner.py (_preprocess_logits), sampling/sampling_params.py, arg_groups/serving_hook.py (handle_grammar_backend), arg_groups/choices.py (GRAMMAR_BACKEND_CHOICES), and observability/metrics_collector.py at v0.5.22; SGLang paper (arXiv 2312.07104); issues #37707 and #38863; field report by Varad More (2026-04-22).
+Sources: capture/out/serve-help.txt, capture/gpu/out-gb10/structured.txt, capture/gpu/structured_probe.py, python/sglang/srt/constrained/grammar_manager.py (process_req_with_grammar, get_ready_grammar_requests), constrained/base_grammar_backend.py, constrained/xgrammar_backend.py, model_executor/model_runner.py (_preprocess_logits), sampling/sampling_params.py, arg_groups/serving_hook.py (handle_grammar_backend), arg_groups/choices.py (GRAMMAR_BACKEND_CHOICES), and observability/metrics_collector.py at v1.0.0; SGLang paper (arXiv 2312.07104); issues #37707 and #38863; field report by Varad More (2026-04-22); capture files recorded on SGLang 0.5.22; where the text names 0.5.22 behaviour, the same files at v0.5.22; the SGLang v1.0.0 release notes.

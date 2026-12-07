@@ -9,14 +9,22 @@
 ```bash
 uv venv --python 3.12
 source .venv/bin/activate
-uv pip install --prerelease=allow "sglang==0.5.22"
+uv pip install --prerelease=allow "sglang==1.0.0"
 sglang serve --model-path Qwen/Qwen3-8B --host 127.0.0.1 --port 30000 \
   --enable-cache-report --enable-metrics --mem-fraction-static 0.85
 curl -s http://127.0.0.1:30000/generate -H 'Content-Type: application/json' \
   -d '{"text": "The capital of France is", "sampling_params": {"max_new_tokens": 12, "temperature": 0}}'
 ```
 
-[第 1.1 节](#s-install-sglang-and-serve-your-first-model) 逐步跑它们，并给出每步该看到的输出以及常见错误的修法。我们在一块 NVIDIA L4 上用 SGLang 0.5.22 跑了 uv 安装和服务器命令。Apple silicon 步骤来自我们的 Mac 运行，Docker 命令跟的是 SGLang 安装页。本手册里每个实测数字都会点名来源机器：一块 NVIDIA L4、一台 NVIDIA DGX Spark，或那台 Mac。
+[第 1.1 节](#s-install-sglang-and-serve-your-first-model) 逐步跑它们，并给出每步该看到的输出以及常见错误的修法。我们在一块 NVIDIA L4 上用 SGLang 1.0.0 跑了这套 uv 安装和服务器命令。Apple silicon 步骤来自我们的 Mac 运行，Docker 命令跟的是 SGLang 安装页。本手册里每个实测数字都会点名来源机器：一块 NVIDIA L4、一台 NVIDIA DGX Spark，或那台 Mac。
+
+## SGLang 1.0 的行为，以及哪些运行跑在 1.0 上 {#s-front-sglang-1-0-behaviour-and-which-runs-are-1-0}
+
+SGLang 1.0.0 发布于 2026-12-04。本手册中的命令、旗标、默认值、路由和行为均以 SGLang 1.0.0 为准。我们于 2026-12-05 对照 1.0.0 源码与发行说明逐项核验过。
+
+所有 L4 数字、L4 日志清单和 L4 图表都来自我们在 SGLang 1.0.0 上的运行，记录于 2026-12-05 与 2026-12-06。DGX Spark 与 Mac 上的数字、与 vLLM 的对比、Miles 运行以及全部事故记录均来自 SGLang 0.5.22。每节开头以 **实测版本** 起头的段落会点明每台机器数字对应的版本。凡是 1.0 上 L4 结果与 0.5.22 存在差异之处，正文都会同时列出两个数字。
+
+1.0 版本移除了一些我们在 0.5.22 运行中使用过的旗标以及一个路由器。`--disable-cuda-graph` 改成了 `--disable-decode-cuda-graph --disable-prefill-cuda-graph`，`sgl-model-gateway` 改成了 `sgl-router`。若清单里出现旧旗标，那是我们当时实际运行命令的原始记录，旁边的正文会给出对应的 1.0 写法。
 
 ## 读完本手册后你能做什么 {#s-front-what-you-can-do-after-this-manual}
 
@@ -30,7 +38,7 @@ curl -s http://127.0.0.1:30000/generate -H 'Content-Type: application/json' \
 
 你已经通过 API 调用过模型，现在想自己服务一个开源模型。你知道 token 和 GPU 是什么。你还没有调过服务引擎，想在为设置付钱之前知道哪些才重要。
 
-`sglang serve --help` 在 0.5.22 列出 535 个选项。SGLang 文档把它们各自描述清楚了。本手册告诉你第一天该改哪些，以及哪些默认值假定了你并没有的机器。它还展示我们在 GPU 上改动每一项时发生了什么。
+在 1.0.0 版本中，`sglang serve --help` 列出 544 个选项。SGLang 文档把它们各自描述清楚了。本手册告诉你第一天该改哪些，以及哪些默认值假定了你并没有的机器。它还展示我们在 GPU 上改动每一项时发生了什么。
 
 ## 各部分的顺序 {#s-front-how-the-parts-are-ordered}
 
@@ -62,4 +70,4 @@ claim: 每种箭头样式标记一种交换，每个标签都是我们录下的�
 caption: 按编号从箭头尾读到箭头头，标签下的注释点明样式。 From capture/out/cache-experiment.txt, server-default.log, and the out-of-memory run in section 3.2.
 ```
 
-Sources: manual.json; capture/gpu/out-l4/server-default.command.txt, capture/gpu/out-l4/generate.txt; capture/out/serve-help.txt, cache-experiment.txt, server-default.log; docs/docs/get-started/install.mdx at v0.5.22.
+Sources: manual.json; capture/gpu/out-l4/server-default.command.txt, capture/gpu/out-l4/generate.txt; capture/out/serve-help.txt, cache-experiment.txt, server-default.log; docs/docs/get-started/install.mdx at v1.0.0; the SGLang v1.0.0 release notes.

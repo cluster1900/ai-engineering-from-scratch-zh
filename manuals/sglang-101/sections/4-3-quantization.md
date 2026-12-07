@@ -6,6 +6,8 @@ Cloudflare 用 BF16 KV cache 服务 Kimi K2.6，并一步步抬并发。在 32 �
 
 读完本节后，你能分清权重量化与 KV cache 量化，并在不打断检测的情况下加载量化检查点。你也能在量速度之前先估内存收益，并决定更低精度该放哪里。
 
+**实测版本：SGLang 0.5.22 与 1.0.0。** GB10 结果和 GSM8K 准确率检查来自 SGLang 0.5.22。L4 负载扫描和 L4 小 pool 扫描来自 SGLang 1.0.0。正文描述的命令和行为对应 SGLang 1.0.0。
+
 ## 三个选择，三个旗标 {#s-quantization-three-choices-three-flags}
 
 **Weight quantization：** 用更少比特存模型权重，例如 FP8、FP4 或 INT4。它缩小权重和每次 GEMM 的内存流量。`--quantization` 选方法。
@@ -18,7 +20,7 @@ Cloudflare 用 BF16 KV cache 服务 Kimi K2.6，并一步步抬并发。在 32 �
 
 ## 权重：优先离线 {#s-quantization-weights-offline-first}
 
-在 v0.5.22，`--quantization` 接受 31 个方法名。多数描述别人已经量化好的检查点：AWQ、GPTQ、ModelOpt FP8 和 FP4、compressed-tensors、GGUF、Quark 等。少数在模型加载时量化 BF16 权重：`fp8`、`mxfp8`、`nvfp4_online`，以及 Apple silicon 上的 `mlx_q4` 或 `mlx_q8`。
+在 1.0.0，`--quantization` 接受 31 个方法名，与 0.5.22 的列表相同。多数描述别人已经量化好的检查点：AWQ、GPTQ、ModelOpt FP8 和 FP4、compressed-tensors、GGUF、Quark 等。少数在模型加载时量化 BF16 权重：`fp8`、`mxfp8`、`nvfp4_online`，以及 Apple silicon 上的 `mlx_q4` 或 `mlx_q8`。
 
 **Offline quantization：** 检查点已经存低比特权重和它们的 scale。**Online quantization：** SGLang 在加载时转换全精度权重。
 
@@ -29,7 +31,7 @@ id: fig-4-4
 kind: flow
 title: SGLang 如何决定权重格式
 claim: 检查点自己点名量化方法，--quantization 旗标只在与该方法或一种已知升级相符时才有用.
-caption: 每一行从左到右读。玫瑰色箭头停在启动错误。最后一行是 v0.5.22 的 CUDA 路径。 From _verify_quantization and the GPTQ Marlin override at v0.5.22.
+caption: 每一行从左到右读。玫瑰色箭头停在启动错误。最后一行是 1.0.0 的 CUDA 路径。 From _verify_quantization and the GPTQ Marlin override at v1.0.0.
 ```
 
 旗标也可以挡住一次升级。不带旗标加载的 GPTQ 检查点被检测、在运行时转换，并由 Marlin 内核服务。升级代码只在你没传方法或传了 `gptq_marlin` 时接受那种转换。
@@ -76,7 +78,7 @@ grep -oE '"[^"]*(k|v)_scale"' model.safetensors.index.json | sort -u
 
 我们在 2026-10-22 对 `Qwen/Qwen3-30B-A3B-Instruct-2507-FP8` 的索引跑了这次搜索。它列出权重 scales，没有 KV scales，所以下面我们的 FP8 服务器用了 KV scale 1.0。
 
-然后读加载日志。PR #35455 之前，SGLang 丢掉 compressed-tensors 检查点的 KV scales，日志报告每个 `k_scale` 参数未找到 {{issue #35455}}。修法在 v0.5.22 源码里 {{code}}。关于缺失 `k_scale` 或 `v_scale` 的警告仍表示加载器跳过了那些 scales。在 scales 接近 1.0 的检查点上，该 PR 量到丢掉 scales 时 GSM8K 是 0.960，加载 scales 时是 0.965。
+然后读加载日志。PR #35455 之前，SGLang 丢掉 compressed-tensors 检查点的 KV scales，日志报告每个 `k_scale` 参数未找到 {{issue #35455}}。修法在 0.5.22 和 1.0.0 源码里 {{code}}。关于缺失 `k_scale` 或 `v_scale` 的警告仍表示加载器跳过了那些 scales。在 scales 接近 1.0 的检查点上，该 PR 量到丢掉 scales 时 GSM8K 是 0.960，加载 scales 时是 0.965。
 
 最后，有 FP8 和没有 FP8 都跑你自己的 prompt，并在上线前比较答案。
 
@@ -137,7 +139,7 @@ caption: 每个点是一档并发，从 c1 到 c64。横轴是每秒输出 token
 
 ## 同一测试在 24 GB L4 上 {#s-quantization-the-same-test-on-a-24-gb-l4}
 
-GB10 有 121.7 GiB 内存，所以它的 BF16 pool 从不短缺。我们想看另一种情形，于是在一块 NVIDIA L4 上用 `Qwen/Qwen3-8B` 和 `Qwen/Qwen3-8B-FP8` 跑了同一对。两台服务器都用 `--mem-fraction-static 0.85`。扫描在每次运行前等卡凉到 72°C。
+GB10 有 121.7 GiB 内存，所以它的 BF16 pool 从不短缺。我们想看另一种情形，于是在一块 NVIDIA L4 上用 `Qwen/Qwen3-8B` 和 `Qwen/Qwen3-8B-FP8` 跑了同一对。两台服务器都用 `--mem-fraction-static 0.85`，运行在 SGLang 1.0.0 上。扫描在每次运行前等卡凉到 72°C。
 
 ```listing
 title: L4 上的 BF16 服务器
@@ -145,7 +147,7 @@ source: capture/gpu/out-l4/server-load-default.log
 lang: text
 note: 启动日志里的两行。时间戳已截去。
 ---
-… Load weight end. elapsed=3.92 s, type=Qwen3ForCausalLM, avail mem=6.59 GB, mem usage=15.28 GB.
+… Load weight end. elapsed=3.69 s, type=Qwen3ForCausalLM, avail mem=6.59 GB, mem usage=15.28 GB.
 … KV Cache is allocated. dtype: torch.bfloat16, #tokens: 24094, K size: 1.65 GB, V size: 1.65 GB
 ```
 
@@ -155,7 +157,7 @@ source: capture/gpu/out-l4/server-load-fp8.log
 lang: text
 note: 启动日志里的两行。时间戳已截去。
 ---
-… Load weight end. elapsed=2.54 s, type=Qwen3ForCausalLM, quant=fp8, fmt=e4m3, avail mem=13.06 GB, mem usage=8.81 GB.
+… Load weight end. elapsed=2.24 s, type=Qwen3ForCausalLM, quant=fp8, fmt=e4m3, avail mem=13.06 GB, mem usage=8.81 GB.
 … KV Cache is allocated. dtype: torch.float8_e4m3fn, #tokens: 142369, K size: 4.89 GB, V size: 4.89 GB
 ```
 
@@ -163,24 +165,24 @@ note: 启动日志里的两行。时间戳已截去。
 
 | 并发 | BF16 输出 tok/s | FP8 输出 tok/s | BF16 中位 TTFT | FP8 中位 TTFT |
 |---|---|---|---|---|
-| 1 | 13.42 | 24.53 | 189.16 ms | 140.72 ms |
-| 16 | 201.09 | 313.92 | 211.78 ms | 147.52 ms |
-| 32 | 270.11 | 507.20 | 2,969.61 ms | 199.09 ms |
-| 64 | 250.85 | 735.91 | 18,348.57 ms | 296.42 ms |
+| 1 | 13.62 | 24.62 | 188.24 ms | 140.99 ms |
+| 16 | 201.45 | 315.23 | 214.71 ms | 150.28 ms |
+| 32 | 271.17 | 508.70 | 2,931.30 ms | 201.08 ms |
+| 64 | 255.40 | 736.22 | 18,328.23 ms | 307.02 ms |
 
 ```figure
 id: fig-4-3c
 kind: chart
 title: 在 24 GB 卡上 BF16 pool 会装满
-claim: 在一块 L4 上，BF16 吞吐在并发 32 停在每秒 270 个 token，FP8 继续升到 64 时的 736.
+claim: 在一块 L4 上，BF16 吞吐在并发 32 停在每秒 271 个 token，FP8 继续升到 64 时的 736.
 caption: 输出吞吐对上最大并发，每个点三个种子。梅红色是 BF16，绿色是带 FP8 KV cache 的 FP8 权重。 From capture/gpu/summary/l4.json.
 ```
 
-扫描的调度器日志展示了并发 64 时的原因。BF16 服务器最多跑 38 条请求，token usage 在 0.99，队列里 26 条请求。FP8 服务器跑全部 64 条，token usage 0.29，队列空。BF16 吞吐从 32 到 64 下降，因为更多请求在等，每条等待的请求把它的等待加进 TTFT。
+扫描的调度器日志展示了并发 64 时的原因。BF16 服务器最多跑 38 条请求，token usage 在 0.96，队列里 26 条请求。FP8 服务器跑全部 64 条，token usage 0.29，队列空。BF16 吞吐从 32 到 64 下降，因为更多请求在等，每条等待的请求把它的等待加进 TTFT。
 
-在并发 1 时 pool 大小无所谓，FP8 仍更快：每 token 39.66 ms 对 60.16 ms。那又是 GB10 效应。L4 上的 decode 为每个 token 读每个权重，FP8 权重是一半字节。
+在并发 1 时 pool 大小无所谓，FP8 仍更快：每 token 39.65 ms 对 60.16 ms。那又是 GB10 效应。L4 上的 decode 为每个 token 读每个权重，FP8 权重是一半字节。
 
-在这块卡上 goodput 结果很清楚。我们的目标是 TTFT 低于 1 s、TPOT 低于 100 ms。BF16 在并发 32 和 64 时每秒服务 0 条目标内请求。FP8 在 64 时每秒服务 2.87 条目标内请求。
+在这块卡上 goodput 结果很清楚。我们的目标是 TTFT 低于 1 s、TPOT 低于 100 ms。BF16 在并发 32 和 64 时每秒服务 0 条目标内请求。FP8 在 64 时每秒服务 2.88 条目标内请求。这些结果在每个点上与我们在同一块卡上的 SGLang 0.5.22 扫描相差不超过 4%。
 
 ### 当 pool 对前缀太小时 {#s-quantization-when-the-pool-is-too-small-for-the-prefixes}
 
@@ -192,20 +194,20 @@ source: capture/gpu/out-l4/server-small-pool-bf16-fp8.log
 lang: text
 note: 同一内存分数 0.74 下的 BF16 pool 和 FP8 pool。
 ---
-[2026-10-18 19:35:26] KV Cache is allocated. dtype: torch.bfloat16, #tokens: 6559, K size: 0.45 GB, V size: 0.45 GB
-[2026-10-18 22:02:58] KV Cache is allocated. dtype: torch.float8_e4m3fn, #tokens: 107299, K size: 3.68 GB, V size: 3.68 GB
+[2026-12-05 18:06:08 PID2635328] KV Cache is allocated. dtype: torch.bfloat16, #tokens: 6559, K size: 0.45 GB, V size: 0.45 GB
+[2026-12-05 19:04:33 PID2660239] KV Cache is allocated. dtype: torch.float8_e4m3fn, #tokens: 107299, K size: 3.68 GB, V size: 3.68 GB
 ```
 
 | 共享提示 token | 输出 tok/s，BF16 / FP8 | 中位 TTFT，BF16 / FP8 |
 |---|---|---|
-| 0 | 113.5 / 180.1 | 354 / 255 ms |
-| 1,024 | 95.0 / 164.1 | 470 / 349 ms |
-| 2,048 | 25.9 / 155.1 | 12,576 / 380 ms |
-| 4,096 | 10.9 / 134.8 | 40,126 / 372 ms |
+| 0 | 113.1 / 179.2 | 363 / 262 ms |
+| 1,024 | 95.1 / 163.7 | 487 / 354 ms |
+| 2,048 | 28.7 / 154.1 | 12,220 / 372 ms |
+| 4,096 | 12.7 / 132.8 | 35,582 / 405 ms |
 
-**我们测到** BF16 有悬崖，FP8 没有。BF16 pool 持有 6,559 个 token，所以在 2,048 共享 token 时四段前缀不再装得下。它的中位首 token 从 470 ms 到 12.6 s。FP8 pool 持有 107,299 个 token，保留了每段前缀，每个长度的首 token 都低于 400 ms。在 2,048 共享 token 时，FP8 给出 BF16 输出的 6.0 倍。
+**我们测到** BF16 有悬崖，FP8 没有。BF16 pool 持有 6,559 个 token，所以在 2,048 共享 token 时四段前缀不再装得下。它的中位首 token 从 487 ms 到 12.2 s。FP8 pool 持有 107,299 个 token，保留了每段前缀，每个长度的首 token 都低于 410 ms。在 2,048 共享 token 时，FP8 给出 BF16 输出的 5.4 倍。
 
-一行附带属于最后一行。4,096 共享 token 的 BF16 运行在三次尝试后仍低于我们 1,000 MHz 的时钟地板，中位 390 MHz。把 2,048 那一行读成结果。它的 BF16 运行中位时钟 1,275 MHz，高于地板，但一半样本有热节流旗标。FP8 运行中位时钟 1,200 到 1,260 MHz。
+一条附带说明属于最后两行。4,096 共享 token 的 BF16 运行中位时钟 1,110 MHz，60% 的样本置了热节流旗标。在 2,048 时它们跑在 1,395 MHz，22% 的样本置了该旗标。FP8 运行中位时钟 1,170 到 1,230 MHz，没有热节流旗标。在 SGLang 0.5.22 上，BF16 的悬崖一样，在 2,048 共享 token 时为 12,576 ms。
 
 [Inside an LLM Serving GPU](https://aiengineeringfromscratch.com/inside-an-llm-serving-gpu?workload=shared&shared=2048&frac=0.74) 机器在 L4 上跑小 pool 测试。这个链接打开分数 0.74、2,048 共享 token 的 BF16。四段前缀合起来装不进 6,559 个 token，所以树逐出前缀，请求再算一遍。把权重切到 FP8，在 107,299 个 token 里保留每段前缀。
 
@@ -236,4 +238,4 @@ note: 同一内存分数 0.74 下的 BF16 pool 和 FP8 pool。
 - 读 KV Cache is allocated 行，看每个选择买到的 pool 大小。
 ```
 
-Sources: capture/gpu/out-gb10/server-default.log, server-fp8.log, server-fp8.command.txt, generate.txt, fp8-generate.txt, capture/gpu/summary/gb10.json, capture/gpu/summary/l4.json, capture/gpu/out-l4/server-load-default.log, server-load-fp8.log, python/sglang/srt/arg_groups/choices.py (QUANTIZATION_CHOICES), arg_groups/fields/model.py (kv_cache_dtype, quantization_param_path), configs/model_config.py (_verify_quantization), layers/quantization/__init__.py (get_quantization_config), layers/quantization/gptq/gptq.py (override_quantization_method), layers/quantization/fp8.py, and docs/docs/advanced_features/quantization.mdx at v0.5.22; model_executor/model_runner_components/load_model_utils.py (load_kv_cache_scales) and layers/quantization/compressed_tensors/compressed_tensors.py (kv_cache_scheme) at v0.5.22; PR #32114; PR #35455 (compressed-tensors KV scales, merged 2026-08-20); the model.safetensors.index.json of Qwen/Qwen3-30B-A3B-Instruct-2507-FP8 (read 2026-10-22); the vLLM team, The State of FP8 KV-Cache and Attention Quantization in vLLM (2026-04-22); field reports by Cloudflare (2026-08-03), joshua8.ai (2026-01-10), and Pivot News (2026-05-19); capture/gpu/out-l4/server-small-pool-bf16-fp8.log, capture/gpu/summary/l4.json (prefix.small-pool, prefix.fp8-small-pool), capture/gpu/out-l4/server-load-c64-scheduler.log, capture/gpu/out-l4/gsm8k-fp8-accuracy.txt
+Sources: capture/gpu/out-gb10/server-default.log, server-fp8.log, server-fp8.command.txt, generate.txt, fp8-generate.txt, capture/gpu/summary/gb10.json, capture/gpu/summary/l4.json, capture/gpu/out-l4/server-load-default.log, server-load-fp8.log, python/sglang/srt/arg_groups/choices.py (QUANTIZATION_CHOICES), arg_groups/fields/model.py (kv_cache_dtype, quantization_param_path), configs/model_config.py (_verify_quantization), layers/quantization/__init__.py (get_quantization_config), layers/quantization/gptq/gptq.py (override_quantization_method), layers/quantization/fp8.py, and docs/docs/advanced_features/quantization.mdx at v1.0.0; model_executor/model_runner_components/load_model_utils.py (load_kv_cache_scales) and layers/quantization/compressed_tensors/compressed_tensors.py (kv_cache_scheme) at v1.0.0; PR #32114; PR #35455 (compressed-tensors KV scales, merged 2026-08-20); the model.safetensors.index.json of Qwen/Qwen3-30B-A3B-Instruct-2507-FP8 (read 2026-10-22); the vLLM team, The State of FP8 KV-Cache and Attention Quantization in vLLM (2026-04-22); field reports by Cloudflare (2026-08-03), joshua8.ai (2026-01-10), and Pivot News (2026-05-19); capture/gpu/out-l4/server-small-pool-bf16-fp8.log, capture/gpu/summary/l4.json (prefix.small-pool, prefix.fp8-small-pool), capture/gpu/out-l4/server-load-c64-scheduler.log, capture/gpu/out-l4/gsm8k-fp8-accuracy.txt; GB10 and Mac capture files recorded on SGLang 0.5.22 and L4 capture files recorded on SGLang 1.0.0, except the L4 files that the text marks as 0.5.22; where the text names 0.5.22 behaviour, the same files at v0.5.22; the SGLang v1.0.0 release notes.
