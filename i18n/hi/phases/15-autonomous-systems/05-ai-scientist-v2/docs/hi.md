@@ -3,7 +3,7 @@
 > साकाना के एआई वैज्ञानिक v2 (यामाडा एट अल., arXiv:2504.08066) 运行完整的研究循环:假设、代码、实验、图表、写作、投稿── यह आईसीएलआर 2025 कार्यशाला के माध्यम से पीयर रिव्यू के सिस्टम──独立评估 (बील एट अल.) 发现,42% प्रयोगों में कोड त्रुटि विफलता, साहित्य समीक्षा भी अक्सर पहले से ही अवधारणा त्रुटि को उपन्यास के रूप में चिह्नित करती है── साकाना 自己的 doc 警告说, इस कोडबेस 会执行 LLM 编写的代码,并建议使用 Docker 隔离── ये दो आधे चित्र एक साथ重点构成──
 
 **Type:** Learn
-**Languages:** Python (stdlib, research-loop state-machine toy)
+**Languages:** Python (stdlib, research-loop state-machine toy), TypeScript
 **Prerequisites:** Phase 15 · 03 (AlphaEvolve), Phase 15 · 04 (DGM)
 **Time:** ~60 minutes
 

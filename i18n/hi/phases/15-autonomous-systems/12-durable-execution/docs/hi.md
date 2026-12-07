@@ -3,7 +3,7 @@
 > उत्पादन स्तर दीर्घ चक्र एजेंट नहीं चलेगा`while True`मध्य── प्रत्येक बार LLM 调用都将成为带有检查点、retry 和重播的活动──暂时的 OpenAI Agents SDK 集成已成 2026年 3月 GA──Claude Code Routines (Anthropic) 调用, बिना स्थायी स्थानीय प्रक्रियाओं की आवश्यकता के चल सकता है── सत्रों में आनुवांशिक प्रविष्टि के लिए प्रतीक्षा है, और तैनाती के बाद भी जारी रह सकता है,并从`thread_id`                                                                                                                                                                                                                                                              
 
 **Type:** Learn
-**Languages:** Python (stdlib, minimal durable-execution state machine)
+**Languages:** Python (stdlib, minimal durable-execution state machine), TypeScript
 **先修要求：**चरण 15 · 10 (अनुमति मोड), चरण 15 · 01 (लंबे क्षितिज वाले एजेंट)
 **Time:** ~60 minutes
 

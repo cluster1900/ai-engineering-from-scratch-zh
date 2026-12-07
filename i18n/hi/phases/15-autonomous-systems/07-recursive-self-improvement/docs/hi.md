@@ -3,7 +3,7 @@
 > पुनरावर्ती आत्म-सुधार (आरएसआई) अब नहीं है अनुमानों में। रिजो ICLR 2026 RSI कार्यशाला ((23 अप्रैल-27 日) इसे एक विशिष्ट उपकरण के साथ एक इंजीनियरिंग समस्या के रूप में परिभाषित करेगा। डेमिस हसाबीस ने WEF 2026 में सार्वजनिक रूप से प्रस्तावित किया कि क्या चक्र लूप में मानव के बिना बंद हो सकता है। मील्स ब्रंडैज और जेरेड कैप्लान ने आरएसआई को अंतिम जोखिम कहा है।
 
 **Type:** Learn
-**Languages:** Python (stdlib, capability-vs-alignment race simulator)
+**Languages:** Python (stdlib, capability-vs-alignment race simulator), TypeScript
 **Prerequisites:** Phase 15 · 04 (DGM), Phase 15 · 06 (AAR)
 **Time:** ~60 分钟
 

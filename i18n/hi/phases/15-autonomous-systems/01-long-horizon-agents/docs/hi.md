@@ -3,7 +3,7 @@
 > 2023 में, चैटबॉट एक दौर के वार्तालाप में एक प्रश्न का उत्तर देता है। 2026 तक, सीमा मॉडल आमतौर पर एक एकल मिशन पर चलेंगे। मिनट से कुछ घंटे तक।
 
 **Type:** Learn
-**Languages:** Python (stdlib, horizon-curve simulator)
+**Languages:** Python (stdlib, horizon-curve simulator), TypeScript
 **Prerequisites:** Phase 14 · 01 (The Agent Loop)
 **Time:** ~45 minutes
 

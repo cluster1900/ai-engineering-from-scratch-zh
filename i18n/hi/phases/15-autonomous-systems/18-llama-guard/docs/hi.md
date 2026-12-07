@@ -3,7 +3,7 @@
 > Llama Guard 3(Meta,Llama-3.1-8B आधार, सामग्री सुरक्षा के लिए ठीक-ठीक) MLCommons 13-जोखिम टैक्सोनामी के अनुसार, 8 种语言中的 LLM 输入和输出进行分类── एक 1B-INT4 मात्राबद्ध संस्करण मोबाइल CPU पर 30 टोकन/सेकंड की गति से ऊपर चल सकता है──Llama Guard 4 बहुआयामी है(चित्र + पाठ), S1S14 श्रेणी सेट तक विस्तारित है, जिसमें S14 कोड व्याख्याता दुरुपयोग शामिल है), और यह L Guard 3 8B/11B का ड्रॉप-इन प्रतिस्थापन है──NVIDIA NeMo Guardrails v0.20.0 जनवरी 2026) में इनपुट और प्रमोशन रेलों में शामिल हो गया है Colang संवाद प्रवाह रेलों 坦白说:"उपचार के माध्यम से इंजेक्शन और Jailbreak Detection में कैमरा सिस्टम में प्रवेश करके, एलजीआरआर सिस्टम में प्रवेश और जेलbreak का पता लगाने की दर में सफलता प्राप्त हुई है।
 
 **Type:** Learn
-**Languages:** Python (stdlib, category-tagged classifier simulator)
+**Languages:** Python (stdlib, category-tagged classifier simulator), TypeScript
 **前置要求：**चरण 15 · 10 (权限模式), चरण 15 · 17 (संविधान)
 **Time:** ~45 minutes
 

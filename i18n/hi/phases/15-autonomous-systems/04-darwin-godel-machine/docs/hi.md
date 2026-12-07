@@ -3,7 +3,7 @@
 > श्मिदहुबर 2003 की गोडेल मशीन  ने किसी भी स्व-संशोधन को स्वीकार करने से पहले, एक औपचारिक प्रमाण होना चाहिए                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              
 
 **Type:** Learn
-**Languages:** Python (stdlib, archive-based self-modification toy)
+**Languages:** Python (stdlib, archive-based self-modification toy), TypeScript
 **先修要求：**चरण 15 · 03 (आविकीय कोडिंग), चरण 14 · 01 (एजेंट लूप)
 **Time:** ~60 minutes
 

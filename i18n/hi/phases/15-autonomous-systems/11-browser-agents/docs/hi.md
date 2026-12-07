@@ -3,7 +3,7 @@
 > ChatGPT एजेंट(7月2025 साल) ऑपरेटर और गहन अनुसंधान 合并 एक ब्राउज़र/टर्मिनल एजेंट के रूप में, और ब्राउज़ करेंComp ऊपर 68.9% 创始 SOTA。OpenAI 2025 साल अगस्त 31 日关闭 ऑपरेटरयह उत्पाद स्तर की एकीकरण है。Anthropic 收购 वर्cept 之后, क्लाउड सोननेट ओएसवर्ल्ड में 15% से नीचे से बढ़कर 72.5% वेब-एरेना-सत्यापित होगा।
 
 **Type:** Learn
-**Languages:** Python (stdlib, indirect prompt-injection attack surface model)
+**Languages:** Python (stdlib, indirect prompt-injection attack surface model), TypeScript
 **先修要求：**चरण 15 · 10 (अनुमति मोड), चरण 15 · 01 (लंबे क्षितिज वाले एजेंट)
 **Time:** ~45 minutes
 

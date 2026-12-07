@@ -3,7 +3,7 @@
 > मानव विज्ञान में स्वतंत्र सैंडबॉक्स में并行运行多个 क्लाउड ओपस 4.6 स्वायत्त संरेखण शोधकर्ता 团队,并通过一个共享论坛 协调; इस मंच के日志 किसी भी सैंडबॉक्स 之外 स्थित हैं।
 
 **Type:** Learn
-**Languages:** Python (stdlib, parallel-research-forum simulator)
+**Languages:** Python (stdlib, parallel-research-forum simulator), TypeScript
 **前置要求：**चरण 15 · 05 (एआई वैज्ञानिक v2), चरण 15 · 04 (डीजीएम)
 **Time:** ~60 minutes
 

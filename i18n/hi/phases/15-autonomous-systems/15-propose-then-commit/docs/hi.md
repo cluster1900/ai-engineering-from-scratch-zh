@@ -3,7 +3,7 @@
 > 2026 साल के बारे में HITL का सहमति है विशिष्ट. यह नहीं है एजेंट 发问, उपयोगकर्ता点击 Approve── यह है प्रस्ताव-फिर-प्रतिबंधः प्रस्तावित कार्रवाई 会连同无权关键 持久化到耐用存储; हेतु DATA lineage、 अनुमति 触摸、爆射和滚动计划 呈现给评审员; केवल明确确认后才承诺;执行后再验证,确认副作用 确实发生──长图的`interrupt()`PostgreSQL चेकपॉइंटिंग Microsoft एजेंट फ्रेमवर्क `RequestInfoEvent`, और Cloudflare के साथ `waitForApproval()` अनुमोदन  कोई समीक्षा नहीं हुई                                                                                                                                                                                                                                                         
 
 **Type:** 学习
-**Languages:** Python (stdlib，带 idempotency 的 propose-then-commit state machine)
+**Languages:** Python (stdlib，带 idempotency 的 propose-then-commit state machine), TypeScript
 **前置要求：**चरण 15 · 12 (स्थायी निष्पादन), चरण 15 · 14 (ट्रिवायर्स)
 **Time:** ~60 分钟
 
