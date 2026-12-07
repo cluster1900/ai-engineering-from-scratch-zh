@@ -3,7 +3,7 @@
 > 渐进式下降告诉你要走哪个方向. 它没有说明要走多远,也没有说明要走多快.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.05 (Loss Functions)
 **Time:** ~75 minutes
 

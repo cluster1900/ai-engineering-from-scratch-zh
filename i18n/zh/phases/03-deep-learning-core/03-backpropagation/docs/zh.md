@@ -3,7 +3,7 @@
 > 背传播是让学习成为可能的算法.没有它,神经网络只是一个昂贵的随机数生成器.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust, Julia
 **Prerequisites:** Lesson 03.02 (Multi-Layer Networks)
 **Time:** ~120 minutes
 

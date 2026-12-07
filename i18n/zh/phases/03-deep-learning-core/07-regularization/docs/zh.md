@@ -3,7 +3,7 @@
 > 你的模型在训练数据上达到99%,但在测试数据上只有60%――它记住了数据,而不是学会了规则――规范化是你对复杂性的征收税,
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.06 (Optimizers)
 **Time:** ~75 minutes
 
