@@ -85,7 +85,7 @@ Eagle-1'in değişimi:
 
 EAGLE-2(2024) 加入动态树拓科:在草案不确定位置,树变宽;在草案自信的位置,树保持较窄──在不增加验证成本的情况下提高`α_effective`- Evet.
 
-EAGLE-3(Li et al. 2025,EAGLE-3: Training-Time Test yoluyla Büyük Dil Modellerinin İferensi Hızlanmasını Ölçütleme) sabit üst katman özellik bağımlılığını kaldırdı, yeni test-time simülasyon kaybı тренинг taslağı, yani hedef taslağı test-time dağıtımının çıkışına göre hazırlanmasını sağlamak, öğretmen zorlayıcı eğitim dağıtımında değil, EAGLE-2-den 0.75'e yükseltmekle birlikte, ortalama token/verifi 3.0'dan 4.5'e yükseltmekle birlikte.
+Eagle-3 Li et al. 2025,EAGLE-3: Eğitim-Saat Testleri yoluyla Büyük Dil Modellerinin İfertsiya Hızlanmasını Ölçütleme) sabit üst katman özellik bağımlılığını kaldırdı, yeni test-saat simülasyonı kaybı  eğitim taslağı, yani taslağı öğretmen zorunlu eğitim dağıtımında değil, hedef test-saat dağıtımının çıkışına uyum sağlayan eğitim üzerinde çalıştırdı.
 
 ### Ağaç Dikkatini Kontrol Et
 

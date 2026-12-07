@@ -1,6 +1,6 @@
 # Gradyent Kontrol Noktası ve Aktifleştirme Yeniden Hesaplama
 
-> Arkaplanlama, her bir orta aktivasyon değerini koruyacaktır. 70B parametreleri ve 128K bağlamında, her bir sıra aktivasyon değeri 3 TB'ye kadar.
+> 梯度检查点(Gradient Checkpointing) bir tasarruf eğitimi göstergesi teknikidir: ön yönde yayımlandığında sadece orta aktiv değerini koruyor, karşı yönde yayımlandığında ise geri kalan aktiv değerini yeniden hesaplar. Bu dersde NumPy ile 梯度 kontrol noktasını gerçekleştirmek, maliyet modelini bir açık depolama tahmincisiyle birlikte, hangi bölgeyi yeniden hesaplamak gerektiğini analiz edersiniz.
 
 **Type:** Build
 **语言:**Python, numpy, seçeneğiyle meşale ile)

@@ -211,10 +211,10 @@ def pre_tokenize(text):
 
 ```python
 print(pre_tokenize("Hello, world! Don't stop."))
-# [' Hello', ',', ' world', '!', " Don", "'t", ' stop', '.']
+# ['Hello', ',', ' world', '!', ' Don', "'t", ' stop', '.']
 ```
 
-Ön导空格会附在词上──Contractions 会在 apostrophe处分开──Punctuation 会成为自己的部分──BPE 永远不会跨这些边界融合代币──
+Ön yön boşluğu, ön yön boşluğu olmayan bir kelime ile bağlıdır.`Hello`◊ Sözleşmeler                                                                                                                                                                                                                                                             
 
 ### Adım 3: Byte Sequences'te BPE
 

@@ -69,7 +69,7 @@ stages:
     cost_usd: 12
 ```
 
-阶段 N'in çıkış haşi, 阶段 N+1'in giriş haşi, herhangi bir ayrım olursa, boru durdurulur. Bu, veri bozukluğunu en erken zamanda fark ettiğin bir yol.
+阶段 N'in çıkış haşi, 阶段 N+1'in giriş haşi, herhangi bir ayrım olursa, boru durdurulur. Bu, veri bozukluğunu en erken zamanda keşfetmenin bir yolu.
 
 實踐中,團隊會使用一小小的YAML schema,加上一個明示表檢查器,用于和上一次成功运行做不同──任何出现在预期字段 (((成本、壁鐘) 之外的 delta 都是红旗──
 
@@ -147,7 +147,7 @@ Llama 3  rapor maliyeti $61M。DeepSeek-V3 报告 main pre-training run 为 $5.6
 
 İkinci farklılık: * Tekrarlanabilir* aynı manifest, aynı kod ve aynı altyapı anlamına gelir, aşağı akım metriklerinde bir kontrol noktası oluşur.
 
-现代 LLM eğitiminin yeniden üretilebilir, ancak belirginli değil. Yayınlanmış eğitimin azaltma düzenini、 GPU çekirdeği belirsizliği(cuBLAS、flash-attn) ve karışık hassaslık yuvarlaması, 1e-5 量级 farklı yüzeyleri arasında birlikte oluşan bir çalışma yapar.
+Modern LLM eğitiminin yeniden üretilebilir, ancak belirginli değil. Yayınlanmış eğitimin azaltma sırasındaki 、GPU çekirdeği belirsizliği ((cuBLAS、flash-attn) ve karışık hassaslık yuvarlaması, 1e-5  ölçüm düzeyleri arasında farklı kayganlıklar arasında birlikte çalışmaya başlar. Son ölçümlere göre bu sorun değil, çünkü hareket etmezler. Ancak bit düzeyinde farklılıklar 调试, bu ölümcül bir yöntemdir. Bu çözüm yolu, her aşamada giriş hash, çıkış hash ve başlık metriklerini kaydetmek için geçerlidir.
 
 ```mermaid
 graph LR

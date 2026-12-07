@@ -1,6 +1,6 @@
 # Tokenizers: BPE, WordPiece, SentencePiece
 
-> Bu sayıları kullanmak için bir değer veya bir harcama belirlenir.
+> 分词器(Tokenizer) metni dil modeline okuyunca bütün sayıya dönüştürür ve bu bütün sayıları taşımak için kullanır. Bu sayıları kullanırken, bu bütün sayıları kullanırken, bu bütün sayıları kullanırken, bu bütün sayıları kullanırken, bu bütün sayıları kullanırken, bu bütün sayıları kullanırken, bu bütün sayıları kullanırken, bu bütün sayıları kullanırken, bu bütün sayıları kullanırken, bu bütün sayıları kullanırken, bu bütün sayıları kullanırken, bu bütün sayıları kullanırken, bu bütün sayıları kullanırken, bu bütün sayıları kullanırken, bu bütün sayıları kullanırken, bu bütün sayıları kullanırken, bu bütün sayıları kullanırken, bu bütün sayıları kullanırken, bu bütün sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayıları kullanırken, bu sayılarak kullanırken, bu sayılarak kullanırken, bu sayılarak kullanırken, bu sayılarak kullanırken, bu sayılarak kullanır:
 
 **Type:** Build
 **Languages:** Python
@@ -8,7 +8,7 @@
 **Time:** ~90 minutes
 
 ## Öğrenme hedefi
-- BPE 、WordPiece 、 Unigram tokenizasyon algoritmaları, ve onların birleşme stratejilerini karşılaştırma
+- BPE 分词算法'nın sıfırdan gerçekleşmesi, WordPiece 合并规则'nin pratik biçiminde yazılması, iki kelimenin de kesilmiş kelimeler listesi üzerinden değil, birleşik olarak çalışarak yapılan Unigram 分词 ile karşılaştırılması.
 - 解释词汇大小会产生长序列, 过大会浪费嵌入参数
 - 分析不同语言和代码中的代码化文物,识别特定代码化者 在哪里失效
 - Tiktoken ve cümle parçaları kütüphaneleri kullanmak, metin için token oluşturmak, ve oluşturulan token kimliklerini kontrol etmek
