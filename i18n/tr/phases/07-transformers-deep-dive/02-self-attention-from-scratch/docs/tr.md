@@ -1,6 +1,6 @@
 # Özdeyişle
 
-> Dikkat bir soru sorgu şeklidir, her kelimenin bir sonucu vardır:
+> Öz dikkat mekanizması(Öz dikkat) Dizindeki her bir token diğer tüm tokenleri izleyebilir ve kendi önemini belirleyebilir: her kelimede herkes bana kimin önemli olduğunu soracak.
 
 **类型：**Yapım
 **语言：**Python

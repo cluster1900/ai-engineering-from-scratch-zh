@@ -70,7 +70,7 @@ Her baş 输出自己的logits──Inference 时,你从每头 样品得到候�
 
 ### KİÇİN  Çok gizli durumlarla  Daha iyi bir taslak elde etmek
 
-EAGLE-1/2/3 (Li et al., 20242025) tasarlanmış bir taslak modeli çok küçük bir transformatör için tasarlanmıştır, genellikle 1 kat), verifikatörün giriş son katman gizli durumları vardır.
+EAGLE-1/2/3 (Li et al., 20242025) taslak modelini çok küçük bir transformatör için tasarlayacak, genellikle 1 kat), giriş doğrulayıcının son katman gizli durumları olacaktır. Çünkü taslak doğrulayıcının özellik temsilini görebilir, tahminleri ve doğrulayıcının çıkış dağılımları yüksek düzeyde ilişkilidir. Kabul oranı yaklaşık 0.6'dan 0.85'e yükselmektedir. Bu değerler, tartışma verileri üzerinde yapılan eğitim taslaklarından sonra, tartışma基准 testlerinde ölçülen birer birer Token kabul oranı olarak görülür.
 
 EAGLE-3 (2025)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
 

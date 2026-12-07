@@ -178,9 +178,9 @@ def tiled_softmax_dot(q, K, V, tile=4):
 
 输出与一次性计算 `softmax(qK) V`Biraz aynı ama her zaman çalışmak bir seti sadece bir`tile × d_head`- Tamamlı değil.`N × d_head`- Evet.
 
-### 步骤 3: 在 100 token nesli 上比较 naïve vs. önbelleğe kodlama
+### 步骤 3: Kaş kodlaması ile safsayarak
 
-统计注意 操作数。 Naive:$O(N^2)$= 5050♦ Kaydedilmiş:$O(N)$= 100¬代码会打印二者¬
+统计注意 操作数──两种解码器 执行查询-key 比较次数完全相同:第 `t`Önceden yapılması gereken adımlar`t`个代币做注意,因此总比较次数为1 + 2 + ... + N = N(N+1)/2。代码运行 N = 10,两种解码器都会打印 55。100代币 生成,两者都执行5050次比较。KV缓存 真正省落的是K 和 V 的投影计算:没有缓存 时,每一步都必须为完整前重新计算K 和 V,因此100代币 生成会计算50个代币 状态;启动后缓存,每个代币的K 和 V 仅需计算一次,同样生成过程只需计算100个代币 状态.
 
 ## Kullan
 
