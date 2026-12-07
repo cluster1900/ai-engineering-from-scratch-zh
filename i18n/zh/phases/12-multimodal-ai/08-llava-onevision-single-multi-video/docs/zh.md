@@ -1,6 +1,6 @@
 # 单图像,多图像和视频
 
-> 在LLaVA-OneVision (李等人,2024年8月) 之前,开放的VLM世界有彼此分离的谱系:用于单个图像的LLaVA-1.5,像Mantis 和 VILA这样的多图像模型,以及像视频-LLaVA 和视频-LLaMA这样的视频模型.每个都赢得了自己的基准,但在其他场景上失败了.
+> 在本课程中,你将解开其视觉代币 预算与训练课程. 在本课程中,你将亲自构建代币 预算求解器和课程规划器,了解为什么单图技术能够迁移到视频. 在LLaVA-OneVision等2024年8月之前,将VLM世界在单图中处理单图像,多图像和视频任务.
 
 **Type:** Build
 **Languages:** Python (stdlib, token budget solver + curriculum planner)

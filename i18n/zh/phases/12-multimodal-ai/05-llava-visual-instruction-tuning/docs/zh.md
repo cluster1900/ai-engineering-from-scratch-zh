@@ -87,7 +87,7 @@ decode response
 - 论文中格式分离HD变体,后来由LLaVA-NeXT以AnyRes形式发布.
 
 加入:
-- 任何Res:把高分辨率图像切成2x2或1x3 网格的336x336种植,再加一个全球低分辨率小图片──每种种植都变成了576个标记;每张图像总数约2880个视觉标记──OCR和图表任务大幅提升──
+- 任何Res:把高分辨率图像切成2x2或1x3网格的336x336种植,再加一个全球低分辨率小图片. 每种种植变成576个代币.
 - 使用 ShareGPT4V(高质量GPT-4V字幕) 的更好指令数据混合物──
 - 更多强的基础LLM(Mistral-7B、Yi-34B)
 
@@ -99,7 +99,7 @@ decode response
 
 | | Q-Former（BLIP-2） | MLP（LLaVA） |
 |---|---|---|
-| 每张图像的 visual Token | 32 | 576（base）或 2880（AnyRes） |
+| 每张图像的 visual Token | 32 | 576（base）或约 2880（AnyRes，2x2 网格） |
 | 可训练参数 | 188M + LM | ~22M（7B）+ LM |
 | Stage 1 loss | ITC+ITM+ITG | 仅 LM |
 | LLM drop-in | 需要重新训练 | 最小重新训练即可替换 |
@@ -115,7 +115,7 @@ decode response
 A chat between a curious human and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the human's questions. USER: <image> Describe this image in detail. ASSISTANT: The image shows ...
 ```
 
-`<image>`在代币化之前,它将被替换为 576 个视觉代币 (任何代币都为 2880 个).
+`<image>`在代币化之前,它将被替换为576个视觉代币,采用2x2 AnyRes 格时约为2880个.
 
 ### 参数经济性
 
