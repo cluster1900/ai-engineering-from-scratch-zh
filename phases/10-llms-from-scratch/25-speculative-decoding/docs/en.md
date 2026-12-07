@@ -85,7 +85,7 @@ EAGLE-1 的变化：
 
 EAGLE-2（2024）加入动态 tree topology：在 draft 不确定的位置，tree 变宽；在 draft 自信的位置，tree 保持较窄。在不增加 verify cost 的情况下提高 `α_effective`。
 
-EAGLE-3（Li et al. 2025，“EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test”）移除了固定 top-layer feature dependency，并用新的 “test-time simulation” loss 训练 draft，也就是让 draft 在匹配 target test-time distribution 的输出上训练，而不是在 teacher-forced training distribution 上训练。Acceptance rate 从 0.75（EAGLE-2）提升到 0.82（EAGLE-3），mean tokens/verify 从 3.0 提升到 4.5。
+EAGLE-3（Li et al. 2025，“EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test”）移除了固定 top-layer feature dependency，并用新的 “test-time simulation” loss 训练 draft，也就是让 draft 在匹配 target test-time distribution 的输出上训练，而不是在 teacher-forced training distribution 上训练。Acceptance rate 从 0.75（EAGLE-2）提升到 0.82（EAGLE-3），mean tokens/verify 从 3.0 提升到 4.5。这些数字来自单一参考配置。实际接受率取决于模型组合、draft tree 结构以及流量分布：Phase 10 · 15 引用了聊天基准测试中沿被接受路径的 0.88 到 0.92，而 Phase 17 · 05 则以 0.6 到 0.8 规划生产通用聊天负载。
 
 ### Tree Attention Verification
 

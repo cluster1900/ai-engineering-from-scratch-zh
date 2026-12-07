@@ -88,7 +88,7 @@ Safety case 是一种书面论证，用来说明在 worst-case assumptions 下�
 
 Competitor-adjustment clauses 具有争议。批评者认为它们会制造逐底竞争：如果三个实验室都会在竞争对手背离时降低要求，均衡就会转向背离。支持者认为，如果背离的实验室更不重视安全，那么另一种选择（单边 safeguards）会产生更糟糕的结果。
 
-UK AISI、US CAISI 和 EU AI Office（第 24 课）是外部治理对应方。实验室框架是自愿性的；监管框架正在形成。
+UK AISI、US CAISSI（原 CAISI）和 EU AI Office（第 24 课）是外部治理对应方。实验室框架是自愿性的；监管框架正在形成。
 
 ### 它在 Phase 18 中的位置
 

@@ -34,7 +34,7 @@ Speculative decoding 利用了这个差距。用便宜的 draft model 生成 K �
 
 被拒绝的 Token 不会消失，它们会强制为第一个被拒绝的 Token 进行第二次 target forward。在 alpha 降到 0.4 的 workload 上，你要支付 draft overhead、verification，以及 re-roll。高并发下（例如 256 concurrent），decode batch 已经足够大，“target alone”和“target with verify”之间的 memory-bandwidth 差距会缩小。在大多数 2026 硬件上，alpha 低于 0.55 时，spec decode 在实践中是净负收益。
 
-Alpha 会随 workload 变化。在 ShareGPT 风格的通用聊天上，用 ShareGPT 训练的 EAGLE-3 能达到 0.6-0.8。在 domain-specific traffic（code、medical、legal）上，用通用数据训练的 draft head 会降到 0.4-0.6。训练 domain-specific draft head 可以恢复 alpha；与 target finetuning 相比，这是一个轻量、快速的训练任务。
+Alpha 会随 workload 变化。在 ShareGPT 风格的通用聊天上，用 ShareGPT 训练的 EAGLE-3 能达到 0.6-0.8。在 domain-specific traffic（code、medical、legal）上，用通用数据训练的 draft head 会降到 0.4-0.6。训练 domain-specific draft head 可以恢复 alpha；与 target finetuning 相比，这是一个轻量、快速的训练任务。Phase 7 · 16 和 Phase 10 · 15 给出的更高数值（0.85 及以上）是在与 draft 训练数据匹配的聊天基准测试上测得的逐 Token 接受率。上线规划请以本页区间为准，并在自己的真实流量上实测 alpha。
 
 ### EAGLE 代际一览
 

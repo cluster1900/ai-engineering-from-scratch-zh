@@ -1,6 +1,6 @@
 # Singular Value Decomposition
 
-> SVD 是线性代数中的瑞士军刀。每个 Matrix 都有 SVD。每个数据科学家都需要 SVD。
+> 奇异值分解（SVD）可以将任意矩阵分解为三个更简单的矩阵：一次旋转或反射、沿各坐标轴的非负缩放，以及第二次旋转或反射。SVD 是线性代数中的瑞士军刀，每个矩阵都有 SVD。在本课中，你将通过 power iteration 实现 SVD，并将其用于图像压缩、去噪和求解伪逆（pseudoinverse）。
 
 **Type:** Build
 **Languages:** Python, Julia

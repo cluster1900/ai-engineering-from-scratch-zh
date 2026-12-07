@@ -25,9 +25,9 @@ vLLM 同时解决三个问题。PagedAttention 阻止 KV cache 碎片化像经�
 
 KV cache 对每个 sequence 来说是 `num_layers × 2 × num_heads × head_dim × seq_len × bytes_per_element`。对于 8192 tokens 的 Llama 3.3 70B，在 BF16 下每个 sequence 约为 1.25 GB。如果你为每个 request 预留 8192 个 slots，但平均 request 只使用 1500 tokens，那么你会浪费约 82% 的已预留 HBM。经典 batching 会付出这部分浪费。
 
-PagedAttention 借鉴了 OS virtual memory 的思想。KV cache 并不是按 sequence 连续存放的。它以固定大小的 blocks 分配（默认 16 tokens）。每个 sequence 有一个 block table，将其 logical token positions 映射到 physical block IDs。当一个 sequence 超过已分配的 blocks 时，会再添加一个 block。当它结束时，它的 blocks 会返回 pool。
+PagedAttention 借鉴了 OS virtual memory 的思想。KV cache 并不是按 sequence 连续存放的。它以固定大小的 blocks 分配（在 vLLM v0.34.0 中默认为 64 tokens；使用 ROCm `ROCM_ATTN` 后端时为 16 tokens）。每个 sequence 有一个 block table，将其 logical token positions 映射到 physical block IDs。当一个 sequence 超过已分配的 blocks 时，会再添加一个 block。当它结束时，它的 blocks 会返回 pool。
 
-碎片化从 60-80%（经典方式）降到 4% 以下（PagedAttention）。你不会通过某个 flag 启用 PagedAttention，它是 vLLM 提供的唯一 allocator。可调旋钮是 `--gpu-memory-utilization`（默认 0.9），它告诉 vLLM 在加载 weights 和 activations 后，为 KV blocks 预留多少 HBM。
+碎片化从 60-80%（经典方式）降到 4% 以下（PagedAttention）。你不会通过某个 flag 启用 PagedAttention，它是 vLLM 提供的唯一 allocator。可调旋钮是 `--gpu-memory-utilization`，它指定单个 vLLM 实例总共可使用的 GPU HBM 比例：加载权重与激活值后剩余的份额才分配给 KV blocks，因此设为 0.5 会把整个实例限制在半张卡的显存内。在 vLLM v0.34.0 中，启用可扩展 KV cache（CUDA 和 ROCm 上默认开启，根据实测可用显存来估算容量）时其默认值为 1.0，而在旧版基于预估的容量计算模式下默认值为 0.92；常规可扩展缓存场景下保持不设置即可。该上限有一个例外：当设置了 `--kv-cache-memory-bytes` 时，vLLM 会按该字节数分配 KV cache 并忽略 `--gpu-memory-utilization`，此时 0.5 不再将实例限制在半张卡内。
 
 ### iteration 层面的 Continuous batching
 
@@ -126,7 +126,7 @@ tensor-parallel
 | ITL | “inter-token latency” | 连续 decode tokens 之间的时间；由 batch size 主导 |
 | Goodput | “满足 SLO 的 throughput” | 仍命中 TTFT 和 ITL targets 的 requests/sec（Phase 17 · 08 将其报告为 requests 的占比） |
 | V1 scheduler | “new scheduler” | vLLM 的 2026 scheduler；N-gram spec decode 是与 chunked-prefill 兼容的路径 |
-| `--gpu-memory-utilization` | “memory knob” | 在 weights 和 activations 之后为 KV blocks 预留的 HBM 比例 |
+| `--gpu-memory-utilization` | “memory knob” | 单个实例总共可使用的 HBM 比例；KV blocks 获得加载权重与激活值后的剩余份额；设置 `--kv-cache-memory-bytes` 时忽略此参数 |
 
 ## 延伸阅读
 - [vLLM documentation — Speculative Decoding](https://docs.vllm.ai/en/latest/features/spec_decode/) — 关于 chunked-prefill 与 speculative-decoding 兼容性的官方来源。

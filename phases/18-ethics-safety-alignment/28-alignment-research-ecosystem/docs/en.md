@@ -58,7 +58,7 @@ Model-welfare 部署前 evaluations。进行了 Claude Opus 4 welfare assessment
 
 ### The flow
 
-MATS 培养研究人员。毕业生进入 Anthropic、DeepMind、OpenAI（实验室 safety teams），或进入 Redwood、Apollo、METR、Eleos（external evaluation）。外部 evaluators 与实验室以及 UK AISI / CAISI 合作。出版物再反馈回 MATS 生态系统，为下一 cohort 服务。
+MATS 培养研究人员。毕业生进入 Anthropic、DeepMind、OpenAI（实验室 safety teams），或进入 Redwood、Apollo、METR、Eleos（external evaluation）。外部 evaluators 与实验室以及 UK AISI / CAISSI（原 CAISI）合作。出版物再反馈回 MATS 生态系统，为下一 cohort 服务。
 
 ### Why this layer matters
 

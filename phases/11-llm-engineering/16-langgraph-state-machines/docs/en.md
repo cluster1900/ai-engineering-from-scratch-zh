@@ -31,7 +31,7 @@ LangGraph 就是提供这种 abstraction 的 library。它不是 LangChain 意�
 
 **Checkpointing.** 每次 node transition 都会把新的 state 写入 store（测试用 in-memory，prod 用 Postgres/Redis/SQLite）。用同一个 `thread_id` 再次调用 graph 即可 resume。graph 会从暂停的位置继续。
 
-**Interrupts.** 用 `interrupt_before=["human_review"]` 标记一个 node，execution 会在该 node 运行前停止。state 会被持久化。你的 API 向 user 返回“awaiting approval”。之后对同一个 `thread_id` 发起带有 `Command(resume=...)` 的请求即可 resume execution。
+**Interrupts.** 用 `interrupt_before=["human_review"]` 标记一个 node，execution 会在该 node 运行前停止。state 会被持久化。你的 API 向 user 返回“awaiting approval”。之后对同一个 `thread_id` 发起带有 `Command(resume=...)` 的请求即可 resume execution。当前的 LangGraph 文档还提供了在节点内部调用的动态 `interrupt()` 接口，并将内存检查点保存器命名为 `InMemorySaver`；下文使用的 `MemorySaver` 是同一个类的旧名称。
 
 **Streaming.** `graph.stream(state, mode="updates")` 会在 state deltas 发生时 yield 它们。`mode="messages"` 会 stream model nodes 内部的 LLM tokens。`mode="values"` 会 yield full snapshots。你可以选择在 UI 中展示哪一种。
 

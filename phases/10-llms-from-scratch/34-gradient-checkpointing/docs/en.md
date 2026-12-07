@@ -1,6 +1,6 @@
 # Gradient Checkpointing 和 Activation Recomputation
 
-> Backpropagation 会保留每一个中间激活值。在 70B parameters 和 128K context 下，每个 rank 的激活值可达 3 TB。Checkpointing 用 FLOPs 换 memory：重新计算，而不是保存。问题在于该丢弃哪些 segments，答案并不是“全部丢弃”。
+> 梯度检查点（Gradient Checkpointing）是一种节省训练显存的技术：在前向传播时只保留部分中间激活值，而在反向传播时重新计算其余激活值。在本课中，你将用 NumPy 实现梯度检查点，搭配成本模型与显存估算器，分析哪些区段值得重算。Backpropagation 默认会保留每一个中间激活值；在 70B 参数与 128K 上下文下，每个 rank 的激活值可达 3 TB。Checkpointing 用 FLOPs 换显存：重算而不是保存。核心问题在于该丢弃哪些区段，答案并不是“全部丢弃”。
 
 **Type:** Build
 **语言:** Python（with numpy, optional torch）

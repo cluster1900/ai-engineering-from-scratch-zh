@@ -3,16 +3,16 @@
 Abbreviations: P17 = phases/17-infrastructure-and-production. L04 = P17/04-vllm-serving-internals, L06 = P17/06-sglang-radixattention, L07 = P17/07-tensorrt-llm-blackwell, L18 = P17/18-vllm-production-stack-lmcache, L28 = P17/28-self-hosted-serving-selection. d = docs/en.md, c = code/main.py.
 
 ## 引擎并列对比 (comparison)
-- Core idea vLLM three defaults: L04/d:3. SGLang RadixAttention, cache-aware scheduler: L06/d:3, 107-109. TRT-LLM NVFP4 weights, FP8 KV, MTP: L07/d:3, 35-37. llama.cpp fastest on CPU, widest support: L28/d:3, 26
+- Core idea vLLM three defaults: L04/d:3. SGLang RadixAttention, cache-aware scheduler: L06/d:3, 113-115. TRT-LLM NVFP4 weights, FP8 KV, MTP: L07/d:3, 35-37. llama.cpp fastest on CPU, widest support: L28/d:3, 26
 - Scheduling V1 scheduler: L04/d:42. FCFS as vLLM schedules: L06/d:3. Depth-first, branch-level LRU: L06/d:45-46. Disaggregated prefill/decode: L07/d:44. Full control over threading: L28/d:3
 - Hardware vLLM AMD ROCm: L28/d:36. SGLang also works on AMD: L28/d:36. TRT-LLM NVIDIA only: L28/d:117, L07/d:65. Apple Silicon Metal: L28/d:42
-- 2,200-2,400 tok/s: L04/d:62. ~16,200 vs ~12,500: L06/d:52. $0.012/M on GB200 NVL72: L07/d:51. Ollama 15-30% slower: L28/d:27
+- 2,200-2,400 tok/s: L04/d:62. SGLang paper benchmarks: L06/d:54-57. $0.012/M on GB200 NVL72: L07/d:51. Ollama benchmark before prod: L28/d:27
 - HF safetensors, GGUF: L28/d:74. Compiled per GPU SKU: L07/d:65
-- Weak spots: prefix-heavy default to SGLang: L06/d:84. Unique prompts back to vLLM level: L06/d:74-76. No AMD, no Intel, no ARM: L07/d:65. Prod stage is vLLM: L28/d:74
+- Weak spots: prefix-heavy default to SGLang: L06/d:88. Unique prompts no shared prefix: L06/d:78-80. No AMD, no Intel, no ARM: L07/d:65. Prod stage is vLLM: L28/d:74
 
 ## 何时用各引擎 (concepts)
 - vLLM general chat, 100+ users: L28/d:29, 56. AMD or mixed hardware: L28/d:36, L07/d:65
-- SGLang agents, RAG, long system prompts: L06/d:68-71, L28/d:58-60
+- SGLang agents, RAG, long system prompts: L06/d:72-75, L28/d:58-60
 - TRT-LLM NVIDIA-only, cost-dominant on Blackwell: L07/d:65, 69
 - llama.cpp CPU, edge, Apple Silicon: L28/d:26, 34, 42
 - Ollama dev laptop, not shared production: L28/d:27, 78
@@ -62,8 +62,8 @@ Abbreviations: P17 = phases/17-infrastructure-and-production. L04 = P17/04-vllm-
 
 ## 排障 (troubleshooting)
 - long prompt freezes decode, chunked prefill, P99 ITL ~50 to ~15 ms: L04/d:46-48, 66
-- 7% to 74% by moving dynamic content: L06/d:62-64, L06/c:170
-- 6.4x needs consistent template order: L06/d:60
+- 7% to 74% by moving dynamic content: L06/d:64-68, L06/c:170
+- 6.4x needs consistent template order: L06/d:62
 - HBM 100% with preemptions, re-prefill: L18/d:17. Native offload or LMCache: L18/d:44-48
 - ~3-5% overhead at low footprint, do not enable: L18/d:54, 67, 80
 - FP4 weights degrade reasoning, FP8 weights plus FP4 activations: L07/d:59
@@ -76,12 +76,12 @@ Abbreviations: P17 = phases/17-infrastructure-and-production. L04 = P17/04-vllm-
 - 7x from bandwidth, NVFP4, MTP, disaggregation: L07/c:93-97
 - under 1K tokens transfer > re-prefill: L18/d:68
 - no flag, only allocator: L04/d:30
-- vLLM --enable-prefix-caching, SGLang radix-first: L06/d:84
+- vLLM --enable-prefix-caching, SGLang radix-first: L06/d:88
 
 ## 术语表 (glossary)
 - ITL: L04/d:126
 - TTFT: L04/d:125
-- FCFS: L06/d:113
+- FCFS: L06/d:117
 - NVFP4: L07/d:101
 - MTP: L07/d:104
 - MXFP8: L07/d:102

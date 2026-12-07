@@ -41,7 +41,7 @@ Abbreviations: L16 = phases/07-transformers-deep-dive/16-speculative-decoding, L
 ## 命令 (command-table, 4)
 - vllm serve with method eagle and num_speculative_tokens 5: L16/d:163-164
 - method draft_model with meta-llama/Llama-3.2-1B-Instruct: L16/d:167-168
-- method eagle3: L15/d:121-126
+- method eagle3: L15/d:123-128
 - python main.py --vocab 64 --alpha 0.75 --k 4 --samples 50000: L25/c:22. Three things the file proves: L25/c:1-16
 
 ## 课程中的函数 (task-table, 8)
@@ -75,10 +75,10 @@ Abbreviations: L16 = phases/07-transformers-deep-dive/16-speculative-decoding, L
 - EAGLE-3 opt-in, speculative_config must be set: P17/d:25
 - P99 can get worse, rejected drafts two-pass, watch P99 ITL: P17/d:56
 - α < 0.55: disable or train a domain-specific draft: P17/d:37, P17/d:51
-- High-temperature sampling where α collapses: L15/d:141, L25/d:111, L25/d:185
+- High-temperature sampling where α collapses: L15/d:143, L25/d:111, L25/d:185
 - High concurrency, batching fills FLOPs: L25/d:112, P17/d:35. Break-even rises with concurrency: P17/d:64
-- Cache past position j-1 wrong, truncate: L15/d:56, L15/d:107
-- Very small models (< 3B), draft not much cheaper: L15/d:139
+- Cache past position j-1 wrong, truncate: L15/d:56, L15/d:109
+- Very small models (< 3B), draft not much cheaper: L15/d:141
 
 ## 何时用各草稿 (tips, 7)
 - Vanilla: fast prototype, no training: L16/d:177
@@ -86,14 +86,14 @@ Abbreviations: L16 = phases/07-transformers-deep-dive/16-speculative-decoding, L
 - EAGLE-2/3: production, max speed: L16/d:179
 - Lookahead: no draft, no training, no extra params, 1.3–1.6×: L16/d:180
 - MTP: control the pre-training pipeline, hidden size at least 4096: L18/d:161-163
-- Chat latency, code and JSON, long-form generation: L15/d:133-135
+- Chat latency, code and JSON, long-form generation: L15/d:135-137
 - Under 50 tokens, batch-1 offline: P17/d:68-69
 
 ## 缩写 (glossary, 7)
 - α acceptance rate: L16/d:205
 - K draft length typical 4-8: P17/d:100
 - EAGLE hidden-state draft: L16/d:209
-- TTT, draft fed its own outputs: L15/d:166
+- TTT, draft fed its own outputs: L15/d:168
 - MTP module predicts k positions ahead: L18/d:190
 - P99 ITL, not P50: P17/d:56
 - HPA autoscales on queue-wait rather than CPU: C14/d:21
@@ -102,5 +102,5 @@ Abbreviations: L16 = phases/07-transformers-deep-dive/16-speculative-decoding, L
 - No quality tradeoff, identical distribution: L15/d:21, L16/d:14
 - Decode memory-bound, compute idle: L15/d:17, P17/d:19
 - accepted_tokens_per_request divided by requested draft length: P17/d:50
-- EAGLE-3 drops the feature-prediction loss, training-time test: L15/d:52, L15/d:165
+- EAGLE-3 drops the feature-prediction loss, training-time test: L15/d:52, L15/d:167
 - Sequential MTP preserves the causal chain, usable as draft: L18/d:73

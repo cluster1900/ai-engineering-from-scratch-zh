@@ -18,13 +18,13 @@
       "stage": "check",
       "question": "PagedAttention 如何将 KV cache fragmentation 从 60-80% 降低到 4% 以下？",
       "options": [
-        "通过按固定大小的 block（默认 16 tokens）分配 KV cache，并通过每个 sequence 的 block table 引用",
+        "通过按固定大小的 block（默认 64 tokens）分配 KV cache，并通过每个 sequence 的 block table 引用",
         "通过将完整 prompt 保存在 CPU RAM 中",
         "通过将 weights 压缩为 INT4",
         "通过完全禁用 KV cache"
       ],
       "correct": 0,
-      "explanation": ""
+      "explanation": "vLLM v0.34.0 默认分配 64-token 的 block，使用 ROCm ROCM_ATTN 后端时则分配 16-token 的 block。当序列即将计算的 token 加上投机解码（speculative decoding）的 lookahead token 无法再装入已持有的 block 时，序列就会申请新的 block。"
     },
     {
       "stage": "check",

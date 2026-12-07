@@ -54,7 +54,7 @@ Commission 在 2025 年末提议将高风险时间线调整为 16 个月。
 
 ### US CAISI（2025 年 6 月）
 
-Trump 政府将 NIST 的 AI Safety Institute 转变为 Center for AI Standards and Innovation。根据 VP Vance 在 Paris AI Action Summit 上的讲话，方向转向“pro-growth AI policies”。降低对部署前评估的强调；强调标准与创新支持。它是 EU AI Act 监管姿态在美国国内的制衡。
+Trump 政府将 NIST 的 AI Safety Institute 转变为 Center for AI Standards and Innovation。根据 VP Vance 在 Paris AI Action Summit 上的讲话，方向转向“pro-growth AI policies”。降低对部署前评估的强调；强调标准与创新支持。它是 EU AI Act 监管姿态在美国国内的制衡。2026 年，NIST 将其再次更名为 Center for Advancing Innovation and Standards for Super Intelligence（CAISSI）。
 
 ### Korean AI Framework Act
 
@@ -109,7 +109,7 @@ an-eu-act-timeline
 | GPAI | “general-purpose AI” | 大型 foundation models；系统性风险子集有额外义务 |
 | Article 50 | “transparency obligations” | AI 生成内容标注；2026 年 8 月适用 |
 | UK AISI | “AI Security Institute” | 2025 年 2 月更名；更窄的前沿安全重点 |
-| CAISI | “US center for AI standards” | 2025 年 6 月由 AI Safety Institute 更名而来；支持增长的姿态 |
+| CAISI | “US center for AI standards” | 2025 年 6 月由 AI Safety Institute 更名而来；支持增长的姿态；2026 年更名为 CAISSI |
 | Korean AI Framework Act | “MSIT horizontal regulation” | 亚洲第一部综合性 AI 法；2026 年 1 月生效 |
 | Systemic-risk GPAI | “the 1e25 FLOP threshold” | 额外义务分层；估计约束 5-15 家公司 |
 
