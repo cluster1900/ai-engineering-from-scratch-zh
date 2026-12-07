@@ -69,7 +69,7 @@ stages:
     cost_usd: 12
 ```
 
-阶段 N của output hash là giai đoạn N+1 của input hash. Nếu có bất kỳ sự phân biệt nào, đường ống sẽ dừng lại. Đây là cách bạn sớm phát hiện ra sự tham nhũng dữ liệu.
+阶段 N của output hash là giai đoạn N+1 của input hash. Nếu có bất kỳ sự phân biệt nào, đường ống sẽ dừng lại. Đây là cách bạn sớm phát hiện ra sự tham nhũng dữ liệu. Đây cũng là cách bạn bè trên các lục địa khác nhau kiểm tra xem họ đã lặp lại giai đoạn xác định hay không tạo ra các tạo vật tương tự như bạn.
 
 Trong thực tế, đội sẽ sử dụng một kế hoạch YAML nhỏ, cộng với một kiểm tra biểu hiện, để sử dụng và lần đầu tiên thành công hoạt động để làm khác biệt. Bất cứ điều gì xuất hiện hiện trong dự kiến (giờ chi phí, đồng hồ tường) bên ngoài delta đều là cờ đỏ.
 
@@ -147,7 +147,7 @@ Llama 3  chi phí báo cáo là $61M。DeepSeek-V3 报告 main pre-training run 
 
 Hai người khác nhau. *Tái tạo* có nghĩa là cùng một biểu hiện, cùng một mã, cùng một cơ sở hạ tầng, sẽ tạo ra một điểm kiểm soát trên các métrics dòng chảy dưới cùng giá.
 
-现代 LLM training là tái tạo, nhưng không xác định.  Việc phân phối đào tạo của giảm-sự sắp xếp, không xác định hạt nhân GPU (cuBLAS, flash-attn) và vòng tròn chính xác hỗn hợp sẽ cùng tạo ra các hoạt động giữa các float 1e-5 量级 khác nhau.  Đối với các chỉ số cuối cùng để nói rằng đây không phải là vấn đề, bởi vì chúng sẽ không di chuyển.
+现代 LLM training là tái tạo, nhưng không xác định.  Việc phân phối đào tạo của giảm thứ tự, không xác định hạt nhân GPU (cuBLAS, flash-attn) và vòng tròn chính xác hỗn hợp sẽ cùng tạo ra các hoạt động giữa các float 1e-5 ích thước khác nhau.  Đối với các métrics cuối cùng nói rằng không có vấn đề, vì chúng sẽ không di chuyển.
 
 ```mermaid
 graph LR

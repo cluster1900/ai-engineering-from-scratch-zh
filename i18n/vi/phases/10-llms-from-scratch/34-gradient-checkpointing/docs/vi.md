@@ -1,6 +1,6 @@
 # Đánh giá độ và tính toán lại kích hoạt
 
-> Backpropagation sẽ giữ lại mỗi giá trị kích hoạt trung gian. Trong các tham số 70B và 128K ngữ cảnh, giá trị kích hoạt của mỗi cấp độ có thể lên đến 3 TB.
+> 梯度检查点(Gradient Checkpointing) là một kỹ thuật tiết kiệm đào tạo hiển thị lưu trữ: trong quá trình truyền tải trước chỉ giữ phần kích hoạt giữa, và trong quá trình truyền tải ngược lại tính lại giá trị kích hoạt còn lại. Trong bài học này, bạn sẽ sử dụng NumPy để thực hiện điểm kiểm tra thang, kết hợp mô hình chi phí với máy ước tính lưu trữ hiển thị, phân tích những phần nào đáng tính lại.
 
 **Type:** Build
 **语言:**Python ((với đèn pin, tùy chọn)

@@ -85,7 +85,7 @@ Eagle-1 的变化:
 
 EAGLE-2(2024) 加入动态树木拓科: 在草案不确定位置,树变宽; 在草案自信的位置,树保持较窄──在不增加验证成本的情况下提高 `α_effective`
 
-EAGLE-3(Li et al. 2025,EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test) đã loại bỏ sự phụ thuộc thuộc vào tính năng lớp trên cố định,并使用新的test-time simulation loss 训练草案,也就是让在匹配目标试题时间分配的输出上训练,而不是在教师强制训练上训练――接受率从0.75(EAGLE-2)升至0.82(EAGLE-3),平均代币/验证 3.0 从升至4.5:
+Eagle-3 ((Li et al. 2025,EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test) đã loại bỏ sự phụ thuộc thuộc tính năng lớp trên cố định,并 sử dụng dự thảo mới test-time simulation loss training,也就是让 dự thảo tập luyện trên đầu ra phân phối thời gian thử nghiệm mục tiêu, thay vì tập luyện trên phân phối đào tạo bắt buộc của giáo viên. Ưu điểm chấp nhận từ 0.75(EAGLE-2) tăng lên 0.82(EAGLE-3), mức tín hiệu / xác minh từ 3.0 升 lên 4.5 ~~ Những con số này đến từ một cấu trúc tham khảo duy nhất. Ưu điểm chấp nhận thực tế phụ thuộc vào cấu trúc mô hình, cấu trúc Ưu điểm phân phối lưu lượng:Phase 10 · 15 引用聊天基准测试中沿线生产路径 0.88 đến 0.92, trong khi Phase 17 được phân phối đến 0.6 Ưu điểm được sử dụng thông thường 0.8 ⋅ Chế hoạch chia sẻ tải.
 
 ### Kiểm tra sự chú ý của cây
 

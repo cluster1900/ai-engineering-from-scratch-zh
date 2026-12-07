@@ -65,8 +65,10 @@ Lượng lớn nhất là `α`   `N = 5`时, từ `α = 0.6`(Tạo thảo vanill
 | Medusa | 验证器上的额外 LM heads | 0.65-0.75 | 2-3× | ~1B SFT tokens |
 | EAGLE-1 | hidden states 上的 1-layer transformer | 0.70-0.80 | 2.5-3× | ~60B tokens |
 | EAGLE-2 | EAGLE-1 + dynamic draft tree | 0.80-0.88 | 3-4× | ~60B tokens |
-| EAGLE-3 | Multi-layer feature fusion + TTT | 0.88-0.92 | 3.5-6.5× | ~60-200B tokens |
+| EAGLE-3 | Multi-layer feature fusion + TTT | 0.88-0.92 | 3.0-6.5× | ~60-200B tokens |
 | Lookahead | 无 draft（Jacobi iteration） | N/A | 1.3-1.6× | 无 |
+
+`α`Lưu ý trong thử nghiệm chia sẻ基准 ∞ sử dụng phù hợp Chatting dữ liệu đào tạo dự thảo ∞, theo các đường được chấp nhận được đo lường tỷ lệ chấp nhận mỗi token, thuộc vùng giới hạn trên.`N`Trước đây, hãy thử nghiệm thực tế của mình.`α`
 
 2026 年生产环境中:vLLM 和 SGLang 在可用时默认使用EAGLE-3,否则使用EAGLE-2──TensorRT-LLM 为 Meta 和 NVIDIA 公开模型提供最快的Medusa 路径──llama.cpp 为 CPU 部署提供 vanila草案──
 

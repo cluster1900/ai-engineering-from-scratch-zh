@@ -211,10 +211,10 @@ def pre_tokenize(text):
 
 ```python
 print(pre_tokenize("Hello, world! Don't stop."))
-# [' Hello', ',', ' world', '!', " Don", "'t", ' stop', '.']
+# ['Hello', ',', ' world', '!', ' Don', "'t", ' stop', '.']
 ```
 
-前导空格会附在词上──Contractions 会在使徒字处分开──Punctuation 会成为自己的部分──BPE 永远不会跨这些边界合并代币──
+前导空格会附在紧随后的词 上。`Hello` Hợp đồng sẽ được phân chia bởi các ký hiệu.
 
 ### Bước 3: BPE trên các chuỗi byte
 

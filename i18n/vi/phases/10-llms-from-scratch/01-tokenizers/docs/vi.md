@@ -1,6 +1,6 @@
 # Các token: BPE, WordPiece, SentencePiece
 
-> Bạn của LLM không đọc tiếng Anh. Nó đọc toàn số. Tokenizer quyết định số nguyên số này mang theo ý nghĩa hay lãng phí.
+> 分词器(Tokenizer) sẽ chuyển văn bản thành ngôn ngữ mô hình đọc, và quyết định những整数 này là mang ngữ义 hay gây lãng phí. BPE 分词器 xuất phát từ một ký tự hoặc字节, phản复合并 xuất hiện thường xuyên nhất đối với các ký tự lân cận, cho đến khi từ表 đạt mục tiêu lớn. Trong bài học này, bạn sẽ thực hiện BPE từ zero, viết theo hình thức thực hành WordPiece 合并规则, và hiểu Unigram 分词如何通过剪枝词表而非合并) để xây dựng từ表.
 
 **Type:** Build
 **Languages:** Python
@@ -8,7 +8,7 @@
 **Time:** ~90 minutes
 
 ## Học mục tiêu
-- Từ việc thực hiện BPE、WordPiece và Unigram tokenization algorithms, và so sánh các chiến lược sáp nhập của chúng
+- Từ thực hiện BPE phân từ thuật toán, để viết theo hình thức thực hành WordPiece 合并规则,并将 hai thứ này so sánh với Unigram phân từ làm việc qua bảng chữ cái cắt phân từ chứ không phải hợp并来
 - 解释 quy mô từ vựng  làm thế nào ảnh hưởng đến hiệu quả mô hình: 过小会产生长序列, 过大会浪费嵌入参数
 - 分析不同语言和代码中的代码化文物,识别特定代码化者 在哪里失效
 - Sử dụng tiktoken và thư viện phrasespiece để token hóa văn bản, và kiểm tra ID token được tạo
