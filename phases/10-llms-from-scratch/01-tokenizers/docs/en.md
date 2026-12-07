@@ -1,6 +1,6 @@
 # Tokenizers: BPE, WordPiece, SentencePiece
 
-> 你的 LLM 不读取英文。它读取整数。Tokenizer 决定这些整数承载的是意义，还是浪费。
+> 分词器（Tokenizer）将文本转换为语言模型读取的整数，并决定这些整数是承载语义还是造成浪费。BPE 分词器从单个字符或字节出发，反复合并出现最频繁的相邻字符对，直到词表达到目标大小。在本课中，你将从零实现 BPE，以练习形式编写 WordPiece 合并规则，并理解 Unigram 分词如何通过剪枝词表（而非合并）来构建词表。
 
 **Type:** Build
 **Languages:** Python
@@ -8,7 +8,7 @@
 **Time:** ~90 minutes
 
 ## 学习目标
-- 从零实现 BPE、WordPiece 和 Unigram tokenization algorithms，并比较它们的 merge strategies
+- 从零实现 BPE 分词算法，以练习形式编写 WordPiece 合并规则，并将两者与通过剪枝词表而非合并来工作的 Unigram 分词进行比较
 - 解释 vocabulary size 如何影响模型效率：过小会产生长序列，过大会浪费 embedding parameters
 - 分析不同语言和代码中的 tokenization artifacts，识别特定 Tokenizers 在哪里失效
 - 使用 tiktoken 和 sentencepiece libraries 对文本进行 tokenize，并检查生成的 token IDs

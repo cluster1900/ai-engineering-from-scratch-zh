@@ -47,7 +47,7 @@ Perplexity 是 `exp(mean negative log-likelihood per token)`。实现中有两�
 - mean 必须基于真实 Token positions，而不是 batch * sequence。Padding tokens 必须从 denominator 中排除，否则 perplexity 会看起来比实际更好。
 - model 预测下一个 Token，所以位置 `i` 的 logits 预测位置 `i+1` 的 Token。这里的 off-by-one 错误是静默的：loss 仍然会训练，但 metric 会变得毫无意义。
 
-该 eval 会按 batch 计算非 pad positions 上的 `-log p(token)` 总和与 Token count，最后再相除。这比平均 per-batch perplexities 更数值安全（后者会低估短 sequences 的权重），并且符合教科书定义。
+该 eval 会按 batch 计算非 pad positions 上的 `-log p(token)` 总和与 Token count，最后再相除。这比平均 per-batch perplexities 更数值安全（后者会给每个 batch 赋予相同权重，从而使短 batch 中的每个 Token 比长 batch 中的 Token 占更高权重），并且符合教科书定义。
 
 ## Exact-match, with normalisation
 

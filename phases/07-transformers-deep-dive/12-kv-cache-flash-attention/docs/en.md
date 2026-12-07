@@ -178,9 +178,9 @@ def tiled_softmax_dot(q, K, V, tile=4):
 
 输出与一次性计算 `softmax(qK) V` bit-identical，但任意时刻的 working set 都只是一个 `tile × d_head` block，而不是完整的 `N × d_head`。
 
-### 步骤 3： 在 100-token generation 上比较 naive vs cached decoding
+### 步骤 3：比较 naive 与 cached decoding
 
-统计 attention 操作数。Naive：$O(N^2)$ = 5050。Cached：$O(N)$ = 100。代码会打印二者。
+统计 attention 操作数。两种 decoder 执行的 query-key 比较次数完全相同：第 `t` 步都要对前 `t` 个 Token 做 attention，因此总比较次数为 1 + 2 + ... + N = N(N+1)/2。代码运行 N = 10，两种 decoder 都会打印 55。对于 100-token 生成，两者都执行 5050 次比较。KV cache 真正省掉的是 K 和 V 的投影计算：没有 cache 时，每一步都要为完整前缀重新计算 K 和 V，因此 100-token 生成会计算 5050 个 Token 状态；启用 cache 后，每个 Token 的 K 和 V 只需计算一次，同样的生成过程只需计算 100 个 Token 状态。
 
 ## 使用它
 

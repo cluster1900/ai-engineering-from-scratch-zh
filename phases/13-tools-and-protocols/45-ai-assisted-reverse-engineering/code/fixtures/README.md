@@ -24,6 +24,7 @@ sh build_fixtures.sh
 | `candidates/<id>.c` | 每个文件一个候选重建，每个目标函数四个 |
 | `candidates/<id>.report.json` | 候选报告：目标、结论、引用、标签、工具、成本 |
 | `candidates/<id>.o`, `candidates/<id>.objdump.txt` | 使用样例标志编译的各候选及其清单 |
+| `build-record.json` | 捕获记录：编译器标识、编译标志，以及将每个已提交候选目标文件绑定到其源码的源码摘要与目标文件摘要 |
 | `runs/scorecards-aarch64-darwin.json` | 在 arm64 Mac 上运行一次 `python3 code/main.py --save-runs` 的记录，是图示数据来源 |
 
 按目标与类别列出的候选：
@@ -39,4 +40,4 @@ sh build_fixtures.sh
 | `f2_case10_wrong` | `f2` | 常量错误 | 一个表项错误 |
 | `f2_clamp` | `f2` | 编造辅助函数 | 不存在的 clamp 辅助函数和消息 |
 
-测试读取已提交的目标文件、清单和运行记录，因此可在没有 clang 的宿主机上通过。存在 clang 时，还会重新构建每个候选并重跑网格与语料。
+测试读取已提交的目标文件、清单和运行记录，因此可在没有 clang 的宿主机上通过。存在 clang 时，还会重新构建每个候选并重跑网格与语料。只有在已安装的 clang 报告与上文及 `build-record.json` 一致的标识时才会执行重建字节比较：字节比较契约要求相同的编译器与标志，因此任何其他 clang 都会按无 clang 处理，只要 `build-record.json` 仍能将已提交的目标文件与候选源码匹配，就使用已提交的目标文件。若源码被修改，字节字段会保持 `unknown`，而不是评判过时的已提交目标文件。`build-record.json` 是已提交的样例元数据——`--save-runs` 只重写 `runs/` 中的快照，从不修改捕获记录。

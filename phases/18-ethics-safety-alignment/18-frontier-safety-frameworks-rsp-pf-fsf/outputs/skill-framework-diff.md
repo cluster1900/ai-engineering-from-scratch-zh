@@ -19,7 +19,7 @@ tags: [rsp, pf, fsf, frontier-safety, safety-case]
 
 Hard rejects:
 - 任何没有 per-tier capability thresholds 的安全框架。
-- 任何省略外部治理 cross-reference（UK AISI, US CAISI, EU AI Office）的框架。
+- 任何省略外部治理 cross-reference（UK AISI, US CAISSI, EU AI Office）的框架。
 - 任何声称 "we align with all published frameworks" 却没有具体 threshold numbers 的框架。
 
 Refusal rules:

@@ -70,7 +70,7 @@ shared trunk → hidden h_t
 
 ### EAGLE — 通过复用 hidden states 获得更好的 draft
 
-EAGLE-1/2/3 (Li et al., 2024–2025) 将 draft model 设计为一个很小的 transformer（通常 1 层），输入 verifier 的 last-layer hidden states。因为 draft 能看到 verifier 的 feature representation，它的预测与 verifier 的输出分布高度相关。Acceptance rate 从约 0.6（vanilla）升到 0.85+。
+EAGLE-1/2/3 (Li et al., 2024–2025) 将 draft model 设计为一个很小的 transformer（通常 1 层），输入 verifier 的 last-layer hidden states。因为 draft 能看到 verifier 的 feature representation，它的预测与 verifier 的输出分布高度相关。Acceptance rate 从约 0.6（vanilla）升到 0.85+。这些数值是在匹配聊天数据上训练 draft 后，在聊天基准测试中测得的逐 Token 接受率。在混合生产流量下，Phase 17 · 05 对 EAGLE-3 的规划区间是 0.6 到 0.8，特定领域流量可能更低。
 
 EAGLE-3 (2025) 加入了对候选 continuation 的 tree search。vLLM 和 SGLang 将 EAGLE-2/3 作为 Llama 3/4 和 Qwen 3 的默认 spec pathway。
 

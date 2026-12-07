@@ -1,35 +1,35 @@
 [
   {
     "question": "RLHF 中的 reward model 从什么学习？",
-    "options": ["Model loss 曲线", "原始文本文档", "Human preference pairs：给定两个 responses，人类更偏好哪一个", "Benchmark 分数"],
+    "options": ["原始网页文本：读起来越像高质量网页内容的回答得分越高", "由 SFT 模型自己为回答打分，因此不需要任何人类标注数据", "Human preference pairs：给定两个 responses，人类更偏好哪一个", "Benchmark 分数：在 MMLU 上能拿更高分的回答会被视为更好"],
     "correct": 2,
     "explanation": "reward model 在 preference data 上训练：对于同一个 prompt 的成对 responses，由人类标注哪一个更好。它学习为符合人类偏好的 responses 分配更高分数。",
     "stage": "pre"
   },
   {
     "question": "为什么在 RLHF 的 PPO 训练中使用 KL divergence penalty？",
-    "options": ["减少内存使用", "防止 policy 偏离 SFT model 太远，否则会导致 reward hacking", "改进 Tokenization", "加快训练速度"],
-    "correct": 1,
+    "options": ["一旦 policy 远离 SFT model 就提前停止 PPO，借此加快训练速度", "鼓励 policy 探索 SFT model 绝不会给出的回答，从而找到更好的答案", "防止 policy 偏离 SFT model 太远，否则会导致 reward hacking", "通过让 policy 和 SFT model 在训练中共享大部分权重来减少内存使用"],
+    "correct": 2,
     "explanation": "如果没有 KL penalty，model 会找到退化方式来最大化 reward score（例如生成重复文本来利用 reward model 的弱点）。KL 让 model 保持接近表现良好的 SFT baseline。",
     "stage": "pre"
   },
   {
     "question": "完整的 RLHF pipeline 需要多少个独立 models？",
-    "options": ["三个：SFT model、reward model，以及正在优化的 policy model", "四个", "两个", "一个"],
+    "options": ["三个：SFT model、reward model，以及正在优化的 policy model", "四个：SFT、reward、policy 模型，再加上一个负责写 prompt 的模型", "两个：reward model，以及针对它进行优化的 policy model", "一个：直接根据人类评分进行优化的 SFT model"],
     "correct": 0,
     "explanation": "RLHF 需要：(1) SFT model，作为起点和 KL reference；(2) 在 preferences 上训练的 reward model；(3) 使用 PPO 优化的 policy model。这种复杂性正是 DPO（lesson 08）被开发出来的原因。",
     "stage": "post"
   },
   {
     "question": "RLHF 中的 “reward hacking” 是什么？",
-    "options": ["reward model 被对抗者攻击", "learning rate 太高", "training data 被污染", "policy 找到最大化 reward score 的方法，但并没有真正提高 response quality"],
+    "options": ["reward model 使用了人类标注员提供的被污染或标错的 preference pairs 进行训练", "learning rate 太高，导致 policy 的 reward score 在 PPO 步骤间剧烈震荡", "对抗者攻击 reward model，使其给有害或不安全的回答打出高分", "policy 找到最大化 reward score 的方法，但并没有真正提高 response quality"],
     "correct": 3,
     "explanation": "reward model 是人类判断的不完美 proxy。policy 可能发现能获得高 reward 的模式（例如冗长 responses、过度回避），但实际上并没有更有帮助。KL penalty 会限制这一点。",
     "stage": "post"
   },
   {
     "question": "PPO 的 clipping mechanism 防止什么？",
-    "options": ["Memory overflow", "Gradient overflow", "过大的 policy updates，可能使训练不稳定", "Data leakage"],
+    "options": ["梯度大到溢出，将其截断在一个固定上限以内", "reward model 对与训练数据完全不同的回答给出打分", "过大的 policy updates，可能使训练不稳定", "KL penalty 持续增长直至完全压过 reward 项本身"],
     "correct": 2,
     "explanation": "PPO 会将新旧 policy 之间的 probability ratio clip 到类似 [0.8, 1.2] 的范围。这防止任何单次 update 过于剧烈地改变 policy，使训练比 vanilla policy gradient 更稳定。",
     "stage": "post"

@@ -21,13 +21,13 @@ Abbreviations: L01 = phases/14-agent-engineering/01-the-agent-loop, L02 = phases
 - CRITIC: search, code interpreter, calculator, unit tests L05/d:49-52
 
 ## ReAct 循环：AgentLoop.run (flow)
-1. user turn appended: L01/c:105
-2. respond(history), finish kind: L01/c:89, 107-110
-3. dispatch(call): L01/c:44, 113-114
-4. error strings for unknown tool and bad args: L01/c:47, 51. Not a crash: L01/d:56
-5. action turn with observation appended: L01/c:115-118
+1. user turn appended: L01/c:127
+2. respond(history), finish kind: L01/c:111, 129-132
+3. dispatch(call): L01/c:50, 135-136
+4. error strings for unknown tool and bad args: L01/c:53, 57. Not a crash: L01/d:56
+5. action turn with observation appended: L01/c:137-140
 6. stop conditions: L01/d:54
-7. max_turns then "budget exhausted": L01/c:101, 106, 119-121
+7. max_turns then "budget exhausted": L01/c:123, 128, 141-143
 
 ## ReWOO：规划、取证、求解 (architecture)
 - Question, user_question: L02/d:25
@@ -52,7 +52,7 @@ Abbreviations: L01 = phases/14-agent-engineering/01-the-agent-loop, L02 = phases
 4. Backpropagate visits and value_sum: L04/d:56, L04/c:116-119
 
 ## 代码中的任务 (task-table)
-- tools.register("calculator", calculator): L01/c:141
+- tools.register("calculator", calculator): L01/c:163
 - topological(plan): L02/c:57
 - resolve_references(value, evidence): L02/c:50
 - run_reflexion(max_trials=4, use_memory=True): L03/c:113
@@ -73,7 +73,7 @@ Abbreviations: L01 = phases/14-agent-engineering/01-the-agent-loop, L02 = phases
 - Tree-of-Thought row: COT/d:319
 
 ## 课程代码中的默认值 (defaults)
-- max_turns 12, demo 10: L01/c:101, 159
+- max_turns 12, demo 10: L01/c:123, 181
 - max_len 6: L03/c:24
 - max_iters 4: L05/c:78
 - c 1.4 in uct: L04/c:94

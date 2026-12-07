@@ -1,6 +1,6 @@
 # Agent Loop：Observe、Think、Act
 
-> 2026 年的每个 Agent — Claude Code、Cursor、Devin、Operator — 都是 2022 年 ReAct loop 的一种变体。Reasoning tokens 会与 tool calls 和 observations 交错出现，直到触发 stop condition。在接触任何 framework 之前，先彻底掌握这个 loop。
+> Agent Loop 是每个 AI Agent 运行的核心循环：模型读取当前上下文，决定下一步动作，调用工具，观察返回结果，并不断重复直至触发停止条件。2026 年的每个 Agent（包括 Claude Code、Cursor、Devin、Operator）都是 2022 年 ReAct loop 的变体。在接触任何 framework 之前，先用 Python 标准库亲手实现它。
 
 **类型：** 构建
 **语言：** Python (stdlib)

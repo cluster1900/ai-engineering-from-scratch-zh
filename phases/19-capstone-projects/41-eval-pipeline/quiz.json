@@ -18,7 +18,7 @@
       "stage": "check",
       "question": "perplexity eval 会在非 pad positions 上累加 per-token negative log-likelihood，并除以非 pad Token 总数。为什么不直接平均 per-batch perplexities？",
       "options": [
-        "平均 per-batch perplexities 会低估短 sequences 的权重（它们的 per-batch ppl 方差更大），并产生有偏 aggregate。",
+        "平均 per-batch perplexities 会给每个 batch 赋予相同权重，从而使短 batch 中的每个 Token 比长 batch 中的 Token 占更高权重，并产生有偏 aggregate。",
         "Perplexity 对 batched data 未定义。",
         "平均 per-batch perplexities 在数学上等价。",
         "Batches 包含 padded tokens，必须始终被平均。"

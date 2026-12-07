@@ -1,6 +1,6 @@
 # 从零实现 Self-Attention
 
-> Attention 是一个查询表，其中每个词都会问：“谁对我重要？”并学习答案。
+> 自注意力机制（Self-Attention）让序列中的每个 Token 都能查看其余所有 Token，并决定各自的重要性：每个词都会问“谁对我重要？”并学习答案。在本课中，你将仅用 NumPy 从零实现 scaled dot-product 与 multi-head self-attention，包含 query、key、value 投影以及 causal mask。
 
 **类型：** 构建
 **语言：** Python

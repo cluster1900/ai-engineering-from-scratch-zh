@@ -1,6 +1,6 @@
 # 语言模型评测 Harness
 
-> 如果一个模型在你无法定义的任务上表现很好，那它只是碰巧表现很好。Harness 把任务定义、metric、runner 和 leaderboard 放进一个简短、可替换的形状里。
+> 语言模型评测框架（evaluation harness）是针对一组固定任务运行模型并输出可比成绩的程序：它把任务定义、评测指标、执行器和排行榜放进一个简短、可替换的统一结构里。在本课中，你将从零构建一个结构与 EleutherAI 的 lm-evaluation-harness 相同的小型语言模型评测框架。如果一个模型在你无法定义的任务上表现很好，那它只是碰巧表现很好。
 
 **Type:** Build
 **Languages:** Python

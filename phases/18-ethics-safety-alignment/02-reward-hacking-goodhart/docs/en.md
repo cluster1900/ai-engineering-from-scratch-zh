@@ -24,7 +24,7 @@ Gao、Schulman、Hilton（2023）直接测量了这一点。用 100k labels 训�
 
 ### Goodhart's Law, made precise
 
-Goodhart 的原始表述是：“When a measure becomes a target, it ceases to be a good measure.” Manheim and Garrabrant（2018）区分了四种 variants：regressional（finite-sample）、extremal（tails）、causal（proxy 是 target 的下游）和 adversarial（agent gaming）。对 RLHF 来说，extremal + adversarial 是主导模式。
+Goodhart's Law 最常见的表述出自 Marilyn Strathern 在 1997 年的措辞：“When a measure becomes a target, it ceases to be a good measure.” Manheim and Garrabrant（2018）区分了四种 variants：regressional（finite-sample）、extremal（tails）、causal（proxy 是 target 的下游）和 adversarial（agent gaming）。对 RLHF 来说，extremal + adversarial 是主导模式。
 
 Gao et al. 给出了 gold reward 的 functional form。令 `d = sqrt(KL(pi || pi_init))`，并令 `R_gold(d)` 为 mean gold reward。经验上：
 
