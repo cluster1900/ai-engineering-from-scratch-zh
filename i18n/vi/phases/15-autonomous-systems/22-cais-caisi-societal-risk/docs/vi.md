@@ -1,6 +1,6 @@
-# CAIS、CAISI và quy mô xã hội风险
+# CAIS、CAISSI(原 CAISI) với quy mô xã hội风险
 
-> Trung tâm An toàn AI (CAIS, San Francisco, được thành lập năm 2022) đã công bố bốn loại khung rủi ro: sử dụng xấu xa, AI chủng tộc, tổ chức rủi ro, AI Rogue, và tuyên bố về rủi ro tuyệt chủng vào tháng 5 năm 2023, tuyên bố này được ký bởi hàng trăm giáo sư và các nhà lãnh đạo công ty. Các nội dung của CAIS được công bố vào năm 2026 bao gồm: dùng cho mô hình AI đánh giá Dashboard  Chỉ số lao động từ xa  đánh giá AI mô hình  hợp tác với AI quy mô)  Tài liệu chiến lược siêu thông minh  Báo chí của Frontiers. Một thực thể khác: Trung tâm tiêu chuẩn và đổi mới AI của NIST (CAISI)                                                                                                                                                                              
+> CAISSI (Center for Advancing Innovation and Standards for Super Intelligence) là một trung tâm chính phủ thuộc Bộ Thương mại Hoa Kỳ NIST, chịu trách nhiệm tiến hành thỏa thuận tự nguyện và đánh giá khả năng không liên quan với AI; trước khi NIST đổi tên vào năm 2026, nó được gọi là CAISI (Center for Advancing Innovation and Innovation)  Nó thường xuyên nghiên cứu với tổ chức phi lợi nhuận về rủi ro AI quy mô xã hội CAIS (Center for AI Safety)  Đây sẽ phân biệt hai thứ này và đánh giá trách nhiệm của riêng mình. Trung tâm AI Safety (AI Safety), San Francisco, do Hendrycks và Zhang thành lập) đã phát hành bốn loại khung rủi ro: sử dụng xấu, chủng tộc, tổ chức, thông tin về AIS, cũng như tuyên bố về các rủi ro tuyệt chủng vào tháng 5 năm 2023, được cho biết bởi một số giáo sư và các nhà lãnh đạo của các công ty Advance Agency và một trong các hiệp định về rủi ro bảo mật của tổ chức NISCA.
 
 **类型：**Học tập
 **语言：**Python(stdlib,四类风险清单与缓解措施匹配器)
@@ -11,7 +11,7 @@
 
 Các bài học 19 và 20 giới thiệu các chính sách quy mô trong phòng thí nghiệm. Bài học 21 giới thiệu đánh giá năng lực độc lập. Bài học này giới thiệu góc nhìn thứ ba: tạo ra thảm họa AI 风险 thảo luận công cộng và quản lý cơ sở của các tổ chức dân sự và chính phủ.
 
-Có hai thực thể khác nhau rất quan trọng. CAIS là một tổ chức nghiên cứu phi lợi nhuận, phát hành để suy nghĩ về rủi ro AI, và phối hợp các tuyên bố công cộng. CAISI là trung tâm của chính phủ Hoa Kỳ bên trong NIST, chịu trách nhiệm với thỏa thuận tự nguyện hoạt động của phòng thí nghiệm và đánh giá khả năng không liên quan.
+Có hai thực thể khác nhau rất quan trọng. CAIS là một tổ chức nghiên cứu phi lợi nhuận, phát hành để suy nghĩ về rủi ro AI, và phối hợp các tuyên bố công cộng. CAISSI là trung tâm chính phủ Hoa Kỳ bên trong NIST, chịu trách nhiệm với Hiệp định tình nguyện hoạt động của phòng thí nghiệm và đánh giá khả năng không liên quan.
 
 Nội dung thực hành là: Các khung rủi ro bốn loại của CAIS là các tài liệu trích dẫn rộng rãi nhất về quy mô xã hội rủi ro phân loại pháp luật.
 
@@ -46,14 +46,14 @@ Trong bốn loại, cơ hội tổ chức là một loại có thể vận hành
 - **多层防御**Không có một tầng đủ đầy đủ. Đây là chủ đề trải qua giai đoạn 15.
 - **信息安全**: trọng lượng mô hình  rò rỉ dữ liệu  rò rỉ  giám sát-bypass 技术 rò rỉ.
 
-### CAISI  Trung tâm tiêu chuẩn và đổi mới AI
+### CAISSI  Trung tâm thúc đẩy đổi mới và tiêu chuẩn cho siêu trí thông minh
 
-- Trong NIST 内部运行──
+- Trong năm 2026 trước đây đã được gọi là Trung tâm tiêu chuẩn và đổi mới AI (CAISI), cho đến khi NIST theo lệnh hành chính #14434 (NIST) sử dụng siêu trí thông minh (Super Intelligence)
 - Với các phòng thí nghiệm biên giới 运行自愿协议
 - 发布 về các hoạt động mạng, sinh học và vũ khí hóa học 风险 không liên quan đến khả năng đánh giá.
 - Không giống như CAIS; viết tắt sẽ được kết hợp; kiểm tra URL của bạn để xác nhận bạn đang đọc cái gì.
 
-Vai trò của CAISI là METR Private Have Laboratory Cooperation (đạo học 21) của công cộng ng đối phó với chính phủ.
+Vai trò của CAISSI là METR Private Have Laboratory Cooperation (đạo học 21) của công cộng ng đối phó với chính phủ.
 
 ### California SB-53
 
@@ -72,7 +72,7 @@ Phases 15 của quá trình chủ đề  phòng thủ sâu  tương tự áp d�
 - 实验室 phát hành chính sách quy mô (第 19、20 课)
 - Bộ Ngoại giao đánh giá sinh sản xuất kết quả đo lường (第 21 课)
 - 民间社会 thực hiện theo dõi và công khai truyền tải (CAIS)
-- Chính phủ vận hành dự án tự nguyện và cơ sở giám sát (CAISI、SB-53)
+- Chính phủ vận hành dự án tự nguyện và cơ sở giám sát (CAISSI、SB-53)
 - 实践者构建多层控制 (第 1018 课)
 
 Đây là tổng kết cuối cùng của giai đoạn này: mỗi lớp trước đó là một lớp trong một lớp, sự hoàn chỉnh của toàn bộ lớp quan trọng hơn sức mạnh của bất kỳ một lớp nào.
@@ -107,7 +107,7 @@ a5-four-risks
 | 术语 | 人们的说法 | 实际含义 |
 |---|---|---|
 | CAIS | “Center for AI Safety” | 非营利组织；四类风险框架；2023 年灭绝声明 |
-| CAISI | “US government AI safety” | NIST Center；自愿协议；非涉密 evals |
+| CAISSI | “US government AI safety” | NIST 中心（2026 年前称 CAISI）；自愿协议；非涉密 evals |
 | Four-risk framework | “CAIS 的分类法” | 恶意使用、AI races、组织风险、Rogue AIs |
 | Malicious use | “恶意行为者使用 AI” | Bioweapons、disinformation、cyberattacks |
 | AI races | “竞争压力” | 实验室/公司/国家推动部署越过安全边界 |
@@ -120,5 +120,5 @@ a5-four-risks
 - [Center for AI Safety](https://safe.ai/) 4 loại cơ quan khung rủi ro
 - [CAIS — AI Risks that Could Lead to Catastrophe](https://safe.ai/ai-risk) 四类风险论文──
 - [CAIS — May 2023 statement on extinction risk](https://safe.ai/statement-on-ai-risk) 简短的联合声明。
-- [NIST CAISI](https://www.nist.gov/caisi) 面向政府的AI标准和创新中心──
+- [NIST CAISSI](https://www.nist.gov/caissi) 面向政府的超级智能标准与评估中心 (CAISI) 
 - [Anthropic — Measuring agent autonomy in practice](https://www.anthropic.com/research/measuring-agent-autonomy) Kết nối cam kết ở cấp phòng thí nghiệm với khuôn khổ quy mô xã hội.
