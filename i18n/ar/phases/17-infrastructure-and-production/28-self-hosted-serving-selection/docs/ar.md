@@ -1,6 +1,6 @@
 # خدمة مضيفة ذاتية 选择  llama.cpp, Ollama, TGI, vLLM, SGLang
 
-> 2026 سنة، أربعة محركات مدرجة استنتاجات التصرف الذاتي.**llama.cpp**في CPU 上最快  النموذج 支持最广, على الكميات والخيوط 拥有完全控制──**Ollama**هو تطوير خطة التثبيت على حسابات ، مقارنة مع llama.cpp 慢約15-30% ((Go + CGo + HTTP التسلسل) ، في الطبقة الإنتاج تحميل 差 3x‬**TGI 于 2025 年 12 月 11 日进入维护模式** فقط إصلاحات الحذاء، وتسريع الناتج الخام مقارنة بـ 10٪ من vLLM، ولكن في الماضي في مجال الملاحظة و HF إيكولوجيات التكامل عادة ما تكون على مستوى الأعلى.**vLLM**هو عامة الإنتاج المُختبرة  v0.15.1(2026 年 2 月) 新增 PyTorch 2.10、RTX Blackwell SM120、H200 تحسين‬**SGLang**هو وكالة 多轮 / مقدمة ثقيلة 专家  生产中有 400,000+ GPUs(xAI、LinkedIn、Cursor、Oracle、GCP、Azure、AWS) 硬件约束: فقط CPU → فقط能使用 llama.cpp。AMD /非 NVIDIA → فقط能使用 vLLM(TRT-LLM 被 NVIDIA 锁定) 2026 خط الأنابيب 模式:dev = Ollama,staging = llama.cpp,prod = vLLM SGLang。程全或使用相同 GGUF/HF وزرات。
+> 引擎选择取决于硬件、规模与生态系统,而不是榜单排名──2026 年,四引擎主导自托管推论:llama.cpp、Ollama、vLLM、SGLang,而TGI 则处于维护模式──**llama.cpp**في CPU 上最快  النموذج 支持最广, على الكميات والخيوط 拥有完全控制──**Ollama**هو أمر على كتاب تطوير ووضع المخططات؛ قبل إدخال تحميل الإنتاج، يرجى أولاً مقارنة تجربته على أجهزةك مع أداء llama.cpp、vLLM.**TGI 于 2025 年 12 月 11 日进入维护模式** فقط إصلاحات الحذاء، وتسريع الناتج الخام مقارنة بـ 10٪ من vLLM، ولكن في الماضي في مجال الملاحظة و HF إيكولوجيات التكامل عادة ما تكون على مستوى الأعلى.**vLLM**هو عامة الإنتاج المخصصة للاختيار  版本代频繁:v0.15.1(2026 年 2 月) هو يحتوي على RTX بلاكويل(SM120) إصدار إصلاحي إصلاحي، ثم أصدرت في 11 月 2026 v0.34.0。**SGLang**هو عامل 多轮 / مقدمة ثقيلة 专家  生产中有 400,000+ GPUs(xAI、LinkedIn、Cursor、Oracle、GCP、Azure、AWS)。硬件约束: فقط CPU → llama.cpp。AMD / غير NVIDIA → vLLM 是支持最强的路径(TRT-LLM 被 NVIDIA 锁定)。2026 خط الأنابيب 模式:dev = Ollama,staging = llama.cpp,prod = vLLM أو SGLang。 مختلف المحركات باستخدام مختلف صيغة الوقود
 
 **Type:** Learn
 **Languages:** Python (stdlib, engine-decision tree walker)
@@ -24,9 +24,9 @@
 | Engine | Best for | Notes |
 |--------|----------|-------|
 | **llama.cpp** | CPU / edge / minimal deps / 最广 model 支持 | CPU 上最快，完全控制 |
-| **Ollama** | Dev laptops、单用户、一条命令安装 | 比 llama.cpp 慢 15-30%；生产 throughput 差距 3x |
+| **Ollama** | Dev laptops、单用户、一条命令安装 | 面向单机设计；投入类生产负载前请先实测基准 |
 | **TGI** | HF ecosystem、regulated industries | **2025 年 12 月 11 日维护模式** |
-| **vLLM** | 通用生产、100+ 用户 | 广泛的生产默认选择；v0.15.1 2026 年 2 月 |
+| **vLLM** | 通用生产、100+ 用户 | 广泛的生产默认选择；v0.34.0（2026 年 11 月） |
 | **SGLang** | Agentic 多轮、prefix-heavy workloads | 生产中有 400,000+ GPUs |
 
 ### 硬件 قرارات الأولوية
@@ -39,7 +39,7 @@
 
 **NVIDIA Blackwell (B200 / GB200)**→ TRT-LLM هو الناتج 领先者(Phase 17 · 07)。vLLM 和 SGLang 紧随其后。
 
-**Apple Silicon (M-series)**تم تجميعها على الـ (Ollama)
+**Apple Silicon (M-series)**تم إصدار إغلاظها على البيانات.
 
 ### حجم القرارات
 
@@ -84,9 +84,9 @@ Dev(Ollama)→ التجهيز(llama.cpp)→ prod(vLLM)。全程使用相同的GG
 ### يجب أن تتذكر الرقم
 
 - TGI 维护模式:2025 年 12 月 11 日。
-- vLLM v0.15.1:2026 年 2 月;PyTorch 2.10;بلاكويل SM120 支持──
+- vLLM v0.15.1:2026 年 2 月,包含 RTX بلاكويل(SM120)修复;v0.34.0:2026 年 11 月。
 - SGLang 生产足迹: 400،000+ GPUs
-- إنتاج أولاما 相对 llama.cpp 的差距:慢 15-30%;生产负载下 3x。
+- Ollama 相对 llama.cpp أو vLLM: عدم وجود رقم واحد، يرجى تحليلها على أجهزة خاصة بك
 
 
 ```figure
