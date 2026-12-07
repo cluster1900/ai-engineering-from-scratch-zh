@@ -31,7 +31,7 @@ Você vai compilar este gráfico. Compile a topologia de ligação, adicione um 
 
 **Checkpointing.**Cada transição de nó vai colocar um novo estado de memória, produto, postgres/redis/SQLite.`thread_id`Re-reajustar gráfico 即可再起──graph 会从暂停的位置继续──
 
-**Interrupts.**- Não .`interrupt_before=["human_review"]`标记一个节点,执行 会在该节点 运行前停止――状态 会被持久化――你的API向用户 返回等审批──之后对同一个 `thread_id`- Não .`Command(resume=...)`O pedido é de retomada da execução.
+**Interrupts.**- Não .`interrupt_before=["human_review"]`标记一个节点,执行 会在该节点 运行前停止――状态 会被持久化――你的API向用户 返回等审批──之后对同一个 `thread_id`- Não .`Command(resume=...)`O pedido é retomar a execução. O atual LangGraph 文档 também fornece o modo de roteamento interno do ponto.`interrupt()`接口,并将内存检查点保存器命名为 `InMemorySaver`;下文使用的 `MemorySaver`É o mesmo tipo de nome antigo.
 
 **Streaming.** `graph.stream(state, mode="updates")`O estado dos deltas produz os mesmos.`mode="messages"`会 stream model nodes 内部的LLM tokens──`mode="values"`Vai produzir instantâneos completos. Você pode escolher qual é a sua imagem.
 
