@@ -1,6 +1,6 @@
 # Descomposición de valores singulares
 
-> El SVD es el ejército de la línea de los números. Cada matriz tiene SVD.
+> 奇异值分解 (SVD) puede dividir cualquier矩阵 en tres matrices más simples: una rotación o reflexión, una no negativa aceleración de los axes de cada eje de la posición, así como una segunda rotación o reflexión.
 
 **Type:** Build
 **Languages:** Python, Julia
