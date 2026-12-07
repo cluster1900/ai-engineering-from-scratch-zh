@@ -148,106 +148,6 @@ test('rejects constructs outside the subset', () => {
   assert.throws(() => manuals.parseDocument('# T\n\n```figure\nid: f-1\nkind: plot\ntitle: t\nclaim: c.\ncaption: c\n```\n', 'x'), /kind must be one of/);
 });
 
-test('fences close on a run of the same character at least as long as the opener (bot-hub#125)', () => {
-  // A ````text fence shows a ```figure block as text instead of parsing it.
-  const four = manuals.parseDocument('# T\n\n````text\n```figure\nid: fig-1\n```\n````\n\nAfter.\n', 'x');
-  assert.deepEqual(four.blocks.map(block => block.type), ['code', 'paragraph']);
-  assert.equal(four.blocks[0].lang, 'text');
-  assert.equal(four.blocks[0].code, '```figure\nid: fig-1\n```');
-  assert.equal(four.blocks[1].line, 9);
-  // A longer closer closes; a shorter one, or the other character, is body.
-  const longer = manuals.parseDocument('# T\n\n```bash\n~~~\n``\necho hi\n`````\n', 'x');
-  assert.deepEqual(longer.blocks.map(block => [block.type, block.code]), [['code', '~~~\n``\necho hi']]);
-  const tilde = manuals.parseDocument('# T\n\n~~~text\n```\n~~\n~~~~\n\nAfter.\n', 'x');
-  assert.deepEqual(tilde.blocks.map(block => [block.type, block.code || block.text]), [['code', '```\n~~'], ['paragraph', 'After.']]);
-  // Typed blocks still parse inside tilde and longer backtick fences.
-  const figure = manuals.parseDocument('# T\n\n~~~figure\nid: fig-1\nkind: state\ntitle: t\nclaim: c.\ncaption: c\n~~~\n', 'x');
-  assert.equal(figure.blocks[0].type, 'figure');
-  // The three-backtick fences in current manuals parse as before.
-  const three = manuals.parseDocument('# T\n\n```bash\necho hi\n```\n\nAfter.\n', 'x');
-  assert.deepEqual(three.blocks.map(block => [block.type, block.code || block.text]), [['code', 'echo hi'], ['paragraph', 'After.']]);
-});
-
-test('unclosed fences and unrecognised block lines fail fast instead of exhausting memory (bot-hub#125)', () => {
-  const cases = [
-    ['# T\n\n````text\n```figure\nid: fig-1\n```\n', /x:3: this fence is never closed \(needs a line of 4\+ "`"\)/],
-    ['# T\n\n~~~text\necho\n```\n', /x:3: this fence is never closed \(needs a line of 3\+ "~"\)/],
-    ['# T\n\n```bash extra\necho\n```\n', /x:3: unrecognised block line "```bash extra"/],
-    ['# T\n\n````bash extra\n', /x:3: unrecognised block line "````bash extra"/],
-    ['# T\n\nText.\n\n| a | b |\n', /x:5: unrecognised block line "\| a \| b \|"/],
-    ['# T\n\n## \n', /x:3: unrecognised block line "##"/],
-  ];
-  for (const [source, error] of cases) {
-    const started = process.hrtime.bigint();
-    const heap = process.memoryUsage().heapUsed;
-    assert.throws(() => manuals.parseDocument(source, 'x'), error);
-    assert.ok(process.hrtime.bigint() - started < 2000000000n, `bounded time: ${JSON.stringify(source)}`);
-    assert.ok(process.memoryUsage().heapUsed - heap < 64 * 1024 * 1024, `bounded memory: ${JSON.stringify(source)}`);
-  }
-});
-
-test('indented fence lines are paragraph text or fence body, never fences (bot-hub#125 follow-up)', () => {
-  // Fences open and close in column 0 only. 1-3 and 4+ spaces of indent are
-  // both plain text outside a fence and body inside one; the residual-EN gate
-  // (scripts/check_manual_residual_en.py) treats them the same way.
-  for (const pad of [' ', '   ', '    ', '      ']) {
-    for (const marker of ['```', '~~~', '````']) {
-      const outside = manuals.parseDocument(`# T\n\n${pad}${marker}bash\necho hi\n${pad}${marker}\n\nAfter.\n`, 'x');
-      assert.deepEqual(outside.blocks.map(block => [block.type, block.text]),
-        [['paragraph', `${marker}bash echo hi ${marker}`], ['paragraph', 'After.']], JSON.stringify([pad, marker]));
-      const inside = manuals.parseDocument(`# T\n\n${marker}text\n${pad}${marker}\nx\n${marker}\n`, 'x');
-      assert.deepEqual(inside.blocks.map(block => [block.type, block.code]), [['code', `${pad}${marker}\nx`]], JSON.stringify([pad, marker]));
-    }
-  }
-  // An indented "~~~bash extra" is paragraph text too; only column 0 is rejected.
-  const indented = manuals.parseDocument('# T\n\n  ~~~bash extra\n', 'x');
-  assert.deepEqual(indented.blocks.map(block => [block.type, block.text]), [['paragraph', '~~~bash extra']]);
-});
-
-test('a tilde fence with extra text after the info word, or a stray table row, is rejected with file:line (bot-hub#125 follow-up)', () => {
-  assert.throws(() => manuals.parseDocument('# T\n\n~~~bash extra\necho\n~~~\n', 'x'), /x:3: unrecognised block line "~~~bash extra"/);
-  assert.throws(() => manuals.parseDocument('# T\n\n~~~~text more\n', 'x'), /x:3: unrecognised block line "~~~~text more"/);
-  assert.throws(() => manuals.parseDocument('# T\n\n| h |\n|---|\n| r |\n\n| r2 |\n', 'x'), /x:7: unrecognised block line "\| r2 \|"/);
-  const table = manuals.parseDocument('# T\n\n| h | x |\n|---|---|\n| r | y |\n', 'x');
-  assert.deepEqual(table.blocks.map(block => [block.type, block.rows]), [['table', [['r', 'y']]]]);
-});
-
-test('TABLE_RULE delimiters with optional leading | parse as tables (bot-hub#125 follow-up review)', () => {
-  // Mirrors build-manuals.js TABLE_RULE: leading | on the delimiter is optional.
-  // The residual-EN gate (scripts/check_manual_residual_en.py) must accept the
-  // same forms; BuilderBlockParityTests pins both sides.
-  for (const [source, rows] of [
-    ['# T\n\n| 字段 | 含义 |\n---|---\n| name | 名称 |\n', [['name', '名称']]],
-    ['# T\n\n| h |\n:---:\n| r |\n', [['r']]],
-    ['# T\n\n| h |\n---\n| r |\n', [['r']]],
-    ['# T\n\n| h | x |\n --- | --- \n| r | y |\n', [['r', 'y']]],
-  ]) {
-    const doc = manuals.parseDocument(source, 'x');
-    assert.deepEqual(doc.blocks.map(block => [block.type, block.rows]), [['table', rows]], source);
-  }
-  // A body row without a leading | ends the table; the line is a paragraph.
-  const ended = manuals.parseDocument('# T\n\n| h | x |\n|---|---|\nr | y\n', 'x');
-  assert.deepEqual(ended.blocks.map(block => [block.type, block.rows || block.text]),
-    [['table', []], ['paragraph', 'r | y']]);
-  // Table ends at a heading after a blank line.
-  const heading = manuals.parseDocument('# T\n\n| h | x |\n|---|---|\n| r | y |\n\n## Next\n', 'x');
-  assert.deepEqual(heading.blocks.map(block => block.type), ['table', 'heading']);
-  // Fail-open: a bare TABLE_RULE after an open table ends it; the next
-  // "|...|" is unrecognised (bot-hub#125 r3). Same three shapes as the gate.
-  assert.throws(
-    () => manuals.parseDocument('# T\n\n| a | b |\n|---|---|\n| 1 | 2 |\n---|---\n| 3 | 4 |\n', 'x'),
-    /x:7: unrecognised block line "\| 3 \| 4 \|"/,
-  );
-  assert.throws(
-    () => manuals.parseDocument('# T\n\n| a | b |\n|---|---|\n---|---\n| 3 | 4 |\n', 'x'),
-    /x:6: unrecognised block line "\| 3 \| 4 \|"/,
-  );
-  assert.throws(
-    () => manuals.parseDocument('# T\n\n| a | b |\n|---|---|\n:---:\n| 3 | 4 |\n', 'x'),
-    /x:6: unrecognised block line "\| 3 \| 4 \|"/,
-  );
-});
-
 test('inline markup escapes HTML and records cross references with their location', () => {
   const acc = manuals.newInline();
   const html = manuals.inlineHtml('**a** <b> `x < y` {{spec §2}} [s](#s-1-1)', 'doc.md:4', acc);
@@ -276,17 +176,17 @@ test('figure captions drop the closing source sentence in the reader view', () =
   assert.equal(manuals.readerCaption('Read it. From the second request onward, the cache serves the prefix.'), 'Read it. From the second request onward, the cache serves the prefix.');
 });
 
-test('evidence is linked to the repository, never printed', { skip: !fs.existsSync(path.join(__dirname, '..', 'manuals', 'sglang-101')) && 'zh: sglang-101 fixture manual not ported yet' }, () => {
+test('evidence is linked to the repository, never printed', () => {
   const manual = manuals.loadManual(path.join(__dirname, '..', 'manuals', 'sglang-101'));
   const html = manuals.printPage(manual);
   const listing = html.match(/<figure class="m-listing">[\s\S]*?<\/figure>/)[0];
-  assert.match(listing, /<a class="m-evidence" href="https:\/\/github\.com\/cluster1900\/ai-engineering-from-scratch-zh\/blob\/[0-9a-f]{40}\/manuals\/sglang-101\/capture\/[^"]+" target="_blank" rel="noopener">Full log<\/a>/);
+  assert.match(listing, /<a class="m-evidence" href="https:\/\/github\.com\/(?:rohitg00|cluster1900)\/ai-engineering-from-scratch(?:-zh)?\/blob\/[0-9a-f]{40}\/manuals\/sglang-101\/capture\/[^"]+" target="_blank" rel="noopener">Full log<\/a>/);
   assert.doesNotMatch(listing.replace(/href="[^"]*"/g, ''), /capture\//);
   assert.match(html, /<a class="m-evidence" href="[^"]+\/summary\/l4\.json"[^>]*>Raw runs<\/a>/);
   assert.match(html, /<a class="m-evidence" href="[^"]+\/summary\/l4-throttled\.json"[^>]*>Raw runs<\/a>/);
   assert.match(html, /<td>plain-48-s2<\/td>/);
   assert.match(html, /<td>true-on-policy<\/td><td>see the section<\/td><td>1<\/td><td>none, the job stopped before its first rollout<\/td>/);
-  for (const [, kind, rel] of html.matchAll(/github\.com\/cluster1900\/ai-engineering-from-scratch-zh\/(blob|tree)\/main\/([^"]+)"/g)) {
+  for (const [, kind, rel] of html.matchAll(/github\.com\/(?:rohitg00|cluster1900)\/ai-engineering-from-scratch(?:-zh)?\/(blob|tree)\/main\/([^"]+)"/g)) {
     const full = path.join(__dirname, '..', rel);
     assert.ok(fs.existsSync(full), rel);
     assert.equal(fs.statSync(full).isDirectory(), kind === 'tree', rel);
@@ -297,73 +197,6 @@ test('evidence is linked to the repository, never printed', { skip: !fs.existsSy
   assert.match(manuals.evidenceUrl(path.join(__dirname, '..', 'manuals', 'sglang-101', 'capture', 'gpu'), 'doc.md:1'), /\/tree\/(?:[0-9a-f]{40}|main)\/manuals\/sglang-101\/capture\/gpu$/);
 });
 
-function htmlFiles(dir) {
-  const names = fs.readdirSync(dir, { recursive: true }).filter(name => String(name).endsWith('.html'));
-  return names.map(name => fs.readFileSync(path.join(dir, name), 'utf8')).join('\n');
-}
-
-function researchAnchorTexts(html) {
-  const texts = [];
-  const tag = /<a\b([^>]*)>([\s\S]*?)<\/a>/gi;
-  let match;
-  while ((match = tag.exec(html))) {
-    const href = /\bhref="([^"]*)"/.exec(match[1]);
-    if (!href || !/\/manuals\/[^/]+\/research(?:\/|$)/.test(href[1].replace(/&amp;/g, '&'))) continue;
-    texts.push(match[2].replace(/<[^>]+>/g, ''));
-  }
-  return texts;
-}
-
-test('rendered links into research/ are labeled as English originals', () => {
-  const loaded = manuals.loadAll();
-  const webDir = tempDir('manuals-research-web-');
-  const printDir = tempDir('manuals-research-print-');
-  manuals.writeWeb(loaded, webDir);
-  manuals.writePrint(loaded, printDir);
-  const webLinks = researchAnchorTexts(htmlFiles(webDir));
-  const printLinks = researchAnchorTexts(htmlFiles(printDir));
-  // a2a-101: 24 web / 12 print; docker-sandboxes-101 (bot-hub#90): 36 web / 18 print.
-  assert.equal(webLinks.length, 60);
-  assert.equal(printLinks.length, 30);
-  for (const text of webLinks) assert.ok(text.endsWith(manuals.RESEARCH_LINK_LABEL), text);
-  for (const text of printLinks) assert.ok(text.endsWith(manuals.RESEARCH_LINK_LABEL), text);
-});
-
-test('an unlabeled markdown link into research/ fails the build', () => {
-  const front = '# How to read this manual\n\n> This manual maps one protocol at one version.\n\nSee [仓库中](manuals/a2a-101/research/sources).\n\n```parts\n```\n\n```palette\n```\n\nSources: manual.json\n';
-  assert.throws(() => manuals.loadManual(fixture({ 'front.md': front }).dir), /research link must end with/);
-  const labeled = front.replace('[仓库中]', '[仓库中（英文原文）]');
-  assert.doesNotThrow(() => manuals.loadManual(fixture({ 'front.md': labeled }).dir));
-});
-
-test('an unlabeled relative research link in a section fails the build', () => {
-  const intro = SECTION.replace(
-    'Your test needs a manual.',
-    'See [x](../research/brief-spec.md). Your test needs a manual.',
-  );
-  assert.throws(
-    () => manuals.loadManual(fixture({ 'sections/1-1-intro.md': intro }).dir),
-    /research link must end with/,
-  );
-});
-
-test('a listing whose source is under research/ labels the full-log link', () => {
-  const { dir } = fixture({
-    'sections/1-1-intro.md': SECTION.replace('source: capture/out/task.json', 'source: research/sources/spec.md'),
-  });
-  manuals.loadManual(dir);
-  assert.ok(manuals.isResearchPath('research/sources/spec.md'));
-  assert.ok(manuals.isResearchPath('manuals/a2a-101/research/tck-summary.txt'));
-  assert.ok(manuals.isResearchPath('manuals/a2a-101/sections/../research/brief-spec.md'));
-  assert.ok(manuals.isResearchPath('sections/../research/x'));
-  assert.ok(manuals.isResearchPath('../research/brief-spec.md'));
-  assert.ok(manuals.isResearchPath('manuals\\a2a-101\\research\\brief-spec.md'));
-  assert.ok(manuals.isResearchPath('sections\\..\\research\\brief-spec.md'));
-  assert.ok(!manuals.isResearchPath('manuals/a2a-101/capture/out/task.json'));
-  const html = manuals.printPage(manuals.loadManual(path.join(__dirname, '..', 'manuals', 'a2a-101')));
-  assert.match(html, /<a class="m-evidence"[^>]*>Full log（英文原文）<\/a>/);
-});
-
 test('numbers figures per part and renders the print edition', () => {
   const { dir } = fixture();
   const manual = manuals.loadManual(dir);
@@ -372,7 +205,11 @@ test('numbers figures per part and renders the print edition', () => {
   assert.match(html, /Fig\. 1\.1/);
   assert.match(html, /href="#fig-1-1">1\.1<\/a>/);
   assert.match(html, /string-set: mtitle content\(text\)/);
-  assert.match(html, /<span class="m-tok-key">&quot;kind&quot;<\/span>/);
+  const listing = html.match(/<figure class="m-listing"><div class="cb" data-kind="code" data-lang="json">[\s\S]*?<\/figure>/);
+  assert.ok(listing, 'a json listing renders as a code block inside its figure');
+  assert.match(listing[0], /<span class="m-listing-title">/);
+  assert.match(listing[0].replace(/<[^>]+>/g, ''), /"kind"/);
+  assert.doesNotMatch(listing[0], /data-code=/);
   assert.doesNotMatch(html, /class="m-(sources|listing-src|cite)"|>Sources:</);
   assert.doesNotMatch(html, /<span[^>]*>capture\/out\/task\.json/);
 });
@@ -446,11 +283,6 @@ test('audit enforces section shape', () => {
   const shapeless = SECTION.replace('When you finish this section, you can render one and check it.', 'It renders.').replace(/```takeaways[\s\S]*?```\n/, '').replace(/\nSources:.*\n$/, '\n');
   const found = rules(fixture({ 'sections/1-1-intro.md': shapeless }).dir);
   for (const rule of ['outcome', 'takeaways', 'sources']) assert.ok(found.has(rule), `expected ${rule}`);
-});
-
-test('audit accepts the zh outcome phrase', () => {
-  const zh = SECTION.replace('When you finish this section, you can render one and check it.', '读完本节后，你能渲染一份手册并检查它。');
-  assert.ok(!rules(fixture({ 'sections/1-1-intro.md': zh }).dir).has('outcome'));
 });
 
 test('figure lint catches small, overlapping, spilling, crossed, and off-palette text', () => {
@@ -641,7 +473,7 @@ test('print and web editions carry the author, license, and colophon', () => {
   assert.match(page, /<footer class="site-footer">/);
 });
 
-test('capture links in prose are pinned evidence links and reference tables print no capture file names', { skip: !fs.existsSync(path.join(__dirname, '..', 'manuals', 'reverse-engineering-101')) && 'zh: reverse-engineering-101 fixture manual not ported yet' }, () => {
+test('capture links in prose are pinned evidence links and reference tables print no capture file names', () => {
   const acc = manuals.newInline();
   const html = manuals.inlineHtml('See [output](manuals/reverse-engineering-101/capture/out/01-doctor-ghidra.json).', 'doc.md:1', acc);
   assert.match(html, /href="https:\/\/github\.com\/[^/]+\/[^/]+\/blob\/(?:[0-9a-f]{40}|main)\/manuals\/reverse-engineering-101\/capture\/out\/01-doctor-ghidra\.json" target="_blank" rel="noopener">output<\/a>/);
@@ -649,3 +481,176 @@ test('capture links in prose are pinned evidence links and reference tables prin
   assert.doesNotMatch(table, /Capture file/);
   assert.doesNotMatch(table, /\|\s*`\d\d-[^`]*\.json`\s*\|/);
 });
+
+test('fences close on a run of the same character at least as long as the opener (bot-hub#125)', () => {
+  // A ````text fence shows a ```figure block as text instead of parsing it.
+  const four = manuals.parseDocument('# T\n\n````text\n```figure\nid: fig-1\n```\n````\n\nAfter.\n', 'x');
+  assert.deepEqual(four.blocks.map(block => block.type), ['code', 'paragraph']);
+  assert.equal(four.blocks[0].lang, 'text');
+  assert.equal(four.blocks[0].code, '```figure\nid: fig-1\n```');
+  assert.equal(four.blocks[1].line, 9);
+  // A longer closer closes; a shorter one, or the other character, is body.
+  const longer = manuals.parseDocument('# T\n\n```bash\n~~~\n``\necho hi\n`````\n', 'x');
+  assert.deepEqual(longer.blocks.map(block => [block.type, block.code]), [['code', '~~~\n``\necho hi']]);
+  const tilde = manuals.parseDocument('# T\n\n~~~text\n```\n~~\n~~~~\n\nAfter.\n', 'x');
+  assert.deepEqual(tilde.blocks.map(block => [block.type, block.code || block.text]), [['code', '```\n~~'], ['paragraph', 'After.']]);
+  // Typed blocks still parse inside tilde and longer backtick fences.
+  const figure = manuals.parseDocument('# T\n\n~~~figure\nid: fig-1\nkind: state\ntitle: t\nclaim: c.\ncaption: c\n~~~\n', 'x');
+  assert.equal(figure.blocks[0].type, 'figure');
+  // The three-backtick fences in current manuals parse as before.
+  const three = manuals.parseDocument('# T\n\n```bash\necho hi\n```\n\nAfter.\n', 'x');
+  assert.deepEqual(three.blocks.map(block => [block.type, block.code || block.text]), [['code', 'echo hi'], ['paragraph', 'After.']]);
+});
+
+test('unclosed fences and unrecognised block lines fail fast instead of exhausting memory (bot-hub#125)', () => {
+  const cases = [
+    ['# T\n\n````text\n```figure\nid: fig-1\n```\n', /x:3: this fence is never closed \(needs a line of 4\+ "`"\)/],
+    ['# T\n\n~~~text\necho\n```\n', /x:3: this fence is never closed \(needs a line of 3\+ "~"\)/],
+    ['# T\n\n```bash extra\necho\n```\n', /x:3: unrecognised block line "```bash extra"/],
+    ['# T\n\n````bash extra\n', /x:3: unrecognised block line "````bash extra"/],
+    ['# T\n\nText.\n\n| a | b |\n', /x:5: unrecognised block line "\| a \| b \|"/],
+    ['# T\n\n## \n', /x:3: unrecognised block line "##"/],
+  ];
+  for (const [source, error] of cases) {
+    const started = process.hrtime.bigint();
+    const heap = process.memoryUsage().heapUsed;
+    assert.throws(() => manuals.parseDocument(source, 'x'), error);
+    assert.ok(process.hrtime.bigint() - started < 2000000000n, `bounded time: ${JSON.stringify(source)}`);
+    assert.ok(process.memoryUsage().heapUsed - heap < 64 * 1024 * 1024, `bounded memory: ${JSON.stringify(source)}`);
+  }
+});
+
+test('indented fence lines are paragraph text or fence body, never fences (bot-hub#125 follow-up)', () => {
+  // Fences open and close in column 0 only. 1-3 and 4+ spaces of indent are
+  // both plain text outside a fence and body inside one; the residual-EN gate
+  // (scripts/check_manual_residual_en.py) treats them the same way.
+  for (const pad of [' ', '   ', '    ', '      ']) {
+    for (const marker of ['```', '~~~', '````']) {
+      const outside = manuals.parseDocument(`# T\n\n${pad}${marker}bash\necho hi\n${pad}${marker}\n\nAfter.\n`, 'x');
+      assert.deepEqual(outside.blocks.map(block => [block.type, block.text]),
+        [['paragraph', `${marker}bash echo hi ${marker}`], ['paragraph', 'After.']], JSON.stringify([pad, marker]));
+      const inside = manuals.parseDocument(`# T\n\n${marker}text\n${pad}${marker}\nx\n${marker}\n`, 'x');
+      assert.deepEqual(inside.blocks.map(block => [block.type, block.code]), [['code', `${pad}${marker}\nx`]], JSON.stringify([pad, marker]));
+    }
+  }
+  // An indented "~~~bash extra" is paragraph text too; only column 0 is rejected.
+  const indented = manuals.parseDocument('# T\n\n  ~~~bash extra\n', 'x');
+  assert.deepEqual(indented.blocks.map(block => [block.type, block.text]), [['paragraph', '~~~bash extra']]);
+});
+
+test('a tilde fence with extra text after the info word, or a stray table row, is rejected with file:line (bot-hub#125 follow-up)', () => {
+  assert.throws(() => manuals.parseDocument('# T\n\n~~~bash extra\necho\n~~~\n', 'x'), /x:3: unrecognised block line "~~~bash extra"/);
+  assert.throws(() => manuals.parseDocument('# T\n\n~~~~text more\n', 'x'), /x:3: unrecognised block line "~~~~text more"/);
+  assert.throws(() => manuals.parseDocument('# T\n\n| h |\n|---|\n| r |\n\n| r2 |\n', 'x'), /x:7: unrecognised block line "\| r2 \|"/);
+  const table = manuals.parseDocument('# T\n\n| h | x |\n|---|---|\n| r | y |\n', 'x');
+  assert.deepEqual(table.blocks.map(block => [block.type, block.rows]), [['table', [['r', 'y']]]]);
+});
+
+test('TABLE_RULE delimiters with optional leading | parse as tables (bot-hub#125 follow-up review)', () => {
+  // Mirrors build-manuals.js TABLE_RULE: leading | on the delimiter is optional.
+  // The residual-EN gate (scripts/check_manual_residual_en.py) must accept the
+  // same forms; BuilderBlockParityTests pins both sides.
+  for (const [source, rows] of [
+    ['# T\n\n| 字段 | 含义 |\n---|---\n| name | 名称 |\n', [['name', '名称']]],
+    ['# T\n\n| h |\n:---:\n| r |\n', [['r']]],
+    ['# T\n\n| h |\n---\n| r |\n', [['r']]],
+    ['# T\n\n| h | x |\n --- | --- \n| r | y |\n', [['r', 'y']]],
+  ]) {
+    const doc = manuals.parseDocument(source, 'x');
+    assert.deepEqual(doc.blocks.map(block => [block.type, block.rows]), [['table', rows]], source);
+  }
+  // A body row without a leading | ends the table; the line is a paragraph.
+  const ended = manuals.parseDocument('# T\n\n| h | x |\n|---|---|\nr | y\n', 'x');
+  assert.deepEqual(ended.blocks.map(block => [block.type, block.rows || block.text]),
+    [['table', []], ['paragraph', 'r | y']]);
+  // Table ends at a heading after a blank line.
+  const heading = manuals.parseDocument('# T\n\n| h | x |\n|---|---|\n| r | y |\n\n## Next\n', 'x');
+  assert.deepEqual(heading.blocks.map(block => block.type), ['table', 'heading']);
+  // Fail-open: a bare TABLE_RULE after an open table ends it; the next
+  // "|...|" is unrecognised (bot-hub#125 r3). Same three shapes as the gate.
+  assert.throws(
+    () => manuals.parseDocument('# T\n\n| a | b |\n|---|---|\n| 1 | 2 |\n---|---\n| 3 | 4 |\n', 'x'),
+    /x:7: unrecognised block line "\| 3 \| 4 \|"/,
+  );
+  assert.throws(
+    () => manuals.parseDocument('# T\n\n| a | b |\n|---|---|\n---|---\n| 3 | 4 |\n', 'x'),
+    /x:6: unrecognised block line "\| 3 \| 4 \|"/,
+  );
+  assert.throws(
+    () => manuals.parseDocument('# T\n\n| a | b |\n|---|---|\n:---:\n| 3 | 4 |\n', 'x'),
+    /x:6: unrecognised block line "\| 3 \| 4 \|"/,
+  );
+});
+
+function htmlFiles(dir) {
+  const names = fs.readdirSync(dir, { recursive: true }).filter(name => String(name).endsWith('.html'));
+  return names.map(name => fs.readFileSync(path.join(dir, name), 'utf8')).join('\n');
+}
+
+function researchAnchorTexts(html) {
+  const texts = [];
+  const tag = /<a\b([^>]*)>([\s\S]*?)<\/a>/gi;
+  let match;
+  while ((match = tag.exec(html))) {
+    const href = /\bhref="([^"]*)"/.exec(match[1]);
+    if (!href || !/\/manuals\/[^/]+\/research(?:\/|$)/.test(href[1].replace(/&amp;/g, '&'))) continue;
+    texts.push(match[2].replace(/<[^>]+>/g, ''));
+  }
+  return texts;
+}
+
+test('rendered links into research/ are labeled as English originals', () => {
+  const loaded = manuals.loadAll();
+  const webDir = tempDir('manuals-research-web-');
+  const printDir = tempDir('manuals-research-print-');
+  manuals.writeWeb(loaded, webDir);
+  manuals.writePrint(loaded, printDir);
+  const webLinks = researchAnchorTexts(htmlFiles(webDir));
+  const printLinks = researchAnchorTexts(htmlFiles(printDir));
+  // a2a-101: 24 web / 12 print; docker-sandboxes-101 (bot-hub#90): 36 web / 18 print.
+  assert.equal(webLinks.length, 60);
+  assert.equal(printLinks.length, 30);
+  for (const text of webLinks) assert.ok(text.endsWith(manuals.RESEARCH_LINK_LABEL), text);
+  for (const text of printLinks) assert.ok(text.endsWith(manuals.RESEARCH_LINK_LABEL), text);
+});
+
+test('an unlabeled markdown link into research/ fails the build', () => {
+  const front = '# How to read this manual\n\n> This manual maps one protocol at one version.\n\nSee [仓库中](manuals/a2a-101/research/sources).\n\n```parts\n```\n\n```palette\n```\n\nSources: manual.json\n';
+  assert.throws(() => manuals.loadManual(fixture({ 'front.md': front }).dir), /research link must end with/);
+  const labeled = front.replace('[仓库中]', '[仓库中（英文原文）]');
+  assert.doesNotThrow(() => manuals.loadManual(fixture({ 'front.md': labeled }).dir));
+});
+
+test('an unlabeled relative research link in a section fails the build', () => {
+  const intro = SECTION.replace(
+    'Your test needs a manual.',
+    'See [x](../research/brief-spec.md). Your test needs a manual.',
+  );
+  assert.throws(
+    () => manuals.loadManual(fixture({ 'sections/1-1-intro.md': intro }).dir),
+    /research link must end with/,
+  );
+});
+
+test('a listing whose source is under research/ labels the full-log link', () => {
+  const { dir } = fixture({
+    'sections/1-1-intro.md': SECTION.replace('source: capture/out/task.json', 'source: research/sources/spec.md'),
+  });
+  manuals.loadManual(dir);
+  assert.ok(manuals.isResearchPath('research/sources/spec.md'));
+  assert.ok(manuals.isResearchPath('manuals/a2a-101/research/tck-summary.txt'));
+  assert.ok(manuals.isResearchPath('manuals/a2a-101/sections/../research/brief-spec.md'));
+  assert.ok(manuals.isResearchPath('sections/../research/x'));
+  assert.ok(manuals.isResearchPath('../research/brief-spec.md'));
+  assert.ok(manuals.isResearchPath('manuals\\a2a-101\\research\\brief-spec.md'));
+  assert.ok(manuals.isResearchPath('sections\\..\\research\\brief-spec.md'));
+  assert.ok(!manuals.isResearchPath('manuals/a2a-101/capture/out/task.json'));
+  const html = manuals.printPage(manuals.loadManual(path.join(__dirname, '..', 'manuals', 'a2a-101')));
+  assert.match(html, /<a class="m-evidence"[^>]*>Full log（英文原文）<\/a>/);
+});
+
+test('audit accepts the zh outcome phrase', () => {
+  const zh = SECTION.replace('When you finish this section, you can render one and check it.', '读完本节后，你能渲染一份手册并检查它。');
+  assert.ok(!rules(fixture({ 'sections/1-1-intro.md': zh }).dir).has('outcome'));
+});
+

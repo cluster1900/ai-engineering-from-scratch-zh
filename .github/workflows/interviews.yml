@@ -49,10 +49,6 @@ jobs:
         env:
           BASE_REF: ${{ github.base_ref }}
         run: |
-          if ! git cat-file -e "origin/${BASE_REF}:interviews/README.md" 2>/dev/null; then
-            echo "initial interviews bank import: generated READMEs allowed"
-            exit 0
-          fi
           changed=$(git diff --name-only "origin/${BASE_REF}...HEAD" | grep -E '^interviews/(README\.md|scenarios/README\.md|questions/[^/]+/README\.md)$' || true)
           if [ -n "$changed" ]; then
             echo "These files are generated on main after each merge. Restore them with git checkout origin/${BASE_REF} -- <file>:"
@@ -65,6 +61,10 @@ jobs:
         run: node --test scripts/interviews/test_validate.js
       - name: The generator drafts, repairs or drops each item, with the model mocked
         run: node --test scripts/interviews/test_generate.js
+      - name: Pages, folded answers, routes and discovery
+        run: node --test site/test_interviews.js
+      - name: No answer shows outside a folded answer, same bytes twice
+        run: node site/build-interviews.js --check
 
   readmes:
     name: generated READMEs (main only)
