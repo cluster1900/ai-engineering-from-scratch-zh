@@ -3,7 +3,7 @@
 > ASR  pregunta  dicen qué?  reconocimiento de altavoces  pregunta  es quién dice? forma matemática se ve igual, es decir, Embedding plus Cosine, pero cada decisión de producción depende de un solo número EER
 
 **类型：**Construir
-**语言：**Python
+**语言：**Python, Tipo de escritura
 **先修要求：**Fase 6 · 02 (espectrogramas y mel), Fase 5 · 22 (modelos de incorporación)
 **时间：**- 45 minutos
 

@@ -3,7 +3,7 @@
 > Las formas de onda son la señal bruta. Los espectrogramas son la forma de expresión. Las características del mel son adecuadas a la forma de ML. Cada moderno ASR y TTS del oleoducto han pasado por esta escala, y el primer paso es entender la muestreo y Fourier.
 
 **类型：**El aprendizaje
-**语言：**Python
+**语言：**Python, Tipo de escritura
 **前置要求：**Fase 1 · 06 (Vectores y Matrices), Fase 1 · 14 (概率分布)
 **时间：**- 45 minutos
 

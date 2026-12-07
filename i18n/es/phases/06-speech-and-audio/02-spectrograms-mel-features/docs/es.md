@@ -3,7 +3,7 @@
 > El gráfico de frecuencias de los números de los medios es el gráfico de frecuencias de los medios de comunicación más comúnmente utilizado en el modelo de voz y de audio, aunque también hay una parte del modelo directamente del aprendizaje de las ondas primitivas, por lo que el extremo anterior debe ser compatible con el modelo de los medios de comunicación.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 01 (Audio Fundamentals)
 **Time:** ~45 分钟
 

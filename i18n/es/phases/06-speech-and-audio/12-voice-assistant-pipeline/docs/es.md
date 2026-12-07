@@ -3,7 +3,7 @@
 > Colocar todo el contenido de las lecciones 01-11 en conjunto. Construir un asistente de voz que escuche, reflexione, responda. En 2026, ya es un problema de ingeniería maduro, no un problema de investigación, pero los detalles de integración determinan si realmente puede salir a la línea.
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求:**Fase 6 · 04, 05, 06, 07, 11; Fase 11 · 09 (Llamamiento a la función); Fase 14 · 01 (Luz de agente)
 **Time:** ~120 分钟
 

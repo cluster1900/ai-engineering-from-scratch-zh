@@ -3,7 +3,7 @@
 > ASR 将语音反转为文本; TTS 将文本反转为语音──2026 年的技术分为三部分:text → Token → mel,mel → waveform── cada parte tiene un modelo de memoria que se ejecuta en el ordenador de ordenador de ordenador.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求:**Fase 6 · 02 (espectrogramas y mel), Fase 5 · 09 (seq2seq), Fase 7 · 05 (transformador completo)
 **Time:** ~75 minutes
 

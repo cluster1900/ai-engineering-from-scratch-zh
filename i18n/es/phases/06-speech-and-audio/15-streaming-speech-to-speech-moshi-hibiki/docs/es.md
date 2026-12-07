@@ -3,7 +3,7 @@
 > 2024-2026 años redefinió el lenguaje AI。Moshi  publicó un único modelo, puede realizarse con 200 ms de retraso simultáneamente escuchando y diciendo。Hibiki 逐块完成 speech-to-speech 翻译。 ambos abandonaron ASR → LLM → TTS pipeline, y se dirigieron a la estructura completa unificada basada en el código de Mimi Token。 este es el nuevo diseño de referencia。
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 13 (Neural Audio Codecs), Phase 6 · 11 (Real-Time Audio), Phase 7 · 05 (Full Transformer)
 **Time:** ~75 分钟
 

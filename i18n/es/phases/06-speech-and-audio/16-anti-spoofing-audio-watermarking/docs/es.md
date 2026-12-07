@@ -3,7 +3,7 @@
 > La velocidad de la línea de clonación de voz ha superado rápidamente los medios de defensa. El sistema de producción de nivel de voz de 2026 necesita dos cosas: un que haga un verdadero idioma y un falso idioma de clase de detector (AASIST, RawNet2), y un que pueda ser comprimido y editado (AudioSeal) (B) (B) (B) (B) (B) (B) (B) (B) (B) (B) (B) (B) (B) (B) (B) (B) (B) (C) (B) (B) (B) (B) (C) (B) (B) (B) (B) (B) (B) (B) (C) (B) (B) (B) (C) (B) (B) (B) (C) (B) (B) (C) (B) (C) (B) (C) (B) (C) (C) (B) (C) (C) (C) (C) (C) (C) (C) (C) (C) (C) (C) (C) (C) (C) (C) (C) (D) (C) (C) (C) (C) (C) (D) (C) (C) (D) (C) (D) (C) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D)
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Fase 6 · 06 (Reconocimiento de altavoces), Fase 6 · 08 (Cloning de voz)
 **Time:** ~75 minutes
 
