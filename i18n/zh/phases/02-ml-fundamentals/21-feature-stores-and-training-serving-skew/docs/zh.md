@@ -3,7 +3,7 @@
 > 一个特征只有一个定义,但有两个读取方法. 训练读取每个标签时刻的历史价值,在线服务读取最新价值.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 2，第 08 课（特征工程）、第 13 课（机器学习流水线）、第 15 课（时间序列）和第 19 课（机器学习系统设计）
 **Time:** ~100 分钟
 
