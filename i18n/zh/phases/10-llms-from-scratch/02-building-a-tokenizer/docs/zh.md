@@ -211,10 +211,10 @@ def pre_tokenize(text):
 
 ```python
 print(pre_tokenize("Hello, world! Don't stop."))
-# [' Hello', ',', ' world', '!', " Don", "'t", ' stop', '.']
+# ['Hello', ',', ' world', '!', ' Don', "'t", ' stop', '.']
 ```
 
-前导空格会附在词上. 合约会在使徒处分开. 点会成为自己的部分.
+前导空格会附在紧随后的词上.`Hello`△合约会在使徒处分开―― 定会成为自己的部分――BPE 永远不会跨越这些边界合并代币――
 
 ### 步骤3: 字节序列上的 BPE
 
