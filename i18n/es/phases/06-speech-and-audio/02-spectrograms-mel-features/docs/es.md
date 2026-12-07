@@ -1,6 +1,6 @@
 # Espectogramas, Escala de Mel y características de la frecuencia
 
-> Las redes neuronales no están muy adaptadas a la forma de onda en bruto. Ellos consumen espectrogramas. Ellos consumen mel espectrogramas.
+> El gráfico de frecuencias de los números de los medios es el gráfico de frecuencias de los medios de comunicación más comúnmente utilizado en el modelo de voz y de audio, aunque también hay una parte del modelo directamente del aprendizaje de las ondas primitivas, por lo que el extremo anterior debe ser compatible con el modelo de los medios de comunicación.
 
 **Type:** Build
 **Languages:** Python
