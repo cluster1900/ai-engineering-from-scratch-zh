@@ -25,9 +25,9 @@
 
 对于每个序列,KV缓存是`num_layers × 2 × num_heads × head_dim × seq_len × bytes_per_element`△对于8192个代币的Llama 3.3 70B,在BF16下每个序列中约为1.25GB──如果你为每一个请求预留8192个插槽,但平均要求只使用1500个代币,那么你会浪费约82%的预留HBM──经典批量会支付这个部分的浪费──
 
-页面注意力 借鉴了OS虚拟内存的思想――KV缓存不是按序列连续存储的――它以固定大小的块 分配(默认16个代币) ・每个序列有一个区块表,将其逻辑代币位置映射到物理区块ID――当一个序列超过分配的区块时,会再添加一个区块――当它结束时,它的区块会返回池――
+借鉴了OS虚拟内存的思想――KV缓存不是按序列连续存储的――它以固定大小的块 分配(在vLLM v0.34.0 中默认为64个代币;使用ROCm`ROCM_ATTN`后端时为16个代币) ・每一个序列有一个区块表,将其逻辑代币位置映射到物理区块ID. 当一个序列超过分配的区块时,将再次添加一个区块.
 
-碎片化从6080% (经典方式) 下降到4% 以下(PagedAttention) ――你不会通过某种旗 启动PagedAttention,它是vLLM 提供的唯一分配器──可调控是`--gpu-memory-utilization`预留多少HBM.
+碎片化从6080% (经典方式) 下降到4% 以下(PagedAttention) ――你不会通过某种旗 启动PagedAttention,它是vLLM 提供的唯一分配器──可调控是`--gpu-memory-utilization`设置为0.5 将整个实例限制在半张卡的显存储内. 在vLLM v0.34.0 中,启用可扩展的KV缓存 ((CUDA 和 ROCm 上默认开启,根据实验可用于存储来估计容量) 显而默认为1.0,而在旧版本基于预测容量计算模式下默认为0.92;常规扩展缓存场景保持不设置.`--kv-cache-memory-bytes`时,vLLM 会按该字节数分配KV缓存并忽略`--gpu-memory-utilization`现在,0.5 不再将例限于半张卡内.
 
 ### 循环层面的连续批量
 
@@ -126,7 +126,7 @@ tensor-parallel
 | ITL | “inter-token latency” | 连续 decode tokens 之间的时间；由 batch size 主导 |
 | Goodput | “满足 SLO 的 throughput” | 仍命中 TTFT 和 ITL targets 的 requests/sec（Phase 17 · 08 将其报告为 requests 的占比） |
 | V1 scheduler | “new scheduler” | vLLM 的 2026 scheduler；N-gram spec decode 是与 chunked-prefill 兼容的路径 |
-| `--gpu-memory-utilization` | “memory knob” | 在 weights 和 activations 之后为 KV blocks 预留的 HBM 比例 |
+| `--gpu-memory-utilization` | “memory knob” | 单个实例总共可使用的 HBM 比例；KV blocks 获得加载权重与激活值后的剩余份额；设置 `--kv-cache-memory-bytes` 时忽略此参数 |
 
 ## 延伸阅读
 - [vLLM documentation — Speculative Decoding](https://docs.vllm.ai/en/latest/features/spec_decode/) 关于零碎预填和猜测解码的官方来源
