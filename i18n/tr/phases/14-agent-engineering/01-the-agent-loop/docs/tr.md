@@ -1,6 +1,6 @@
 # Ajan Loop: Gözlem, Düşünme, Yapar
 
-> 2026 yılının her bir ajanı  Claude Code、Cursor、Devin、Operator  都是 2022 yılının ReAct döngüsünün bir çeşit değişikliği。Düşünme işaretleri 会与工具通告和观察交错出现,直到触发停止条件──在接触任何框架 之前,先彻底掌握这个循环──
+> Agent Loop, her AI Ajanı'nın işleyişinin temel döngüsüdür: Model Read=Present=online, decide=on next step,调用=online, observe=online,并不断重复直至触发停止条件――2026 yılının her Ajanı (closed=Claude Code=Cursor=Devin=Operator) her biri 2022 yılının ReAct döngüsünün değişikliği olacaktır.
 
 **类型：**Yapım
 **语言：**Python (stdlib)

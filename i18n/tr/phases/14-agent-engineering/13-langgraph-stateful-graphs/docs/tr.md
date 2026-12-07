@@ -88,7 +88,7 @@ Trace 会 ilk kez insan kapısında çalışmayı başarısızlıkla tamamladı,
 
 ## Kullan
 
-- **LangGraph**: reference realization,production-ready──使用 `create_react_agent`- Evet.`create_supervisor`Ya da kendi grafikini oluştur.
+- **LangGraph**: reference realization,production-ready──使用 `create_react_agent`(LangGraph 1.0'dan itibaren kullanılmamış, kullanımı önerilir)`langchain.agents.create_agent`)`create_supervisor`Ya da kendi grafikini oluştur.
 - **AutoGen v0.4**(Deneyim 14): Yüksek rekabet senaryolarına uygulanmış aktör modeli 替代方案。
 - **Claude Agent SDK**(Deneyim 17): İçinde yerleştirilmiş oturum dükkanının yönetilen harnesleri
 - **Custom**: Eğer durum şekli veya kontrol noktası arka uç için gerekli olduğunda  kesin kontrol kullanın
