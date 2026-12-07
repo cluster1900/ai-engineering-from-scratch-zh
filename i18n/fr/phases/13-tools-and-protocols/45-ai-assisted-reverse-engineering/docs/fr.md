@@ -220,7 +220,7 @@ cd phases/13-tools-and-protocols/45-ai-assisted-reverse-engineering
 python3 code/main.py
 ```
 
-Lorsque le chemin est en clang, démontrer des exemples de marque compiler chaque candidat, construire huit différences de processus, pour chaque fonction 92 unités et 256 entrées de langage, lire DWARF, vérifier chaque citation et imprimer un score card;.`grid`et `fuzz`字段为 `unknown`C'est aussi le cas pour tout le monde.
+Lorsque le chemin est en clang, démontrer des exemples de marque compiler chaque candidat, construire huit différences de processus, pour chaque fonction 92 unités et 256 entrées de texte, lire DWARF, vérifier chaque référence et imprimer des notes.`grid`et `fuzz`字段为 `unknown`C'est aussi le cas.`code/fixtures/build-record.json`Clang de l'éditeur de texte, alors que le seul caractère comparé reviendra au fichier cible soumis;`grid`et `fuzz`字段 encore sera utilisé pour recréer chaque candidat. 字节 comparer seulement dans le même compilateur et le même logo, et le document objectif soumis est uniquement disponible.`code/fixtures/build-record.json` encore en mesure de le faire correspondre au code source candidat sur le disque  seulement en vigueur: une fois le code source modifié, le caractère `unknown`Je ne suis pas en train de faire de la critique.
 
 预期 structure:
 
@@ -300,7 +300,7 @@ card = score_candidate(load_candidate("f1_base_64"), Path("/tmp/re45"), run_prog
 card["fields"]["bytes"]["evidence"], card["fields"]["citations"]["evidence"]
 ```
 
-Précédent Création `/tmp/re45`, ou transmettre`None`Utilisation de l'objectif présenté.`fixtures/candidates/f1_base_64.c`, va multiplier le nombre à 100, re-enregistrer les mêmes deux lignes, observer `bytes`变为 `pass`, et `citations`Il a été précisé que le rapport 64 ▌a été modifié pour être remplacé par 100 ▌.
+Précédent Création `/tmp/re45`, ou transmettre`None`Utilisation de l'objectif présenté.`fixtures/candidates/f1_base_64.c`, va multiplier le nombre à 100, re-enregistrer les mêmes deux lignes, observer `bytes`变为 `pass`, et `citations`Il a été souligné que le rapport 64`bytes`变为 `pass`La reconstruction est en cours.`code/fixtures/build-record.json`Nom de l'équipe:`None`Lorsque vos modifications permettront au fichier de destination soumis de rester dans le code source,`bytes`会显示为 `unknown`, au lieu de comparer les caractères du passé. Il sera ensuite modifié en 100 re-enregistrements.
 
 ### 实验 C:向分析者发号施令的字符串
 
