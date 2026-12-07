@@ -1,6 +1,6 @@
 # Desde o zero de auto-atenção
 
-> A atenção é uma carta de consulta, cada palavra tem que perguntar:
+> Autotestão (self-attention) - Deixar cada token na sequência de tokens ver todos os demais tokens, e decidir sua importância: cada palavra vai perguntar  Quem é importante para mim?并学习答案──
 
 **类型：**Construção
 **语言：**Python

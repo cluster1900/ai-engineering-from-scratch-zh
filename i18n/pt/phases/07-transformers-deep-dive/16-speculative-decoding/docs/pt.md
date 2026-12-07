@@ -70,7 +70,7 @@ Cada cabeça output seus próprios logits ∞ Inferência ∞, você de cada cab
 
 ### A ÁGuila                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
 
-EAGLE-1/2/3 (Li et al., 20242025) irá projetar o modelo designado para um transformador muito pequeno (normalmente 1 camada), para inserir estados ocultos da última camada do verificador.
+EAGLE-1/2/3 (Li et al., 20242025) irá projetar o modelo designado para um transformador muito pequeno (normalmente 1 nível), estado oculto da última camada do verificador de entrada.
 
 EAGLE-3 (2025)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
 

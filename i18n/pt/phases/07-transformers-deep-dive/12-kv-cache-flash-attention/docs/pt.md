@@ -178,9 +178,9 @@ def tiled_softmax_dot(q, K, V, tile=4):
 
 输出与一次性计算 `softmax(qK) V`Um pouco idêntico, mas qualquer momento de trabalho conjunto são apenas um.`tile × d_head`Bloco, em vez de completo `N × d_head`- Não.
 
-### 步 3: Na geração de 100 tokens 上比较天真 vs. em cache decodificação
+### 步骤 3: Comparar ingênuo com a decodificação em cache
 
-统计注意 操作数――Naive:$O(N^2)$= 5050──Cachado:$O(N)$= 100...
+统计注意 操作数──两种解码器 执行的查询-key 比较次数完全相同:第 `t`步都要对前 `t`个代币做注意,因此总比较次数为1 + 2 + ... + N = N(N+1)/2。代码运行 N = 10,两种解码器都会打印 55。对于100代币 生成,两者都执行5050次比较。KV cache 真正省掉的是K 和 V 的投影计算:没有缓存 时,每一步都必须为完整前重新计算K 和 V,因此100代币 生成会计算5050代币 状态;启动缓存 之后,每个代币的K 和 V 只有计算一次,同样生成过程只需要计算100代币 状态.
 
 ## Use-o
 
