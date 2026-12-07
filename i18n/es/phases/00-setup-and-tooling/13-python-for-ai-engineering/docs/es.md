@@ -3,7 +3,7 @@
 > La mayoría de los códigos de este curso utilizan el mismo grupo de Python habitual usufructo. Antes de que los siguientes cursos de matemáticas y modelos dependen de ellos, primero aprendan a aprenderlos.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 开发环境、Python 环境
 **Time:** ~120 分钟
 
