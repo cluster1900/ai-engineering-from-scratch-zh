@@ -34,7 +34,7 @@ Việc giải mã giả định đã sử dụng khoảng cách này. Sử dụn
 
 Được từ chối Token sẽ không biến mất, chúng sẽ buộc cho đầu tiên được từ chối Token tiến hành mục tiêu thứ hai tiếp tục. Trong alpha  giảm xuống 0.4 của tải trọng làm việc trên, bạn phải trả dự thảo overhead, xác minh, cũng như tái xoay.
 
-Alpha 会随着工作负载变化. Trong chia sẻGPT 风格的通用聊天天天, sử dụng ShareGPT 训练的EAGLE-3 能达到0.6-0.8──在域特定流量中,使用通用数据训练的草案头会降至0.4-0.6──训练域特定草案头可以恢复 Alpha;相比于目标细节调整,这是一个轻量、快速的训练任务──
+Alpha 会随着工作负载变化. Trong ShareGPT 风格的通用聊天天, sử dụng ShareGPT 训练的 EAGLE-3 能达到 0.6-0.8──在域特定流量中,使用通用数据训练的草案头将降至 0.4-0.6──训练域特定草案头可以恢复 alpha;与目标细节调整相比,这是一个轻量、快速的训练任务──Phase 7 · 16 和Phase 10 · 15 提供更高的数量──0.85 及以上) được chấp nhận trên các bài kiểm tra 预测数据配合的单次聊天率 应对 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预测 预
 
 ### Eagle 代际一览
 

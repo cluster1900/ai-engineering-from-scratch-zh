@@ -81,7 +81,7 @@ Canary Gate Mỗi 5-15 phút kiểm tra một lần, tùy thuộc vào khối l�
 
 ### A/B 步骤 là lựa chọn
 
-Nếu mô hình mới 明显不同( khác nhau hành vi, khác nhau đường cong chi phí, khác nhau âm thanh), trong canary 通過后以 50% thực hiện thử nghiệm A / B. Nếu nó chỉ là một phiên bản cải tiến, trong canary cổng 通過后直接到 100%.
+Nếu mô hình mới 明显不同( khác nhau hành vi, khác nhau đường cong chi phí, khác nhau âm thanh), trong canary 通過后以 50% thực hiện A / B test. Nếu nó chỉ là phiên bản cải tiến hành vi tương tự, trong canary gates 通過后可直接推进到 100%.
 
 ### Bạn nên nhớ số
 

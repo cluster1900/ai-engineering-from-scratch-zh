@@ -1,6 +1,6 @@
 # Tham gia tự phục vụ 选择  llama.cpp, Ollama, TGI, vLLM, SGLang
 
-> Năm 2026, bốn động cơ tự quản lý suy luận.**llama.cpp**Trong CPU 上最快  mô hình 支持最广, đối với định lượng và threading 拥有完全控制──**Ollama**là một phần lệnh cài đặt trên development notebook, so với llama.cpp 慢约15-30% ((Go + CGo + HTTP serialization), trong lớp sản xuất tải 差 3x**TGI 于 2025 年 12 月 11 日进入维护模式** Chỉ sửa lỗi, dung lượng thô so với vLLM  chậm khoảng 10%, nhưng trong quá khứ về khả năng quan sát và HF hệ thống sinh thái tích hợp thường là cấp độ cao nhất.**vLLM** v0.15.1(2026 年 2 月) 新增 PyTorch 2.10、RTX Blackwell SM120、H200 tối ưu hóa。**SGLang**Đây là một hệ thống máy tính có tính năng cao hơn 400.000 GPU trong sản xuất. Có hơn 400.000 GPU trong sản xuất.
+> 引擎选择取决于硬件、规模与生态系统,而不是榜单排名──2026 年, bốn động cơ chủ đạo tự quản lý suy luận: llama.cpp、Ollama、vLLM、SGLang, trong khi TGI 则处于维护模式──**llama.cpp**Trong CPU 上最快  mô hình 支持最广, đối với định lượng và threading 拥有完全控制──**Ollama**là một lệnh cài đặt trên sổ tay phát triển; trước khi tải vào lớp sản xuất, xin trước tiên kiểm tra nó trên phần cứng của riêng bạn so với biểu hiện của llama.cpp、vLLM.**TGI 于 2025 年 12 月 11 日进入维护模式** Chỉ sửa lỗi, dung lượng thô so với vLLM  chậm khoảng 10%, nhưng trong quá khứ về khả năng quan sát và HF hệ thống sinh thái tích hợp thường là cấp độ cao nhất.**vLLM**Đây là phiên bản của RTX Blackwell (SM120) sửa chữa, sau đó phát hành v0.34.0 vào tháng 11 năm 2026.**SGLang**Đây là một trong những công cụ của công nghệ điện tử, trong đó có các hệ thống điện tử có thể sử dụng các hệ thống điện tử khác nhau như: xAI, LinkedIn, Cursor, Oracle, GCP, Azure, AWS.
 
 **Type:** Learn
 **Languages:** Python (stdlib, engine-decision tree walker)
@@ -24,9 +24,9 @@ Trong năm 2026, chọn cây rất quan trọng: trước xem phần cứng, sau
 | Engine | Best for | Notes |
 |--------|----------|-------|
 | **llama.cpp** | CPU / edge / minimal deps / 最广 model 支持 | CPU 上最快，完全控制 |
-| **Ollama** | Dev laptops、单用户、一条命令安装 | 比 llama.cpp 慢 15-30%；生产 throughput 差距 3x |
+| **Ollama** | Dev laptops、单用户、一条命令安装 | 面向单机设计；投入类生产负载前请先实测基准 |
 | **TGI** | HF ecosystem、regulated industries | **2025 年 12 月 11 日维护模式** |
-| **vLLM** | 通用生产、100+ 用户 | 广泛的生产默认选择；v0.15.1 2026 年 2 月 |
+| **vLLM** | 通用生产、100+ 用户 | 广泛的生产默认选择；v0.34.0（2026 年 11 月） |
 | **SGLang** | Agentic 多轮、prefix-heavy workloads | 生产中有 400,000+ GPUs |
 
 ### 硬件 quyết định ưu tiên
@@ -39,7 +39,7 @@ Trong năm 2026, chọn cây rất quan trọng: trước xem phần cứng, sau
 
 **NVIDIA Blackwell (B200 / GB200)**→ TRT-LLM là sản lượng 领先者(Phase 17 · 07)。vLLM 和 SGLang 紧随其后。
 
-**Apple Silicon (M-series)**→ llama.cpp(Metal) ・Ollama đã đóng gói nó
+**Apple Silicon (M-series)**→ llama.cpp(Metal) ・ Ollama đã được trang bị gói gọn.
 
 ### 规模其次决策
 
@@ -84,9 +84,9 @@ Giai đoạn 17 · 01(được quản lý siêu quy mô) 、· 02(tền tảng p
 ### Bạn nên nhớ số
 
 - TGI 维护模式:2025 年 12 月 11 日。
-- vLLM v0.15.1:2026 年 2 月;PyTorch 2.10;Blackwell SM120 支持──
+- VLLM v0.15.1:2026 年 2 月,包含 RTX Blackwell(SM120)修复;v0.34.0:2026 年 11 月。
 - SGLang 生产足迹: 400.000+ GPUs
-- Tỷ lệ sản lượng của Ollama tương đối với llama.cpp: chậm 15-30%; tải trọng sản xuất dưới 3x。
+- Ollama 相对 llama.cpp hoặc vLLM: không có một số chuẩn thống nhất, xin thực hiện trên các phần cứng của riêng bạn.
 
 
 ```figure
