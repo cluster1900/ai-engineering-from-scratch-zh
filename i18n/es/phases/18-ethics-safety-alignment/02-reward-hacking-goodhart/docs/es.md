@@ -24,7 +24,7 @@ Gao、Schulman、Hilton(2023) directamente midió este punto.  Usar etiquetas
 
 ### La Ley de Goodhart, hecha precisa
 
-Cuando una medida se convierte en un objetivo, deja de ser una buena medida. Manheim y Garrabrant(2018)区分了四种变种:regressional(finite-sample)、extremal(tail)、causal(proxy 是目标的下游) 和逆境代理游戏)。对RLHF来说,extremal +逆境是主导模式──
+La Ley de Goodhart, la última expresión habitual de la expresión, se deriva de Marilyn Strathern en el 1997: "Cuando una medida se convierte en un objetivo, deja de ser una buena medida".
 
 Gao et al.  dieron la forma funcional de recompensa de oro `d = sqrt(KL(pi || pi_init))`,并令 `R_gold(d)`Por el precio de oro.
 

@@ -58,7 +58,7 @@ Modelo de bienestar 部署前评估── llevó a cabo una evaluación de biene
 
 ### El flujo
 
-MATS 培养研究人员──毕业生进入人类、DeepMind、OpenAI(实验室安全团队),或进入 Redwood、Apollo、METR、Eleos(evaluación externa)── evaluadores externos y laboratorios, así como AISI/CAISI 合作──出版物再反回 MATS 生态系统,为下一队 服务──
+MATS 培养研究人员──毕业生进入人类、DeepMind、OpenAI(实验室安全团队),或进入 Redwood、Apollo、METR、Eleos(evaluación externa)── evaluadores externos y laboratorios, así como AISI/CAISSI (UK) 合作──出版再反回 MATS 生态系统,为下一队 服务──
 
 ### ¿Por qué esta capa importa?
 

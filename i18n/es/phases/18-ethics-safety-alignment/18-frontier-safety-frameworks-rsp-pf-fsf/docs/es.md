@@ -88,7 +88,7 @@ Diferentes casos de seguridad 针对不同支柱──对于ASL-3 CBRN案例,不
 
 Las cláusulas de ajuste de competidores 具有争议── Criticos creen que se fabrican de una a otra competencia: si tres laboratorios se mantienen en el equilibrio y se reducen los requisitos de los competidores, el equilibrio se mantiene en el equilibrio.
 
-El marco de la gestión externa de la IA en el Reino Unido, la CAISI en los Estados Unidos y la Oficina de IA de la UE (§ 24 课) es voluntario; se está formando un marco de control.
+El marco de la labor es voluntario; se está formando un marco de supervisión.
 
 ### Está en la fase 18
 
