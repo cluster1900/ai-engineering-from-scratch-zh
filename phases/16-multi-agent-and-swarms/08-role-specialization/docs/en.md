@@ -3,7 +3,7 @@
 > 2026 年最常见的 multi-agent decomposition：一个 agent 负责规划，一个执行，一个批评或验证。MetaGPT (arXiv:2308.00352) 将其形式化为编码到 role prompts 中的 SOPs —— Product Manager、Architect、Project Manager、Engineer、QA Engineer —— 遵循 `Code = SOP(Team)`。ChatDev (arXiv:2307.07924) 通过 "chat chain" 串联 designer、programmer、reviewer、tester，并使用 "communicative dehallucination"（agents 明确请求缺失细节）。Verifier 是承重角色：Cemri et al. (MAST, arXiv:2503.13657) 表明，每个 multi-agent 失败都可以追溯到缺失或损坏的 verification。PwC 报告称，在 CrewAI 中使用结构化 validation loops 后，准确率提升了 7×（10% → 70%）。
 
 **类型：** Learn + Build
-**语言：** Python (stdlib)
+**语言：** Python (stdlib), TypeScript
 **先修：** Phase 16 · 04 (Primitive Model), Phase 16 · 05 (Supervisor)
 **时间：** ~60 分钟
 

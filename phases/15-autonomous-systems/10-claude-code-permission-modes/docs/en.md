@@ -3,7 +3,7 @@
 > 权限阶梯——从逐动作审查到批准一切的分级自主程度——是 harness 管控 autonomous agent 无需询问就能做什么的方式。本课的实例 Claude Code 暴露了六种这样的模式："plan" 会在每个动作前询问，"default"（在 UI 中标为 “Manual”）只会对有风险的动作询问，"acceptEdits" 会自动批准文件写入，但仍会确认 shell 执行，"bypassPermissions" 会批准一切。Auto Mode——即 `auto` 权限模式——用一个独立的 classifier model 取代逐动作批准：它在每个动作运行前审阅该动作，并阻止任何超出请求范围的升级。动作预算通过 `max_turns` 和 `max_budget_usd` 强制执行。`auto` 是否可用取决于 plan、组织是否启用、model 和 provider——Anthropic 已明确表示，classifier 单独使用并不足够。
 
 **类型：** 学习
-**语言：** Python（stdlib，两阶段 classifier simulator）
+**语言：** Python（stdlib，两阶段 classifier simulator）, TypeScript
 **先修要求：** Phase 15 · 01（Long-horizon agents），Phase 15 · 09（Coding-agent landscape）
 **时间：** 约 45 分钟
 

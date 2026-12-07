@@ -3,7 +3,7 @@
 > 一个 agent 调用了五个 tools、三个 MCP servers 和两个 sub-agents。你需要一个贯穿所有环节的 trace。OpenTelemetry GenAI semantic conventions（v1.37 及以上版本中的稳定 attributes）是 2026 年的标准，并由 Datadog、Langfuse、Arize Phoenix、OpenLLMetry 和 AgentOps 原生支持。本课会列出必需 attributes，讲解 span hierarchy（agent → LLM → tool），并提供一个 stdlib span emitter，你可以把它接入任何 OTel exporter。
 
 **Type:** Build
-**Languages:** Python (stdlib, OTel span emitter)
+**Languages:** Python (stdlib, OTel span emitter), TypeScript
 **Prerequisites:** Phase 13 · 07 (MCP server), Phase 13 · 08 (MCP client)
 **Time:** ~75 minutes
 

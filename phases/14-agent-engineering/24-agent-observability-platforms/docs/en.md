@@ -3,7 +3,7 @@
 > 三个可自托管的 Agent 可观测性平台主导了 2026 年。Langfuse (MIT) — 每月 6M+ installs，tracing + prompt management + evals + session replay。Arize Phoenix (Elastic 2.0) — 深入的 Agent 专用 evals、RAG 相关性、OpenInference auto-instrumentation。Comet Opik (Apache 2.0) — 自动化 prompt 优化、guardrails、LLM-judge 幻觉检测。
 
 **类型：** 学习
-**语言：** Python (stdlib)
+**语言：** Python (stdlib), TypeScript
 **前置要求：** Phase 14 · 23 (OTel GenAI)
 **时间：** 约 45 分钟
 

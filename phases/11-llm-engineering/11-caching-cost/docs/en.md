@@ -3,7 +3,7 @@
 > 大多数 AI 初创公司不是死于糟糕的模型，而是死于糟糕的单位经济模型。一次 GPT-4o 调用只花几分之一美分。1 万名用户每天各调用 10 次，仅 input tokens 就要花费 $250 -- 这还没开始向用户收一美元。能活下来的公司，会把每一次 API 调用都当成一次财务交易，而不是一次函数调用。
 
 **类型：** 构建
-**语言：** Python
+**语言：** Python, TypeScript
 **前置要求：** Phase 11 Lesson 09 (Function Calling)
 **时间：** ~45 分钟
 **相关：** Phase 11 · 15 (Prompt Caching) — 本课涵盖应用层缓存（semantic cache、exact hash cache、model routing）。Lesson 15 涵盖 provider 层 prompt caching（Anthropic cache_control、OpenAI automatic、Gemini CachedContent）。两者结合可降低 50-95% 成本。

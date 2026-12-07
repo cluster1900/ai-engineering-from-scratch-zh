@@ -3,7 +3,7 @@
 > 现代 MCP 既没有握手，也没有协议 Session。每个请求都必须独立携带足够的元数据，以便能够被独立解析、授权、路由和重试。
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 · 01 至 05（Tool 接口与函数调用）
 **Time:** ~55 分钟
 

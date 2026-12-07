@@ -3,7 +3,7 @@
 > 一个 research agent 如果把同一个问题问两遍，就是在浪费 token。关键是强制每个 draft 落到新的位置。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 Track A lessons 20-29
 **Time:** ~90 分钟
 

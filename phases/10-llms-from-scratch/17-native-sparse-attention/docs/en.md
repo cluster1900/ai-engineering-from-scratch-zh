@@ -3,7 +3,7 @@
 > 在 64k Token 下，Attention 会吞掉 70-80% 的 decode 延迟。每个 open-model 实验室都有修复它的方案。DeepSeek 的 NSA（ACL 2025 best paper）是真正站稳脚跟的方案：三个并行 Attention 分支，即压缩后的粗粒度 Token、选择性保留的细粒度 Token，以及用于 local context 的 sliding window，通过 learned gate 组合在一起。它是 hardware-aligned（kernel-friendly）、natively trainable（可用于 pre-training，而不是在 inference 时外挂），并且在 64k decode 上，它比 FlashAttention 更快，同时达到或超过 full attention 的质量。本课将端到端构建这三个分支，并展示为什么这种稀疏性是端到端可微的。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 7 · 12 (KV cache, flash-attention), Phase 7 · 15 (attention variants), Phase 10 · 16 (differential attention)
 **Time:** ~60 minutes
 

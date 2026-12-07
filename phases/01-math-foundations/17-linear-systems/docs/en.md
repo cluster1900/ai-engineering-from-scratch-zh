@@ -3,7 +3,7 @@
 > 求解 $Ax = b$ 是数学中最古老的问题之一，而它至今仍在运行你的 Neural Network。
 
 **Type:** Build
-**Language:** Python
+**Languages:** Python, TypeScript
 **前置要求：** Phase 1，Lessons 01 (Linear Algebra Intuition)，02 (Vectors & Matrices)，03 (Matrix Transformations)
 **Time:** ~120 minutes
 

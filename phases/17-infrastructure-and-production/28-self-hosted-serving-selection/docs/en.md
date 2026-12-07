@@ -3,7 +3,7 @@
 > 引擎选择取决于硬件、规模与生态系统，而非榜单排名。2026 年，四个引擎主导自托管 inference：llama.cpp、Ollama、vLLM、SGLang，而 TGI 则处于维护模式。**llama.cpp** 在 CPU 上最快 — model 支持最广，对 quantization 和 threading 拥有完全控制。**Ollama** 是开发笔记本上的一条命令安装方案；在投入类生产负载前，请先在自己的硬件上对比实测它与 llama.cpp、vLLM 的表现。**TGI 于 2025 年 12 月 11 日进入维护模式** — 只做 bug fixes，raw throughput 比 vLLM 慢约 10%，但过去在 observability 和 HF 生态系统集成方面通常是顶尖水平。这个维护状态让它成为有风险的长期选择 — 对新项目来说，SGLang 或 vLLM 是更安全的默认选项。**vLLM** 是通用生产默认选择 — 版本迭代频繁：v0.15.1（2026 年 2 月）是包含 RTX Blackwell（SM120）修复的补丁版本，随后于 2026 年 11 月发布了 v0.34.0。**SGLang** 是 agentic 多轮 / prefix-heavy 专家 — 生产中有 400,000+ GPUs（xAI、LinkedIn、Cursor、Oracle、GCP、Azure、AWS）。硬件约束：仅 CPU → llama.cpp。AMD / 非 NVIDIA → vLLM 是支持最强的路径（TRT-LLM 被 NVIDIA 锁定）。2026 pipeline 模式：dev = Ollama，staging = llama.cpp，prod = vLLM 或 SGLang。不同引擎使用不同权重格式（llama.cpp 家族用 GGUF，GPU 引擎用 HF safetensors），因此阶段间可能需要格式转换。
 
 **Type:** Learn
-**Languages:** Python (stdlib, engine-decision tree walker)
+**Languages:** Python (stdlib, engine-decision tree walker), TypeScript
 **Prerequisites:** 覆盖 engines 的所有 Phase 17 课程（04、06、07、09、18）
 **Time:** ~45 分钟
 

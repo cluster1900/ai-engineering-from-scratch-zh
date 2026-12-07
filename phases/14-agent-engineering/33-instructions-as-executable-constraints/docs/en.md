@@ -3,7 +3,7 @@
 > 用散文写成的指令是愿望。用约束写成的指令是测试。工作台会把每条规则变成 Agent 可在运行时检查、评审者可在事后验证的东西。
 
 **类型：** 构建
-**语言：** Python (stdlib)
+**语言：** Python (stdlib), TypeScript
 **前置要求：** Phase 14 · 32 (Minimal Workbench)
 **时间：** 约 50 分钟
 

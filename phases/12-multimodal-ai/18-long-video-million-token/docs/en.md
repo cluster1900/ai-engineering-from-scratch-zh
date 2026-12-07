@@ -3,7 +3,7 @@
 > 一个 1 小时的 4K 视频，24 FPS，经过 patching 和 Embedding 后，会产生约 6000 万个 Token。一个转录后的 2 小时播客单集是 30,000 个 Token。一部长篇 Blu-ray 电影，即使使用激进的 pooling 压缩，也会有数十万 Token。Google 的 Gemini 1.5（2024 年 3 月）以 1000 万 Token context 开启了这个时代，能够在小时级视频上可靠地完成 needle-in-a-haystack 召回。LWM（Liu et al.，2024 年 2 月）展示了 ring attention 的扩展路径。LongVILA 和 Video-XL 进一步扩展了摄入能力。VideoAgent 用 agentic retrieval 替代原始 context。每种方法都在计算、召回和工程复杂度之间做了不同取舍。本课将把它们并排阅读。
 
 **Type:** Build
-**Languages:** Python (stdlib, needle-in-haystack simulator + agentic-retrieval router)
+**Languages:** Python (stdlib, needle-in-haystack simulator + agentic-retrieval router), TypeScript
 **Prerequisites:** Phase 12 · 17 (video temporal tokens)
 **Time:** ~180 minutes
 

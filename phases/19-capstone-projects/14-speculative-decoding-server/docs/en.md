@@ -3,7 +3,7 @@
 > vLLM 0.7 中的 EAGLE-3 在真实流量上带来 2.5-3x 吞吐量。P-EAGLE (AWS 2026) 进一步推进了 parallel speculation。SGLang 的 SpecForge 大规模训练了 draft head。Red Hat 的 Speculators hub 为常见 open model 发布了 aligned draft。TensorRT-LLM 让 speculative decoding 在 NVIDIA 上成为 first-class 能力。2026 年的生产 serving stack 是 vLLM 或 SGLang，配合 EAGLE-family draft、FP8 或 INT4 quantization，并基于 queue-wait 做 HPA。这个 capstone 的目标是用完整的 tail-latency report，为两个 open model 提供达到 baseline 2.5x+ 吞吐量的服务。
 
 **Type:** Capstone
-**Languages:** Python (serving), C++ / CUDA (kernel inspection), YAML (configs)
+**Languages:** Python (serving), C++ / CUDA (kernel inspection), YAML (configs), TypeScript
 **Prerequisites:** Phase 3 (Deep Learning), Phase 7 (Transformers), Phase 10 (LLMs from scratch), Phase 17 (infrastructure)
 **Phases exercised:** P3 · P7 · P10 · P17
 **Time:** 30 小时

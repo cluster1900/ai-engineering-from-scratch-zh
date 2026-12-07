@@ -3,7 +3,7 @@
 > InternVL3 之前的每个开源 VLM 都遵循同一个三步配方：拿一个在数万亿 text tokens 上训练过的 text LLM，接上一个 vision encoder，然后 fine-tune 接缝处。这能工作，但会产生 alignment debt：text LLM 已经把完整的 pretraining budget 花在纯文本上，并不原生理解 visual tokens。当你事后加入 vision 时，LLM 必须重新学习如何把 visual input 和自身 text reasoning 关联起来，同时还不能遗忘文本能力。InternVL3（Zhu et al., April 2025）拒绝 post-hoc 路线：一次 pretraining run，从第一步开始交错训练 text 和 Multimodal。结果是在 78B params 开源条件下，在 MMMU-Pro 上匹配 Gemini 2.5 Pro。本课会解读 native pretraining 的论据，以及采用它之后会发生什么变化。
 
 **Type:** Learn
-**Languages:** Python (stdlib, training-corpus mixer)
+**Languages:** Python (stdlib, training-corpus mixer), TypeScript
 **Prerequisites:** Phase 12 · 05, Phase 12 · 07 (recipes)
 **Time:** ~120 minutes
 

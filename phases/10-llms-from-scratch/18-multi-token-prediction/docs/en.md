@@ -3,7 +3,7 @@
 > 从 GPT-2 到 Llama 3，每个自回归 LLM 在每个位置都基于一个 loss 训练：预测下一个 Token。DeepSeek-V3 在每个位置增加了第二个 loss：预测再后面的那个 Token。额外的 14B 参数（在 671B 模型上）通过 Gradient flow 被蒸馏回主模型，而训练好的 MTP heads 在推理时被重新用于 speculative-decoding drafters，接受率超过 80%。1.8× 生成吞吐量几乎是免费获得的。本课将基于 DeepSeek 技术报告构建 sequential MTP module，计算 loss 和 shared-head 参数布局，并解释为什么 MTP 保留了 causal chain，而 Gloeckle et al. 最初的 parallel MTP 破坏了它。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 10 · 04（预训练 mini GPT）、Phase 10 · 15（speculative decoding）
 **Time:** ~60 分钟
 

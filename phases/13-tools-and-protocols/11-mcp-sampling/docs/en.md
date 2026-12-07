@@ -3,7 +3,7 @@
 > MCP 2026-07-28 规范弃用了面向新设计的 Sampling 特性，并移除了 server 向 client 发送反向请求的通道。若现有工作流仍需使用 client 端的模型，server 会返回 `input_required` 结果，由 client 携带模型输出重试原始请求。推理循环在协议层由此转变为显式、有界且无状态的机制。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 · 07 (MCP server), Phase 13 · 10 (resources and prompts)
 **Time:** ~75 minutes
 

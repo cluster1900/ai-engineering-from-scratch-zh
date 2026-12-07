@@ -3,7 +3,7 @@
 > 2026 年的音频生成几乎全都是 Token。EnCodec、SNAC、Mimi 和 DAC 会把连续波形转换为 Transformer 可以预测的离散序列。semantic-vs-acoustic Token 拆分，即第一个 codebook 作为 semantic，其余作为 acoustic，是自 Transformer 以来音频领域最重要的架构转变。
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 02 (Spectrograms), Phase 10 · 11 (Quantization), Phase 5 · 19 (Subword Tokenization)
 **Time:** ~60 minutes
 

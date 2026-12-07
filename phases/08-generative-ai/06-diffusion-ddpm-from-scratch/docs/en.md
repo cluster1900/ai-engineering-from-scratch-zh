@@ -3,7 +3,7 @@
 > Ho、Jain、Abbeel（2020）给了这个领域一个无法放弃的配方。用 noise 经过一千个小步骤摧毁 data。训练一个 neural net 来预测 noise。在 inference 时反转这个过程。今天，每个主流 image、video、3D 和 music model 都运行在这个 loop 上，可能还在上面叠加 flow matching 或 consistency 技巧。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 8 · 02 (VAE)
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > Greshake et al. (AISec 2023) 将 indirect Prompt Injection 确立为 agent 安全的核心问题。攻击者把指令植入 agent 检索到的数据中；一旦摄入，这些指令就会覆盖 developer prompt。要把所有检索到的内容都视为对 tool-use 表面的任意代码执行。
 
 **类型:** 构建
-**语言:** Python (stdlib)
+**语言:** Python (stdlib), TypeScript
 **前置要求:** Phase 14 · 06 (Tool Use), Phase 14 · 21 (Computer Use)
 **时间:** ~75 分钟
 

@@ -31,10 +31,10 @@ Abbreviations: R = phases/09-reinforcement-learning. L04 = R/04-q-learning-sarsa
 ## PPO 训练循环 (flow, 8 steps)
 1. N x T transitions across N envs: L08/d:57, L08/c:67
 2. log_pi_old stored at rollout time: L08/d:92, L08/c:82
-3. GAE, frozen, normalized: L08/d:58, L08/d:96, L08/c:128
-4. K epochs over shuffled minibatches: L08/d:60, L08/c:123-127
-5. ratio = exp(logp - rec["log_pi_old"]): L08/d:107, L08/c:134
-6. clipped samples get zero gradient: L08/d:124, L08/c:136, L08/c:143-146
+3. GAE, frozen, normalized: L08/d:58, L08/d:96, L08/c:132
+4. K epochs over shuffled minibatches: L08/d:60, L08/c:127-131
+5. ratio = exp(logp - rec["log_pi_old"]): L08/d:107, L08/c:138
+6. clipped samples get zero gradient: L08/d:124, L08/c:140, L08/c:147-150
 7. value MSE and entropy bonus, gradient step: L08/d:62-63, L08/d:128
 8. discard rollout: L08/d:64
 
@@ -52,9 +52,9 @@ Abbreviations: R = phases/09-reinforcement-learning. L04 = R/04-q-learning-sarsa
 - theta update: L06/c:99
 - delta TD residual: L07/c:88
 - gae update, lam=0.95: L07/c:82, L07/c:89
-- ratio = math.exp(logp - rec["log_pi_old"]): L08/c:134
-- clipped condition: L08/c:136
-- pg_scale = 0.0 when clipped: L08/c:143-146
+- ratio = math.exp(logp - rec["log_pi_old"]): L08/c:138
+- clipped condition: L08/c:140
+- pg_scale = 0.0 when clipped: L08/c:147-150
 
 ## 代码中的任务 (task-table, 8)
 - sarsa(episodes, alpha=0.1, gamma=0.99, ...): L04/c:32
@@ -64,7 +64,7 @@ Abbreviations: R = phases/09-reinforcement-learning. L04 = R/04-q-learning-sarsa
 - reinforce(episodes, use_baseline=True, ...): L06/c:84, L06/c:139
 - gae_advantages(traj, gamma=0.99, lam=0.95): L07/c:82
 - actor_critic(episodes, lam=0.95, ...): L07/c:104, L07/c:171
-- mean_kl, clip_frac = ppo_update(...): L08/c:112, L08/c:216
+- mean_kl, clip_frac = ppo_update(...): L08/c:116, L08/c:220
 
 ## 关键公式 (concepts, 8)
 - TD error: L04/d:30

@@ -3,7 +3,7 @@
 > learning rate 是唯一最重要的 hyperparameter。不是 architecture。不是 dataset size。不是 activation function。是 learning rate。如果你什么都不调，就调它。
 
 **类型：** 构建
-**语言：** Python
+**语言：** Python, TypeScript
 **先修：** Lesson 03.06 (Optimizers), Lesson 03.08 (Weight Initialization)
 **时间：** 约 90 分钟
 

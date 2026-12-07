@@ -3,7 +3,7 @@
 > 每个 framework 都在卖同一个 demo（research agent 构建报告），也都藏着同一个 bug（state schema 和 orchestration layer 互相打架）。选择那个抽象与你的问题形状匹配的 framework；其余都是你要写两遍的 glue code。
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 · 09 (Function Calling), Phase 11 · 16 (LangGraph)
 **Time:** ~45 minutes
 

@@ -3,7 +3,7 @@
 > loop 的诚实程度取决于它的 measurements。构建 runner：它接收一个 spec，在 sandboxed subprocess 中执行，并发出一个 evaluator 可以信任的 json metrics blob。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 Track A lessons 20-29
 **Time:** ~90 分钟
 

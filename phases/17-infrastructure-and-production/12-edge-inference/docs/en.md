@@ -3,7 +3,7 @@
 > 核心 edge 约束是 memory bandwidth，而不是 compute。Mobile DRAM 位于 50-90 GB/s；datacenter HBM3 超过 2-3 TB/s——差距为 30-50x。Decode 受 memory-bound 限制，因此这个差距是决定性的。到 2026 年，格局分成四类。Apple M4/A18 Neural Engine 在 unified memory（无 CPU↔NPU copy）下峰值为 38 TOPS。Qualcomm Snapdragon X Elite / 8 Gen 4 Hexagon 达到 45 TOPS。WebGPU + WebLLM 在 M3 Max 上以 ~41 tok/s 运行 Llama 3.1 8B（Q4）（大约是 native 的 70-80%）；17.6k GitHub stars、OpenAI-compatible API、~70-75% mobile coverage。NVIDIA Jetson Orin Nano Super（8GB）可容纳 Llama 3.2 3B / Phi-3；AGX Orin 通过 vLLM 以 ~40 tok/s 运行 gpt-oss-20b；Jetson T4000（JetPack 7.1）是 AGX Orin 的 2x。TensorRT Edge-LLM 支持 EAGLE-3、NVFP4、chunked prefill——由 Bosch、ThunderSoft、MediaTek 在 CES 2026 展示。
 
 **类型：** Learn
-**语言：** Python（stdlib，toy bandwidth-bound decode 模拟器）
+**语言：** Python（stdlib，toy bandwidth-bound decode 模拟器）, TypeScript
 **前置要求：** Phase 17 · 04（vLLM Serving Internals）、Phase 17 · 09（Production Quantization）
 **时间：** ~60 分钟
 

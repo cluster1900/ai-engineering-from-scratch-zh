@@ -3,7 +3,7 @@
 > SWE-bench Verified 在不到三年内从 4% 提升到 80.9%。同一个 Claude Sonnet 4.5 在 SWE-agent v1 上得分 43.2%，在 Cline autonomous 上得分 59.8% —— 如今围绕模型的 scaffolding 和模型本身一样重要。OpenHands（前身为 OpenDevin）是最活跃的 MIT-licensed 平台，它的 CodeAct loop 会直接在 sandbox 中执行 Python actions，而不是 JSON tool calls。头条数字掩盖了一个方法论问题：500 个 SWE-bench Verified 任务中有 161 个只需要 1–2 行修改，而 SWE-bench Pro（10+ 行任务）上，同样的 frontier models 得分只有 23–59%。
 
 **类型：** 学习
-**语言：** Python（stdlib，CodeAct vs JSON tool-call 对比）
+**语言：** Python（stdlib，CodeAct vs JSON tool-call 对比）, TypeScript
 **先修要求：** Phase 14 · 07（Tool use），Phase 15 · 01（Long-horizon agents）
 **时间：** 约 45 分钟
 

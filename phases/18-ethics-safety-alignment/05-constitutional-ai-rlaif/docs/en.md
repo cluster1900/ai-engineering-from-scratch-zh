@@ -3,7 +3,7 @@
 > Bai et al. (arXiv:2212.08073, 2022) 提出了一个问题：如果我们把人类标注者替换成一个会阅读原则列表的 AI，会怎样？Constitutional AI 有两个阶段：先在 constitution 约束下进行自我批判与修订，然后从 AI Feedback 进行 RL。该技术创造了 RLAIF 这个术语，并用于 Claude 1 的 post-training pipeline。2026 年 1 月 21 日，Anthropic 发布了重写后的 Claude constitution：以解释性推理取代规定性规则、四层优先级层级，以及首个 major lab 对模型道德地位不确定性的正式承认。以 CC0 1.0 发布。
 
 **Type:** Learn
-**语言：** Python (stdlib, toy self-critique-and-revise loop)
+**语言：** Python (stdlib, toy self-critique-and-revise loop), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking)
 **Time:** ~60 minutes
 

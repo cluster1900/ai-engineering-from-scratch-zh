@@ -35,8 +35,8 @@ Abbreviations: L0419 = phases/04-computer-vision/19-ocr-document-understanding, 
 - maxsim loop, max cosine over patches, sum: L1223/c:35-42
 - scored list with p.doc_id and maxsim: L1223/c:71
 - sort by -score: L1223/c:72
-- build_index(prune=True), 50% patches: C04/c:122, 135, 134
-- idx.retrieve(q, k=3): C04/c:147
+- build_index(prune=True), 50% patches: C04/c:123, 136, 135
+- idx.retrieve(q, k=3): C04/c:148
 
 ## 命令 (command-table, 7 rows)
 - python3 cli.py sample.txt --schema schema.json --output output/review.html: DESK/README.md:13

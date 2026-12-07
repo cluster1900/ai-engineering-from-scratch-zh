@@ -8,7 +8,7 @@ Abbreviations: P = phases/01-math-foundations. L06 = P/06-probability-and-distri
 - Softmax subtracts the max first: L16/d:535-539
 - Top-k keeps k and renormalizes: L16/d:269-274
 - Top-p smallest set with cumsum >= p: L16/d:288, 568
-- Sample with sample_from_probs: L16/c:216, L16/d:544
+- Sample with sample_from_probs: L16/c:214, L16/d:544
 - Top-k first, then top-p: L16/d:310
 
 ## 贝叶斯 A/B 测试 (flow, 6 steps)
@@ -37,7 +37,7 @@ Abbreviations: P = phases/01-math-foundations. L06 = P/06-probability-and-distri
 - top_k_sample(logits, k): L16/d:552
 - top_p_sample(logits, p), break when cumsum >= p: L16/d:563-572
 - reparam_sample(mu, sigma) returns mu + sigma * epsilon: L16/d:580-582
-- gumbel_softmax_sample(log_probs, temperature), soft one-hot: L16/c:336, L16/d:376
+- gumbel_softmax_sample(log_probs, temperature), soft one-hot: L16/c:334, L16/d:376
 
 ## 库调用 (annotated-code, 10 lines)
 - stats.norm(loc=0, scale=1), normal.rvs(size=10000), normal.cdf(1.96): L06/d:427-430

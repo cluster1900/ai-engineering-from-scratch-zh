@@ -3,7 +3,7 @@
 > 向 LLM 请求 JSON。大多数时候会得到 JSON。在生产环境中，“大多数”就是问题所在。Constrained decoding 会在采样前编辑 logits，把“大多数”变成“总是”。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 17 (Chatbots), Phase 5 · 19 (Subword Tokenization)
 **Time:** ~60 minutes
 

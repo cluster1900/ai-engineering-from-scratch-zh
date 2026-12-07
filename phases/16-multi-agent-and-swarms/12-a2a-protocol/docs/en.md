@@ -3,7 +3,7 @@
 > Google 于 2025 年 4 月发布 A2A；到 2026 年 4 月，官方规范已演进至 1.0.1，并获得包括 AWS、Microsoft、Salesforce 等 150+ 机构的支持。A2A 是 MCP 的横向互补协议：MCP 聚焦纵向（Agent ↔ Tools），而 A2A 聚焦横向点对点（Agent ↔ Agent）。它定义了 Agent Card（用于发现）、携带产物（文本、结构化数据、多模态媒体）的 Tasks、不透明的任务生命周期以及多重认证机制。在生产级系统中，MCP 与 A2A 正日益广泛地结合使用。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `http.server`, `json`)
+**Languages:** Python (stdlib, `http.server`, `json`), TypeScript
 **Prerequisites:** Phase 16 · 04（原语模型）
 **Time:** ~75 分钟
 

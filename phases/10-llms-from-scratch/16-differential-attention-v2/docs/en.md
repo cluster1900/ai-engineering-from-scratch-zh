@@ -3,7 +3,7 @@
 > Softmax Attention 会在每个不匹配的 Token 上分散少量概率。在 100k 个 Token 上，这些噪声会累积起来并淹没信号。Differential Transformer（Ye et al., ICLR 2025）通过将 Attention 计算为两个 softmax 的差来解决这个问题，从而减去共享的噪声下限。DIFF V2（Microsoft, 2026 年 1 月）是面向生产栈的重写版本：decode latency 与 baseline Transformer 持平，无需 custom kernels，并兼容 FlashAttention。本课将端到端讲解 V1 到 V2，并提供一个可运行的差分操作 toy implementation，使用 stdlib Python 即可运行。
 
 **类型:** 构建
-**语言:** Python (stdlib)
+**语言:** Python (stdlib), Rust
 **前置要求:** Phase 7 · 02 (self-attention), Phase 7 · 15 (attention variants), Phase 10 · 14 (architecture walkthrough)
 **时间:** ~60 分钟
 

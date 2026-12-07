@@ -3,7 +3,7 @@
 > 网关应当让每一条路由都清晰明确。2026-07-28 规范赋予了它方法、名称、版本、capability、身份标识、缓存和跟踪边界，而无需依赖任何传输层会话。
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 · 15 (security), Phase 13 · 16 (authorization)
 **Time:** ~75 minutes
 

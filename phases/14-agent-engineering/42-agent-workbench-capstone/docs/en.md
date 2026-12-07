@@ -3,7 +3,7 @@
 > 这个 mini-track 以一个可以放进任何 repo 的 pack 结束。十一节课里的 surface 被压缩进一个目录，你可以 `cp -r`，然后第二天早上就让 agent 稳定工作。这个 capstone 就是本课程真正交付的 artifact。
 
 **类型：** Build
-**语言：** Python (stdlib)
+**语言：** Python (stdlib), TypeScript
 **前置要求：** Phases 14 · 31 到 14 · 41
 **时间：** ~75 分钟
 

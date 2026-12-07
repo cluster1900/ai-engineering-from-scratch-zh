@@ -3,7 +3,7 @@
 > 2026 年的 frontier product 是一个 Multimodal agent：它能读取 screenshots、点击 buttons、浏览 web UIs、填写 forms，并端到端完成 workflows。SeeClick 和 CogAgent（2024）证明了 GUI-grounding primitive。Ferret-UI 增加了 mobile。ChartAgent 引入了用于 charts 的 visual tool-use。VisualWebArena 和 AgentVista（2026）是 frontier 追逐的 benchmarks，并且即使 Gemini 3 Pro 和 Claude Opus 4.7 在 AgentVista 的 hard tasks 上也只有约 30% 的分数。本 Capstone 汇总 Phase 12 的每条主线：perception（high-res VLM）、reasoning（带 tool use 的 LLM）、grounding（coordinate output）、long-horizon memory 和 evaluation。
 
 **Type:** Capstone
-**语言：** Python（stdlib、action schema + agent loop skeleton）
+**语言：** Python（stdlib、action schema + agent loop skeleton）, TypeScript
 **Prerequisites:** Phase 12 · 05（LLaVA）、Phase 12 · 09（Qwen-VL JSON）、Phase 14（Agent Engineering）
 **Time:** 约 240 分钟
 

@@ -3,7 +3,7 @@
 > 生物启发式 optimization 正在 LLM 领域回归。**LMPSO**（arXiv:2504.09247）使用 PSO，其中每个 particle 的 velocity 是一个 prompt，LLM 生成下一个 candidate；它在结构化序列输出（数学表达式、程序）上效果很好。**Model Swarms**（arXiv:2410.11163）把每个 LLM expert 视为模型权重 manifold 上的一个 PSO particle，并报告在 9 个数据集上相较 12 个 baselines 有 **13.3% average gain**，且每轮只需 200 个 instances。**SwarmPrompt**（ICAART 2025）将 PSO + Grey Wolf 混合用于 prompt optimization。**AMRO-S**（arXiv:2603.12933）是受 ACO 启发的 pheromone specialists，用于 multi-agent LLM routing — **4.7x speedup**、可解释的 routing evidence，以及将 inference 与 learning 解耦的 quality-gated asynchronous update。本课会在 prompt 参数空间上实现 PSO，在 agent routing 上实现 ACO，衡量这些经典算法为什么适合 LLM 时代，以及什么时候不适合。
 
 **类型：** Learn + Build
-**语言：** Python (stdlib)
+**语言：** Python (stdlib), TypeScript
 **先修：** Phase 16 · 09 (Parallel Swarm Networks), Phase 16 · 14 (Consensus and BFT)
 **时间：** ~75 minutes
 

@@ -3,7 +3,7 @@
 > 写代码的 agent 不能给它打分。reviewer 是第二个循环，使用不同的 system prompt、不同的目标，并且对 builder 产出的所有内容只有只读访问权限。builder 与 reviewer 之间的间隔，是大部分可靠性所在。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 38 (Verification Gate)
 **Time:** ~55 分钟
 

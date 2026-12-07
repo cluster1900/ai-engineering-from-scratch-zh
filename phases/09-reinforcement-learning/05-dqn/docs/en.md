@@ -3,7 +3,7 @@
 > 2013 年：Mnih 在原始 pixels 上训练了一个 Q-learning network，在七个 Atari 游戏中击败了所有 classical RL agent。2015 年：扩展到 49 个游戏，发表在 Nature 上，点燃了 deep-RL 时代。DQN 就是 Q-learning 加上三个让 function approximation 稳定下来的技巧。
 
 **类型：** Build
-**语言：** Python
+**语言：** Python, TypeScript
 **前置要求：** Phase 3 · 03 (Backpropagation), Phase 9 · 04 (Q-learning, SARSA)
 **时间：** ~75 分钟
 

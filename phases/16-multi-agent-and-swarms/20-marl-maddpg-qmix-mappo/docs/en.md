@@ -3,7 +3,7 @@
 > multi-agent 协调的 Reinforcement Learning 传承，在 2026 年仍然影响着 LLM-agent 系统。**MADDPG** (Lowe et al., NeurIPS 2017, arXiv:1706.02275) 引入了 Centralized Training, Decentralized Execution (CTDE)：训练期间，每个 critic 都能看到所有 agent 的状态和动作；测试时只运行本地 actor。适用于 cooperative、competitive 和 mixed 场景。**QMIX** (Rashid et al., ICML 2018, arXiv:1803.11485) 是带有 monotonic mixing network 的 value-decomposition；每个 agent 的 Q 会组合成 joint Q，因此 `argmax` 可以干净地分配到各 agent — 在 StarCraft Multi-Agent Challenge (SMAC) 中占主导地位。**MAPPO** (Yu et al., NeurIPS 2022, arXiv:2103.01955) 是带 centralized value function 的 PPO；在 particle-world、SMAC、Google Research Football、Hanabi 上，只需极少调参就“surprisingly effective”。这些方法支撑了必须 decentralized 行动的 agent team policy 训练。MAPPO 是 **2026 年 cooperative-MARL 的默认 baseline**。本课会从一个小型 grid-world toy 构建每一种方法，在接触 LLM-agent training 之前，先把这三个想法练成肌肉记忆。
 
 **类型：** 学习
-**语言：** Python (stdlib，小型无 NumPy 实现)
+**语言：** Python (stdlib，小型无 NumPy 实现), TypeScript
 **先修：** Phase 09 (Reinforcement Learning), Phase 16 · 09 (Parallel Swarm Networks)
 **时间：** ~90 分钟
 

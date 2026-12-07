@@ -3,7 +3,7 @@
 > 每个 voice agent 的成败都取决于两个判断：用户现在是否在说话，以及他们是否说完了？VAD 回答第一个问题。Turn-detection（VAD + silence-hangover + semantic endpoint model）回答第二个问题。任一判断出错，你的 assistant 要么打断用户，要么一直说个不停。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 11（Real-Time Audio），Phase 6 · 12（Voice Assistant）
 **Time:** ~45 分钟
 

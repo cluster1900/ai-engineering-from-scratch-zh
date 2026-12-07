@@ -3,7 +3,7 @@
 > 传输层负责承载 MCP 报文，但它绝不提供缺失的协议状态。在 `2026-07-28` 规范中，本地 stdio 与远程 Streamable HTTP 均承载完全自描述的独立请求。
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 · 07 与 08（构建 MCP Server 与 Client）
 **Time:** ~65 分钟
 

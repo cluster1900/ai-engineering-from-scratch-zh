@@ -3,7 +3,7 @@
 > Word2Vec 为每个词提供一个 Vector。现代 Embedding Models 为每个段落提供一个 Vector，支持跨语言，并提供 sparse、dense 和 multi-vector 视图，尺寸可适配你的 index。选错了，你的 RAG 就会检索到错误内容。
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 03 (Word2Vec), Phase 5 · 14 (Information Retrieval)
 **Time:** ~60 minutes
 

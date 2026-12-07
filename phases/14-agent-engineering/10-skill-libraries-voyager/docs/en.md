@@ -3,7 +3,7 @@
 > Voyager (Wang et al., TMLR 2024) 将可执行代码视为一种 Skill。Skill 具备命名、可检索、可组合的特性，并通过环境反馈持续改进。这是 Claude Agent SDK skills、skillkit，以及 2026 skill-library 模式的参考架构。
 
 **类型：** Build
-**语言：** Python (stdlib)
+**语言：** Python (stdlib), TypeScript
 **先修：** Phase 14 · 07 (MemGPT), Phase 14 · 08 (Letta Blocks)
 **时间：** ~75 分钟
 

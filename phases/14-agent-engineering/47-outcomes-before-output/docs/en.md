@@ -3,7 +3,7 @@
 > 飞速的代码实现能力反而放大了选错问题所付出的代价。唯有先厘清所追求的实质成效（Outcome），高速前进才能指向正确的方向。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** None
 **Time:** ~60 分钟
 

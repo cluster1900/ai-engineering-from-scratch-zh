@@ -3,7 +3,7 @@
 > 图像是一个 2-D tensor。视频是一个 3-D tensor。理论相同；compute 难度高出 10-100x。OpenAI 的 Sora（2024 年 2 月）证明了这是可行的。到 2026 年，Veo 2、Kling 1.5、Runway Gen-3、Pika 2.0 和 WAN 2.2 已经能从文本生成 1080p 的生产级视频，而 open-weights stack（CogVideoX、HunyuanVideo、Mochi-1、WAN 2.2）落后约 12 个月。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求:** Phase 8 · 07 (Latent Diffusion), Phase 7 · 09 (ViT), Phase 8 · 06 (DDPM)
 **Time:** ~45 minutes
 

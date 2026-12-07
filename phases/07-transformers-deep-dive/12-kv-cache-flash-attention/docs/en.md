@@ -3,7 +3,7 @@
 > 训练是并行且受 FLOP 限制的。推理是串行且受内存带宽限制的。瓶颈不同，技巧也不同。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求：** Phase 7 · 02 (Self-Attention), Phase 7 · 05 (Full Transformer), Phase 7 · 07 (GPT)
 **Time:** ~75 minutes
 

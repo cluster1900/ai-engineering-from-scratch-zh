@@ -3,7 +3,7 @@
 > dispatcher 是 harness 为 schema 做出的每个承诺买单的地方。Timeouts、retries、dedupe、error mapping。全部集中在一个接口边界上。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 lessons 01-07, Phase 14 lesson 01
 **Time:** ~90 minutes
 

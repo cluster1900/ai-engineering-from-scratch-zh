@@ -3,7 +3,7 @@
 > Word2Vec 为每个词训练一个 Embedding。GloVe 对共现 Matrix 做 factorization。FastText Embedding 词的组成片段。BPE 连接到了 transformers。
 
 **类型:** Build
-**语言:** Python
+**语言:** Python, TypeScript
 **先修要求:** Phase 5 · 03 (Word2Vec from Scratch)
 **时间:** ~45 分钟
 

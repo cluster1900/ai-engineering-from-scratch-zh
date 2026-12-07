@@ -3,7 +3,7 @@
 > 一个基于你自己的数据训练的 8B 级 model，基于你自己的偏好完成 DPO 对齐，完成 quantization、speculative decoding，并以可衡量的 $/1M tokens 成本提供服务。2026 年的 open stack 是 Axolotl v0.8、TRL 0.15、用于迭代的 Unsloth、用于 quantization 的 GPTQ/AWQ/GGUF，以及用于 serving 的 vLLM 0.7 + EAGLE-3。这个 capstone 的目标是可复现地跑完整条 pipeline（输入 YAML，输出已服务的 endpoint），并在 2026 Model Openness Framework 下发布 model card。
 
 **Type:** Capstone
-**Languages:** Python (pipeline), YAML (configs), Bash (scripts)
+**Languages:** Python (pipeline), YAML (configs), Bash (scripts), TypeScript
 **先修要求：** Phase 2 (ML), Phase 3 (DL), Phase 7 (Transformer), Phase 10 (LLMs from scratch), Phase 11 (LLM engineering), Phase 17 (infrastructure), Phase 18 (safety)
 **Phases exercised:** P2 · P3 · P7 · P10 · P11 · P17 · P18
 **Time:** 35 小时

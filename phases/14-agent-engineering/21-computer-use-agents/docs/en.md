@@ -3,7 +3,7 @@
 > 2026 年的三个生产级 computer-use 模型。三者都基于视觉。三者都把截图、DOM 文本和工具输出视为不可信输入。只有直接的用户指令才算作授权。逐步安全服务是常态。
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：** Phase 14 · 20 (WebArena, OSWorld), Phase 14 · 27 (Prompt Injection)
 **Time:** ~60 minutes
 

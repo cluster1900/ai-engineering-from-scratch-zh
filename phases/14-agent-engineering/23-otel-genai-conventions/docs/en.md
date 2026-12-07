@@ -3,7 +3,7 @@
 > OpenTelemetry 的 GenAI SIG（2024 年 4 月启动）定义了 Agent telemetry 的标准 schema。Span names、attributes 和 content-capture rules 会在各个 vendors 之间收敛，因此 Agent traces 在 Datadog、Grafana、Jaeger 和 Honeycomb 中表示相同含义。
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 13 (LangGraph), Phase 14 · 24 (Observability Platforms)
 **Time:** ~60 分钟
 

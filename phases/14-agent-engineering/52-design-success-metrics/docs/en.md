@@ -3,7 +3,7 @@
 > 度量指标应当服务于行动决策，而非仅仅作为仪表盘的装饰。从目标出发推导核心问题，进而挑选能够解答这些问题的最小指标集。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lessons 47 and 51
 **Time:** ~70 minutes
 

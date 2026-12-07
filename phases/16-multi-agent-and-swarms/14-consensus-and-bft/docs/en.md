@@ -3,7 +3,7 @@
 > 经典 distributed-systems BFT 遇上了随机性的 LLMs。2025-2026 年出现了三个研究方向：**CP-WBFT** (arXiv:2511.10400) 通过 confidence probe 为每次投票加权；**DecentLLMs** (arXiv:2507.14928) 采用无 leader 方式，并行 worker proposals 与 geometric-median aggregation；**WBFT** (arXiv:2505.05103) 将 weighted voting 与 Hierarchical Structure Clustering 结合，把节点拆分为 Core 和 Edge。来自 “Can AI Agents Agree?” (arXiv:2603.01213) 的诚实实证结果是：即使是标量 agreement，今天也很脆弱，一个 deceptive agent 就能破坏 Mixture-of-Agents。BFT 必要但不充分。本课构建一个最小 BFT protocol，注入三种 agent-specific attacks（byzantine lie、sycophantic conformity、correlated-error monoculture），并衡量每种 consensus variant 如何应对。
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：** Phase 16 · 07 (Society of Mind and Debate), Phase 16 · 13 (Shared Memory)
 **Time:** 约 75 分钟
 

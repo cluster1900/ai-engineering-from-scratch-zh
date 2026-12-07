@@ -3,7 +3,7 @@
 > Markov Decision Process 由五件事组成：states、actions、transitions、rewards、discount。RL 中的一切：Q-learning、PPO、DPO、GRPO，都是在这个形状上优化。学一次，后面的 Reinforcement Learning 都能顺着读下去。
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1 · 06 (Probability & Distributions), Phase 2 · 01 (ML Taxonomy)
 **Time:** ~45 minutes
 

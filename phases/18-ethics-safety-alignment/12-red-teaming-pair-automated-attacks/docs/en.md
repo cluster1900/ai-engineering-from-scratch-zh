@@ -3,7 +3,7 @@
 > Chao, Robey, Dobriban, Hassani, Pappas, Wong (NeurIPS 2023, arXiv:2310.08419)。PAIR — Prompt Automatic Iterative Refinement — 是经典的自动化 black-box jailbreak。带有 red-team system prompt 的攻击者 LLM 会为目标 LLM 迭代提出 jailbreak，并在自己的 chat history 中累积尝试和响应，作为 in-context feedback。PAIR 通常在 20 次 query 内成功，比 GCG（Zou et al. 的 Token 级 Gradient search）高效数个数量级，并且不需要 white-box access。PAIR 现在是 JailbreakBench (arXiv:2404.01318) 和 HarmBench 中的标准 baseline，与 GCG、AutoDAN、TAP 和 Persuasive Adversarial Prompt 并列。
 
 **类型：** Build
-**语言：** Python (stdlib, mock PAIR loop against a toy target)
+**语言：** Python (stdlib, mock PAIR loop against a toy target), TypeScript
 **前置要求：** Phase 18 · 01 (instruction-following), Phase 14 (agent engineering)
 **时间：** ~75 分钟
 

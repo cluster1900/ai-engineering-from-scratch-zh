@@ -15,15 +15,15 @@ Abbreviations: L23 = phases/12-multimodal-ai/23-colpali-vision-native-rag, L24 =
 ## 代码中的任务 (task-table, 8)
 - maxsim(query_tokens, patches): L23/c:35-36
 - retrieve(query, pages, k=3): L23/c:70
-- doc_prune(patches, keep_fraction=0.5): C04/c:54
-- build_index(prune=True): C04/c:122, 135
+- doc_prune(patches, keep_fraction=0.5): C04/c:55
+- build_index(prune=True): C04/c:123, 136
 - fuse([t, i, a], [0.3, 0.4, 0.3]): L24/c:103
 - agentic_loop(query, confidence_floor=0.8): L24/c:99
 - validate_manifest(manifest, root): VEL/solution/main.py:14
 - search(assets, query, limit=20): VEL/solution/main.py:87
 
 ## 运行课程与项目 (command-table, 8)
-- python main.py: C04/c:9, ablation C04/c:151-160
+- python main.py: C04/c:9, ablation C04/c:152-161
 - npm start, --demo, exits 0: C04/code/ts/README.md:32, C04/code/ts/package.json:8
 - npm run serve, 127.0.0.1, PORT unset gives a free port: C04/code/ts/README.md:33, 36
 - npm test: C04/code/ts/README.md:31, 42-44
@@ -33,9 +33,9 @@ Abbreviations: L23 = phases/12-multimodal-ai/23-colpali-vision-native-rag, L24 =
 - python3 demo.py: VEL/README.md:32-35
 
 ## MaxSim 后期交互 (annotated-code, 12 lines)
-- max_sim_score loop body: C04/c:71-83
-- build_index(prune=True), keep_fraction 0.5: C04/c:122-129, 135
-- idx.retrieve(q, k=3) returns (Page, score): C04/c:97-101, 147
+- max_sim_score loop body: C04/c:72-84
+- build_index(prune=True), keep_fraction 0.5: C04/c:123-130, 136
+- idx.retrieve(q, k=3) returns (Page, score): C04/c:98-102, 148
 
 ## 分数融合与智能体式重试 (flow, 8 steps)
 1. Decompose quiet / vegan brunch / natural light: L24/d:81-85
@@ -74,9 +74,9 @@ Abbreviations: L23 = phases/12-multimodal-ai/23-colpali-vision-native-rag, L24 =
 - 10k pages, answers under 2s: C04/d:14, top-5 page images: C04/d:70
 
 ## 默认值 (defaults, 8)
-- EMB_DIM 16: C04/c:24
-- keep_fraction 0.5, max(1, ...): C04/c:54, 59
-- retrieve k 5: C04/c:97
+- EMB_DIM 16: C04/c:25
+- keep_fraction 0.5, max(1, ...): C04/c:55, 60
+- retrieve k 5: C04/c:98
 - confidence_floor 0.8, main passes 0.7: L24/c:99, 139
 - search limit 20, 1 to 100: VEL/solution/main.py:87-89
 - --query default seed return: VEL/solution/main.py:313

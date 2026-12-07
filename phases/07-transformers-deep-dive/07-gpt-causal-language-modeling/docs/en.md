@@ -3,7 +3,7 @@
 > BERT 能看到两侧。GPT 只能看到过去。triangle mask 是现代 AI 中影响最深远的一行代码。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:** Phase 7 · 02 (Self-Attention), Phase 7 · 05 (Full Transformer), Phase 7 · 06 (BERT)
 **Time:** ~75 分钟
 

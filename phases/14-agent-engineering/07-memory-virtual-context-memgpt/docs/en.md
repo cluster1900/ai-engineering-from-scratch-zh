@@ -3,7 +3,7 @@
 > Context window 是有限的。对话、文档和 tool trace 不是。MemGPT (Packer et al., 2023) 将其类比为 OS virtual memory：main context 是 RAM，external store 是 disk，agent 在二者之间进行 page。每一个 2026 年的 memory system 都继承了这个模式。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 06 (Tool Use)
 **Time:** ~75 minutes
 

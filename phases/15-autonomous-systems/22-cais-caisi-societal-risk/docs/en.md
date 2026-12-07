@@ -3,7 +3,7 @@
 > CAISSI（Center for Advancing Innovation and Standards for Super Intelligence）是美国商务部 NIST 旗下的政府中心，负责与 AI 实验室开展自愿协议和非涉密能力评估；在 NIST 于 2026 年更名之前，它被称为 CAISI（Center for AI Standards and Innovation）。它常与研究社会规模 AI 风险的非营利机构 CAIS（Center for AI Safety）混淆。本课将厘清两者的区别并梳理各自的职责。Center for AI Safety（CAIS，San Francisco，由 Hendrycks 和 Zhang 于 2022 年创立）发布了四类风险框架：恶意使用、AI races、组织风险、Rogue AIs，以及 2023 年 5 月关于灭绝风险的声明，该声明由数百名教授和公司领导者签署。CAIS 在 2026 年发布的内容包括：用于 frontier-model 评估的 AI Dashboard、Remote Labor Index（与 Scale AI 合作）、Superintelligence Strategy Paper、AI Frontiers newsletter。另一个不同实体：NIST 旗下的 Center for Advancing Innovation and Standards for Super Intelligence（CAISSI，原 CAISI）—— 面向美国政府的自愿协议与非涉密能力评估，重点关注 cyber、bio 和 chemical-weapons 风险。CAIS 将组织风险列为四类顶层风险之一：安全文化、严格审计、多层防御和信息安全是基础，但经常会为了部署速度而被权衡牺牲。California SB-53 如果签署，将成为 US 第一个州级灾难性风险监管法规。
 
 **类型：** 学习
-**语言：** Python（stdlib，四类风险清单与缓解措施匹配器）
+**语言：** Python（stdlib，四类风险清单与缓解措施匹配器）, TypeScript
 **先修要求：** Phase 15 · 19（RSP），Phase 15 · 20（PF + FSF）
 **时间：** 约 45 分钟
 

@@ -3,7 +3,7 @@
 > vLLM 在 2026 年的主导地位依赖于三个相互叠加的默认设置，而不是某个单一技巧。PagedAttention 始终开启。Continuous batching 会在 decode iterations 之间把新 requests 注入 active batch。Chunked prefill 会切分长 prompts，让 decode tokens 永远不会饥饿。把这三者全部打开后，单张 H100 SXM5 上的 Llama 3.3 70B FP8 在 128 并发下可达到 2,200-2,400 tok/s，比 vLLM 自身默认值高约 25%，约为朴素 PyTorch loop 的 3-4 倍。本课会深入到你能画图说明 scheduler 和 attention kernel 的层级，并以 `code/main.py` 中的一个玩具 continuous batcher 结束，它会像 vLLM 一样调度 prefill 和 decode。
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy continuous batching scheduler)
+**Languages:** Python (stdlib, toy continuous batching scheduler), TypeScript
 **前置要求：** Phase 17 · 01 (Model Serving), Phase 11 (LLM Engineering)
 **Time:** ~75 minutes
 

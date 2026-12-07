@@ -3,7 +3,7 @@
 > 生产级 agent 系统是一组清晰边界的集合，而非特性的简单堆砌。本实战项目将清晰易读的进程内模拟，与真实部署中必不可少的协议客户端、授权服务器、执行沙箱及遥测导出器严格解耦。
 
 **Type:** Build
-**Languages:** Python (stdlib, in-process simulation)
+**Languages:** Python (stdlib, in-process simulation), TypeScript
 **Prerequisites:** Phase 13 · 01 through 22, using MCP revision `2026-07-28`
 **Time:** ~120 minutes
 

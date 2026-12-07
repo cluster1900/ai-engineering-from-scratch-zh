@@ -3,7 +3,7 @@
 > vLLM 的 production-stack 是参考 Kubernetes 部署，把 router、engines 和 observability 连接在一起。LMCache 是 KV-offloading 层，它把 KV cache 从 GPU memory 中抽取出来，并在 queries 和 engines 之间复用（先是 CPU DRAM，然后是 disk/Ceph）。vLLM 0.11.0 KV Offloading Connector（2026 年 1 月）通过 Connector API（v0.9.0+）让这一过程变成 asynchronous 且 pluggable。Offload latency 不会直接面向用户。即使没有 shared prefixes，LMCache 也很有价值：当 GPU 用尽 KV slots 时，被 preempted 的 requests 可以从 CPU 恢复，而不是重新计算 prefill。基于 4 台 a3-highgpu-4g、共 16x H100（80GB HBM）的已发布 benchmark：当 KV cache 超过 HBM 时，native CPU offload 和 LMCache 都会显著提升 throughput；在 KV footprint 较低时，所有配置都与 baseline 相当，只带来很小 overhead。
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy KV-spill simulator)
+**Languages:** Python (stdlib, toy KV-spill simulator), TypeScript
 **前置要求：** Phase 17 · 04 (vLLM Serving Internals), Phase 17 · 06 (SGLang/RadixAttention)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > DeepSeek-V3 使用 2,048 张 H800 GPUs 训练，MoE experts 分散在多个节点上。跨节点 expert all-to-all communication 每 1 GPU-hour 的计算就需要 1 GPU-hour 的通信。GPUs 有一半时间处于空闲。DualPipe（DeepSeek，2024 年 12 月）是一种双向 pipeline，它将 forward 和 backward 计算与它们触发的 all-to-all 通信重叠起来。Bubbles 减少，吞吐量提升，而且保留两份 model-parameter copies（名称中的 “dual” 来源）在 Expert Parallelism 已经把 experts 分散到各个 ranks 的情况下成本很低。本课是 Learn 类型的讲解，介绍 DualPipe 实际做了什么，以及为什么 Sea AI Lab 的 DualPipeV 改进版以略微更紧的 bubble 为代价，去掉了 2x 参数成本。
 
 **Type:** Learn
-**Languages:** Python (stdlib, schedule simulator)
+**Languages:** Python (stdlib, schedule simulator), Rust
 **Prerequisites:** Phase 10 · 05（distributed training、FSDP、DeepSpeed），Phase 10 · 14（open-model architectures 和 MoE）
 **Time:** ~60 minutes
 

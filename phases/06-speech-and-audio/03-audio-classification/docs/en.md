@@ -3,7 +3,7 @@
 > 从“狗叫 vs 警笛”到“这是哪种语言”，都属于音频 Classification。特征是 mels。架构每十年都会变化。评估仍然是 AUC、F1 和按类 recall。
 
 **类型：** 构建
-**语言：** Python
+**语言：** Python, TypeScript
 **先修要求：** Phase 6 · 02 (Spectrograms & Mel), Phase 3 · 06 (CNNs), Phase 5 · 08 (CNNs & RNNs for Text)
 **时间：** ~75 分钟
 

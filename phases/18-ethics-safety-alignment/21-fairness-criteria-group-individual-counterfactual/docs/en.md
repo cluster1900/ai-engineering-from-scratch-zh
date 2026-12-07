@@ -3,7 +3,7 @@
 > 三个家族构成了 fairness 文献的结构。Group fairness：demographic parity、equalized odds、conditional use accuracy equality —— 在平均意义上，受保护群体之间具有相等的比率。Individual fairness（Dwork et al. 2012）：相似个体获得相似决策；对决策映射施加 Lipschitz condition。Counterfactual fairness（Kusner et al. 2017）：如果在 counterfactual 地改变敏感属性时决策保持不变，那么该决策对个体就是 fair 的。2024 theoretical result（NeurIPS 2024）：CF 与 accuracy 之间存在内在 trade-off；一种 model-agnostic 方法可以将 optimal-but-unfair predictor 转换为 CF predictor，并使 accuracy loss 有界。Backtracking counterfactuals（arXiv:2401.13935，2024 年 1 月）：一种新范式，避免要求对法律保护属性进行 intervention。Philosophical reconciliation（ICLR Blogposts 2024）：在 causal graphs 下，满足某些 group fairness 度量会蕴含 counterfactual fairness。
 
 **类型：** Learn
-**语言：** Python（stdlib，three-criteria comparison）
+**语言：** Python（stdlib，three-criteria comparison）, TypeScript
 **先修：** Phase 18 · 20（bias），Phase 02（classical ML）
 **时间：** 约 60 分钟
 

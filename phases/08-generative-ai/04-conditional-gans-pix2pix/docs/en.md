@@ -3,7 +3,7 @@
 > 2014-2017 年第一个重大突破，是控制 GAN 生成什么。附加一个 label、一张 image，或一个 sentence。Pix2Pix 做的是 image 版本，而且在狭窄的 image-to-image 任务上，它至今仍胜过每一个通用 text-to-image model。
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 03 (GANs), Phase 4 · 06 (U-Net), Phase 3 · 07 (CNNs)
 **Time:** ~75 分钟
 

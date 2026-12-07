@@ -3,7 +3,7 @@
 > Rafailov et al. (2023) 证明，RLHF 的最优解可以用 preference data 写成闭式形式，因此你可以跳过显式 reward model，直接优化 policy。这个洞见催生了一个家族：IPO、KTO、SimPO、ORPO、BPO，每个方法都修复了 DPO 的一个 failure mode。到 2026 年，direct alignment algorithms 在 frontier post-training 运行中的使用已经多于 PPO。但 Lesson 2 中的 over-optimization 曲线仍然适用：DAAs 并没有逃离 Goodhart，它们只是改变了问题咬人的位置。
 
 **Type:** Learn
-**Languages:** Python (stdlib, 六种 preference-loss comparator)
+**Languages:** Python (stdlib, 六种 preference-loss comparator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking), Phase 10 · 08 (DPO basics)
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > 梅尔频谱图（mel spectrogram）是声音的“图像”：横轴为时间、纵轴为频率，并且频率分箱按梅尔刻度（mel scale）划分，以贴合人耳对音高的感知。对数梅尔频谱图是语音与音频模型最常用的固定前端，不过也有部分模型直接从原始波形学习，因此前端必须与下游模型匹配。在本课中，你将从零构建 STFT、梅尔滤波器组、对数梅尔特征以及 MFCC。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 01 (Audio Fundamentals)
 **Time:** ~45 分钟
 

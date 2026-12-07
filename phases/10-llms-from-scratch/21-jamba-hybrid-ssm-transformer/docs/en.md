@@ -3,7 +3,7 @@
 > State space model (SSM) 和 Transformer 想要的东西不同。Transformer 通过 Attention 换取质量，但代价是二次复杂度。SSM 通过递推换取线性时间推理和常量内存，但质量落后。AI21 的 Jamba（2024 年 3 月）和 Jamba 1.5（2024 年 8 月）把它们放进同一个模型：每 7 个 Mamba 层配 1 个 Transformer 层，每隔一个 block 使用 MoE，并提供可在单张 80GB GPU 上运行的 256k context window。Mamba-3（ICLR 2026）通过复数值状态空间和 MIMO projections 强化了 SSM 侧。本课会端到端阅读这两类架构，并解释为什么当 pure-SSM 和 pure-Transformer 的 long-context 尝试都未能持续时，这种 hybrid 配方却在三年的扩展中保留下来。
 
 **Type:** Learn
-**Languages:** Python (stdlib, layer-mix calculator)
+**Languages:** Python (stdlib, layer-mix calculator), Rust
 **前置要求:** Phase 10 · 14 (open-model architectures), Phase 10 · 17 (native sparse attention)
 **Time:** ~60 minutes
 

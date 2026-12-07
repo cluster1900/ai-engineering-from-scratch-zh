@@ -3,7 +3,7 @@
 > 计划绝不是一份更美观的待办清单（To-do list）。它是一张依赖图：其中的每一项改动都有理有据，每一个终端节点都有明确的验证证明。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 43 课
 **Time:** ~65 分钟
 

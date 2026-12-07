@@ -50,11 +50,11 @@ Abbreviations: P = phases/03-deep-learning-core. L01 = P/01-the-perceptron, L02 
 
 ## 迷你框架训练循环 (annotated-code, 14 lines)
 - Sequential of Linear(2, 16) ... Sigmoid(): L10/d:569-578
-- criterion = BCELoss(), Adam(model.parameters(), lr=0.01): L10/c:394-395
-- model.train(): L10/c:404, train mode turns on dropout and batch stats: L10/d:704
-- loop over batches and samples, forward, criterion: L10/c:411-414
-- zero_grad, criterion.backward(), model.backward(grad), step: L10/c:417-420
-- model.eval(): L10/c:433, running stats, no dropout: L10/d:705
+- criterion = BCELoss(), Adam(model.parameters(), lr=0.01): L10/c:396-397
+- model.train(): L10/c:406, train mode turns on dropout and batch stats: L10/d:704
+- loop over batches and samples, forward, criterion: L10/c:413-416
+- zero_grad, criterion.backward(), model.backward(grad), step: L10/c:419-422
+- model.eval(): L10/c:435, running stats, no dropout: L10/d:705
 - backward goes right to left: L10/d:383
 
 ## 选哪种损失 (command-table, 8)

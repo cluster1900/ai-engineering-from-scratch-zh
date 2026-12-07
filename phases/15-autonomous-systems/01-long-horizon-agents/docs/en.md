@@ -3,7 +3,7 @@
 > 2023 年，chatbot 在一轮对话中回答一个问题。到 2026 年，frontier model 通常会在单个任务上运行数分钟到数小时。METR 的 Time Horizon 1.1 benchmark（2026 年 1 月）显示，Claude Opus 4.6 在 50% reliability 下达到 14+ 小时的专家工作量。自 GPT-2 以来，horizon 大约每七个月翻倍一次。我们围绕单轮 chat 建立的所有假设——context、trust、failure modes、cost、observability——在运行时间超过午餐时间时都会失效。
 
 **Type:** Learn
-**Languages:** Python (stdlib, horizon-curve simulator)
+**Languages:** Python (stdlib, horizon-curve simulator), TypeScript
 **Prerequisites:** Phase 14 · 01 (The Agent Loop)
 **Time:** ~45 minutes
 

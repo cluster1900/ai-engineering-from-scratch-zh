@@ -3,7 +3,7 @@
 > 将 KV cache 视为存储在 radix tree 中的一等、可复用资源，调度方式也会随之改变：不同于 vLLM 默认的 FCFS（first-come, first-served）策略，cache-aware scheduler 会优先处理具有更长 shared prefixes 的请求——本质上是 depth-first radix traversal，让 hot branches 保持驻留在 HBM 中。SGLang 是围绕这一理念构建的推理引擎，不过它出厂默认的调度策略同样是 `fcfs`，启用最长前缀匹配调度需要显式指定 `--schedule-policy lpm`（按 SGLang v1.0.0 验证，2026 年 12 月）。其论文在各项基准任务上相比 2023 年基线系统实现了最高 6.4x 的吞吐提升，cache hit rate 介于 50% 到 99%。据 SGLang 官方文档，其运行在超过 400,000 块 GPU 上。陷阱在于，当 prefix ordering 不一致时，收益就会蒸发——ordering 是工程师的杠杆。
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy radix-tree cache + cache-aware scheduler)
+**Languages:** Python (stdlib, toy radix-tree cache + cache-aware scheduler), TypeScript
 **前置要求：** Phase 17 · 04 (vLLM Serving Internals), Phase 14 (Agentic RAG)
 **Time:** ~75 minutes
 

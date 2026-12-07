@@ -3,7 +3,7 @@
 > 真实图像不是 224x224 的正方形。收据是 1:3，图表是 16:9，医学扫描可能是 4096x4096，手机截图是 9:19.5。2024 年之前的 VLM 答案——把所有内容 resize 成固定正方形——丢掉了让 OCR、文档理解和高分辨率场景解析真正可用的信号。NaViT（Google，2023）展示了可以用 block-diagonal masking 将可变分辨率 patches 打包进单个 transformer batch。Qwen2-VL 的 M-RoPE（2024）完全去掉了绝对位置表。LLaVA-NeXT 的 AnyRes 将高分辨率图像切成 base + sub-images。SigLIP 2 的 NaFlex 变体（2025）现在是 open VLM 的默认 encoder，用于让单个 checkpoint 支持所有 aspect ratio。本课端到端实现 patch-n'-pack。
 
 **Type:** Build
-**Languages:** Python (stdlib, patch packer + block-diagonal mask)
+**Languages:** Python (stdlib, patch packer + block-diagonal mask), TypeScript
 **Prerequisites:** Phase 12 · 01 (ViT patches), Phase 12 · 05 (LLaVA)
 **Time:** ~120 minutes
 

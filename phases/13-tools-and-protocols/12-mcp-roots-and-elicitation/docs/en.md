@@ -3,7 +3,7 @@
 > Roots 在 MCP 2026-07-28 规范中已被弃用，且它从来就不是安全沙箱。请将权限范围（scope）置于可见的 tool 参数或 resource URI 中，由 server 进行鉴权，并在 tool 真正需要用户输入时使用 MRTR。用户能看清决策内容，模型能获得引用句柄，任何 server 实例都能无状态地处理重试。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 · 07 (MCP server), Phase 13 · 11 (stateless MRTR)
 **Time:** ~60 minutes
 

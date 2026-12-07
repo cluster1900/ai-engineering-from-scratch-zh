@@ -3,7 +3,7 @@
 > 评估安全带的好坏取决于其任务履行的合同。在编写单个评分函数之前，请冻结 JSONL 形状和度量词汇。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 19期B轨地基
 **Time:** ~90 分钟
 

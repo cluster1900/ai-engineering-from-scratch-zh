@@ -3,7 +3,7 @@
 > 仅靠文本是一种笨拙的控制信号。ControlNet 让你克隆一个 pretrained diffusion model，并用 depth map、pose skeleton、scribble 或 edge image 来引导它。LoRA 让你通过训练 1000 万个参数来 fine-tune 一个 2B-parameter 模型。二者结合，把 Stable Diffusion 从玩具变成了 2026 年各家机构都在交付的 image pipeline。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 07 (Latent Diffusion), Phase 10 (LLMs from Scratch — LoRA 基础)
 **Time:** ~75 minutes
 

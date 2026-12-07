@@ -3,7 +3,7 @@
 > 无状态并不意味着零信任（trustless）。它意味着每个请求都必须暴露出 server 与 gateway 进行独立验证调用所需的全部证据。
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 · 07 (MCP server), Phase 13 · 08 (MCP client)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > 你的 system prompt 有 4,000 个 Token。你的 RAG context 有 20,000 个 Token。每次请求你都会同时发送两者。你也会为两者付费——每一次。Prompt caching 让 provider 在其侧保持该 prefix 热启，并在复用时按正常费率的 10% 向你计费。使用得当，它可以将推理成本降低 50–90%，并将 first-token latency 降低 40–85%。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **前置要求:** Phase 11 · 01 (Prompt Engineering), Phase 11 · 05 (Context Engineering), Phase 11 · 11 (Caching and Cost)
 **Time:** ~60 分钟
 

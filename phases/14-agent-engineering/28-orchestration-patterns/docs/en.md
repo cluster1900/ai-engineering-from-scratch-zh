@@ -3,7 +3,7 @@
 > 2026 年的框架中反复出现四种 Orchestration Patterns：supervisor-worker、swarm / peer-to-peer、hierarchical、debate。Anthropic 的指导原则是：“关键在于为你的需求构建正确的系统。” 从简单开始；只有当单个 agent 加五种 workflow patterns 仍然不足时，才添加 topology。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：** Phase 14 · 12 (Workflow Patterns), Phase 14 · 25 (Multi-Agent Debate)
 **Time:** ~60 分钟
 

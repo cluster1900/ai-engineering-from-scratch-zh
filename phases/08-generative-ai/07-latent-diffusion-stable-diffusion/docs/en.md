@@ -3,7 +3,7 @@
 > 在 512×512 图像上做 pixel-space diffusion，在计算上堪称战争罪。Rombach et al. (2022) 注意到，生成一张图像并不需要全部 786k 维度，你需要的是足以捕捉语义结构的维度，以及一个单独的 decoder 来处理其余部分。在 VAE 的 latent space 中运行 diffusion。这个想法就是 Stable Diffusion。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 02 (VAE), Phase 8 · 06 (DDPM), Phase 7 · 09 (ViT)
 **Time:** ~75 minutes
 

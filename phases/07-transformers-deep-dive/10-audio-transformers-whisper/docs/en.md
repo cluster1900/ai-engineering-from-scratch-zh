@@ -3,7 +3,7 @@
 > Audio 是 frequency 随 time 变化形成的图像。Whisper 是一个吃 mel spectrograms 并吐回文字的 ViT。
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, Rust
 **Prerequisites:** Phase 7 · 05 (Full Transformer), Phase 7 · 08 (Encoder-Decoder), Phase 7 · 09 (ViT)
 **Time:** ~45 分钟
 

@@ -3,7 +3,7 @@
 > 音频是 16-48 kHz 的 1-D signal。一个五秒片段有 80-240k 个 sample。没有任何 Transformer 会直接 attend 这个序列。2026 年每个 production audio model 的解决方案都一样：neural codec（Encodec、SoundStream、DAC）把音频压缩成 50-75 Hz 的离散 Token，然后由 Transformer 或 Diffusion model 生成 Token。
 
 **类型：** 构建
-**语言：** Python
+**语言：** Python, TypeScript
 **先修要求：** Phase 6 · 02（Audio Features）、Phase 6 · 04（ASR）、Phase 8 · 06（DDPM）
 **时间：** 约 45 分钟
 

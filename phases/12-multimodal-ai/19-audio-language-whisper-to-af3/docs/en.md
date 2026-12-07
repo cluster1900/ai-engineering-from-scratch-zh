@@ -3,7 +3,7 @@
 > Whisper（Radford 等，2022 年 12 月）让语音识别尘埃落定：68 万小时弱监督多语言语音、一个简单的 encoder-decoder Transformer、一个让之后每个 ASR 发布都要引用它的 benchmark。但识别不是推理。询问“这段录音里有哪些乐器”或“说话者表达了什么情绪”或“第 3 分钟发生了什么”，需要的是音频理解，而不是转写。Qwen-Audio、SALMONN、LTU，以及 NVIDIA 的 Audio Flamingo 3（AF3，2025 年 7 月）逐步搭建了这套栈：保留 Whisper 级别的 encoder，接上 Q-former，在 audio-text instruction data 上训练，加入 chain-of-thought 推理。本课会讲清这条演进路径。
 
 **类型：** Build
-**语言：** Python (stdlib, log-Mel spectrogram + audio Q-former skeleton)
+**语言：** Python (stdlib, log-Mel spectrogram + audio Q-former skeleton), TypeScript
 **前置要求：** Phase 6 (Speech and Audio), Phase 12 · 03 (Q-Former)
 **时间：** 约 180 分钟
 

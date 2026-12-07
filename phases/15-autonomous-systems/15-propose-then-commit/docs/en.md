@@ -3,7 +3,7 @@
 > 2026 年关于 HITL 的共识是具体的。它不是“agent 发问，用户点击 Approve”。它是 propose-then-commit：拟议 action 会连同 idempotency key 持久化到 durable store；以 intent、data lineage、permissions touched、blast radius 和 rollback plan 呈现给 reviewer；只有在明确肯定确认后才 commit；执行后再 verify，确认 side effect 确实发生。LangGraph 的 `interrupt()` 加 PostgreSQL checkpointing、Microsoft Agent Framework 的 `RequestInfoEvent`，以及 Cloudflare 的 `waitForApproval()` 都实现了同一种形态。典型 failure mode 是 rubber-stamp approval：“Approve?” 没有经过 review 就被点击。文档化的 mitigation 是带明确 checklist 的 challenge-and-response。
 
 **Type:** 学习
-**Languages:** Python (stdlib，带 idempotency 的 propose-then-commit state machine)
+**Languages:** Python (stdlib，带 idempotency 的 propose-then-commit state machine), TypeScript
 **前置要求：** Phase 15 · 12 (Durable execution), Phase 15 · 14 (Tripwires)
 **Time:** ~60 分钟
 

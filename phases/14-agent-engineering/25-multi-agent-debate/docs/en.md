@@ -3,7 +3,7 @@
 > Du et al.（ICML 2024，“Society of Minds”）运行 N 个模型实例，这些实例先独立提出答案，然后在 R 轮中彼此迭代 critique，以实现收敛。它能提升 factuality、rule-following 和 reasoning。Sparse topology 在 Token 成本上优于 full mesh。
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 12（Workflow Patterns），Phase 14 · 05（Self-Refine and CRITIC）
 **Time:** ~60 分钟
 

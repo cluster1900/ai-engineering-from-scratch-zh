@@ -3,7 +3,7 @@
 > 反编译器有类型表时会输出 `a->balance`，没有时则输出 `*(int *)(param_1 + 4)`。本课从访问操作构建类型表，从 DWARF 5 读取真正的类型表，并展示两者一致之处。
 
 **Type:** Build
-**Languages:** Python, C, C++, x86-64 assembly
+**Languages:** Python, C, C++, x86-64 assembly, TypeScript
 **Prerequisites:** Phase 13 · 33（反汇编与控制流）、Phase 13 · 34（提升为伪代码）
 **Time:** ~140 分钟
 

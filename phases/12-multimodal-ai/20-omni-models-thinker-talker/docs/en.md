@@ -3,7 +3,7 @@
 > GPT-4o 在 2024 年 5 月的产品演示之所以具有冲击力，不是因为底层模型，而是因为产品形态：一个语音界面，你说话，模型看到摄像头看到的内容，并在 250ms 内用语音回应。开放生态在 2024 年余下时间和 2025 年持续竞速，试图达到这个产品表面。Qwen2.5-Omni（2025 年 3 月）是参考级开放设计：一个 Thinker（大型文本生成 Transformer）加一个 Talker（并行语音生成 Transformer），通过 streaming 语音 Token 连接。Mini-Omni 简化了它，Moshi 匹配了它的延迟，GLM-4-Voice 将它扩展到中文。本课阅读 Thinker-Talker 架构，以及让 streaming 实时对话可行的延迟预算。
 
 **Type:** Build
-**Languages:** Python（stdlib，streaming pipeline 延迟模拟器 + VAD 循环）
+**Languages:** Python（stdlib，streaming pipeline 延迟模拟器 + VAD 循环）, TypeScript
 **Prerequisites:** Phase 12 · 19（audio-LLMs），Phase 12 · 16（any-to-any）
 **Time:** ~180 分钟
 

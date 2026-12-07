@@ -3,7 +3,7 @@
 > 一个 lead agent 负责规划和委派；专门化 workers 在并行 contexts 中执行并回报结果。这是 Anthropic Research system 背后的 pattern（Claude Opus 4 作为 lead，Sonnet 4 作为 subagents），在 internal research evals 上相比 single-agent Opus 4 提升 +90.2%。Anthropic 的工程文章报告称，BrowseComp 上 80% 的方差仅由 Token usage 解释 —— multi-agent 之所以获胜，很大程度上是因为每个 subagent 都获得一个全新的 context window。本课从 primitives 构建 supervisor pattern，并覆盖来自 production deployments 的 2026 engineering lessons。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `threading`)
+**Languages:** Python (stdlib, `threading`), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~75 minutes
 

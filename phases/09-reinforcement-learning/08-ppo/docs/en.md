@@ -3,7 +3,7 @@
 > A2C 在一次更新后就丢弃每个 rollout。PPO 用 clipped importance ratio 包住 policy gradient，这样你可以在同一批数据上做 10+ 个 epochs，而不会让 policy 爆炸。Schulman et al. (2017)。到 2026 年，它仍然是默认的 policy-gradient 算法。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 06 (REINFORCE), Phase 9 · 07 (Actor-Critic)
 **Time:** ~75 分钟
 

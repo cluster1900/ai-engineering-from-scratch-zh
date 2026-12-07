@@ -3,7 +3,7 @@
 > 每个 signal 都是 sine waves 的叠加。Fourier transform 会告诉你是哪一些。
 
 **Type:** Build
-**Language:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04, 19 (complex numbers)
 **Time:** ~90 分钟
 

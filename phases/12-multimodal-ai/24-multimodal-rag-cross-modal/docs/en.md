@@ -3,7 +3,7 @@
 > Vision-native document RAG 只是其中一个切片。生产级 Multimodal RAG 的范围更广：在 text、images、audio、video 之间 retrieval，用于 trip planning（“帮我找一家安静、有自然光的 vegan brunch”）、medical triage（“什么 injury 匹配这张照片 + 这些 notes”）、e-commerce（“找和这张 selfie 类似、且符合我尺码的 outfits”）以及 field service（“根据这个 engine sound 加上零件照片来诊断问题”）等 workflow。三篇 2025 年 survey，Abootorabi et al.、Mei et al.、Zhao et al.，把子问题归纳为：cross-modal retrieval、retrieval fusion、generation grounding、multimodal evaluation。本课阅读这些 survey，并设计一个生产级 pipeline。
 
 **Type:** Build
-**语言:** Python (stdlib，带 fusion + grounded generator 的 cross-modal retriever)
+**语言:** Python (stdlib，带 fusion + grounded generator 的 cross-modal retriever), TypeScript
 **先修要求：** Phase 12 · 23 (ColPali), Phase 11 (RAG basics)
 **Time:** ~180 分钟
 

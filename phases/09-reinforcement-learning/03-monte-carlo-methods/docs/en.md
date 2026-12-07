@@ -3,7 +3,7 @@
 > Dynamic programming 需要 model。Monte Carlo 除了 episodes 什么都不需要。运行 policy，观察 returns，取平均。这是 RL 中最简单的想法，也是解锁后续一切的想法。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 01 (MDPs), Phase 9 · 02 (Dynamic Programming)
 **Time:** ~75 minutes
 

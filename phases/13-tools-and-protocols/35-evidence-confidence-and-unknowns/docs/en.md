@@ -3,7 +3,7 @@
 > 对编译程序的一项发现，应是一条带有哈希、置信度、权威来源，以及无法证明事项清单的记录。
 
 **Type:** Build
-**Languages:** Python, C
+**Languages:** Python, C, TypeScript
 **Prerequisites:** Phase 13 · 32（从零构建 ELF）、Phase 13 · 33（反汇编与控制流）、Phase 13 · 34（提升为伪代码）
 **Time:** ~105 分钟
 

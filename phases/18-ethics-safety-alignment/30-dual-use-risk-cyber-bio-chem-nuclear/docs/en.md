@@ -3,7 +3,7 @@
 > 2026 年的双重用途图景，按领域展开。Bio/chem：Lesson 17 涵盖 WMDP；Anthropic 的生物武器获取试验（2.53x uplift）和 OpenAI 2025 年 4 月 Preparedness Framework v2 警告（“即将实质性帮助新手创建已知生物威胁”）标志着拐点。Cyber（2025 年 11 月 Anthropic 报告）：与中国有关联的国家行为体使用 Claude 的 agentic coding 工具，自动化了一个网络攻击行动中高达 90% 的部分，人类干预仅出现在 4-6 个步骤中；OpenAI 的 “trusted access” 试点为经过审查的安全组织提供能力访问，用于防御性双重用途工作。Chem/bio 执行差距正在被侵蚀：经典防线曾是“仅有信息访问并不足够”。具备 vision 能力的 frontier models（GPT-5.2, Gemini 3 Pro, Claude Opus 4.5, Grok 4.1）可以观察 wet-lab 视频并提供实时纠正。2025 年 12 月：OpenAI 演示了 GPT-5 对 wet-lab 实验进行迭代，通过 AI 驱动的协议优化实现 79x 效率提升。新手与专家模式：AI 对新手提供更大的相对 uplift，但对专家提供更大的绝对能力。
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **先修要求：** Phase 18 · 17 (WMDP), Phase 18 · 18 (安全框架), Phase 18 · 28 (生态系统)
 **Time:** ~75 分钟
 

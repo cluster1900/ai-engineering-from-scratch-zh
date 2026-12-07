@@ -3,7 +3,7 @@
 > CLIP 对齐图像和文本，但不能生成 caption、回答问题或进行对话。BLIP-2 (Salesforce, 2023) 用一个小型可训练桥接解决了这个问题：32 个可学习 query Vector 通过 cross-attention 关注 frozen ViT 的 features，然后直接插入 frozen LLM 的输入流。188M 参数的桥接把 ViT-g/14 连接到最大可达 11B（Flan-T5-XXL）的 frozen LLM。到 2026 年为止，每个基于 adapter 的 VLM —— MiniGPT-4、InstructBLIP、LLaVA 的近亲 —— 都是它的后代。本课阅读 Q-Former 的架构，解释它的两阶段训练，并构建一个 toy 版本，把 visual Token 输入到 frozen text decoder 中。
 
 **Type:** Build
-**Languages:** Python (stdlib, cross-attention + learnable-query demo)
+**Languages:** Python (stdlib, cross-attention + learnable-query demo), TypeScript
 **前置要求:** Phase 12 · 02 (CLIP), Phase 7 (Transformers)
 **Time:** ~180 minutes
 

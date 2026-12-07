@@ -3,7 +3,7 @@
 > Production agent 运行在六种 runtime shape 上：request-response、streaming、durable execution、queue-based background、event-driven 和 scheduled。先选择 shape，再选择 framework。Observability 在每一种 shape 中都是 load-bearing。
 
 **类型：** 学习
-**语言：** Python (stdlib)
+**语言：** Python (stdlib), TypeScript
 **先修要求：** Phase 14 · 13 (LangGraph), Phase 14 · 22 (Voice)
 **时间：** ~60 分钟
 

@@ -3,7 +3,7 @@
 > MCP 为 AI Host 提供了统一的协议，用于动态发现和调用工具（Tools）、资源（Resources）与提示模板（Prompts）。2026-07-28 修订版使该协议彻底无状态化：能力声明与版本上下文随每一个请求独立传递，不再依赖连接绑定的握手。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 · 09 (函数调用), Phase 11 · 03 (结构化输出)
 **Time:** ~75 分钟
 

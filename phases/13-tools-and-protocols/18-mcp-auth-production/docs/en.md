@@ -5,7 +5,7 @@
 > **规范说明（2026-07-28）：** 动态客户端注册（DCR）已被正式废弃，首选客户端 ID 元数据文档（CIMD）。DCR 仅作为向后兼容机制保留。当不得不使用 DCR 时，客户端必须声明正确的 `application_type`。客户端必须校验存在的 RFC 9207 `iss` 参数值，绝不能跨不同的授权服务器签发者复用凭据。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 13 · 16 (OAuth 2.1 state machine), Phase 13 · 17 (gateways)
 **Time:** ~90 minutes
 

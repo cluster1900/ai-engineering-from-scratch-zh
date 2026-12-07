@@ -3,7 +3,7 @@
 > "t entails h" 的意思是，人在阅读 t 后会得出 h 为真的结论。NLI 是预测 entailment / contradiction / neutral 的任务。表面上枯燥，但在生产中承担关键作用。
 
 **类型：** 学习
-**语言：** Python
+**语言：** Python, TypeScript
 **先修：** Phase 5 · 05 (Sentiment Analysis), Phase 5 · 13 (Question Answering)
 **时间：** ~60 分钟
 

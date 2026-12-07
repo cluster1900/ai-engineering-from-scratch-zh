@@ -3,7 +3,7 @@
 > OpenAI 的 Swarm（2024 年 10 月）将 multi-agent 编排提炼为两个原语：**routines**（作为 system prompt 的 instructions + tools）和 **handoffs**（返回另一个 Agent 的 tool）。没有状态机，没有 branching DSL——LLM 通过调用正确的 handoff tool 来路由。OpenAI Agents SDK（2025 年 3 月）是其生产级后继者。Swarm 本身仍然是最清晰的概念参考——它的全部源码只有几百行。这个 pattern 传播很快，因为 API 表面大致就是“agent = prompt + tools; handoff = function returning agent”。限制：无状态，因此 memory 是调用方的问题。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~60 minutes
 

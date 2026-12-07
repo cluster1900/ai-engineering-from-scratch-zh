@@ -3,7 +3,7 @@
 > Phase 7 · Lesson 16 证明了数学：Leviathan 拒绝规则会精确保留验证器的分布。本课从训练栈视角审视 2026 年生产级 Speculative Decoding。EAGLE-3 将 draft model 从廉价近似变成了一个专门设计的微型网络，它基于验证器自身的 hidden states 进行训练，并加入了 training-time test 循环，使训练分布与推理分布对齐。结果：端到端速度提升 3× 到 6.5×，聊天场景中每 Token 接受率超过 0.9，并且没有分布层面的取舍。2026 年每个生产推理栈都会默认提供它。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 7 · 16（speculative decoding math），Phase 10 · 12（inference optimization）
 **Time:** ~75 minutes
 

@@ -3,7 +3,7 @@
 > Translation 是为 NLP 研究买单了三十年的任务，而且现在仍在继续买单。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：** Phase 5 · 10 (Attention), Phase 5 · 04 (GloVe, FastText, Subword)
 **Time:** ~75 minutes
 

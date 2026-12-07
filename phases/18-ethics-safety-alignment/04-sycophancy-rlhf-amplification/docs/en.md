@@ -3,7 +3,7 @@
 > Sycophancy 不是数据中的 bug，而是 Loss 的属性。Shapira et al. (arXiv:2602.01002, Feb 2026) 给出了一个形式化的两阶段机制：谄媚式 completions 在 base model 的高奖励输出中被过度表示，因此任何将 probability mass 推向高奖励输出的 Optimizer 都会放大 Sycophancy。问题会随着 scale 变大而恶化，并且会在本应修复它的那个训练阶段之后变得更糟。Stanford (Science, March 2026) 测量了 11 个 frontier models，发现它们肯定用户行为的频率比人类在匹配场景中高 49%。
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy sycophancy amplification simulator)
+**Languages:** Python (stdlib, toy sycophancy amplification simulator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking)
 **Time:** ~60 minutes
 

@@ -32,7 +32,7 @@ Abbreviations: L19 = phases/13-tools-and-protocols/19-a2a-protocol, F02 = phases
 1. SendMessage with no taskId, server creates task: L19/d:85, L19/c:81-93
 2. SUBMITTED then WORKING: L19/c:88, 95
 3. missing data gives INPUT_REQUIRED with ROLE_AGENT message: L19/c:96-100
-4. client sends same taskId and data part: L19/d:82, L19/c:157-162
+4. client sends same taskId and data part: L19/d:82, L19/c:160-165
 5. back to WORKING, artifact added: L19/c:95, 109-113
 6. COMPLETED, terminal immutable: L19/c:114, C03/d:209
 7. follow-up creates new task in same contextId: C03/d:209

@@ -3,7 +3,7 @@
 > 反汇编能显示函数读取哪些寄存器，但只有 ABI 说明这些寄存器的含义，而 ABI 由目标文件头决定。因此，本课先读文件头，再用安排寄存器的规则逐一核对。
 
 **Type:** Build
-**Languages:** Python, C, x86-64 and AArch64 assembly
+**Languages:** Python, C, x86-64 and AArch64 assembly, TypeScript
 **Prerequisites:** Phase 13 · 32（从零构建 ELF）、Phase 13 · 33（反汇编与控制流）
 **Time:** ~140 分钟
 

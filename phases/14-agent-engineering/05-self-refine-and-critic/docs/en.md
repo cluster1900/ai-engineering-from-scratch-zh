@@ -3,7 +3,7 @@
 > Self-Refine（Madaan et al., 2023）让一个 LLM 在循环中扮演三个角色：generate、feedback、refine。平均收益：在 7 个任务上绝对提升 +20。CRITIC（Gou et al., 2023）通过将验证路由到外部工具来强化 feedback 步骤。到 2026 年，这一模式以 “evaluator-optimizer”（Anthropic）或 guardrail loop（OpenAI Agents SDK）的形式出现在每个 framework 中。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 03 (Reflexion)
 **Time:** ~60 分钟
 

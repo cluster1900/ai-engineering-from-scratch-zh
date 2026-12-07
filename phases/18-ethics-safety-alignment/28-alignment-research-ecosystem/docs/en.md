@@ -3,7 +3,7 @@
 > 五个组织定义了 2026 年非实验室 alignment 研究层。MATS (ML Alignment & Theory Scholars)：自 2021 年底以来培养了 527+ 名研究人员，发表 180+ 篇论文，获得 10K+ 次引用，h-index 47；2024 年夏季 cohort 以 501(c)(3) 形式注册成立，约有 90 名 scholars 和 40 名 mentors；2025 年前 alumni 中有 80% 从事 safety/security 工作，其中 200+ 人在 Anthropic、DeepMind、OpenAI、UK AISI、RAND、Redwood、METR、Apollo。Redwood Research：由 Buck Shlegeris 创立的应用 alignment 实验室；提出了 AI Control（Lesson 10）；与 UK AISI 合作开展 control safety cases。Apollo Research：面向 frontier labs 的部署前 scheming evaluations；撰写了 In-Context Scheming（Lesson 8）和 Towards Safety Cases for AI Scheming。METR (Model Evaluation and Threat Research)：基于任务的 capability evaluations、自主任务 time-horizon studies；"Common Elements of Frontier AI Safety Policies" 比较了各实验室框架。Eleos AI Research：model-welfare 部署前 evaluations（Lesson 19）；进行了 Claude Opus 4 welfare assessment。
 
 **Type:** 学习
-**Languages:** 无
+**Languages:** 无, Python, TypeScript
 **Prerequisites:** Phase 18 · 01-27（前面的 Phase 18 课程）
 **Time:** ~45 分钟
 

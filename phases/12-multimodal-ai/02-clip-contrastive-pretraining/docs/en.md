@@ -3,7 +3,7 @@
 > OpenAI 的 CLIP（2021）证明了一个足以驱动接下来五年的核心想法：只使用嘈杂的 Web image-caption pairs 和一个 contrastive loss，把 image encoder 与 text encoder 对齐到同一个 Vector space 中。零 supervised labels。400M pairs。得到的 Embedding space 可以做 zero-shot classification、image-text retrieval，并作为 vision tower 接入 2026 年的每个 VLM。SigLIP 2（2025）用 sigmoid 替代 softmax，并以更低成本扩展到超过 CLIP。本课会从 InfoNCE 到 sigmoid pairwise loss 推导数学，并用 stdlib Python 构建 training step。
 
 **Type:** Build
-**Languages:** Python（stdlib，InfoNCE + sigmoid loss 实现）
+**Languages:** Python（stdlib，InfoNCE + sigmoid loss 实现）, TypeScript
 **Prerequisites:** Phase 12 · 01（ViT patches），Phase 7（Transformers）
 **Time:** ~180 分钟
 

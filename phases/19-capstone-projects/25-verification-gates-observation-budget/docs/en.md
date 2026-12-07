@@ -3,7 +3,7 @@
 > 没有验证层的 agent harness，只是披着外套的愿望。本课会构建确定性的 gate chain，用来决定是否允许一次 tool call 触发、agent 可以看到多少输出，以及当 agent 已经读取太多内容时 loop 何时必须停止。这个 chain 由小型、具名的 gates 加上 observation ledger 组成；ledger 会追踪已经展示给模型的每一个 token。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 20-24（Track A1：agent loop、tool registry、message store、prompt builder、model router），Phase 14 · 33（instructions as constraints），Phase 14 · 36（scope contracts），Phase 14 · 38（verification gates）
 **Time:** ~90 minutes
 

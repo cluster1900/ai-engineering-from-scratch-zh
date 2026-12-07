@@ -3,7 +3,7 @@
 > Speculative decoding（Phase 10 · 15）会在单个 sequence 内并行化 tokens。Multi-agent frameworks 会在整个 sequences 之间并行化，但会强制显式协调（voting、sub-task splitting）。Hogwild! Inference（Rodionov et al., arXiv:2504.06261）做的是另一件事：并行运行同一个 LLM 的 N 个 instances，并让它们共享一个 key-value cache。每个 worker 都能立即看到其他 worker 生成的 tokens。现代 reasoning models——QwQ、DeepSeek-R1——无需任何 fine-tuning，就能通过这个 shared cache 自我协调。这个方法仍处于实验阶段，但它开启了 inference parallelism 的一个全新维度，并且与 spec decode 正交。本课会用 stdlib Python 实现一个 two-worker Hogwild! simulator，并解释为什么 shared-cache collaboration 会从现有 model 的 reasoning abilities 中涌现出来。
 
 **类型：** Build
-**语言：** Python (stdlib)
+**语言：** Python (stdlib), Rust
 **先修：** Phase 10 · 12（inference optimization），Phase 10 · 15（speculative decoding）
 **时间：** ~60 分钟
 

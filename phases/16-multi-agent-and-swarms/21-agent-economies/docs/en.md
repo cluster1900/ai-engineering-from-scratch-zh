@@ -3,7 +3,7 @@
 > 长周期 autonomous agents（METR 的 1 小时到 8 小时工作曲线）需要经济代理能力。新兴的 **5-layer stack** 是：**DePIN**（physical compute）→ **Identity**（W3C DIDs + 声誉资本）→ **Cognition**（RAG + MCP）→ **Settlement**（account abstraction）→ **Governance**（Agentic DAOs）。生产级 agent-incentive 网络包括 **Bittensor**（TAO subnets 奖励 task-specific models）、**Fetch.ai / ASI Alliance**（ASI-1 Mini LLM + FET token）和 **Gonka**（基于 transformer 的 PoW，将 compute 重新分配到有生产价值的 AI 任务）。学术工作：AAMAS 2025 的去中心化 LaMAS 使用 **Shapley-value credit attribution** 来公平奖励有贡献的 agents；Google Research 的 “Mechanism design for large language models” 提出在 monotone aggregation 下采用 second-price payment 的 **token auctions**。本课会构建一个最小 agent marketplace，将 Shapley-value credit attribution 应用于 multi-agent pipeline，并运行一个 second-price token auction，让 game-theory 机制具体落地。
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：** Phase 16 · 16（Negotiation and Bargaining），Phase 16 · 09（Parallel Swarm Networks）
 **Time:** ~75 分钟
 

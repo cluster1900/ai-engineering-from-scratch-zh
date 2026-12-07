@@ -3,7 +3,7 @@
 > Mem0 (Chhikara et al., 2025) 将记忆视为三个并行存储：Vector 用于语义相似性，KV 用于快速事实查找，Graph 用于实体关系推理。一个评分层会在检索时融合三者。这是 2026 年外部记忆的生产标准。
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 07 (MemGPT), Phase 14 · 08 (Letta Blocks)
 **Time:** ~75 minutes
 

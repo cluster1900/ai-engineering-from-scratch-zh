@@ -3,7 +3,7 @@
 > 第一次由模型从网站读取食谱并在厨房机器人中执行，是 RT-2（Google DeepMind，2023 年 7 月）。RT-2 将动作离散化为 text Token，在 web data 与 robot-action data 上对 VLM 进行 co-fine-tuning，并证明 web-scale vision-language 知识可以迁移到机器人控制。OpenVLA（2024 年 6 月）发布了开放的 7B 参考实现。Physical Intelligence 的 π0 系列（2024-2025）加入了 flow-matching action experts。NVIDIA 的 GR00T N1（2025 年 3 月）为大规模 humanoid robots 提供了 dual-system（System 1 / System 2）控制。VLA primitive，即 vision-language-action，一个能看、能读、能行动的单一模型，是本阶段理解模型与 Phase 15 自主系统之间的桥梁。
 
 **Type:** 学习
-**语言：** Python（stdlib，action Tokenizer + VLA 推理骨架）
+**语言：** Python（stdlib，action Tokenizer + VLA 推理骨架）, TypeScript
 **Prerequisites:** Phase 12 · 05（LLaVA），Phase 15（Autonomous Systems，已引用）
 **Time:** ~180 分钟
 

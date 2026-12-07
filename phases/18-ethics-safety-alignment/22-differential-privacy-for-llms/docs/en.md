@@ -3,7 +3,7 @@
 > DP-SGD 仍然是标准做法：注入噪声的 Gradient 更新提供形式化的 (epsilon, delta) 保证。计算、内存和效用方面的开销都很大；参数高效的 DP fine-tuning (LoRA + DP-SGD) 是常见的 2025 配置 (ACM 2025)。两类证据存在张力：基于 Canary 的 membership inference (Duan et al., 2024) 报告称对语言模型的成功有限；training-data extraction (Carlini et al., 2021; Nasr et al., 2025) 恢复了大量逐字记忆内容。解决方式 (arXiv:2503.06808, March 2025)：差距在于测量对象不同：插入的 Canary vs “最容易被提取”的数据。新的 Canary 设计支持无需 shadow models 的 Loss-based MIA，并给出了首个针对真实数据训练、且具备现实 DP 保证的 LLM 的非平凡 DP audit。替代方案：PMixED (arXiv:2403.15638)：在 inference time 通过 next-token 分布上的 mixture of experts 进行 private prediction；DP synthetic data generation (Google Research 2024)。新兴攻击：Differential Privacy Reversal via LLM Feedback，即 confidence-score 泄漏。
 
 **Type:** Build
-**Languages:** Python (stdlib, DP-SGD 噪声注入和 ε-δ accountant 演示)
+**Languages:** Python (stdlib, DP-SGD 噪声注入和 ε-δ accountant 演示), TypeScript
 **Prerequisites:** Phase 01 · 09（信息论），Phase 10 · 01（大模型训练）
 **Time:** ~60 分钟
 

@@ -3,7 +3,7 @@
 > 链接后的程序会调用自身并不包含的函数。本课读取链接器为这些调用写入三种格式的表，沿着一次调用追踪到加载器填充的槽位，并在构建产物的名称消失后找回其中的函数。
 
 **Type:** Build
-**Languages:** Python, C, x86-64 和 arm64 汇编
+**Languages:** Python, C, x86-64 和 arm64 汇编, TypeScript
 **Prerequisites:** Phase 13 · 32（从零理解 ELF）、33（反汇编与控制流）、38（调用约定）
 **Time:** ~160 分钟
 

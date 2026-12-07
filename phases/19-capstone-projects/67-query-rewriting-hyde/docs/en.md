@@ -3,7 +3,7 @@
 > 用户输入的查询不是您的检索器想要的查询。重写弥补了检索之前的差距，因此索引看到的内容更接近答案。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第 11 阶段课程 04（嵌入）、06（RAG）；第 19 阶段 Track B 基础（第 20-29 课）；第 19 阶段第 64 和 65 课
 **Time:** ~90 分钟
 

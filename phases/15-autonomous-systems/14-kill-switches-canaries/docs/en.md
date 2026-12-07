@@ -3,7 +3,7 @@
 > Kill switch 是一个保存在 agent 编辑面之外的 boolean —— Redis key、feature flag、signed config —— 用于完全禁用 agent。Circuit breaker 粒度更细：它会在特定模式上触发（例如连续五次相同的 tool calls），暂停有问题的路径，并升级给人工。Canary token 继承自经典欺骗技术：一个 fake credential 或 honeypot record，agent 没有任何正当理由去触碰它；一旦访问就会触发 alert。基于 eBPF 的 datapath（例如 Cilium）可以在 kernel 层把被 quarantine 的 pod 的 egress 重写到 forensic honeypot；公开的 Cilium benchmarks 报告称，在负载下 datapath 的 P99 latency 低于 1 毫秒（你的 propagation budget 取决于 policy update 如何到达 node，而不是 datapath 本身）。会适应移动 baseline 的 Statistical detectors（EWMA、CUSUM）会悄悄接受 drift —— 要把它们与不会弯曲的硬性 constitutional limits 分层使用。
 
 **Type:** Learn
-**Languages:** Python (stdlib, three-detector simulator: kill switch, circuit breaker, canary)
+**Languages:** Python (stdlib, three-detector simulator: kill switch, circuit breaker, canary), TypeScript
 **先修要求：** Phase 15 · 13 (Cost governors), Phase 15 · 10 (Permission modes)
 **Time:** ~60 minutes
 

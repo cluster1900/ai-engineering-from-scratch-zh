@@ -3,7 +3,7 @@
 > 三类系统塑造了现代 QA。Extractive 找到 spans。Retrieval-augmented 将它们 grounding 到 documents 中。Generative 生成 answers。每一个现代 AI assistant 都是这三者的混合。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：** Phase 5 · 11 (Machine Translation), Phase 5 · 10 (Attention)
 **Time:** ~75 minutes
 

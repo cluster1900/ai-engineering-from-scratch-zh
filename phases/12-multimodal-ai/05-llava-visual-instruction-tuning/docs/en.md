@@ -3,7 +3,7 @@
 > LLaVA（2023 年 4 月）是地球上被复制最多的 Multimodal 架构。它用 2-layer MLP 替代了 BLIP-2 的 Q-Former，用朴素的 Token concatenation 替代了 Flamingo 的 gated cross-attention，并在 158k 条 visual-instruction turns 上训练，这些数据由 GPT-4 从纯文本 captions 生成。任何在 2023 到 2026 年间构建 VLM 的实践者，都构建过某种 LLaVA 变体。LLaVA-1.5 换上了 MLP projector 和 336px encoder。LLaVA-NeXT 加入了 AnyRes tiling，用于高分辨率输入。LLaVA-OneVision 用一个 recipe 统一了 image、multi-image 和 video。本课会阅读这个 recipe，实现 projector，并解释为什么 “simpler won”。
 
 **类型：** 构建
-**语言：** Python（stdlib、projector + instruction-template builder）
+**语言：** Python（stdlib、projector + instruction-template builder）, TypeScript
 **先修：** Phase 12 · 02（CLIP），Phase 11（LLM Engineering — instruction tuning）
 **时间：** ~180 分钟
 

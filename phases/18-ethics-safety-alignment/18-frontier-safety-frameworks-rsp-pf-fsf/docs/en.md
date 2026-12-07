@@ -3,7 +3,7 @@
 > 三个主要实验室框架定义了 2026 年行业对 frontier capability 的治理。Anthropic Responsible Scaling Policy v3.0（2026 年 2 月）引入了分层的 AI Safety Levels（ASL-1 到 ASL-5+），仿照生物安全等级；其中 ASL-3 于 2025 年 5 月针对 CBRN 相关模型启动。OpenAI Preparedness Framework v2（2025 年 4 月）为被追踪能力定义了五项标准，并将 Capabilities Reports 与 Safeguards Reports 分离。DeepMind Frontier Safety Framework v3.0（2025 年 9 月）引入了 Critical Capability Levels，包括新的 Harmful Manipulation CCL。三者现在都包含 competitor-adjustment clauses：如果同业实验室在没有可比 safeguards 的情况下发布，则允许推迟要求。跨实验室 alignment 仍然是结构性的，而不是术语性的："Capability Thresholds," "High Capability thresholds," 和 "Critical Capability Levels" 表示类似的构造。
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **Prerequisites:** Phase 18 · 17 (WMDP), Phase 18 · 07-09 (deception failures)
 **Time:** ~75 分钟
 

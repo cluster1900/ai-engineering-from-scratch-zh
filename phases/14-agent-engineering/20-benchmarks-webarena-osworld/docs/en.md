@@ -3,7 +3,7 @@
 > WebArena 在四个自托管 app 上测试 web-agent 能力。OSWorld 在 Ubuntu、Windows、macOS 上测试 desktop-agent 能力。在发布时（2023–2024），两者都显示出一流 agent 与人类之间存在巨大差距。差距正在缩小；failure modes 没有改变。
 
 **类型：** 学习
-**语言：** Python (stdlib)
+**语言：** Python (stdlib), TypeScript
 **先修要求：** Phase 14 · 19 (SWE-bench, GAIA)
 **时间：** 约 60 分钟
 

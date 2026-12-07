@@ -3,7 +3,7 @@
 > 2026 年发布的每个 multi-agent framework —— AutoGen、LangGraph、CrewAI、OpenAI Agents SDK、Microsoft Agent Framework —— 都是四维设计空间中的一个点。四个 primitives，仅此而已：agent、handoff、shared state、orchestrator。本课从零构建它们，在四者之上运行一个玩具系统，然后把每个主流 framework 映射到同一组坐标轴上，让你能用一段话读懂任何新发布版本。
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 (Agent Engineering), Phase 16 · 01 (Why Multi-Agent)
 **Time:** ~60 minutes
 
