@@ -1,6 +1,6 @@
 # De la réalisation de l'Autonomie
 
-> L'attention est une feuille de questionnaire, dont chacun des mots pose la question:
+> Autotention Mécanisme de l'auto-attention) Que chaque jeton de la séquence puisse voir le reste de tous les jetons, et décider de leur importance: chaque mot tous va se demander qui est important pour moi?
 
 **类型：**Construction
 **语言：**Python

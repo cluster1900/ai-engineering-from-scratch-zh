@@ -178,9 +178,9 @@ def tiled_softmax_dot(q, K, V, tile=4):
 
 输出与一次性计算 `softmax(qK) V`Un peu identique, mais à tout moment, le jeu de travail n'est qu'un seul.`tile × d_head`bloc, plutôt que de complet `N × d_head`Il y a une autre.
 
-### 步骤 3: Dans la génération de 100 jetons 上比较 naïf vs décodage caché
+### 步骤 3: Comparer le décoding naïf au décoding caché
 
-统计注意 操作数。Naïve:$O(N^2)$= 5050♦ en caisse:$O(N)$= 100... - Je vais vous en faire une.
+统计注意 操作数──两种解码器 执行的查询-key 比较次数完全相同:第 `t`步都要对前 `t`个代币做注意,因此总比较次数为1 + 2 + ... + N = N(N+1)/2。代码运行N = 10,两种解码器都会打印55。对于100代币 生成,两者都执行5050次比较。KV cache 真正省掉的是K 和 V的投影计算:没有Cache 时,每一步都必须为完整前重新计算K 和 V,因此100代币 生成会计算50代币 状态;启动后,每个代币的K 和 V只需要计算一次,同样生成过程只需要计算100代币 状态.
 
 ## Utilisez-le
 

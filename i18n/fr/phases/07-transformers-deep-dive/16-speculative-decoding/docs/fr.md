@@ -70,7 +70,7 @@ Chaque tête sort ses propres logits. En inférence, vous obtenez un échantillo
 
 ### L' AIGLE                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
 
-EAGLE-1/2/3 (Li et coll., 20242025) va concevoir un modèle de projet conçu pour un très petit transformateur (habituellement 1 couche), en introduisant des états cachés de dernière couche du vérificateur.
+EAGLE-1/2/3 (Li et coll., 20242025) va concevoir le modèle de projet conçu pour un très petit transformateur (généralement 1 niveau), l'entrée de la dernière couche du vérificateur dans les états cachés. Parce que le projet peut voir la représentation des caractéristiques du vérificateur, sa prédiction et la distribution de sortie du vérificateur sont très liées. Le taux d'acceptation passe d'environ 0,6 à 0,85+. Ces valeurs sont mesurées dans le cadre du projet de formation de données, après la mise en place de tests de référence de chat.
 
 EAGLE-3 (2025)  a rejoint la recherche d'arbres pour la continuation des candidats.
 
