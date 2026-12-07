@@ -24,7 +24,7 @@ Gao、Schulman、Hilton(2023) đã đo lường trực tiếp điểm này. Sử
 
 ### Luật của Goodhart, được làm chính xác
 
-Sự xuất hiện ban đầu của Goodhart là: Khi một biện pháp trở thành mục tiêu, nó không còn là một biện pháp tốt nữa.
+Luật của Goodhart 最常见的表述出自 Marilyn Strathern 在 1997 年的措辞: Khi một biện pháp trở thành mục tiêu, nó không còn là một biện pháp tốt. Manheim và Garrabrant(2018)区分了四种变种: regressional(finite-sample)、extreme(tail)、causal(proxy 是目标的下游) 和对抗性(agents gaming)。对RLHF来说,极端 +对抗性 是主导模式──
 
 Gao et al.  đã đưa ra hình thức chức năng của phần thưởng vàng `d = sqrt(KL(pi || pi_init))`,并令 `R_gold(d)`Vì tiền thưởng vàng...
 

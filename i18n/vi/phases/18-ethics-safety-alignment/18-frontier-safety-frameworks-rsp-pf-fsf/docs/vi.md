@@ -88,7 +88,7 @@ Các trường hợp an toàn khác nhau đối với các trụ sở khác nhau
 
 Các điều khoản điều chỉnh đối thủ cạnh tranh 具有争议性. Các nhà phê bình cho rằng chúng sẽ tạo ra sự cạnh tranh theo cấp: nếu ba phòng thí nghiệm đều giảm yêu cầu khi đối thủ cạnh tranh rời bỏ, cân bằng sẽ chuyển sang phía sau.
 
-AISI UK, CAISI Mỹ và Văn phòng AI EU (第 24 课) là một khuôn khổ quản lý bên ngoài đối phó với các phương pháp.
+AISI của Anh, CAISSI của Mỹ và Văn phòng AI của EU (第 24 课) là một khuôn khổ quản lý bên ngoài đối phó với các phương pháp.
 
 ### Nó nằm ở vị trí giữa giai đoạn 18
 

@@ -58,7 +58,7 @@ Mô hình phúc lợi 部署 trước đánh giá  đã thực hiện Claude Opu
 
 ### Dòng chảy
 
-MATS 培养研究人员──毕业生进入人类、DeepMind、OpenAI(实验室安全团队), hoặc vào Redwood、Apollo、METR、Eleos(đánh giá bên ngoài)──外部 đánh giá viên与实验室以及英国 AISI / CAISI 合作──出版再反回 MATS 生态系统,为下一队 服务──
+MATS 培养研究人员──毕业生进入人类、DeepMind、OpenAI(实验室安全团队),或进入红木、Apollo、METR、Eleos(đánh giá bên ngoài)──外部 đánh giá viên与实验室以及英国AISI/CAISSI(原 CAISI)合作──出版再反回 MATS 生态系统,为下一队 服务──
 
 ### Tại sao lớp này quan trọng
 

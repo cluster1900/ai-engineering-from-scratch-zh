@@ -54,7 +54,7 @@ Từ Viện An toàn AI 更名而来──更名收窄了范围: loại bỏ s�
 
 ### US CAISI(2025 年 6 月)
 
-Chính phủ Trump sẽ chuyển Viện An toàn AI của NIST thành Trung tâm tiêu chuẩn và đổi mới AI. Theo lời nói của Phó Vance tại Hội nghị Thượng đỉnh hành động AI ở Paris, hướng chuyển hướng đến các chính sách AI ủng hộ tăng trưởng.
+Chính phủ Trump sẽ chuyển Viện An toàn AI của NIST thành Trung tâm tiêu chuẩn và đổi mới AI. Theo bài phát biểu của VP Vance tại Hội nghị Thượng đỉnh hành động AI ở Paris, hướng chuyển hướng đến các chính sách AI ủng hộ tăng trưởng.
 
 ### Đạo luật khung AI Hàn Quốc
 
@@ -109,7 +109,7 @@ an-eu-act-timeline
 | GPAI | “general-purpose AI” | 大型 foundation models；系统性风险子集有额外义务 |
 | Article 50 | “transparency obligations” | AI 生成内容标注；2026 年 8 月适用 |
 | UK AISI | “AI Security Institute” | 2025 年 2 月更名；更窄的前沿安全重点 |
-| CAISI | “US center for AI standards” | 2025 年 6 月由 AI Safety Institute 更名而来；支持增长的姿态 |
+| CAISI | “US center for AI standards” | 2025 年 6 月由 AI Safety Institute 更名而来；支持增长的姿态；2026 年更名为 CAISSI |
 | Korean AI Framework Act | “MSIT horizontal regulation” | 亚洲第一部综合性 AI 法；2026 年 1 月生效 |
 | Systemic-risk GPAI | “the 1e25 FLOP threshold” | 额外义务分层；估计约束 5-15 家公司 |
 
