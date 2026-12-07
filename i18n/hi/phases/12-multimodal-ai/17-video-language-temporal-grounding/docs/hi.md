@@ -3,7 +3,7 @@
 > वीडियो एक ओवरलैप फोटो है। एक 5 सेकंड क्लिप है। इन छवि मॉडल 无法表示的. वीडियो-LLaMA, Zhang et al., जून 2023) ने पहला ऑडियो-विजुअल ग्राउंडिंग वाला ओपन वीडियो-LLM जारी किया। वीडियो चैट और वीडियो-LLaVA  विस्तारित इस मॉडल को। 2025 तक, Qwen2.5-VL के समय-अनुकूलित M-RoPE  सीमा स्वामित्व वाले मॉडल के साथ अंतर को छोटा कर दिया गया है। प्रत्येक प्रणाली अलग तरीके से समय टोकन को हल करती हैः Q-former प्रति क्लिप-कॉन्कट-पूल प्रति फ्रेम, समय-अनुकूलित M-RoPE प्रति टोकन।
 
 **Type:** Build
-**Languages:** Python (stdlib, frame sampler + temporal-grounding evaluator)
+**Languages:** Python (stdlib, frame sampler + temporal-grounding evaluator), TypeScript
 **Prerequisites:** Phase 12 · 08 (LLaVA-OneVision)
 **Time:** ~180 minutes
 

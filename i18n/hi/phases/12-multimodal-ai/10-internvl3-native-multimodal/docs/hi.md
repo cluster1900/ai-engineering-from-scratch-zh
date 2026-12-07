@@ -3,7 +3,7 @@
 > InternVL3  से पहले के प्रत्येक ओपन सोर्स VLM एक ही तीन चरणों के ढांचे का पालन करते हैंः एक को लेने के लिए एक लाखो पाठ टोकन पर प्रशिक्षित पाठ LLM, एक दृष्टि एन्कोडर पर संलग्न, फिर ठीक-ठीक 处. यह यह काम करेगा, लेकिन संरेखण ऋण उत्पन्न करेगाः पाठ LLM  ने पूर्ण पूर्व-प्रशिक्षण बजट को शुद्ध पाठ पर खर्च किया है, दृश्य टोकन को समझने में असमर्थ है।
 
 **Type:** Learn
-**Languages:** Python (stdlib, training-corpus mixer)
+**Languages:** Python (stdlib, training-corpus mixer), TypeScript
 **Prerequisites:** Phase 12 · 05, Phase 12 · 07 (recipes)
 **Time:** ~120 minutes
 

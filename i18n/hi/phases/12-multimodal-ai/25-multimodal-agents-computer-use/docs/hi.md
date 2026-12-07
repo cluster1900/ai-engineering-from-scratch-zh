@@ -3,7 +3,7 @@
 > 2026 के सीमा उत्पाद एक बहुआयामी एजेंट हैः यह स्क्रीनशॉट पढ़ सकता है, बटन क्लिक कर सकता है, वेब यूआई ब्राउज़ कर सकता है, फॉर्म भर सकता है, और वर्कफ़्लो को समाप्त कर सकता है।SeeClick और CogAgent(2024) ने GUI-ग्राउंडिंग आदिम को साबित किया।
 
 **Type:** Capstone
-**语言：**पायथन(stdlib、action schema + एजेंट लूप कंकाल)
+**语言：**पायथन(stdlib、action schema + agent loop skeleton), TypeScript
 **Prerequisites:** Phase 12 · 05（LLaVA）、Phase 12 · 09（Qwen-VL JSON）、Phase 14（Agent Engineering）
 **Time:** 约 240 分钟
 

@@ -3,7 +3,7 @@
 > एक 1 घंटा के 4K वीडियो, 24 FPS, पैचिंग और एम्बेडिंग के बाद, लगभग 6000 मिलियन टोकन उत्पन्न होंगे। एक ट्रांसक्रिप्शन के बाद 2 घंटे का एक एकल एपिसोड 30,000 टोकन होगा। एक लंबा ब्लू-रे फिल्म, यहां तक कि सक्रिय पूलिंग संपीड़न का उपयोग करके भी, सैकड़ों हजारों टोकन होंगे। Google के मिथुन 1.5 (मार्च 2024 में) ने 1000 मिलियन टोकन संदर्भ के साथ इस समय को खोला, जो एक घंटे के वीडियो में सुई-इन-ए-हैस्टैक डूकल को विश्वसनीय रूप से पूरा करने में सक्षम होगा।
 
 **Type:** Build
-**Languages:** Python (stdlib, needle-in-haystack simulator + agentic-retrieval router)
+**Languages:** Python (stdlib, needle-in-haystack simulator + agentic-retrieval router), TypeScript
 **Prerequisites:** Phase 12 · 17 (video temporal tokens)
 **Time:** ~180 minutes
 

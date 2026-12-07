@@ -3,7 +3,7 @@
 > किसी भी मल्टीमोडल प्रसंस्करण से पहले, चित्रों को ट्रांसफार्मर में बदलना होगा प्रसंस्करण योग्य टोकन क्रमों में। 2020 के ViT 论文 में 16x16 像素补丁、线性投影和位置 एम्बेडिंग  ने इस प्रश्न का उत्तर दिया। पांच साल बाद, प्रत्येक 2026 के सीमा मॉडल में एक नया संस्करण था।
 
 **Type:** Learn
-**Languages:** Python (stdlib, patch tokenizer + geometry calculator)
+**Languages:** Python (stdlib, patch tokenizer + geometry calculator), TypeScript
 **Prerequisites:** Phase 7 (Transformers), Phase 4 (Computer Vision)
 **Time:** ~120 分钟
 

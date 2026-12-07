@@ -3,7 +3,7 @@
 > GPT-4o  वितरित एक अधिकांश खुले मॉडल 无法复现的产品:一个能实时听到语音、看视频并开口回应的代理──到2024年末,open-ecosystem 的答案是MIO(वांग और अन्य, सितंबर 2024)──MIO टोकन 文本、图像、语音和音乐,交错序列上训练一个因果变革机,并能从任意模式生成任意模式──AnyGPT(Zhan et al., फरवरी 2024) अवधारणा का प्रमाण है;MIO 扩展机;Unified-IO 2(Allen AI, दिसंबर 2023) 带有视觉+行动基准的亲亲亲──本课阅读任何模式 四个 टोकन化器、一个变革机友好的解码──
 
 **Type:** Learn
-**Languages:** Python (stdlib, four-modality token allocator + streaming decode loop)
+**Languages:** Python (stdlib, four-modality token allocator + streaming decode loop), TypeScript
 **Prerequisites:** Phase 12 · 11 (Chameleon), Phase 6 (Speech and Audio)
 **Time:** ~120 minutes
 

@@ -3,7 +3,7 @@
 > 2024-2026 के ओपन-वेट वीएलएम 文献 एक टुकड़ा है एब्लेशन टेबल का वनों में। एप्पल के एमएम1 ने 13 प्रकार के छवि एन्कोडर, कनेक्टर और डेटा मिक्स के संयोजन का परीक्षण किया। एलेन एआई के मोल्मो 证明, विस्तृत मानव कैप्शन  जीटी-4वी डिस्टिलैशन से अधिक महत्वपूर्ण हैं। कैम्ब्रियन-1 ने 20 से अधिक 项 एन्कोडर बनाया।
 
 **Type:** Learn + lab
-**Languages:** Python (stdlib, ablation table parser + recipe picker)
+**Languages:** Python (stdlib, ablation table parser + recipe picker), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA baseline)
 **Time:** ~180 分钟
 

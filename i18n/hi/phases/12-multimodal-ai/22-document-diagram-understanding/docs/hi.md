@@ -3,7 +3,7 @@
 > 文档不是照片──PDF、科学论文、发票或手写表单单包含布局、表格、图表、脚注、页眉和语义结构,这些是普通图像理解无法捕获的──VLM 之前的堆积是一个管道:Tesseract OCR + LayoutLMv3 + 表格抽取演理学──VLM 浪潮使用 OCR-free मॉडल 取代它──Donut (2022) Nougat (2023) DocLLM (2023) 模型 能直接输出结构化标记──到2026年,前沿已经只是把页面图像以2576课程为本地输入 Claude Opus 4.7,结构化标记输输出这些都得到自然本文──三代的 AI 图文.
 
 **Type:** Build
-**Languages:** Python (stdlib, layout-aware document parser skeleton)
+**Languages:** Python (stdlib, layout-aware document parser skeleton), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA), Phase 5 (NLP)
 **Time:** ~180 minutes
 

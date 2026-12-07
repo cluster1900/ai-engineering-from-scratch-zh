@@ -3,7 +3,7 @@
 > GPT-4o में 2024 के मई के उत्पाद प्रदर्शन में इसलिए प्रभावशाली है, न कि तल्लो स्तर के मॉडल के कारण, बल्कि उत्पाद के रूप के कारणः एक वॉयस इंटरफ़ेस, आप कहते हैं, मॉडल कैमरा में देखे गए सामग्री को देखता है, और 250ms में अंदर से वॉयस प्रतिक्रिया में है।
 
 **Type:** Build
-**Languages:** Python（stdlib，streaming pipeline 延迟模拟器 + VAD 循环）
+**Languages:** Python（stdlib，streaming pipeline 延迟模拟器 + VAD 循环）, TypeScript
 **Prerequisites:** Phase 12 · 19（audio-LLMs），Phase 12 · 16（any-to-any）
 **Time:** ~180 分钟
 

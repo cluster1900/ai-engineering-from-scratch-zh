@@ -3,7 +3,7 @@
 > CLIP को चित्रों और पाठ के लिए तैयार किया गया है, लेकिन कैप्शन नहीं उत्पन्न कर सकता है, प्रश्न का उत्तर देता है या संवाद करता है। BLIP-2 (Salesforce, 2023) ने एक छोटे से प्रशिक्षित पुल के साथ इस समस्या को हल किया है। 32 个可学习查询 वेक्टर 通过跨度关注 关注冷凍 ViT के फीचर्स,然后直接插入冷凍 LLM के इनपुट流──188M 参数的桥接将 ViT-g/14 连接到最大11B Flan-T5-XXL) 结结结结LLM──2026 तक, प्रत्येक VLM  MiniGPT-4 基于适配器的InstructBLIPL•LaVA 的近亲  都是其后代.本课阅读 Q-Former 结构,解释并并构建其两阶段的训练,构建一个玩具,构建一个视觉版本 输入冷凍文字中.
 
 **Type:** Build
-**Languages:** Python (stdlib, cross-attention + learnable-query demo)
+**Languages:** Python (stdlib, cross-attention + learnable-query demo), TypeScript
 **前置要求:**चरण 12 · 02 (CLIP), चरण 7 (ट्रांसफॉर्मर)
 **Time:** ~180 minutes
 

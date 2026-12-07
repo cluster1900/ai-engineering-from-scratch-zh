@@ -3,7 +3,7 @@
 > डीपमाइंड के फ्लेमिंगो(2022) ने दो चीजें दूसरों से पहले पूरी की हैं। यह साबित करता है कि एक एकल मॉडल छवियों, वीडियो और ग्रंथों को किसी भी प्रकार से संसाधित कर सकता है। यह भी साबित करता है कि वीएलएम को संदर्भ में किया जा सकता है।
 
 **Type:** Learn
-**Languages:** Python (stdlib, gated cross-attention + Perceiver resampler demo)
+**Languages:** Python (stdlib, gated cross-attention + Perceiver resampler demo), TypeScript
 **Prerequisites:** Phase 12 · 03 (BLIP-2 Q-Former)
 **Time:** ~120 minutes
 

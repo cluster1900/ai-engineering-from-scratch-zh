@@ -3,7 +3,7 @@
 > OpenAI की CLIP(2021) साबित एक पर्याप्त करने के लिए ड्राइव करने के लिए अगले पांच साल के कोर विचारः केवल उपयोग杂的 वेब छवि-कैप्शन जोड़े और एक विपरीत हानि, छवि एन्कोडर और पाठ एन्कोडर को एक ही वेक्टर स्थान में एक साथ करने के लिए सेट करें। शून्य पर्यवेक्षित लेबलों।
 
 **Type:** Build
-**Languages:** Python（stdlib，InfoNCE + sigmoid loss 实现）
+**Languages:** Python（stdlib，InfoNCE + sigmoid loss 实现）, TypeScript
 **Prerequisites:** Phase 12 · 01（ViT patches），Phase 7（Transformers）
 **Time:** ~180 分钟
 

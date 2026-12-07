@@ -3,7 +3,7 @@
 > 传统RAG会把PDFs解析成文本,切成块,Embedding chunks,并存载矢量──每一步都会丢失信号:OCR会丢失图表数据,chunking会断断表行,text embeddings会忽略数字──ColPali(Faysse et al., July 2024) ने एक और सरल प्रश्न उठाया: क्यों अवश्य提取文本? सीधे PaliGemma के माध्यम से पृष्ठ छवि को एम्बेड करना, ColBERT शैली में देर से बातचीत करना,并保留档携带的所有 लेआउट, आकृति, फ़ॉन्ट और स्वरूपण संकेत── प्रकाशित बेंचमार्क 显示: दृश्य-समृद्ध दस्तावेज ऊपर, अंत से अंत सटीकता दिखाता है Text-GRA उच्च 20-40%──Colwen2S 和 ColwenG 展 展 展 展 阅读本本 阅读本 阅读本 阅读本 阅读本 阅读本 阅读本 阅读本 阅读本 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅读 阅
 
 **Type:** Build
-**Languages:** Python (stdlib, multi-vector indexer + MaxSim scorer)
+**Languages:** Python (stdlib, multi-vector indexer + MaxSim scorer), TypeScript
 **先修要求：**चरण 11 (LLM इंजीनियरिंग  RAG 基础), चरण 12 · 05 (LLaVA)
 **Time:** ~180 minutes
 
