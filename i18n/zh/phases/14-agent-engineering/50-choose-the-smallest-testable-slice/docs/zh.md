@@ -3,7 +3,7 @@
 > 只有当小小能证明关键问题时,精简才具有价值――一个无法改变下一步决策的小构建,充满其量只是一个半成品――
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 49
 **Time:** ~65 minutes
 

@@ -3,7 +3,7 @@
 > 值观规范应与验证证实保持固定,同时对可逆实现选择保持开放.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 50
 **Time:** ~75 minutes
 

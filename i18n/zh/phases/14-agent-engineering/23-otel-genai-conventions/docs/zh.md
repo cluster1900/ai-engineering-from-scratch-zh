@@ -3,7 +3,7 @@
 > 开通通信的GenAI SIG(2024年4月启动) 定义了代理远程测量标准方案──跨域名称、属性和内容捕获规则 会在各供应商之间收收,因此代理痕迹在 Datadog、Grafana、Jaeger 和 Honeycomb 中表示相同的含义──
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 13 (LangGraph), Phase 14 · 24 (Observability Platforms)
 **Time:** ~60 分钟
 

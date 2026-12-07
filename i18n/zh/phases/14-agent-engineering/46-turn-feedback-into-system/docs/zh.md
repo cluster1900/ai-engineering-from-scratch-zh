@@ -3,7 +3,7 @@
 > 仅仅停留在聊天记录中的纠正偏好只能修复当前运行.而沉浸在测试,边界策略,示例或工具中的控制机制,则可以使每次后续运行都变得更好.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 37 至 41 课
 **Time:** ~65 分钟
 

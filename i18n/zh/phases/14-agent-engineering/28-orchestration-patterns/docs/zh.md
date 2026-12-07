@@ -3,7 +3,7 @@
 > 2026年框架中反复出现四种管弦模式:监督员工,群众/同行,等级,辩论,人类的指导原则是:关键在于为您的需求构建正确的系统.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**阶段14 · 12 (工作流程模式),阶段14 · 25 (多代理辩论)
 **Time:** ~60 分钟
 

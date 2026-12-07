@@ -3,7 +3,7 @@
 > 聊天历史是易失的. 报告是持久的. 工作台将代理状态存储在带版本文件中,这样下一个会议,下一个代理,下一个评论家都能从同一个来源的真相读取.
 
 **Type:** Build
-**Languages:** Python (stdlib + `jsonschema` optional)
+**Languages:** Python (stdlib + `jsonschema` optional), TypeScript
 **Prerequisites:** Phase 14 · 32 (Minimal Workbench)
 **Time:** ~60 minutes
 

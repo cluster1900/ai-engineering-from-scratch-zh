@@ -3,7 +3,7 @@
 > 人类的指导:从简单的提示开始,全面评估优化它们,并且只需要添加多步骤的代理系统.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 全部内容。
 **Time:** ~60 分钟
 

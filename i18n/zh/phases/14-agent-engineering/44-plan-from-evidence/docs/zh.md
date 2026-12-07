@@ -3,7 +3,7 @@
 > 计划绝对不是一个更好的待机清单 (To-do list) ――它是一个依赖图:其中每一个改动都有理由,每个终端节点都有明确的验证证证――
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 43 课
 **Time:** ~65 分钟
 

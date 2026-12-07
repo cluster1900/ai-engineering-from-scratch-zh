@@ -3,7 +3,7 @@
 > 微软的类别记录了现有AI失败如何在代理场景中被放大.行业现场数据收到五种反复出现的模式:幻觉行为,范围,陷错误,文本损失,工具滥用.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**阶段14 · 05 (自我精炼和批判性),阶段14 · 24 (可观察性)
 **Time:** ~60 minutes
 

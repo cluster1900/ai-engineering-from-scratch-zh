@@ -3,7 +3,7 @@
 > 飞速的代码实现能力反过来增加了选错问题所付出的代价――只有先了解到所追求的实质成效,
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** None
 **Time:** ~60 分钟
 

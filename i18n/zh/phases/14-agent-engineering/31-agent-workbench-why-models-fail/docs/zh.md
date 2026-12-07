@@ -3,7 +3,7 @@
 > 只有有能力强的模型不够.可靠的代理人需要一个工作位:说明,状态,范围,反,验证,审查和交付.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 26 (Failure Modes)
 **Time:** ~45 minutes
 

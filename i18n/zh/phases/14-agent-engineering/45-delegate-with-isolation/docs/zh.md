@@ -3,7 +3,7 @@
 > 只有在真正独立的工作中才能节省物理时间.否则,它们只会把一个清晰的任务变成更高的协调成本,更快的失败速度.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 39 课与第 44 课
 **Time:** ~70 分钟
 

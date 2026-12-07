@@ -3,7 +3,7 @@
 > 十一节关于工作桌面表面的课程,如果无法经受真实代码基础检查,就毫无价值. 本课程将在一个小样本应用上运行相同任务两次:
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phases 14 · 32 to 14 · 40
 **Time:** ~60 minutes
 

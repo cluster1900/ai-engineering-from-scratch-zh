@@ -3,7 +3,7 @@
 > 2026年三级生产计算机使用模型――三级都基于视觉――三者把截图,DOM文本和工具输出视为不可信的输入――只有直接的用户指令才被授权――逐步安全服务是常态――
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**阶段14·20 (WebArena,OSWorld),阶段14·27 (即时注射)
 **Time:** ~60 minutes
 

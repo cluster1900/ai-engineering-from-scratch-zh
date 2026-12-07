@@ -3,7 +3,7 @@
 > 最小可用的工作台只有三个文件:一个根指示路由器,一个状态文件,以及一个任务板.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 31（为什么强大的模型仍然失败）
 **Time:** ~45 分钟
 

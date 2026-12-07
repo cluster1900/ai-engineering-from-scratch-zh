@@ -3,7 +3,7 @@
 > 克劳德代理SDK是克劳德代码利用的库形态――内置工具、用于文本隔离的子器、子、W3C痕迹传播、会议存储平率――克劳德管理代理是用于长期的异步工作的托管替代方案――
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 10 (Skill Libraries)
 **Time:** ~75 分钟
 

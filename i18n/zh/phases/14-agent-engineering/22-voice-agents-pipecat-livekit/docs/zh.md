@@ -3,7 +3,7 @@
 > 语音代理是2026年的一类一等生产类别. 皮卡特提供基于Python框架的管道.
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 12 (Workflow Patterns)
 **Time:** ~60 minutes
 

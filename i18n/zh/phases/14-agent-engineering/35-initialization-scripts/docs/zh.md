@@ -3,7 +3,7 @@
 > 每个冷启动的会议都需要付出代价. 代理会读取相同的文件,重试相同的搜索,并重新发现相同的路径.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**阶段14 · 32 (最低工作台),阶段14 · 34 (报告记忆)
 **Time:** ~45 分钟
 

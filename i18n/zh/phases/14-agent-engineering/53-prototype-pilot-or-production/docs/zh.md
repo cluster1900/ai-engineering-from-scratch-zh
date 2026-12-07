@@ -3,7 +3,7 @@
 > 它们代表着截然不同的认知环境,而不是纯粹的精度差异.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lessons 50 to 52
 **Time:** ~70 minutes
 

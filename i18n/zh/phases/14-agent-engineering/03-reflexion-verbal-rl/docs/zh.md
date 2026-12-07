@@ -3,7 +3,7 @@
 > 基于Gradent的RL需要数千次试验和一个GPU集群才能修复一种失败模式. 思考Shinn et al.,NeurIPS 2023) 用自然语言完成这一事物:每次失败试验后,代理写下一段反思,将其存储在情节内存中,并让下一次试验基于这一段内存. 这就是Letta的睡眠时间计算,Claude Code的CLAUDE.md学习,以及 pro-workflow的学习规则背后的模式.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 02 (ReWOO)
 **Time:** ~60 minutes
 

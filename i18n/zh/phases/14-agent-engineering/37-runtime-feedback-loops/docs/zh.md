@@ -3,7 +3,7 @@
 > 看不到真实命令输出的代理只能猜测.反运行商会把stdout、stderr、出口代码和时间 捕获为结构化记录,供下一轮读取.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**阶段14 · 32 (最小工作台),阶段14 · 35 (初始脚本)
 **Time:** ~50 minutes
 

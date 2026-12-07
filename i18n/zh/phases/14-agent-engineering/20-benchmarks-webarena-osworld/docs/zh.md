@@ -3,7 +3,7 @@
 > 在发布时间内,WebArena 在四个自主管理应用程序上测试网络代理能力.OSWorld在Ubuntu、Windows、macOS上测试桌面代理能力.
 
 **类型：**学习 课程
-**语言：**字符串 (stdlib)
+**语言：**字符串 (stdlib),字符串
 **先修要求：**阶段14·19 (SWE-bench,GAIA)
 **时间：**约60分钟
 

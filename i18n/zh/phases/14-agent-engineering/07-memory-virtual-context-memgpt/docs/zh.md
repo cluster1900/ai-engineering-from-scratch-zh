@@ -3,7 +3,7 @@
 > 文本窗口是有限的――对话、文档和工具追踪 不是――MemGPT (Packer等, 2023) 将其归类为OS虚拟内存:主文本是 RAM,外部存储是磁盘,代理在两者之间进行页面──每一个2026年内存系统都继承了这个模式──
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 06 (Tool Use)
 **Time:** ~75 minutes
 

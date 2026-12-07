@@ -3,7 +3,7 @@
 > 实际需求永远不会老实上坐在会议室里,你来收集它们.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 47 课
 **Time:** ~70 分钟
 

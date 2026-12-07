@@ -3,7 +3,7 @@
 > 基于响应API构建轻量级多代理框架的OpenAI代理SDK.`transfer_to_<agent>`工具──防护车 会在输入或输出上触发──追踪默认开启──
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 06 (Tool Use)
 **Time:** ~75 minutes
 

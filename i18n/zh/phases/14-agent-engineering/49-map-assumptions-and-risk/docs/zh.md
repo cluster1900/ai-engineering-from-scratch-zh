@@ -3,7 +3,7 @@
 > 产品路线图 (路线图) 往往隐藏在功能列表中不确定性;而假设图谱 (假设图) 则会揭示:在这些功能值得构建之前,必须先证实哪些前提条件是存在的.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 48
 **Time:** ~65 minutes
 

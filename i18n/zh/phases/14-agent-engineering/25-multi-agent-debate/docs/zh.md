@@ -3,7 +3,7 @@
 > 两者等 (ICML 2024,社会思想)运行N个模型实例,这些实例先独立提出答案,然后在R轮中相互代批判,以实现收──它能提升事实性、规则遵循和推理──积拓在代币成本上优于全网──
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 12（Workflow Patterns），Phase 14 · 05（Self-Refine and CRITIC）
 **Time:** ~60 分钟
 

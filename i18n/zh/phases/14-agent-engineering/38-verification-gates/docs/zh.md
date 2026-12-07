@@ -3,7 +3,7 @@
 > 经理无法把自己的工作标记为完成. 验证门 会读取合同范围,反日志,规则报告 和 diff,并回答一个问题:这个任务真的完成吗?
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 33 (Rules), Phase 14 · 36 (Scope), Phase 14 · 37 (Feedback)
 **Time:** ~55 分钟
 

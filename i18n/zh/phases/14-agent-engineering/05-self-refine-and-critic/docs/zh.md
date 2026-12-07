@@ -3,7 +3,7 @@
 > 通过将验证路由到外部工具来强化反步骤. 到2026年,这种模式将以"评估者优化器" () 类 () 或防护圈 () 形式出现在每个框架中.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 03 (Reflexion)
 **Time:** ~60 分钟
 

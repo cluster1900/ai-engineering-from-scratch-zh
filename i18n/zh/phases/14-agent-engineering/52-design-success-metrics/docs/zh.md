@@ -3,7 +3,7 @@
 > 量标应服务于行动决策,而不是仅仅作为仪表盘的装饰.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lessons 47 and 51
 **Time:** ~70 minutes
 

@@ -3,7 +3,7 @@
 > 代码发布结束了当前的构建循环,同时开启了长期的学习循环.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lessons 46 and 53
 **Time:** ~75 minutes
 

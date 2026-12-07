@@ -3,7 +3,7 @@
 > 2024年成为Letta.2026年的演变加入了两个想法:模型可以直接编辑分离功能性记忆区块,以及在主要代理空时异步整合记忆的睡眠时间代理.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 07 (MemGPT)
 **Time:** ~75 minutes
 
