@@ -1,0 +1,438 @@
+{
+  "id": "agent-substrate-101",
+  "title": "Agent Substrate 101",
+  "subtitle": "在 Kubernetes 上安装、运行、连接和调试有状态 agent actor，每个决定都有实测的答案",
+  "summary": "如何安装 Agent Substrate，运行可挂起与恢复的 actor，控制它们的网络，连接 kagent 和 agentgateway，并根据症状修复集群。在我们的集群上使用 Agent Substrate v1.0.0 实测。",
+  "audience": "You run agents on Kubernetes, or you plan to. You know pods, Services, and kubectl. You have not used Agent Substrate, and you want to know what it does and what it costs before you depend on it.",
+  "edition": "2026.11",
+  "status": "ready",
+  "pin": {
+    "subject": "Agent Substrate",
+    "version": "1.0.0",
+    "source": "https://github.com/agent-substrate/substrate",
+    "commit": "b34fbee742906494b5eb4f1f36987176bf8770a4",
+    "date": "2026-11-05",
+    "verified": "2026-11-12"
+  },
+  "outcomes": [
+    "Install Agent Substrate on a kind cluster from the release images, create an actor, and send it a request.",
+    "Predict how long an actor takes to resume from the memory it holds, and choose between an asynchronous and a synchronous suspend.",
+    "Size a WorkerPool, and say what a client sees when the pool is full.",
+    "Write an egress policy, inject a credential, and choose between the Envoy and the agentgateway dataplane.",
+    "Find the cause of a 500 or a 503 from its text, and bring a crashed actor back with RevertActor.",
+    "Build the parts Substrate leaves to you: an idle suspender, a stateful agent actor, a tool sandbox, and a failure drill."
+  ],
+  "palette": [
+    {
+      "hue": "blue",
+      "meaning": "Substrate 控制面：ate-api-server、ate-controller、ate-idp-server"
+    },
+    {
+      "hue": "violet",
+      "meaning": "worker 与沙箱：atelet、worker pod、gVisor、microVM"
+    },
+    {
+      "hue": "green",
+      "meaning": "actor：你运行的工作负载"
+    },
+    {
+      "hue": "plum",
+      "meaning": "agent harness 与模型调用：kagent、模型"
+    },
+    {
+      "hue": "olive",
+      "meaning": "客户端与集群外部主机"
+    },
+    {
+      "hue": "indigo",
+      "meaning": "数据面：atenet-router、atenet-egress、Envoy、agentgateway"
+    },
+    {
+      "hue": "amber",
+      "meaning": "生命周期：actor 状态及其流转步骤"
+    },
+    {
+      "hue": "teal",
+      "meaning": "持久状态：Postgres、对象存储、快照"
+    },
+    {
+      "hue": "rose",
+      "meaning": "故障：崩溃的 actor、500、503、丢失的调用"
+    },
+    {
+      "hue": "grey",
+      "meaning": "Substrate 之外：Kubernetes、节点、运维人员"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Recorded runs",
+      "path": "capture/lab/ (two x86 server guests and an Apple silicon laptop, Agent Substrate v1.0.0, kagent v1.0.0, agentgateway v1.7.0)",
+      "usedFor": "every listing and every number marked as measured"
+    },
+    {
+      "name": "Agent Substrate source at the release tag",
+      "path": "v1.0.0 (b34fbee7)",
+      "usedFor": "every default, state, flag, and mechanism, and the reference tables"
+    },
+    {
+      "name": "Agent Substrate documentation at the tag",
+      "path": "docs/ at v1.0.0",
+      "usedFor": "install paths and documented behaviour, checked against the code and our runs"
+    },
+    {
+      "name": "Agent Substrate GitHub issues and pull requests",
+      "path": "github.com/agent-substrate/substrate",
+      "usedFor": "known failures, limits, and the history of each feature"
+    },
+    {
+      "name": "kagent source at its release tag",
+      "path": "github.com/kagent-dev/kagent v1.0.0",
+      "usedFor": "how a Session becomes an Actor, and the egress policy that kagent writes"
+    },
+    {
+      "name": "agentgateway source at its release tag",
+      "path": "github.com/agentgateway/agentgateway v1.7.0",
+      "usedFor": "the Substrate policies of the agentgateway dataplane"
+    },
+    {
+      "name": "The Agent Substrate project site at version 1.0",
+      "path": "ate.dev, read 2026-11-12",
+      "usedFor": "the headline claims that section 1.1 sets beside our runs, checked against the docs at the tag"
+    },
+    {
+      "name": "Agent Executor source and documentation",
+      "path": "github.com/google/ax, read 2026-11-12",
+      "usedFor": "section 7.5, built from source at one commit and run"
+    }
+  ],
+  "quoteSources": {
+    "run": null,
+    "code": null,
+    "docs": null,
+    "issue": null,
+    "kagent": null,
+    "agentgateway": null
+  },
+  "capture": {
+    "run": [
+      "python3",
+      "capture/run.py"
+    ],
+    "check": [
+      "python3",
+      "capture/run.py",
+      "--check"
+    ],
+    "timeoutSeconds": 300
+  },
+  "front": "front.md",
+  "plate": {
+    "figure": "plate-substrate-request",
+    "title": "一个请求唤醒一个 actor",
+    "caption": "在我们的测试服务器上，发往已挂起 actor 的第一个请求耗时 0.36 s，接下来的四个耗时 0.06 到 0.09 s。router 在每次请求前都会询问 ate-api-server。 From capture/lab/B-lifecycle/10-trace.tsv."
+  },
+  "parts": [
+    {
+      "number": 1,
+      "title": "一页看懂 Substrate",
+      "thesis": "Substrate 用少量 worker pod 运行大量 actor，并把挂起 actor 的决定留给你。",
+      "summary": "Substrate 做什么、把什么留给你，然后跟踪一个请求从客户端到达已挂起 actor 再返回的全过程。",
+      "accent": "blue",
+      "sections": [
+        {
+          "id": "1.1",
+          "file": "sections/1-1-what-substrate-does-and-what-it-leaves-to-you.md"
+        },
+        {
+          "id": "1.2",
+          "file": "sections/1-2-one-request-from-client-to-actor.md"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "开始",
+      "thesis": "在改动任何设置之前，先用发布镜像完成安装，创建一个 actor，并证明它能响应请求。",
+      "summary": "使用 ate-setup 安装、kubectl ate 插件、proxy 后面的第一个 actor，以及安装创建的对象。",
+      "accent": "green",
+      "sections": [
+        {
+          "id": "2.1",
+          "file": "sections/2-1-install-with-ate-setup.md"
+        },
+        {
+          "id": "2.2",
+          "file": "sections/2-2-kubectl-ate.md"
+        },
+        {
+          "id": "2.3",
+          "file": "sections/2-3-your-first-actor-and-the-proxy.md"
+        },
+        {
+          "id": "2.4",
+          "file": "sections/2-4-what-the-install-created.md"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Actor",
+      "thesis": "actor 就是运行一段时间的快照，因此它的速度与安全性都取决于快照存放的位置。",
+      "summary": "ActorTemplate 与黄金快照、七种状态、挂起与恢复的实测开销、快照保真度、CRASHED 与 RevertActor，以及 atespace。",
+      "accent": "amber",
+      "sections": [
+        {
+          "id": "3.1",
+          "file": "sections/3-1-actortemplate-and-the-golden-snapshot.md"
+        },
+        {
+          "id": "3.2",
+          "file": "sections/3-2-actor-states.md"
+        },
+        {
+          "id": "3.3",
+          "file": "sections/3-3-suspendactor-and-resumeactor.md"
+        },
+        {
+          "id": "3.4",
+          "file": "sections/3-4-snapshot-fidelity-and-where-a-snapshot-lives.md"
+        },
+        {
+          "id": "3.5",
+          "file": "sections/3-5-crashed-and-revertactor.md"
+        },
+        {
+          "id": "3.6",
+          "file": "sections/3-6-atespaces.md"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Worker 与容量",
+      "thesis": "WorkerPool 决定同时运行多少个 actor，池满后客户端会在五秒后收到 503。",
+      "summary": "WorkerPool、gVisor 与 microVM 沙箱类型、调度放置、请求暂留，以及如何规划池大小。",
+      "accent": "violet",
+      "sections": [
+        {
+          "id": "4.1",
+          "file": "sections/4-1-workerpool.md"
+        },
+        {
+          "id": "4.2",
+          "file": "sections/4-2-sandbox-classes.md"
+        },
+        {
+          "id": "4.3",
+          "file": "sections/4-3-placement.md"
+        },
+        {
+          "id": "4.4",
+          "file": "sections/4-4-request-parking.md"
+        },
+        {
+          "id": "4.5",
+          "file": "sections/4-5-sizing-a-pool.md"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "身份与访问",
+      "thesis": "每个调用方和每个 actor 都有身份，而默认安装会让所有客户端共用同一个身份。",
+      "summary": "客户端如何认证、访问策略如何限制 atespace，以及 actor JWT 携带的内容。",
+      "accent": "indigo",
+      "sections": [
+        {
+          "id": "5.1",
+          "file": "sections/5-1-client-authentication.md"
+        },
+        {
+          "id": "5.2",
+          "file": "sections/5-2-access-policies.md"
+        },
+        {
+          "id": "5.3",
+          "file": "sections/5-3-actor-jwts.md"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "网络",
+      "thesis": "在策略指明主机之前 actor 什么都连不上，而且移除规则不会关闭已经打开的连接。",
+      "summary": "router 与入站流量、出站策略与默认拒绝、DNS 中继、TLS 拦截、凭证注入，以及在 Envoy 和 agentgateway 之间做选择。",
+      "accent": "olive",
+      "sections": [
+        {
+          "id": "6.1",
+          "file": "sections/6-1-the-router-and-ingress.md"
+        },
+        {
+          "id": "6.2",
+          "file": "sections/6-2-egresspolicy-and-default-deny.md"
+        },
+        {
+          "id": "6.3",
+          "file": "sections/6-3-the-dns-relay.md"
+        },
+        {
+          "id": "6.4",
+          "file": "sections/6-4-tls-interception.md"
+        },
+        {
+          "id": "6.5",
+          "file": "sections/6-5-credential-injection.md"
+        },
+        {
+          "id": "6.6",
+          "file": "sections/6-6-the-dataplane-choice.md"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "集成",
+      "thesis": "kagent 替你完成了 Substrate 留给用户的挂起工作，而 agentgateway 可以同时承载双向流量。",
+      "summary": "在 Substrate 上运行 kagent 1.0、与 agentgateway 配合、在 GKE 上运行 Substrate、何时该选用 Substrate，以及 Agent Executor。",
+      "accent": "plum",
+      "sections": [
+        {
+          "id": "7.1",
+          "file": "sections/7-1-kagent-on-substrate.md"
+        },
+        {
+          "id": "7.2",
+          "file": "sections/7-2-agentgateway.md"
+        },
+        {
+          "id": "7.3",
+          "file": "sections/7-3-substrate-on-gke.md"
+        },
+        {
+          "id": "7.4",
+          "file": "sections/7-4-when-to-choose-substrate.md"
+        },
+        {
+          "id": "7.5",
+          "file": "sections/7-5-agent-executor.md"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "运维与调试",
+      "thesis": "Postgres 和 ate-api-server 位于每条请求路径上，因此它们的健康就是所有 actor 的健康。",
+      "summary": "Postgres 与对象存储、依赖中断时会发生什么故障、症状与修复方法、升级路径，以及 v1.0.0 的限制。",
+      "accent": "rose",
+      "sections": [
+        {
+          "id": "8.1",
+          "file": "sections/8-1-postgres-and-the-object-store.md"
+        },
+        {
+          "id": "8.2",
+          "file": "sections/8-2-when-a-dependency-is-down.md"
+        },
+        {
+          "id": "8.3",
+          "file": "sections/8-3-symptom-cause-fix.md"
+        },
+        {
+          "id": "8.4",
+          "file": "sections/8-4-upgrade-and-stale-advice.md"
+        },
+        {
+          "id": "8.5",
+          "file": "sections/8-5-limits-at-v1-0-0.md"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "动手构建",
+      "thesis": "四个可直接运行的小程序展示了你在 Substrate 周围必须自行构建的组件：空闲挂起器、有状态 agent、工具沙箱和故障演练。",
+      "summary": "一个空闲挂起器、一个保留对话的 agent actor、一个运行不可信命令的沙箱，以及覆盖六种故障的演练。",
+      "accent": "green",
+      "sections": [
+        {
+          "id": "9.1",
+          "file": "sections/9-1-an-idle-suspender.md"
+        },
+        {
+          "id": "9.2",
+          "file": "sections/9-2-a-stateful-agent-actor.md"
+        },
+        {
+          "id": "9.3",
+          "file": "sections/9-3-a-tool-sandbox.md"
+        },
+        {
+          "id": "9.4",
+          "file": "sections/9-4-a-failure-drill.md"
+        }
+      ]
+    }
+  ],
+  "reference": {
+    "title": "参考",
+    "thesis": "本手册用到的方法、对象、状态、命令、参数、错误、术语和来源，全部汇集于此。",
+    "accent": "teal",
+    "sections": [
+      {
+        "id": "R.1",
+        "file": "sections/r-1-api-methods.md"
+      },
+      {
+        "id": "R.2",
+        "file": "sections/r-2-objects-and-fields.md"
+      },
+      {
+        "id": "R.3",
+        "file": "sections/r-3-states.md"
+      },
+      {
+        "id": "R.4",
+        "file": "sections/r-4-kubectl-ate.md"
+      },
+      {
+        "id": "R.5",
+        "file": "sections/r-5-flags-and-gates.md"
+      },
+      {
+        "id": "R.6",
+        "file": "sections/r-6-errors.md"
+      },
+      {
+        "id": "R.7",
+        "file": "sections/r-7-glossary.md"
+      },
+      {
+        "id": "R.8",
+        "file": "sections/r-8-sources.md"
+      },
+      {
+        "id": "R.9",
+        "file": "sections/r-9-figure-index.md"
+      },
+      {
+        "id": "R.10",
+        "file": "sections/r-10-how-this-manual-was-made.md"
+      }
+    ]
+  },
+  "related": [
+    "phases/14-agent-engineering/29-production-runtimes",
+    "phases/14-agent-engineering/45-delegate-with-isolation",
+    "phases/13-tools-and-protocols/26-skill-permissions-sandboxes-and-trust",
+    "phases/15-autonomous-systems/12-durable-execution",
+    "phases/15-autonomous-systems/16-checkpoints-rollback",
+    "phases/16-multi-agent-and-swarms/22-production-scaling-queues-checkpoints",
+    "phases/17-infrastructure-and-production/19-ai-gateways",
+    "phases/17-infrastructure-and-production/25-security-secrets-audit",
+    "phases/17-infrastructure-and-production/03-gpu-autoscaling-kubernetes",
+    "phases/13-tools-and-protocols/17-mcp-gateways-and-registries",
+    "phases/13-tools-and-protocols/19-a2a-protocol"
+  ]
+}
