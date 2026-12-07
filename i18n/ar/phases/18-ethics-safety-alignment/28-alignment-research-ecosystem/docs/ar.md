@@ -58,7 +58,7 @@
 
 ### التدفق
 
-MATS 培养研究人员──毕业生进入人类、DeepMind、OpenAI(实验室安全团队),或进入 Redwood、Apollo、METR、Eleos(التقييم الخارجي)── المقيّمين الخارجيون مع المختبر وكذلك AISI / CAISI 合作──出版再反回 MATS 生态系统,为下一队 服务──
+MATS 培养研究人员──毕业生进入人类、DeepMind、OpenAI(实验室安全团队),或进入 Redwood、Apollo、METR、Eleos(قيام بتقييم خارجي)── باحثون خارجيون مع المختبر وكذلك AISI / CAISSI(原 CAISI)
 
 ### لماذا هذه الطبقة مهمة
 
