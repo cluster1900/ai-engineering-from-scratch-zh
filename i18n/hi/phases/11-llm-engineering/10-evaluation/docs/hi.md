@@ -3,7 +3,7 @@
 > आप कभी भी बिना परीक्षण के वेब ऐप को तैनात नहीं करेंगे। आप कभी भी बिना किसी रिंग रोल योजना के डेटाबेस माइग्रेशन को जारी नहीं करेंगे। लेकिन अब, अधिकांश टीमों ने एलएलएम  अनुप्रयोग को जारी करने का तरीका, 10 条 输出然后说, यह मूल्यांकन नहीं है। यह आशा है।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 Lesson 01 (Prompt Engineering), Lesson 09 (Function Calling)
 **Time:** ~45 minutes
 **Related:**चरण 5 · 27 (LLM मूल्यांकन  RAGAS, DeepEval, G-Eval) 覆盖框架 层面的概念(आधारित NLI की निष्ठा、आध्याय कलेबरेशन、RAG चार) चरण 5 · 28 (लंबी-संदर्भ मूल्यांकन) 覆盖用于 संदर्भ-लंबी regression के NIAH / RULER / LongBench / MRCR──本课聚焦 LLM इंजीनियरिंग 特有内容:CI/CD एकीकरण、成本-गेटेड मूल्यांकन रन、पारिगमन डैशबोर्ड──
