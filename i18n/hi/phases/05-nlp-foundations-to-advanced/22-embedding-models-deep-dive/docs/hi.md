@@ -3,7 +3,7 @@
 > Word2Vec प्रत्येक शब्द के लिए एक वेक्टर प्रदान करता है। आधुनिक एम्बेडिंग मॉडल प्रत्येक खंड के लिए एक वेक्टर प्रदान करते हैं, विभिन्न भाषाओं का समर्थन करते हैं, और दुर्लभ, घने और बहु-वेक्टर प्रदान करते हैं।
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 03 (Word2Vec), Phase 5 · 14 (Information Retrieval)
 **Time:** ~60 minutes
 

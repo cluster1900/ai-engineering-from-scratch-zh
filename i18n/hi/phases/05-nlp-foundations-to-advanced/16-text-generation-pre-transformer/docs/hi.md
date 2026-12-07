@@ -3,7 +3,7 @@
 > यदि एक शब्द अप्रत्याशित है, तो मॉडल न अच्छा है।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**चरण 5 · 01 (文本处理), चरण 2 · 14 (नएव बेय)
 **Time:** ~45 分钟
 

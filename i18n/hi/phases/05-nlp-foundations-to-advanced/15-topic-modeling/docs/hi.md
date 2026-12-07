@@ -3,7 +3,7 @@
 > LDA:documents are topics of mix, topics are words 上的分布──BERTopic:documents in embedding space 中聚类, clusters 就是 topics── लक्ष्य एक ही,分解方式 अलग──
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 02 (BoW + TF-IDF), Phase 5 · 03 (Word2Vec)
 **Time:** ~45 分钟
 

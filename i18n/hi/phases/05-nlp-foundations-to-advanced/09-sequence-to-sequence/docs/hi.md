@@ -3,7 +3,7 @@
 >  दो आरएनएन 假装自己是翻译器──它们碰撞上瓶,正是注意 存在的原因──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 08 (CNNs + RNNs for Text), Phase 3 · 11 (PyTorch Intro)
 **Time:** ~75 minutes
 

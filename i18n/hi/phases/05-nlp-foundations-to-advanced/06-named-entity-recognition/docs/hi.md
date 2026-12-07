@@ -3,7 +3,7 @@
 > इसे नाम से निकालें। यह बहुत सरल लगता है, जब तक आप एक अमूर्त सीमा का सामना नहीं करते।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 02 (BoW + TF-IDF), Phase 5 · 03 (Word Embeddings)
 **Time:** ~75 minutes
 

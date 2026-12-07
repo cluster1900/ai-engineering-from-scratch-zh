@@ -3,7 +3,7 @@
 > 经典的NLP 任务―― परंपरागत ग्रंथ वर्गीकरण के बारे में आपको जो कुछ भी जानने की आवश्यकता है, वह सब यहाँ दिखाई देगा――
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 02 (BoW + TF-IDF), Phase 2 · 14 (Naive Bayes)
 **Time:** ~75 minutes
 

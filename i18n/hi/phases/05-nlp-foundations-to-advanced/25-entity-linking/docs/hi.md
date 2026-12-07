@@ -3,7 +3,7 @@
 > NER 找到了 "पेरिस"──संस्था जोड़ी करने वाली है 必須決定:पेरिस, फ्रांस?पेरिस हिल्टन?पेरिस, टेक्सास?पेरिस(ट्रोजन राजकुमार? यदि कोई लिंक नहीं है, तो आपका ज्ञान ग्राफ 仍然是模糊的──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 06 (NER), Phase 5 · 24 (Coreference Resolution)
 **Time:** ~60 分钟
 
