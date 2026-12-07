@@ -87,7 +87,7 @@ LLaVA-1.5(2023 年 10 月)加入:
 - 论文中的格格分 HD 变体, بعد ذلك تم نشرها بواسطة LLaVA-NeXT 以 AnyRes
 
 LLaVA-NEXT(2024 年 1 月)加入:
-- أيRes:把高分辨率图像切成2x2或1x3 网格的336x336作物,再加一个全球低分辨率图片图片. كل محصول 变成 576 标签.
+- أيRes: ضع صورة عالية الصلة تمزقها إلى 336x336 محصول من 2x2 أو 1x3 网格 ، واضافة صورة صغيرة عالمية منخفضة الصلة. كل محصول يصبح 576 رمز.
 - استخدام ShareGPT4V(高质量 GPT-4V عنوانات)
 - 更强的基础LLMs(Mistral-7B、Yi-34B)
 
@@ -99,7 +99,7 @@ LLaVA-NEXT(2024 年 1 月)加入:
 
 | | Q-Former（BLIP-2） | MLP（LLaVA） |
 |---|---|---|
-| 每张图像的 visual Token | 32 | 576（base）或 2880（AnyRes） |
+| 每张图像的 visual Token | 32 | 576（base）或约 2880（AnyRes，2x2 网格） |
 | 可训练参数 | 188M + LM | ~22M（7B）+ LM |
 | Stage 1 loss | ITC+ITM+ITG | 仅 LM |
 | LLM drop-in | 需要重新训练 | 最小重新训练即可替换 |
@@ -115,7 +115,7 @@ LLaVA-NEXT(2024 年 1 月)加入:
 A chat between a curious human and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the human's questions. USER: <image> Describe this image in detail. ASSISTANT: The image shows ...
 ```
 
-`<image>`هو Tokenholder Token. في وقت لاحق من التكنولوجيا، سيتم استبدالها بـ 576 Token بصري. أيّة هي 2880 Token.
+`<image>`هو Tokenholder Token. في وقت لاحق من التكنولوجيا، سيتم استبدالها بـ 576 Token بصريّة، باستخدام 2x2 AnyRes 网格时约为 2880 个)
 
 ### 参数经济性
 
