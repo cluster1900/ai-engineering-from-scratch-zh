@@ -88,7 +88,7 @@ Trace 会 mostrou o primeiro funcionamento em portal humano 失败、完成持�
 
 ## Use-o
 
-- **LangGraph**: referência realização, produção-pronta, utilização`create_react_agent`- Não.`create_supervisor`, ou construir o seu próprio gráfico.
+- **LangGraph**: referência realização, produção-pronta, utilização`create_react_agent`(desde LangGraph 1.0 起已弃用,推使用 `langchain.agents.create_agent`)`create_supervisor`, ou construir o seu próprio gráfico.
 - **AutoGen v0.4**(Lessão 14): Adaptado a cenários de alta concorrência.
 - **Claude Agent SDK**(Lessão 17): Arneses gerenciados de loja de sessões integrada.
 - **Custom**Quando você precisa de um estado de forma ou de um ponto de verificação de fundo  para realizar um controle preciso

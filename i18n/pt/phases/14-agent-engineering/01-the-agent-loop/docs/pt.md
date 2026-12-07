@@ -1,6 +1,6 @@
 # Agente Loop: Observe, pense, age.
 
-> Cada agente de 2026  Claude Code、Cursor、Devin、Operador  都是2022 ReAct loop                                                                                                                                                                                                                                                
+> O Loop de Agente é o ciclo central de cada Agente de IA que opera: modelo read read current on below, decide next step move,调用工具, observe return result,并不断重复直至触发停止条件―― cada Agente de 2026 (incluindo Claude Code、Cursor、Devin、Operator) é uma variação do Loop de ReAct de 2022― antes de entrar em contato com qualquer framework, primeiro use Python 标准库亲手实现它――
 
 **类型：**Construção
 **语言：**Python (stdlib)
