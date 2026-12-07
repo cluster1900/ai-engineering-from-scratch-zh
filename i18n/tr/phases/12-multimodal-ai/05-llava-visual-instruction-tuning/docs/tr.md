@@ -87,7 +87,7 @@ LLaVA-1.5(2023 年 10 月)加入:
 - 论文中的网分 HD 变体, sonra LLaVA-NeXT 以 AnyRes biçiminde yayınlandı.
 
 LLaVA-NeXT(2024 yıl 1 月)加入:
-- AnyRes: Get yüksek çözünürlüklü görüntü 2x2 veya 1x3 网格 336x336 ürünlere, yeniden küresel düşük çözünürlüklü küçük bir resim ekle. Her ürün 576 Token haline gelir.
+- AnyRes: Get yüksek çözünürlüklü görüntü kesip 2x2 veya 1x3 网格 336 bitki, yeniden küresel düşük çözünürlüklü küçük bir resim ekleyin. Her bitki 576  Token ⋅ 2x2 网格加上缩略图每张图像总数约 2880 视觉 图标; 1x3 网格 网格 产量更少,因此消耗的 Token 也更少── OCR 和 任务大幅提升──
 - Daha iyi talimat verileri karışımı kullanın.
 - Daha güçlü bir temel LLM'dir.
 
@@ -99,7 +99,7 @@ Ders 12.08 会深入讲 OneVision──简短版: Aynı bir projektorla, ama bir
 
 | | Q-Former（BLIP-2） | MLP（LLaVA） |
 |---|---|---|
-| 每张图像的 visual Token | 32 | 576（base）或 2880（AnyRes） |
+| 每张图像的 visual Token | 32 | 576（base）或约 2880（AnyRes，2x2 网格） |
 | 可训练参数 | 188M + LM | ~22M（7B）+ LM |
 | Stage 1 loss | ITC+ITM+ITG | 仅 LM |
 | LLM drop-in | 需要重新训练 | 最小重新训练即可替换 |
@@ -115,7 +115,7 @@ MLP 赢在简单性和 Token 灵活性──Q-Eski 赢在 Token bütçesinde─�
 A chat between a curious human and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the human's questions. USER: <image> Describe this image in detail. ASSISTANT: The image shows ...
 ```
 
-`<image>`Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. Token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token. token.
+`<image>`Token. Tokenizasyon sırasında, 576 görsel Token ile değiştirilmiştir. 2×2 AnyRes kullanılarak 2880'e dönüştürülmüştür. Tokenizer'in görsel sıralaması, eğitim sırasında biraz daha uzun sürecektir.
 
 ### 参数经济性
 
