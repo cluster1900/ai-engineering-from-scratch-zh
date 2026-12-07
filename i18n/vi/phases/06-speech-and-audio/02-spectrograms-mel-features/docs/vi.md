@@ -1,6 +1,6 @@
 # Phân quang, Scale Mel và đặc điểm âm thanh
 
-> Mạng thần kinh không quá phù hợp với việc sử dụng trực tiếp dạng sóng nguyên liệu. Chúng tiêu thụ quang phổ. Chúng tiêu thụ quang phổ mel hiệu quả tốt hơn.
+> 梅尔频谱图 (Mel spectrogram) là hình ảnh của âm thanh:横轴为时间、纵轴为频率,并且频率分盒根据梅尔刻度,分分数,以贴合人耳对高音的感知.
 
 **Type:** Build
 **Languages:** Python
