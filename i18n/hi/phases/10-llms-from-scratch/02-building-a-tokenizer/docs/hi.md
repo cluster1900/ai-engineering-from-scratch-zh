@@ -211,10 +211,10 @@ def pre_tokenize(text):
 
 ```python
 print(pre_tokenize("Hello, world! Don't stop."))
-# [' Hello', ',', ' world', '!', " Don", "'t", ' stop', '.']
+# ['Hello', ',', ' world', '!', ' Don', "'t", ' stop', '.']
 ```
 
-पूर्व导空格会附在词上──Contractions会在使徒文献处分开──Punctuation会成为自己的部分──BPE 永远不会跨这些边界融合代币──
+पूर्वनिर्देशित रिक्त स्थान का एक भाग अगले शब्द के साथ होता है।`Hello` अनुबंध                                                                                                                                                                                                                                                             
 
 ### चरण 3: बाइट अनुक्रम पर बीपीई
 
