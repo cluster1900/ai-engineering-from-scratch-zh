@@ -1,6 +1,6 @@
 # LLaVA-OneVision: une seule image dans un modèle, plusieurs images et vidéos
 
-> Avant la mise en place de VLM World has a a distinct spectrum: pour une seule image LLaVA-1.5, un modèle multi-image comme Mantis et VILA, ainsi que des modèles vidéo comme Video-LLaVA et Video-LLaMA. Chacun a gagné sa propre référence, mais a échoué dans d'autres scénarios.
+> LLaVA-OneVision est un modèle de langage visuel open source (VLM) capable de traiter simultanément des tâches de vidéo et d'image en utilisant un seul modèle. Dans ce cours, vous décomposerez son modèle de vidéo Token  Budget et Training Course, et vous construirez vous-même des Token  Budget Solver et programmeur, pour comprendre pourquoi les compétences de vidéo en image unique peuvent être transférées vers la vidéo.
 
 **Type:** Build
 **Languages:** Python (stdlib, token budget solver + curriculum planner)

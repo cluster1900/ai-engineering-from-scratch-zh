@@ -87,7 +87,7 @@ LLaVA-1.5(2023 年 10 月)
 - 论文中的格分HD 变体, publié plus tard par LLaVA-NeXT 以 AnyRes形式──
 
 LLaVA-NEXT(2024 年 1 月)
-- AnyRes: mettre des images haute résolution coupées en 2x2 ou 1x3 网格 de 336x336 cultures, ajouter une miniature globale à faible résolution.
+- AnyRes: mettre des images haute résolution coupées en 336x336 cultures de 2x2 ou 1x3 网格, ajouter une miniature globale à faible résolution. Chaque culture devient 576 Token.
 - Utilisation de la meilleure combinaison de données d'instructions.
 - Les diplômes de base sont plus élevés que les diplômes de base.
 
@@ -99,7 +99,7 @@ Leçon 12.08 会深入讲 OneVision──简短版: Avec un même projecteur, ma
 
 | | Q-Former（BLIP-2） | MLP（LLaVA） |
 |---|---|---|
-| 每张图像的 visual Token | 32 | 576（base）或 2880（AnyRes） |
+| 每张图像的 visual Token | 32 | 576（base）或约 2880（AnyRes，2x2 网格） |
 | 可训练参数 | 188M + LM | ~22M（7B）+ LM |
 | Stage 1 loss | ITC+ITM+ITG | 仅 LM |
 | LLM drop-in | 需要重新训练 | 最小重新训练即可替换 |
@@ -115,7 +115,7 @@ Le projet de loi de l'Union européenne sur les droits de l'homme (CEL) a été 
 A chat between a curious human and an artificial intelligence assistant. The assistant gives helpful, detailed, and polite answers to the human's questions. USER: <image> Describe this image in detail. ASSISTANT: The image shows ...
 ```
 
-`<image>`Il est remplacé par 576 Tokens visuels (environ 2880). Le Tokenizer voit une séquence plus longue que celle de l'entraînement, mais le LLM peut traiter ce nouveau type de saisie, car la phase 1 l'a déjà enseignée.
+`<image>`Il est remplacé par 576 Tokens visuels avant la Tokenization, en utilisant 2x2 AnyRes 网格时约为 2880 个).
 
 ### 参数经济性
 
