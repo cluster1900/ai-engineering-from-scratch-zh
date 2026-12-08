@@ -3,7 +3,7 @@
 > De GPT-2 à Llama 3, chaque LLM de retour est basé sur une perte à chaque position. Entraînement: prédiction du prochain Token。DeepSeek-V3 augmente une deuxième perte à chaque position: prédiction du prochain Token。Extrait 14B paramètres(sur le modèle 671B) à travers le flux de Gradient 被蒸回主模型, tandis que de bons têtes MTP ont été retravaillées dans les concepteurs de décoding spéculatif, le taux d'acceptation dépassant 80%―1.8× de résolution de débit est presque gratuit.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 10 · 04（预训练 mini GPT）、Phase 10 · 15（speculative decoding）
 **Time:** ~60 分钟
 

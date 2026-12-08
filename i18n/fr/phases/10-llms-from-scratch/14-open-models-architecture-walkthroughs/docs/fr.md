@@ -3,7 +3,7 @@
 > Vous êtes en train de construire un modèle ouvert de GPT-2 Small──2026 ans de l'avant-garde  belongs à la même famille, il y a seulement cinq et six changements spécifiques──utiliser RMSNorm 取代 LayerNorm──utiliser SwiGLU 取代 GELU──utiliser RoPE 取代学会的位置──utiliser GQA或 MLA 取代完整的MHA──utiliser à grande échelle Mix-of-Experts──vous avez déjà maîtrisé les mathématiques qui couvrent 95% de ces modèles──本会并排阅读 Llama 3、DeepSeek-V3、Mixtral、Qwen 和 Gemma,并指出每一个架构发生分歧的确切位置──
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 10, Lessons 04, 05, 12 (Pre-training, Scaling, Inference)
 **Time:** ~45 minutes
 

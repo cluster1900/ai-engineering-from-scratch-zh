@@ -3,7 +3,7 @@
 > Le modèle est un miroir. Il reflète tout ce que vous lui donnez.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **Prerequisites:** Phase 10, Lessons 01-02 (Tokenizers, Building a Tokenizer)
 **Time:** ~90 minutes
 

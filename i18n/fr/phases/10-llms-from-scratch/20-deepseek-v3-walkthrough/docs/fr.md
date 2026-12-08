@@ -3,7 +3,7 @@
 > La phase 10 · Leçon 14 nomme chaque modèle ouvert tous les six cycles d'architecture réglementés. DeepSeek-V3(12月, 2024 année, paramètre total 671B, paramètre actif 37B) réglementé tous les six cycles, et ajouté à quatre:Multi-Head Latent Attention、 sans perte de charge auxiliaire Equilibre、Prédition multi-token, ainsi que DualPipe formation.
 
 **类型：**Apprendre à apprendre
-**语言：**Python(stdlib, paramètres de calcul)
+**语言：**Python (stdlib,参数计算器), Rust
 **先修要求：**La phase 10 · 14(Open Modèle讲解) 、Phase 10 · 17(NSA) 、Phase 10 · 18(MTP) 、Phase 10 · 19(DualPipe)
 **时间：**À environ 75 minutes.
 

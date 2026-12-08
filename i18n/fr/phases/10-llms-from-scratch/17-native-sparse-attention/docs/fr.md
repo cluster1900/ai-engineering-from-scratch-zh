@@ -3,7 +3,7 @@
 > En 64k Token, Attention va dévorer 70-80% du décode 延迟。 chaque modèle ouvert 实验室 a son programme de modification。DeepSeek's NSA(ACL 2025 best paper) est un programme de réelle stabilité: trois lignes Attention 分支, c'est-à-dire une marque de grosseur après compression、 sélectivité retenue de petitseur Token, ainsi que des fenêtres coulissantes utilisées dans le contexte local, via une porte apprise 组合 ensemble。 il est matériellement aligné (kernel-friendly)、nativement entraîneable (en même temps) pour une pré-entraînement, et non pas en temps d'inférence 时外), et en 64k décode, il est plus rapide que FlashAttention, atteint ou dépassant la qualité de l'attention complet。 Ben est connecté à la fin de la construction de ces trois segments, montrant pourquoi cette rareté peut être mise en œuvre à la fin de la fin de la fin de la fin de la micro-définition.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 7 · 12 (KV cache, flash-attention), Phase 7 · 15 (attention variants), Phase 10 · 16 (differential attention)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > Les leçons 01 à 12 contiennent tous les éléments de la même pipeline. La première partie consiste à transformer ces étapes en un script script de travail de bout en bout:tokenize,pre-train,scale,SFT,align,évaluer,quantifier,servir. Vous ne serez pas entraîné sur un ordinateur portable à un modèle 70B. Vous sortirez de la couche d'orchestration,manifest,port et un plan de retour, c'est-à-dire l'équipe frontalière de 2026 utilisera ce qui peut être publié.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** All Phase 10 lessons 01-12
 **Time:** ~120 minutes
 

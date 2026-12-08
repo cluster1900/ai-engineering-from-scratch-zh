@@ -3,7 +3,7 @@
 > Softmax Attention 会在每一个不匹配的代币上分散少量概率──在100k个代币上, ces bruits accumuleront et submergeront le signal──Differential Transformer(Ye et al., ICLR 2025) 通过将 Attention 计算为两个 softmax差来来解决这个问题,从而减去共享噪音下限──DIFF V2(Microsoft, 2026年1月) 面向生产的重写版本:decode latency与基线 Transformer 持平,无需Flash kernels,并兼容. Attention──本课程将端端讲解V1到V2,并提供可运行差分操作玩具实现,使用Std Python 即可运行──
 
 **类型:**Construction
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), Rust
 **前置要求:**Phase 7 · 02 (auto-attention), Phase 7 · 15 (variantes d'attention), Phase 10 · 14 (marche de l'architecture)
 **时间:**- 60 minutes
 

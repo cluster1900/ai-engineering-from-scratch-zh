@@ -3,7 +3,7 @@
 > Le décoding spéculatif (Phase 10 · 15) se déroulera dans une seule séquence de jetons de mise en ligne. Inference(Rodionov et coll., arXiv:2504.06261) fait une autre chose:并行运行同一个LLM的 N 个实例,并让它们共享一个关键值缓存──每个工人都能立即看到其他工 生成的代币──现代推理模型QwQ、DeepSeek-R1无需任何细节调整,就能通过这个共享缓存自我协调── cette méthode est encore en phase d'expérimentation, mais elle ouvre une nouvelle dimension du parallélisme des inferences, et décode correctement avec le spécifique──本课程使用 stdlib Python 实现一个两个工人Hogwild! La collaboration partagée de cache apparaît dans les capacités de raisonnement du modèle existant.
 
 **类型：**Construire
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), Rust
 **先修：**Phase 10 · 12 ((optimisation de l'inférence),Phase 10 · 15 ((décodage spéculatif)
 **时间：**- 60 minutes
 

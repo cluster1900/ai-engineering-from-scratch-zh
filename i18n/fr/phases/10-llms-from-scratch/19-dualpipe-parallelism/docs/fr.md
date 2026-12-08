@@ -3,7 +3,7 @@
 > DeepSeek-V3 utilise 2 048 张 H800 GPUs  entraînement, les experts MoE sont dispersés sur plusieurs nœuds. Tous les experts de communication à tous. Chaque 1 heure de GPU de calcul nécessite 1 heure de communication à GPU. Les GPU ont la moitié du temps dans l'espace. DualPipe. DeepSeek,2024 est un pipeline bidirectionnel, il va aller de l'avant et en arrière.
 
 **Type:** Learn
-**Languages:** Python (stdlib, schedule simulator)
+**Languages:** Python (stdlib, schedule simulator), Rust
 **Prerequisites:** Phase 10 · 05（distributed training、FSDP、DeepSpeed），Phase 10 · 14（open-model architectures 和 MoE）
 **Time:** ~60 minutes
 
