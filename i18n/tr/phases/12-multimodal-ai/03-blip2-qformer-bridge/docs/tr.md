@@ -3,7 +3,7 @@
 > CLIP, resim ve metin için, ama başlık oluşturamıyor, soru yanıt veya sohbet yaptırıyor. BLIP-2 (Salesforce, 2023) bu sorunu küçük bir eğitimli köprü ile çözdü. 32 个学习可用桥接用解决了这个问题:32 个学习可用桥接用了这个小型可用桥接的微型向量.
 
 **Type:** Build
-**Languages:** Python (stdlib, cross-attention + learnable-query demo)
+**Languages:** Python (stdlib, cross-attention + learnable-query demo), TypeScript
 **前置要求:**12 · 02 aşaması (CLIP), 7 aşaması (Transformatörler)
 **Time:** ~180 minutes
 

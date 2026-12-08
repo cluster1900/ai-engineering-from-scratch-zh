@@ -3,7 +3,7 @@
 > Herhangi bir çok model işleminden önce, resim tümü transformatör dönüştürülmelidir İşlemlenebilir Token 序列.2020 yılında ViT 论文 16x16 像素补丁、线性投影和位置 Embedding kullanılarak bu soruyu cevapladı.
 
 **Type:** Learn
-**Languages:** Python (stdlib, patch tokenizer + geometry calculator)
+**Languages:** Python (stdlib, patch tokenizer + geometry calculator), TypeScript
 **Prerequisites:** Phase 7 (Transformers), Phase 4 (Computer Vision)
 **Time:** ~120 分钟
 

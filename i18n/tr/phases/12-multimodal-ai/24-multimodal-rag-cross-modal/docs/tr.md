@@ -3,7 +3,7 @@
 > Görüş-devli belge RAG 只是其中一片. Production level Multimodal RAG'ın kapsamı daha geniş: metin, görüntüler, ses, videolar arasında geri çekim, seyahat planlaması için kullanılır.
 
 **Type:** Build
-**语言:**Python (stdlib,带 fusion + yerleştirilmiş jeneratör)
+**语言:**Python (stdlib,带 fusion + grounded generator'ın çapraz modal geri alıcısı), TypeScript
 **先修要求：**12 · 23 aşaması (ColPali), 11 aşaması (RAG temelleri)
 **Time:** ~180 分钟
 

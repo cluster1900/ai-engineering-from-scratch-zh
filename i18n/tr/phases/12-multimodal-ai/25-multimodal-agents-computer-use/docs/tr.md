@@ -3,7 +3,7 @@
 > 2026 yılı sınır ürünü bir çok modüllü ajan: it can read screenshots、click buttons、 browse web UI、 fill form,并端到端 complete workflows。SeeClick 和 CogAgent(2024) GUI-grounding primitives proves──Ferret-UI  mobile has increased──ChartAgent  charts'in kullanımı için görsel araç kullanımı ‒VisualWebArena 和 AgentVista ‒2026) ‒ frontiers ‒ benchmarks, ve hatta Gemini 3 Pro 和 Claude Opus 4.7 ‒AgentVista'nın zor görevlerinin da yüzde 30'u kadar ‒ Capstone 汇总 Fase 12'nin başlıca kısmı: yüksek çözünürlüklü VLM) ‒Reasoning ‒accept tool ‒ LLM) ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒   ‒ ‒     ‒                                    
 
 **Type:** Capstone
-**语言：**Python(stdlib、action schema + agent döngüsü iskelet)
+**语言：**Python(stdlib、action schema + agent loop skelet), TypeScript
 **Prerequisites:** Phase 12 · 05（LLaVA）、Phase 12 · 09（Qwen-VL JSON）、Phase 14（Agent Engineering）
 **Time:** 约 240 分钟
 

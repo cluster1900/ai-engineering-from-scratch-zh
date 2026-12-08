@@ -3,7 +3,7 @@
 > GPT-4o 2024 Mayıs'taki ürün gösterisi için neden etkilenmeye değer değil, çünkü alt model, ama ürün biçimi: bir ses arayüzü, konuşma, model görüntüde gördüğü içeriği, ve 250ms iç iç iç ses yanıtları. Açık ekolojik 2024 yılın余下时间 ve 2025 yılın devamlı yarış hızında, bu ürün yüzeyine ulaşmaya çalışmak.
 
 **Type:** Build
-**Languages:** Python（stdlib，streaming pipeline 延迟模拟器 + VAD 循环）
+**Languages:** Python（stdlib，streaming pipeline 延迟模拟器 + VAD 循环）, TypeScript
 **Prerequisites:** Phase 12 · 19（audio-LLMs），Phase 12 · 16（any-to-any）
 **Time:** ~180 分钟
 

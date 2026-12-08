@@ -3,7 +3,7 @@
 > OpenAI'nin CLIP(2021) bir yeterli güç oluşturmak için bir kanıt bir sonraki beş yılın temel fikri: sadece 杂 Web görüntü-caption çiftleri ile bir kontrast kaybı, görüntü kodlayıcı ve metin kodlayıcıyı aynı vektör alanına doğru uzattırmak için.
 
 **Type:** Build
-**Languages:** Python（stdlib，InfoNCE + sigmoid loss 实现）
+**Languages:** Python（stdlib，InfoNCE + sigmoid loss 实现）, TypeScript
 **Prerequisites:** Phase 12 · 01（ViT patches），Phase 7（Transformers）
 **Time:** ~180 分钟
 

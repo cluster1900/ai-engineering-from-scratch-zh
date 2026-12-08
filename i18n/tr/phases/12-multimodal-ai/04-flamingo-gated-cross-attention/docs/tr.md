@@ -3,7 +3,7 @@
 > DeepMind'in Flamingo'sı, diğerlerinden daha erken iki şeyi tamamladı. Tek bir modelin görüntü, video ve metin herhangi bir şekilde işleyebileceğini kanıtladı. VLM'lerin bağlamda yapılabileceğini de kanıtladı.
 
 **Type:** Learn
-**Languages:** Python (stdlib, gated cross-attention + Perceiver resampler demo)
+**Languages:** Python (stdlib, gated cross-attention + Perceiver resampler demo), TypeScript
 **Prerequisites:** Phase 12 · 03 (BLIP-2 Q-Former)
 **Time:** ~120 minutes
 

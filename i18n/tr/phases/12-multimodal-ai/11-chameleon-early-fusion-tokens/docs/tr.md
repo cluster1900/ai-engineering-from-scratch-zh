@@ -3,7 +3,7 @@
 > Şimdiye kadar gördüğümüz her VLM'de görüntü ve metin ayrı olarak işlenmiştir. Görsel Token'ler görsel kodlayıcıdan, projecöre akıyor, sonra LLM'de metin ile karşılaşmaktadır. Görsel kelime biçimi ve metin kelime biçimi birbirine takılmadan ortaya çıkar.
 
 **类型：**Yapım
-**语言：**Python(stdlib, VQ-VAE tokenizer + birbirine karışmış dekodör)
+**语言：**Python(stdlib, VQ-VAE tokenizer + birbirine karışmış dekodör), TypeScript
 **先修：**12 · 05 aşaması, 8 aşaması (Generatif AI)
 **时间：**180 dakika kadar .
 

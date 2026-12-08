@@ -3,7 +3,7 @@
 > LLaVA-OneVision, tek bir modelle tek bir görüntü, çoklu görüntü ve video görevlerini aynı anda işleyebilen bir açık kaynaklı görsel dil modelidir. Bu ders boyunca, görsel simgelerini çözeceksiniz. LLaVA-OneVision, tek bir görüntü becerisinin videoya neden geçebileceğini anlamak için bir token oluşturur. LLaVA-OneVision ve diğerleri tarafından 8 ay 2024 yılına kadar, VLM Dünya'nın tek bir görüntü için kullanılan bir dizi farklılıklı spektrumunu ortaya koymak için bir tek görüntü için kullanılan bir çoklu görüntü simgelerini çözeceksiniz. LLaVA-1.5, Mantis ve VILA gibi bir dizi simgeler, ayrıca Video-LVA ve Video-LMA gibi farklı video simgelerinin ortaya çıkmasını sağlayacak farklı bir video simgelerinin ortaya çıkmasını sağlayacak farklı bir simgeler, ancak diğer simgeler üzerinde yenilenmek için bir tek bir video program. LLaVA-OneVision, bir tek bir grafik simgelerinin ortaya çıkmasını sağlayacak bir çoklu bir bütçe ve bir çoklu görüntü, bir tek bir bütçe ve bir devizyon simgelerinin ortaya çıkmasını sağlayacak bir tek bir tek bir eğitim, bir tek bir bütçe ve bir devizyon simgelerinin gelişimi, bir tek bir tek bir bütçe ve bir devizyon simgelerinin gelişmesini sağlayabilir.
 
 **Type:** Build
-**Languages:** Python (stdlib, token budget solver + curriculum planner)
+**Languages:** Python (stdlib, token budget solver + curriculum planner), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA), Phase 12 · 06 (any-resolution)
 **Time:** ~180 minutes
 

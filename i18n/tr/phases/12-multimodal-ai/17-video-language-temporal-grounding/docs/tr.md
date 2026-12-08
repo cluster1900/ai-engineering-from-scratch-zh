@@ -3,7 +3,7 @@
 > Video 不是一叠照片──一 5 秒片 有因果序、动作动词和事件时序,这些是图像模型 无法表示的──Video-LLaMA(Zhang et al., Haziran 2023) ilk açıktı video-LLM yayınladı. VideoChat 和 Video-LLaVA 扩展了这个模式──到2025年,Qwen2.5-VL'nin zamanlı olarak uyumlu M-RoPE 缩小了与边境专有模型的差距──每个系统都以不同的方式解决时间代码:Q-former per clip、concat-pool per clip、时间-aligned M-RoPE per token──本课将解读这些模式,构建反-dynamic frame样品器,并评估时间框架上的任务──
 
 **Type:** Build
-**Languages:** Python (stdlib, frame sampler + temporal-grounding evaluator)
+**Languages:** Python (stdlib, frame sampler + temporal-grounding evaluator), TypeScript
 **Prerequisites:** Phase 12 · 08 (LLaVA-OneVision)
 **Time:** ~180 minutes
 

@@ -3,7 +3,7 @@
 > 传统RAG 会将PDF 解析成文本,切成块,Embedding chunks,并存储矢量──每一步都会丢失信号:OCR 会丢失图表数据,chunking会断断表行,text embeddings会忽略数字──ColPali(Faysse et al., July 2024) daha basit bir soru ortaya koydu:为什么一定要提取文本?直接通过PaliGemma对页面图像做做Embedding,使用ColBERT-style late interaction做检索,并保留档携带的所有布局,图像,字体,和格式化信号──发布基准显示:在视觉丰富的文档上,结尾准确性比高高高高高高高20%──ColQwenS和GRAG 扩展这个模式──阅读本书本课程,构建一个微分文档,构建一个微分文档,构建一个微分文档.
 
 **Type:** Build
-**Languages:** Python (stdlib, multi-vector indexer + MaxSim scorer)
+**Languages:** Python (stdlib, multi-vector indexer + MaxSim scorer), TypeScript
 **先修要求：**11 . aşama (LLM Mühendisliği  RAG 基础), 12 . aşama · 05 .
 **Time:** ~180 minutes
 

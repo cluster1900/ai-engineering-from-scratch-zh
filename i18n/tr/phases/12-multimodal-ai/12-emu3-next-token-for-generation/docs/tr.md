@@ -3,7 +3,7 @@
 > BAAI'nın Emu3(Wang et al.,2024 yılının 9 月) is 2024 yılın sonucu olarak yayınla sonlandırmalı 之争的结果──一个单一的Llama-style decoder-only Transformer,只在下一个代币预测目标上训练,覆盖文 + VQ图像代币 + 3D VQ video代币的统一词汇,在图像生成上击败SDXL,在感知上击败LLaVA-1.6──没有CLIP损失──无类型免费指导在推理时用于提高质量,但核心训练目标是带教师强迫下代币预测──发表在本文中.
 
 **Type:** Learn
-**语言：**Python(stdlib,3D video tokenizer matematik + autoregressive sampleler iskelet)
+**语言：**Python(stdlib,3D video tokenizer matematik + autoregressive sampleler skeleton), TypeScript
 **Prerequisites:** Phase 12 · 11（Chameleon）
 **Time:** ~120 分钟
 

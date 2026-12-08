@@ -3,7 +3,7 @@
 > 2024-2026 yılları açık ağırlıklı VLM yayınları bir parça ablation tabloları forestı。Apple'ın MM1 13 çeşit görüntü kodlayıcı、konektör 和 veri karışımı kombinasyonunu test etti。Allen AI's Molmo 証明,详细的人类作文 胜过GPT-4V destillation。Cambrian-1 20+项编码器对五比──Idefics2 将轴设计空间 形式化──Prismatic VLMs 在受控基准上比较27种培训食谱──在这些噪声中,有一小组成果跨论文都成立:image encoder 比连接架构更重要,课数据混合比二者更重要,而详细的人类作文 胜过了这些代码合成数据──你读完整版──
 
 **Type:** Learn + lab
-**Languages:** Python (stdlib, ablation table parser + recipe picker)
+**Languages:** Python (stdlib, ablation table parser + recipe picker), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA baseline)
 **Time:** ~180 分钟
 

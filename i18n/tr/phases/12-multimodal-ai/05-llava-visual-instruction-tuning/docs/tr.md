@@ -3,7 +3,7 @@
 > LLaVA(2023 yıl 4 月) dünyanın en çok kopyalanan çokkabı yapısıdır. 2 katlı MLP ile BLIP-2'nin Q-Former'ini değiştirdi, sade bir Token bağlaması ile Flamingo'nun kapalı çapraz dikkatini değiştirdi ve 158k 条 görsel talimatlı bir eğitim dönüşü yaptı. Bu veriler GPT-4 tarafından saf metin başlıklarından üretildi. 2023 ile 2026 yılları arasında VLM'yi inşa eden herhangi bir uygulayıcı, herhangi bir LLaVA 变体  LLaVA-1.5  LLaVA-1.5  MLP projeksiyonu  336 piksel kodlayıcı  LaVA-NeXT  Yüksek çözünürlükte aktarım için ResRes tilleme ekledi.
 
 **类型：**Yapım
-**语言：**Python(stdlib、projector + talimat şablon yapıcı)
+**语言：**Python(stdlib、projector + talimat şablon yapıcı), TypeScript
 **先修：**12 aşama · 02(CLIP),11 aşama
 **时间：**~ 180 dakika
 

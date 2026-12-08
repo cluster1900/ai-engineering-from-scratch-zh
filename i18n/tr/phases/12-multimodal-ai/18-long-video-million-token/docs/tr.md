@@ -3,7 +3,7 @@
 > Bir 1 saatlik 4K video, 24 FPS, patching ve embedden sonra yaklaşık 6 milyon Token üretilir. Bir transkriptin ardından 2 saatlik podcast tekesi 30.000 Token üretilir. Bir uzun Blu-ray filmi, yoğun bir birleşim ısıtıcı kullanılarak bile yüz binlerce Token üretir. Google Gemini 1.5 (Mart 2024) 1000 milyon Token bağlamında bu zaman başlatıldı.
 
 **Type:** Build
-**Languages:** Python (stdlib, needle-in-haystack simulator + agentic-retrieval router)
+**Languages:** Python (stdlib, needle-in-haystack simulator + agentic-retrieval router), TypeScript
 **Prerequisites:** Phase 12 · 17 (video temporal tokens)
 **Time:** ~180 minutes
 

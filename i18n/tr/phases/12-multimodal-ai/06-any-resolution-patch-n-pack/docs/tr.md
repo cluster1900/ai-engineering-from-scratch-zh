@@ -3,7 +3,7 @@
 > Gerçek görüntü 224x224'ün kare şekli değildir. Tahminde 1:3, tablo 16:9, tıbbi tarama 4096x4096, telefon kesimi 9:19.5 ⋅ 2024 yılından önceki VLM                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
 
 **Type:** Build
-**Languages:** Python (stdlib, patch packer + block-diagonal mask)
+**Languages:** Python (stdlib, patch packer + block-diagonal mask), TypeScript
 **Prerequisites:** Phase 12 · 01 (ViT patches), Phase 12 · 05 (LLaVA)
 **Time:** ~120 minutes
 

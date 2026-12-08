@@ -3,7 +3,7 @@
 > InternVL3  öncesindeki her açık kaynak VLM aynı üç adımlı bir biçim izledi: Bir kaç milyar metin tokeni üzerinde eğitilmiş bir metin LLM alın, bir vizyon kodlayıcısı alın, sonra ince ayarlama yapılsın. Bu iş, ancak uyumluluk borcunu yaratacaktır: metin LLM  tamamen hazırlık bütçesini harcadı.
 
 **Type:** Learn
-**Languages:** Python (stdlib, training-corpus mixer)
+**Languages:** Python (stdlib, training-corpus mixer), TypeScript
 **Prerequisites:** Phase 12 · 05, Phase 12 · 07 (recipes)
 **Time:** ~120 minutes
 

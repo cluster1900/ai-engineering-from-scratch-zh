@@ -3,7 +3,7 @@
 > 统一 Multimodal 模型存在一种不可避免的张力──理解需要语义特征,即 SigLIP veya DINOv2 输出矢量,富含概念级信息──生成需要有利的重建代码,即能够重新组合清晰像素的 VQ Tokens── bu iki hedef tek bir kodörde uyumludur. Janus(DeepSeek,2024年10月) ve Janus-Pro(DeepSeek,2025年1月) tarafından yapılan bir düzeltme yönteminin durdurulması zorunlu bir çalışma biçimi olduğunu düşünmektedir.
 
 **类型：**Yapım
-**语言：**Python(stdlib,iki kodlayıcı yönlendirme + paylaşılan vücut sinyali)
+**语言：**Python(stdlib,iki kodlayıcı yönlendirme + paylaşılan vücut sinyali), TypeScript
 **先修：**12 · 13 · Transfüzyon, 12 · 14 · Gösterme
 **时间：**120 dakika kadar .
 
