@@ -3,7 +3,7 @@
 > Bạn đã xây dựng các neuron, lớp, mạng, backprop, kích hoạt, mất chức năng, tối ưu hóa, điều chỉnh, khởi tạo và các lịch LR. Chúng là các bộ phận độc lập phân tán. Bây giờ, kết nối chúng thành một khung. Không phải là PyTorch. Không phải là TensorFlow.
 
 **类型:**构建
-**语言:**Python
+**语言:**Python, TypeScript
 **前置知识:**Giai đoạn 03 全部内容(Dạy học 01-09)
 **时间:**~ 120 phút
 

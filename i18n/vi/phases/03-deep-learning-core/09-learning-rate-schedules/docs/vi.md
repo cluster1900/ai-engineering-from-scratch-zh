@@ -3,7 +3,7 @@
 > Tốc độ học là một siêu tham số quan trọng nhất không phải là kiến trúc không phải là kích thước tập dữ liệu không phải là chức năng kích hoạt
 
 **类型：**构建
-**语言：**Python
+**语言：**Python, TypeScript
 **先修：**Bài học 03.06 (Tối ưu hóa), Bài học 03.08 (Tạo ra trọng lượng)
 **时间：**约90分钟
 

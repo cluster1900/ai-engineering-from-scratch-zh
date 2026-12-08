@@ -3,7 +3,7 @@
 > Đội đầu đã sai, tập luyện không thể bắt đầu. Đội đầu đã làm 50 lớp cũng có thể làm 3 lớp như tập luyện bình thường.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.04 (Activation Functions), Lesson 03.07 (Regularization)
 **Time:** ~90 minutes
 

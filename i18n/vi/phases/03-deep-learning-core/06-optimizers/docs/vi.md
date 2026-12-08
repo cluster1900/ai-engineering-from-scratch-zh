@@ -3,7 +3,7 @@
 > Thấp độ giảm  nói cho bạn biết phải di chuyển theo hướng nào. Nó không chỉ ra phải đi xa, cũng không chỉ ra phải đi nhanh. SGD là chỉ dẫn.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.05 (Loss Functions)
 **Time:** ~75 minutes
 

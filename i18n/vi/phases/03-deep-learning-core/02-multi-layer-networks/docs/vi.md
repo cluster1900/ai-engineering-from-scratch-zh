@@ -3,7 +3,7 @@
 > Một thần kinh vẽ ra một đường... đặt chúng lên, bạn có thể vẽ ra bất cứ thứ gì.
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 01（Math Foundations），Lesson 03.01（The Perceptron）
 **Time:** 约 90 分钟
 

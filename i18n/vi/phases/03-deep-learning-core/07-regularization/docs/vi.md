@@ -3,7 +3,7 @@
 > Mô hình của bạn đạt đến 99% trên dữ liệu đào tạo, nhưng chỉ 60% trên dữ liệu thử nghiệm. Nó ghi nhớ dữ liệu, chứ không phải học luật.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.06 (Optimizers)
 **Time:** ~75 minutes
 

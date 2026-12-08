@@ -3,7 +3,7 @@
 > Perceptron là nguyên tử của mạng thần kinh. Khi bạn mở nó ra, bạn sẽ thấy trọng lượng, một sự thiên vị, và một quyết định.
 
 **类型：**构建
-**语言：**Python
+**语言：**Python, Rust, Julia
 **先修要求：**Giai đoạn 1 ((Linear Algebra 直觉)
 **时间：**~ 60 phút
 
