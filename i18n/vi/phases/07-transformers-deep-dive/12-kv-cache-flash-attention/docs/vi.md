@@ -3,7 +3,7 @@
 > 训练是并行且受FLOP 限制的. 推理是串行且受内存带宽限制的. 瓶不同,技巧也不同.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求：**Giai đoạn 7 · 02 (Tự chú ý), Giai đoạn 7 · 05 (Tổng biến đổi), Giai đoạn 7 · 07 (GPT)
 **Time:** ~75 minutes
 

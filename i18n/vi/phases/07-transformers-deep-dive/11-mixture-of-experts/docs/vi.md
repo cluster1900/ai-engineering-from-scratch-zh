@@ -3,7 +3,7 @@
 > Một biến thể 70B dày đặc sẽ được sử dụng cho mỗi token  kích hoạt tất cả các tham số  Một 671B MoE Mỗi token chỉ kích hoạt 37B tham số, nhưng trên tất cả các tiêu chuẩn 上胜它──稀疏性 là quy mô quan trọng nhất trong thập kỷ này 思想──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**Giai đoạn 7 · 05 (Tổng biến đổi), Giai đoạn 7 · 07 (GPT)
 **Time:** ~45 minutes
 

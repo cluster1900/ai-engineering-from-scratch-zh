@@ -3,7 +3,7 @@
 > Full Attention là một vòng. Mỗi token đều có thể nhìn thấy mỗi token, trong khi bộ nhớ trả giá cho nó.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**Giai đoạn 7 · 02 (Tự chú ý), Giai đoạn 7 · 03 (Trong đầu nhiều), Giai đoạn 7 · 12 (KV Cache / Flash Attention)
 **Time:** ~60 minutes
 

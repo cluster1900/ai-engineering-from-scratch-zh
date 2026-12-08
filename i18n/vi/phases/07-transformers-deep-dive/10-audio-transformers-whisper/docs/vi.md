@@ -3,7 +3,7 @@
 > Âm thanh là tần số 随着时间的变化形成图像── sussur 是一个吃 mel谱程并吐回文字的 ViT──
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, Rust
 **Prerequisites:** Phase 7 · 05 (Full Transformer), Phase 7 · 08 (Encoder-Decoder), Phase 7 · 09 (ViT)
 **Time:** ~45 分钟
 

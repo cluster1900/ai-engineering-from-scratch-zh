@@ -3,7 +3,7 @@
 > Năm 2020 Kaplan 论文说:模型越大,Loss越低──2022年 Hoffmann 论文说:你们训练不足──计算会进入两个桶:参数和代币,而两者的分配不显而易见──
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**Giai đoạn 7 · 05 (Tổng biến đổi), Giai đoạn 7 · 07 (GPT)
 **Time:** ~45 分钟
 

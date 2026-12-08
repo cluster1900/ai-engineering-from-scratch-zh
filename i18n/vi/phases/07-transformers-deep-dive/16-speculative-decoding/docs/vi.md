@@ -3,7 +3,7 @@
 > Autoregressive decoding is a series of lines. Mỗi token đều phải chờ đợi trước một token. Spekulative decoding  phá vỡ chuỗi này: một mô hình rẻ tiền trước một dự thảo N 个 token, mô hình đắt tiền trong một lần đi trước kiểm tra tất cả các N 个 token.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**GV: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT:
 **Time:** ~60 minutes
 

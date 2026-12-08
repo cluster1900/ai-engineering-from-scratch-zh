@@ -3,7 +3,7 @@
 > BERT 能看到两侧──GPT 只能看到过去──三角面膜 là một trong những mã hóa ảnh hưởng sâu xa nhất trong AI hiện đại──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**Giai đoạn 7 · 02 (Tự chú ý), Giai đoạn 7 · 05 (Tổng biến), Giai đoạn 7 · 06 (BERT)
 **Time:** ~75 分钟
 

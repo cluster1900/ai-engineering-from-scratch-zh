@@ -3,7 +3,7 @@
 > Một bức ảnh được tạo ra bởi một bản vá 组成的网格── một câu được tạo ra bởi một token 组成的网格── cùng một Transformer 都能处理──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**Giai đoạn 7 · 05 (Tổng biến thể), Giai đoạn 4 · 03 (CNNs), Giai đoạn 4 · 14 (Vision Transformers intro)
 **Time:** ~45 minutes
 
