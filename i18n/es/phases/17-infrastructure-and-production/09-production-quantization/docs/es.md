@@ -3,7 +3,7 @@
 > El formato de cuantización no es una opción general, sino una función del motor de hardware, de servicio y de carga de trabajo. GGUF Q4_K_M o Q5_K_M                                                                                                                                                                                                                                         
 
 **Type:** 学习
-**Languages:** Python（stdlib，用于跨格式的 toy memory 和 throughput 比较）
+**Languages:** Python（stdlib，用于跨格式的 toy memory 和 throughput 比较）, TypeScript
 **Prerequisites:** Phase 10 · 13（Quantization 基础），Phase 17 · 04（vLLM Serving Internals）
 **Time:** 约 75 分钟
 

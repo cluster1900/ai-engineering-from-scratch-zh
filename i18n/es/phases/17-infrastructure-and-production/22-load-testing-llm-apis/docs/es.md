@@ -3,7 +3,7 @@
 > Los testadores de carga tradicionales no son para respuestas de transmisión, longitud de salida variable, métricas de nivel de token o GPU 和而设计的── la mayoría de los equipos serán atrapados en dos trampas. GIL 陷:Locust de Token 级测量在Python GIL 下运行代币化,在高并发时会与请求生成 竞争;tokenization backlog 随后将升高报告的交代币延迟  瓶在您的客户端,而不是服务器──快速一致性陷:循环中的相同提示只测试代币分布上点; 实流量有可变长度和多样的前置配对.`--mean-input-tokens`¿ Qué es eso ?`--stddev-input-tokens`修复这一点──2026 年工具映射:LLM 专用工具(GenAI-Perf、LLMPerf、LLM-Locust、guidellm) para su uso en Token 级准确性;**k6 v2026.1.0**¿ Qué es eso ?**k6 Operator 1.0 GA（2025 年 9 月）** streaming-consciente、Kubernetes nativo, a través de TestRun/PrivateLoadZone CRDs hacer distribuidos 测试, más adaptado a las puertas CI/CD; Vegeta utiliza para la saturación de velocidad constante Go; Localidad 2.43.3 只有配合 LLM-Locust extensión 才适用于流媒体──负载模式:steady-state、ramp、spike(autoscaling test)、soak(memory leaks)。
 
 **Type:** Build
-**Languages:** Python (stdlib, toy realistic-prompt generator + latency collector)
+**Languages:** Python (stdlib, toy realistic-prompt generator + latency collector), TypeScript
 **前置要求：**Fase 17 · 08 (Métricas de inferencia), Fase 17 · 03 (GPU Autoscaling)
 **Time:** ~75 minutes
 

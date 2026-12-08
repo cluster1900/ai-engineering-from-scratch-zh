@@ -3,7 +3,7 @@
 > TensorRT-LLM                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        $0.012，而 H100 + vLLM 为 $Esta pila supone dos tipos de flows formats con dos tipos de servicios : la FP8 para el KV cache y los núcleos de atención  sigue siendo clave, ya que posee el rango de movimiento que necesitan; NVFP4 4 bits de microscalación: procesamiento de peso y valor de activación; predicción de múltiples tokens (MTP) con prefill/decode desagregado y sobre ello se incrementa de nuevo 2-3x. Day-0  modelo de soporte de carga directa de FP4 peso, sin necesidad de conversión post-entrenamiento.
 
 **Type:** 学习
-**Languages:** Python (stdlib，玩具级 FP8/NVFP4 内存与成本计算器)
+**Languages:** Python (stdlib，玩具级 FP8/NVFP4 内存与成本计算器), TypeScript
 **前置要求：**Fase 17 · 04 (VLLM Serving Internals), Fase 10 · 13 (Cuantización)
 **Time:** ~75 分钟
 

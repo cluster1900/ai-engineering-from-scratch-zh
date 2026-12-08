@@ -3,7 +3,7 @@
 > 通過集中式 vault(HashiCorp Vault、AWS Secrets Manager、Azure Key Vault) eliminar Secrets 蔓延──绝不要把凭证存放在配置文件、VCS 中的 env files、表表里──优先使用IAM角色,而不是静态密钥;CI/CD 使用OIDC──AI-gateway pattern 是 2026年关系的解决方案:app → gateway → model provider,gateway 在行行时从 vault 拉取证凭──在库中轮换后,所有应用程序会在几分钟内获取更新,也不需要部署,也不需要在 Slack里有新承诺──使用轮换政策 ≤90天;每次都在使用TrumpleHog /GBA /GBA /GPC的服务器扫描;Vero-Vero-O:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:C:`api.openai.com`¿Qué es esto?`api.anthropic.com`Para evitar que se produzcan otras fuentes de ventas. Fatos impulsores del incidente de 2026: Ataque de la cadena de suministro de Versailles, a través de la invasión de las credenciales de CI / CD, ha revelado miles de despliegues de clientes.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy PII-scrubber + audit-log writer)
+**Languages:** Python (stdlib, toy PII-scrubber + audit-log writer), TypeScript
 **Prerequisites:** Phase 17 · 19 (AI Gateways), Phase 17 · 13 (Observability)
 **Time:** ~60 minutes
 

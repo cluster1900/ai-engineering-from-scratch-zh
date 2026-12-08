@@ -3,7 +3,7 @@
 > Para que el caché KV se vea como un almacenaje en el árbol de radix, un recurso de igual calidad, el modo de regulación también cambiará con ello: diferente al de vLLM 默认的FCFS(first-come, first-served) estrategia, cronista consciente de caché 会优先处理的请求具有更长共享预先本质上是深度第一射线穿越,让热分支保持留在HBM中.`fcfs`, para activar la mayor cantidad de correlaciones se necesita una especificación clara`--schedule-policy lpm`(según SGLang v1.0.0 验证,2026年12月) ⋅ su artículo en las diferentes tareas de base de datos en comparación con el año 2023 el sistema de base de datos logró una elevación de 6,4x de la producción, tasa de caché de entre el 50% y el 99% ⋅ según SGLang 官方文档, su funcionamiento en más de 400,000 bloques de GPU ⋅ en el punto de que, cuando el prefijo de orden no coincide, el beneficio de la orden es el eje de los ingenieros ⋅
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy radix-tree cache + cache-aware scheduler)
+**Languages:** Python (stdlib, toy radix-tree cache + cache-aware scheduler), TypeScript
 **前置要求：**Fase 17 · 04 (VLLM Serving Internals), Fase 14 (Agentic RAG)
 **Time:** ~75 minutes
 

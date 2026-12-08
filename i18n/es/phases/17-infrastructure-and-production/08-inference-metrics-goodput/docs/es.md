@@ -3,7 +3,7 @@
 > 五个指标决定一次推断部署 是否正常工作──TTFT 是预填 加队加网络──TPOT(sometimes reported for ITL, but every tool on ITL 是否计入第一代令牌 看法不一) es el decodificador de memoria-vinculada de cada token 成本──端到端延迟是 TTFT加上 TPOT 乘以输出长度──Throughput 是整个舰队 聚合后的每秒代令号──但对产品真正重要的是好put:同时满足每次SLO请求的比例下下面──在好put的高put中意味着正在处理时时无法达到用户的代令──2026年 TRT-LLM 上面 Llama-3.1B-Instruct的参考数字: mean TTFT 162T,me TPO 7.33M,E2E 报告 PTFE 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 报告 
 
 **Type:** 学习
-**Languages:** Python（stdlib，玩具版 percentile calculator 和 goodput reporter）
+**Languages:** Python（stdlib，玩具版 percentile calculator 和 goodput reporter）, TypeScript
 **Prerequisites:** Phase 17 · 04（vLLM Serving Internals）
 **Time:** 约 60 分钟
 

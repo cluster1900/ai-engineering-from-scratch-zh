@@ -3,7 +3,7 @@
 > En 2026 el mercado ya no es más que un mercado de GPU  tiempo de alquiler  Se divide en plataformas de silicio personalizado  Grog, Cerebras, SambaNova)  Plataformas de GPU  Baseten  Juntos  Fireworks  Modal) y mercados de primer tipo de API  Replicaciones  DeepInfra  Fireworks  El 1 de mayo de 2026 aumentará el precio de cada bloque de GPU $1/hr，而 $4B  Valoración y la cantidad de procesamiento de 10T+ tokens por día explican que el modelo es viable  Baseten  2026$5B 估值完成了 $300M Serie E。 competencia 定位规则很简单:Fireworks 优化延迟,Together 优化目录宽度,Baseten 优化企业抛光,Modal 优化Python-native DX,Replicate 优化多模范围,Anyscale 优化分布式Python──本课会给你一个可以直接交给创始人的矩阵──
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy per-call economics comparator)
+**Languages:** Python (stdlib, toy per-call economics comparator), TypeScript
 **前置要求:**Fase 17 · 01 (Plataformas de LLM administradas), Fase 17 · 04 (VLLM Serving Internals)
 **Time:** ~60 minutes
 

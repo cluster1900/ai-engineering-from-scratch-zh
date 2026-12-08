@@ -3,7 +3,7 @@
 > Para la caché de datos, el balance de carga de la red de robin es perjudicial. Una solicitud si no se cae en el punto de tener su prefijo, debe pagar el prefecto completo. El tiempo de caché alcanza aproximadamente 80 ms. Hasta 2026, el modelo de producción es el router consciente de caché.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy prefix-cache-aware router simulator)
+**Languages:** Python (stdlib, toy prefix-cache-aware router simulator), TypeScript
 **Prerequisites:** Phase 17 · 04 (vLLM Serving), Phase 17 · 06 (SGLang RadixAttention)
 **Time:** ~60 minutes
 

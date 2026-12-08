@@ -3,7 +3,7 @@
 > vLLM en 2026 su dominio depende de tres configuraciones predeterminadas superpuestas entre sí, no de una sola técnica. PagedAttention 始终开启.Continuous batching 会在解码演变之间将新请求输入活批.`code/main.py`Un juego continuo en batcher termina, se hace como vLLM un modo de preemplazo y decodificación.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy continuous batching scheduler)
+**Languages:** Python (stdlib, toy continuous batching scheduler), TypeScript
 **前置要求：**Fase 17 · 01 (Servir de modelo), Fase 11 (Ingeniería de LLM)
 **Time:** ~75 minutes
 

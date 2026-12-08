@@ -3,7 +3,7 @@
 > En el mundo sin servidor real, esto no es calentamiento, sino apagón. Mitificaciones 作用在五层: pre-seed node images(AWS arriba de Bottlerocket、 doble volumen de arco)  modelo de transmisión  NVIDIA Run:ai Model Streamer, vLLM  Memoire Snapshots  Modal de control, reinicio 最多快 10x)  piscinas de calor `min_workers=1`、carga en niveles  NVMe de DRAM de HBM de servidorlessLLM, latencia                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy cold-start path simulator)
+**Languages:** Python (stdlib, toy cold-start path simulator), TypeScript
 **前置要求：**Fase 17 · 02 (Economía de la plataforma de inferencia), Fase 17 · 03 (GPU Autoscaling)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > El descifrado especulativo se convertirá en un modelo de proyecto rápido y se asociará con el modelo objetivo. El proyecto propone K 个 Token; el objetivo en una sola vez en el futuro. El token aceptado es gratuito. Hasta 2026, EAGLE-3 es una variable de producción, que se encuentra en los estados ocultos del modelo objetivo.
 
 **类型：**El aprendizaje
-**语言：**Python(stdlib, simulador de tasa de aceptación de los juguetes)
+**语言：**Python(stdlib, simulador de tasa de aceptación de los juegos de azar), TypeScript
 **先修要求：**Fase 17 · 04(vLLM Servir a los Internos),Fase 10 · 18(Predicción de múltiples tokens)
 **时间：** 60 minutos
 

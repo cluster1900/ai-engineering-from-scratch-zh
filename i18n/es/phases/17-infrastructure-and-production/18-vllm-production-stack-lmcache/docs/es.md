@@ -3,7 +3,7 @@
 > La producción-estaca de vLLM es referencia a Kubernetes 部署,把路由器、引擎和可观察性 连接在一起──LMCache es la capa de descarga KV, extrae la caché KV de la memoria de la GPU, y utiliza entre consultas y motores ̇ primero CPU DRAM, luego disco/Ceph)──vLLM 0.11.0 KV descarga Connector(1 de enero de 2026) a través de la API de conector v0.9.0+) ̇ hacer que este proceso sea asincrono ̇ y accesible──Offload latencia no se comparte directamente con el usuario── incluso sin prefijos,LMCache también tiene un gran precio: cuando se utiliza KV ̇, se pueden recuperar el máximo de las solicitudes de precarga, no se puede volver a calcular ̇ basado en un precuadro de 4V ̇ un alto nivel de 16V ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇ ̇
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy KV-spill simulator)
+**Languages:** Python (stdlib, toy KV-spill simulator), TypeScript
 **前置要求：**Fase 17 · 04 (VLLM Serving Internals), Fase 17 · 06 (SGLang/RadixAttention)
 **Time:** ~60 minutes
 

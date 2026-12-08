@@ -3,7 +3,7 @@
 > La selección de motores depende de los hardware, la escala y el ecosistema, y no de la clasificación de la lista.**llama.cpp**En el modelo de CPU 支持最广, en cuanto a cuantización y threading 拥有完全控制──**Ollama**Es una orden de instalación en el libro de desarrollo; antes de la carga de producción de la clase de entrada, por favor primero comparar en su hardware con el rendimiento de llama.cpp、vLLM.**TGI 于 2025 年 12 月 11 日进入维护模式** Sólo se hacen correcciones de errores, el rendimiento bruto es de aproximadamente un 10%, pero en el pasado en materia de observabilidad y integración de sistemas de HF es generalmente de alto nivel.**vLLM**Es una versión de la versión de RTX Blackwell, que fue publicada en noviembre de 2026 en la versión 0.34.0 .**SGLang**Es un proceso de desarrollo de la tecnología de la información y de la información. Es un proceso de desarrollo de la tecnología de la información y de la información. Es un proceso de desarrollo de la información y de la información.
 
 **Type:** Learn
-**Languages:** Python (stdlib, engine-decision tree walker)
+**Languages:** Python (stdlib, engine-decision tree walker), TypeScript
 **Prerequisites:** 覆盖 engines 的所有 Phase 17 课程（04、06、07、09、18）
 **Time:** ~45 分钟
 

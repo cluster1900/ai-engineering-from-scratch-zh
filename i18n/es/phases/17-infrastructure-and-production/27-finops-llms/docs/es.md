@@ -3,7 +3,7 @@
 > 传统FinOps en LLM 支出上会失效──成本是Token 交易,而不是资源在线时长──标签无法映射, una llamada API es una transacción, no es un activo──工程决策(prompto 设计、文本窗口、输出长度)就是财务决策──2026 playbook 要求从第一天起就埋点三个归因维度:per-user:`user_id`) para el precio de los asientos y la expansión, por tarea`task_id`¿ Qué es eso ?`route`) para el coste y la prioridad del producto, por inquilino`tenant_id` Para el tiempo de espera de los clientes: 2x, 2x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 3x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4x, 4
 
 **类型：**Aprende
-**语言：**Python(stdlib,带 kill switch de simulador de atribución de costos de los juguetes)
+**语言：**Python(stdlib,带 kill switch de simulador de atribución de costos de los juguetes), TypeScript
 **先修：**Fase 17 · 13(Observabilidad),Fase 17 · 14(Caching)
 **时间：** 60 minutos
 

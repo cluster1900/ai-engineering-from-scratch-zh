@@ -3,7 +3,7 @@
 > Tres hiperescaladores, tres estrategias diferentes. AWS Bedrock es un modelo de mercado  Claude, Llama, Titan, Stability, Cohere situado en una misma API 后后.Azure OpenAI es una exclusiva OpenAI 合作关系, además de unidades de rendimiento provistas (PTUs) de capacidad especial.
 
 **Type:** Learn
-**语言：**Python (stdlib, comparador de costos y latencia de juguete)
+**语言：**Python (stdlib, comparador de costos y latencia de juguete), TypeScript
 **前置要求：**Fase 11 (Ingeniería de LLM), Fase 13 ( Herramientas y Protocolos)
 **Time:** ~60 minutes
 

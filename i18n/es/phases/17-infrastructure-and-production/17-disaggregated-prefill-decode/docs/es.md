@@ -3,7 +3,7 @@
 > Prefill es computacional; decode es memoria-ligado. En el mismo bloque de GPU, el Planner Switch + SLA Planner se ejecutará automáticamente a la velocidad de distribución de un recurso. La desagregación los separará en un conjunto de recursos independientes, y los desglosará a través de NIXL. RDMA/InfiniBand o TCP fallback) entre ellos para transmitir KV cache. NVIDIA Dynamo. GTC 2025 发布,1.0 GA) se encuentra en vLLM/SGLang/TRT-LLM, así que su Planner Switch + SLA Planner se ejecutará automáticamente a la velocidad de distribución prefill: Desagregación Los modelos de diseño se dividen en recursos independientes, y se dividen en recursos independientes, y se dividen en recursos independientes, y se dividen en recursos independientes.$2M 级别推理支出上节省 30–40%（即 $600-800K/ año); esto es concreto.$2M→$600-800K números es un compuesto interno, no un solo estudio de caso publicado, debe considerarse como un punto de referencia, en lugar de referencia.
 
 **Type:** 学习
-**Languages:** Python（stdlib，玩具级 disaggregated-vs-colocated simulator）
+**Languages:** Python（stdlib，玩具级 disaggregated-vs-colocated simulator）, TypeScript
 **Prerequisites:** Phase 17 · 04（vLLM Serving Internals），Phase 17 · 08（Inference Metrics）
 **Time:** ~75 分钟
 

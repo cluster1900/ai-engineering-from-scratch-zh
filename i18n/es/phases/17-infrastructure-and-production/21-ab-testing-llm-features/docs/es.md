@@ -3,7 +3,7 @@
 > 传统 A/B Testing no es para la construcción de LLM de incertidumbre. 关键区别:evals 回答模型能完成这项工作吗? A/B tests 回答用户意意吗?两者都必不可少;靠氛围检查 发布已结束.**Statsig**(El 20 de septiembre de 2025 fue adquirido por OpenAI en un valor de $1.1B)  ensayos secuenciales CUPED 一体化**GrowthBook** código abierto ∼ almacén nativo ∼ Bayesiano + Frequentista + Sequencial  motores ∼CUPED ∼SRM  inspección ∼Benjamini-Hochberg + Bonferroni 校正── tu elección depende de si prefieres el almacén SQL, así como de si es importante para tu organización ∼
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy sequential test simulator)
+**Languages:** Python (stdlib, toy sequential test simulator), TypeScript
 **Prerequisites:** Phase 17 · 13 (Observability), Phase 17 · 20 (Progressive Deployment)
 **Time:** ~60 minutes
 
