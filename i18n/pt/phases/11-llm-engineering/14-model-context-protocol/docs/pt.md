@@ -3,7 +3,7 @@
 > MCP  forneceu um protocolo unificado para usar ferramentas de descoberta e de manipulação de recursos  recursos  recursos  e modelo de sugestões  Prompts  2026-07-28  Modificação    Editação para tornar o protocolo totalmente inexistente: capabilidade declaração                                                                                                                                                                                                                                                                                                                                                                                                                                                      
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 · 09 (函数调用), Phase 11 · 03 (结构化输出)
 **Time:** ~75 分钟
 

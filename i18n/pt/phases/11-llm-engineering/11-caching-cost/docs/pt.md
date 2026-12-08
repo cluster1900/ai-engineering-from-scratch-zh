@@ -3,7 +3,7 @@
 > A maioria das empresas iniciantes de IA não morre de um modelo ruim, mas de um modelo económico de unidade ruim. Uma vez, o GPT-4o 调用只花几分之一美分── 10.000 usuários cada qual faz 10调用每天, apenas tokens de entrada precisam gastar US $ 250 - Isso ainda não começou a receber US $ 1.──
 
 **类型：**Construção
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Fase 11 Lição 09 (Calling for Function)
 **时间：**- 45 minutos.
 **相关：**Fase 11 · 15 (Prompt Caching)  本课涵盖应用层缓存(semântica cache、exacto hash cache、model routing) ――Lessão 15 涵盖 provider 层 prompt caching(Antropic cache_control、OpenAI automatic、Gemini CachedContent)──两者结合可降低50-95% 成本。

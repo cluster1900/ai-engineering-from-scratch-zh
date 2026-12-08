@@ -3,7 +3,7 @@
 > Cada framework está vendendo a mesma demo (recerca de um agente de construção), também está em um mesmo bug (estado de esquema e camada de orquestração) e se batendo entre si.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 · 09 (Function Calling), Phase 11 · 16 (LangGraph)
 **Time:** ~45 minutes
 

@@ -3,7 +3,7 @@
 > O RAG básico irá verificar o mais semelhante do top-k. Isto é válido para um simples problema. Mas face ao raciocínio multi-hop, a pergunta é inadequada.
 
 **类型：**Construção
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Fase 11, Lição 06 (RAG)
 **时间：**- 90 minutos.
 **相关：**A fase 5 · 23 (Estratégias de Chunking para RAG) abrange todas as seis espécies de algoritmos de chunking: recursivo, semântico, sentença, documento-mãe, chunking tardío, recuperação contextual, não contendo referência vectara/antrópica.

@@ -3,7 +3,7 @@
 > Você já construiu implantes, embaixamentos, pipelines RAG, funções chamando, cacheando camadas e guardrails. Mas eles são separados, isolados. Como sempre praticando guitarra, nunca realmente tocou uma música.
 
 **类型：**构建(Capstone)
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Fase 11 Lições 01-15
 **时间：**Cerca de 120 minutos
 **相关：**Fase 11 · 14 ((MCP), para uso de esquemas de ferramentas de auto-definição de protocolo de comunhão;Fase 11 · 15 ((Cachagem rápida), para uso em fase de estabilização, para redução de 50% a 90% do custo dos produtos.

@@ -3,7 +3,7 @@
 > Seu sistema de contato rápido tem 4.000 Tokens. Seu contexto RAG tem 20.000 Tokens. Por cada vez que você solicite, você também vai enviar dois simultaneamente. Você também vai pagar por dois. Por cada vez que você solicita, o provedor de contato rápido mantém o prefixo em seu lado e reutiliza em 10% da taxa normal.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **前置要求:**Fase 11 · 01 (Engenharia de Pronto), Fase 11 · 05 (Engenharia de Contexto), Fase 11 · 11 (Cachagem e Custos)
 **Time:** ~60 分钟
 
