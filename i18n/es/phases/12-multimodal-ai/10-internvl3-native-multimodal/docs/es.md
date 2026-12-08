@@ -3,7 +3,7 @@
 > El programa de aprendizaje de la lengua inglesa (LLM) se desarrolla en el contexto de la formación de los estudiantes de la lengua inglesa (LDL) y de la lengua inglesa (LDL) en el contexto de la formación de los estudiantes de la lengua inglesa (LDL).
 
 **Type:** Learn
-**Languages:** Python (stdlib, training-corpus mixer)
+**Languages:** Python (stdlib, training-corpus mixer), TypeScript
 **Prerequisites:** Phase 12 · 05, Phase 12 · 07 (recipes)
 **Time:** ~120 minutes
 

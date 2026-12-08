@@ -3,7 +3,7 @@
 > Chameleon y Emu3 Colocar todo el dinero en el token de separación 上──它们能工作,但量化瓶很明显:图像质量会在低于连续空间扩散 模型的位置进入平台期.Transfusion(Meta,Zhou et al.,2024年8月) 押了相反的方向:保持图像连续,完全消除VQ-VAE,并用两个损失 训练一个变体.
 
 **Type:** Build
-**Languages:** Python（stdlib，MNIST-scale 玩具双 loss trainer）
+**Languages:** Python（stdlib，MNIST-scale 玩具双 loss trainer）, TypeScript
 **Prerequisites:** Phase 12 · 11（Chameleon），Phase 8（Generative AI）
 **Time:** ~180 minutes
 

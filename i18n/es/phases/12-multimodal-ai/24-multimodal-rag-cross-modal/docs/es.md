@@ -3,7 +3,7 @@
 > RAG es un documento nativo de visión 只是 una de las piezas  Producción de RAG de nivel multimodal  Producción de nivel multimodal                                                                                                                                                                                                                                             
 
 **Type:** Build
-**语言:**Python (stdlib,带 fusion + generador en tierra de retriever transmodal)
+**语言:**Python (stdlib,带 fusion + generador en tierra de retriever transmodal), TypeScript
 **先修要求：**Fase 12 · 23 (ColPali), Fase 11 (bases del RAC)
 **Time:** ~180 分钟
 

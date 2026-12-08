@@ -3,7 +3,7 @@
 > 传统RAG 会将 PDF 解析成文本,切成块,Embedding chunks,并存储矢量──每一步都会丢失信号:OCR 会丢失图表数据,chunking会断断表行,text embeddings会忽略数字──ColPali(Faysse et al., julio 2024) planteó una pregunta más simple: ¿por qué hay que extraer texto? directamente a través de PaliGemma hacer embedimiento a la imagen de página, hacer una retraso de interacción tardía al estilo ColBERT, hacer retorno,并保留 archivos que llevan todos los diseños, figuras, fuentes y señales de formato── publicar puntos de referencia 显示: en documentos visuales ricos, de extremo a extremo, precisión comparable al texto-RAG alta 20-40%──Colwen2S 和 Colwen RRAG 展 展 阅读本本本本本本本本本本本本本本本本, Visum-Colwen-Colwen 并建微分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分,
 
 **Type:** Build
-**Languages:** Python (stdlib, multi-vector indexer + MaxSim scorer)
+**Languages:** Python (stdlib, multi-vector indexer + MaxSim scorer), TypeScript
 **先修要求：**Fase 11 (LLM Engineering  RAG 基础), Fase 12 · 05 (LLaVA)
 **Time:** ~180 minutes
 

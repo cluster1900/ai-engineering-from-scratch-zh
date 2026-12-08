@@ -3,7 +3,7 @@
 > En cualquier proceso multimodal, las imágenes deben convertirse en un transformador que pueda procesar una secuencia de tokens. En 2020 ViT 论文 utilizó un parche de 16x16 像素补丁, lineal projection and position Embedding.
 
 **Type:** Learn
-**Languages:** Python (stdlib, patch tokenizer + geometry calculator)
+**Languages:** Python (stdlib, patch tokenizer + geometry calculator), TypeScript
 **Prerequisites:** Phase 7 (Transformers), Phase 4 (Computer Vision)
 **Time:** ~120 分钟
 

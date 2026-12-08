@@ -3,7 +3,7 @@
 > 统一 Multimodal 模型存在一种不可避免的张力──理解需要语义特征,即SigLIP或DINOv2 输出矢量,富含概念级信息──生成需要有利于重建代码,即能够重新组合清晰像素的VQ Tokens── estos dos objetivos no se compatibilizan en un solo codificador──Janus(DeepSeek,2024年10月) y Janus-Pro(DeepSeek,2025年1月) consideran que el método de modificación es parar a hacerse funcionar 统一:解 强行统一:解 两个 codificadores ──任务共享 Transformer body, pero entienden a través de SigLIP 路由, generados a través de VQ Tokenizer 路由── en 7B 尺度, Janus-Pro envalue superior a DALL-E 3, en la línea de MMMUVA ──explicar qué se puede hacer en dos clases en un solo encoder en el lugar donde el codificador ──
 
 **类型：**Construir
-**语言：**Python(stdlib, enrutamiento de doble codificación + señal de cuerpo compartido)
+**语言：**Python(stdlib, enrutamiento de doble codificación + señal de cuerpo compartido), TypeScript
 **先修：**Fase 12 · 13(Transfusión),Fase 12 · 14(Mostrar)
 **时间：** 120 minutos
 

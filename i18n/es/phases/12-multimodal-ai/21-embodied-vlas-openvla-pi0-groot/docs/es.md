@@ -3,7 +3,7 @@
 > La primera vez que se ejecuta en el equipo de cocción de la máquina de cocción, es RT-2 (Google DeepMind, 2023 7 月) ⋅ RT-2 (RT-2) se despliega en texto Token, en datos web y datos de acción robot, para realizar un ajuste en línea con VLM, y demostrar que el conocimiento en lenguaje de visión a escala web puede ser transferido al control de los dispositivos. OpenVLA (OpenVLA) publicó en junio de 2024, una 7B (OpenB) en referencia a la realización de la serie π0 de Inteligencia Física (Google DeepMind, 2024-2025) se unió a expertos en acción de coincidencia de flujo.
 
 **Type:** 学习
-**语言：**Python(stdlib, Tokenizer de acción + VLA 推理骨架)
+**语言：**Python(stdlib, Tokenizer de acción + VLA 推理骨架), TypeScript
 **Prerequisites:** Phase 12 · 05（LLaVA），Phase 15（Autonomous Systems，已引用）
 **Time:** ~180 分钟
 

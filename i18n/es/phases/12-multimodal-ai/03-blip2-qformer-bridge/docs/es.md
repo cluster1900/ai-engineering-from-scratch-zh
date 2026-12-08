@@ -3,7 +3,7 @@
 > CLIP para imágenes y texto, pero no puede generar captura, responder a problemas o mantener conversaciones. BLIP-2 (Salesforce, 2023) resolvió este problema con un pequeño trenable bridge. 32 个学习可的查询 Vector 通过跨度关注 关注 结结 ViT的功能,然后直接插入结 ViT的输入流. 188M 参数的桥接将 ViT-g/14 连接到最大11B Flan-T5-XXL) 结结 ViT-g/14 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 结 
 
 **Type:** Build
-**Languages:** Python (stdlib, cross-attention + learnable-query demo)
+**Languages:** Python (stdlib, cross-attention + learnable-query demo), TypeScript
 **前置要求:**Fase 12 · 02 (CLIP), Fase 7 (Transformadores)
 **Time:** ~180 minutes
 

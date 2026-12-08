@@ -3,7 +3,7 @@
 > La documentación de VLM de peso abierto de 2024-2026 es una pieza de tablas de ablación de bosque. En Apple MM1 probó 13 tipos de codificadores de imágenes, conectores y combinaciones de datos. En Molmo de Allen AI, se demostraron detalles de las capciones humanas que superaron la destilación GPT-4V. En Cambrian-1 se hicieron más de 20 tipos de codificadores para el diseño de cinco comparativos. Idefices2 se ejecutarán en el espacio de diseño.
 
 **Type:** Learn + lab
-**Languages:** Python (stdlib, ablation table parser + recipe picker)
+**Languages:** Python (stdlib, ablation table parser + recipe picker), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA baseline)
 **Time:** ~180 分钟
 

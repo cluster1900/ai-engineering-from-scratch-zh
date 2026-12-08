@@ -3,7 +3,7 @@
 > Una película de 4K de 1 hora, 24 FPS, a través de parches y embebedimiento, generará aproximadamente 6 millones de tokens. Una transcripción de 2 horas de un programa de televisión de 2 horas de duración de 3 millones de tokens. Una película de Blu-ray, incluso con un aglutinamiento intensivo de compresión, también tendrá cientos de millones de tokens. Google Gemini 1.5 (marzo de 2024) se lanzó en un contexto de 1,000 millones de tokens. Este tiempo, capaz de completar confiablemente la aguja en un haystack en el video de la hora, LWM (LWM) Liu et al., febrero de 2024) mostró un camino de ampliación de la atención de los anillos.
 
 **Type:** Build
-**Languages:** Python (stdlib, needle-in-haystack simulator + agentic-retrieval router)
+**Languages:** Python (stdlib, needle-in-haystack simulator + agentic-retrieval router), TypeScript
 **Prerequisites:** Phase 12 · 17 (video temporal tokens)
 **Time:** ~180 minutes
 

@@ -3,7 +3,7 @@
 > Hasta ahora, cada VLM que hemos visto ha tratado imágenes y textos separadamente. Tokens de visión de un codificador de visión, flujo en un proyector, luego en el LLM  interno con el texto en encuentro.
 
 **类型：**Construir
-**语言：**Python(stdlib, tokenizer VQ-VAE + decodificador entrelazado)
+**语言：**Python(stdlib, tokenizer VQ-VAE + decodificador entrelazado), TypeScript
 **先修：**Fase 12 · 05, Fase 8 (IA generativa)
 **时间：** 180 minutos
 

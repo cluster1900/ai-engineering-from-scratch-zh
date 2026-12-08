@@ -3,7 +3,7 @@
 > 2026 año de producto fronterizo es un agente multimodal: puede leer capturas de pantalla, hacer clic en botones, revisar las interfaces web, rellenar formularios, y terminar hasta terminar los flujos de trabajo. SeeClick y CogAgent(2024) demostró que la base de la UGUI es primitiva.
 
 **Type:** Capstone
-**语言：**Python(stdlib、esquema de acción + esqueleto de bucle del agente)
+**语言：**Python(stdlib、esquema de acción + esqueleto de bucle de agente), TypeScript
 **Prerequisites:** Phase 12 · 05（LLaVA）、Phase 12 · 09（Qwen-VL JSON）、Phase 14（Agent Engineering）
 **Time:** 约 240 分钟
 

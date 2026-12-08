@@ -3,7 +3,7 @@
 > Flamingo de la Mente Profunda (DeepMind) (en inglés) ha completado dos cosas antes que otros. Prueba que un modelo individual puede procesar imágenes, videos y textos en cualquier secuencia de intercambio arbitrario. Prueba que los VLM pueden realizarse en contexto. Aprendizaje                                                                                                                                                                                                                                                                                                                                                                                                                                                       
 
 **Type:** Learn
-**Languages:** Python (stdlib, gated cross-attention + Perceiver resampler demo)
+**Languages:** Python (stdlib, gated cross-attention + Perceiver resampler demo), TypeScript
 **Prerequisites:** Phase 12 · 03 (BLIP-2 Q-Former)
 **Time:** ~120 minutes
 

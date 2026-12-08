@@ -3,7 +3,7 @@
 > La respuesta de VLM es que el tamaño de todo el contenido en el VLM es de 9.9.5 años. La respuesta de VLM es de 9.9.5 años. El resultado de este análisis fue de que el tamaño de todo el contenido en el VLM fue de 9.5 años. El resultado de este análisis fue de que el VLM de 2024 eliminó el tamaño de todo el contenido en el VLM de VLM. El resultado de este análisis fue de que el VLM de 2024 eliminó el tamaño de todo el contenido en el VLM de VLM. El resultado de este análisis fue de que el VLM de 2024 eliminó el tamaño de todo el contenido en el VLM de VLM. El resultado de este análisis fue de que el VLM de 2024 eliminó el tamaño de todo el contenido en el VLM de VLM. El resultado de este análisis fue de que el VLM de 2024 eliminó el tamaño de todo el contenido en el VLM de VLM.
 
 **Type:** Build
-**Languages:** Python (stdlib, patch packer + block-diagonal mask)
+**Languages:** Python (stdlib, patch packer + block-diagonal mask), TypeScript
 **Prerequisites:** Phase 12 · 01 (ViT patches), Phase 12 · 05 (LLaVA)
 **Time:** ~120 minutes
 
