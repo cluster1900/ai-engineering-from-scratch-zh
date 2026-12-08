@@ -3,7 +3,7 @@
 > Encoder  responsável por compreender. Decoder  responsável por gerar. Reconjugar-os, obtém um modelo de construção de tarefas dedicado a entrada → saída:
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**Fase 7 · 05 (Transformador completo), Fase 7 · 06 (BERT), Fase 7 · 07 (GPT)
 **Time:** ~45 minutes
 

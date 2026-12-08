@@ -3,7 +3,7 @@
 > A descodificação autoregressiva é uma série de linhas. Cada token precisa esperar para o primeiro token. A descodificação especulativa rompeu esta cadeia: um modelo barato primeiro projeta N 个 token, um modelo caro em uma única passagem para frente.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**Fase 7 · 07 (GPT Causal LM), Fase 7 · 12 (KV Cache & Flash Attention)
 **Time:** ~60 minutes
 

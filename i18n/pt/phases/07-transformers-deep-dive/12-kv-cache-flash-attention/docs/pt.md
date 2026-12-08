@@ -3,7 +3,7 @@
 > O treinamento é seguido e é limitado por FLOP.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求：**Fase 7 · 02 (Autotensão), Fase 7 · 05 (Transformador completo), Fase 7 · 07 (GPT)
 **Time:** ~75 minutes
 

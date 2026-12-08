@@ -3,7 +3,7 @@
 > 一张图像是由补丁组成的网格──一句由代币组成的网格──同一个变压器都能处理──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**Fase 7 · 05 (Transformador completo), Fase 4 · 03 (CNNs), Fase 4 · 14 (Introdução de Transformadores de visão)
 **Time:** ~45 minutes
 

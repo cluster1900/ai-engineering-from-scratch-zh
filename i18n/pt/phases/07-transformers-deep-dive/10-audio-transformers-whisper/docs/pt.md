@@ -3,7 +3,7 @@
 > O áudio é a frequência que se transforma ao longo do tempo. O sussurro é um espectro que come e retoma o texto.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, Rust
 **Prerequisites:** Phase 7 · 05 (Full Transformer), Phase 7 · 08 (Encoder-Decoder), Phase 7 · 09 (ViT)
 **Time:** ~45 分钟
 

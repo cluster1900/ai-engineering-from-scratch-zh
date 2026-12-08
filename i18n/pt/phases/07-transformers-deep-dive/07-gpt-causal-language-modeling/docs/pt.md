@@ -3,7 +3,7 @@
 > BERT 能看到两侧──GPT 只能看到过去──triangle mask é a mais profunda influência da IA moderna.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**Fase 7 · 02 (Autotensão), Fase 7 · 05 (Transformador completo), Fase 7 · 06 (BERT)
 **Time:** ~75 分钟
 
