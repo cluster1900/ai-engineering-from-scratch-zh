@@ -3,7 +3,7 @@
 > Phần lớn các mã trong khóa học này đều sử dụng cùng một nhóm Python 习惯用法. Trước khi các khóa học toán học và mô hình tiếp theo phụ thuộc vào chúng, hãy nắm bắt chúng trước đây.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 开发环境、Python 环境
 **Time:** ~120 分钟
 
