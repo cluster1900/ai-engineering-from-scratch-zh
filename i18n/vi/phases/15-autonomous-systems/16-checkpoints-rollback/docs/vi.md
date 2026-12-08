@@ -3,7 +3,7 @@
 > Mỗi lần biểu đồ-thế độ chuyển đổi thành phố sẽ kéo dài. Khi người lao động n, khi hợp đồng thuê của nó hết hạn, một người lao động khác sẽ được truy cập từ điểm kiểm soát mới nhất 接接. Cloudflare Durable Objects sẽ được lưu trữ trong vài giờ hoặc vài tuần. Thiếu-sau-thành lập (Lớp 15) cho mỗi động tác xác định việc kiểm soát lại  kế hoạch.
 
 **Type:** 学习
-**Languages:** Python（stdlib，checkpoint 与 rollback state machine）
+**Languages:** Python（stdlib，checkpoint 与 rollback state machine）, TypeScript
 **Prerequisites:** Phase 15 · 12（Durable execution），Phase 15 · 15（Propose-then-commit）
 **Time:** ~60 分钟
 

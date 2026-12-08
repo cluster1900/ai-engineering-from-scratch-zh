@@ -3,7 +3,7 @@
 > Một trung bình đại lý thương mại điện tử của tháng bằng LLM 成本, 在团队启动 "để theo dõi đơn hàng" kỹ năng 后, từ $1,200 跳到了 $4,800── đây không phải là lỗi giá trị── đây là một đại lý  đã phát hiện ra một vòng lặp mới, và tiếp tục trong vòng lặp trong chi tiêu. Microsoft's Agent Governance Toolkit (Mỹ) đã tiêu chuẩn hóa các biện pháp phòng ngừa đối với các vấn đề như:`max_tokens`、 mỗi nhiệm vụ của Token 和美元预算、 hàng ngày/tuần hạn trên hạn, giới hạn lặp lại, phân cấp mô hình định tuyến, lập trình lưu trữ trước, cửa sổ ngữ cảnh, các điểm kiểm tra HITL đắt tiền trong hoạt động, ngân sách vi phạm khi chuyển đổi giết người.
 
 **Type:** Learn
-**Languages:** Python (stdlib, layered cost-governor simulator)
+**Languages:** Python (stdlib, layered cost-governor simulator), TypeScript
 **先修要求：**Giai đoạn 15 · 10 (Phương thức cho phép), Giai đoạn 15 · 12 (Việc thực hiện lâu dài)
 **Time:** ~60 minutes
 

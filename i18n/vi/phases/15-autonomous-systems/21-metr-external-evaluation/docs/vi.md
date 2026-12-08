@@ -3,7 +3,7 @@
 > METR(đã được đặt tên là ARC Evals) từ tháng 12 năm 2023 trở thành 501 (c) 3)  tổ chức độc lập. Định hướng Time Horizon 1.1 của họ (định hướng 1 tháng 1 năm 2026) sẽ được xác định thành công trong nhiệm vụ và log (định hướng) Ước tính: MLT180+ 个别, đã được xác định Ước tính: không phải là nhiệm vụ; 分钟到 8 小时) Ước tính: Ước tính: Ước tính: không có sự khác biệt về hành vi của người; Ước tính: không có sự khác biệt về hành vi của người; Ước tính: không có sự khác biệt về thời gian và thực tế của người;
 
 **类型：**Học hỏi
-**语言：**Python (stdlib, ước tính chân trời phù hợp với hậu cần)
+**语言：**Python (stdlib, ước tính chân trời phù hợp với hậu cần), TypeScript
 **先修：**Giai đoạn 15 · 01 (hành động đường dài), Giai đoạn 15 · 19 (RSP)
 **时间：**~ 60 phút
 

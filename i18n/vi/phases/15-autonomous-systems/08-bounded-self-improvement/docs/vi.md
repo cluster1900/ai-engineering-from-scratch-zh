@@ -3,7 +3,7 @@
 > Nghiên cứu đã nhận được bốn nguyên thủy của vòng tự cải thiện tự giới hạn. Các biến thể chính thức phải được thiết lập trong mỗi lần chỉnh sửa. Các neo liên kết không thể được sửa đổi. Các hạn chế đa mục tiêu yêu cầu mỗi chiều kích: an toàn, công bằng, vững chắc. Chúng phải được thiết lập, không chỉ là hiệu suất. Khám phá sự lùi lại sẽ được thực hiện trong các chỉ số lịch sử.
 
 **Type:** Learn
-**语言：**Python (stdlib, vòng giới hạn với kiểm tra không biến đổi)
+**语言：**Python (stdlib, vòng lặp giới hạn với kiểm tra không biến đổi), TypeScript
 **Prerequisites:** Phase 15 · 07 (RSI), Phase 15 · 04 (DGM)
 **Time:** ~60 minutes
 

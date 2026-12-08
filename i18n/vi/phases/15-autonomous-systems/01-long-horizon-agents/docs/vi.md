@@ -3,7 +3,7 @@
 > Năm 2023, chatbot trong một vòng đàm thoại trả lời một câu hỏi. Đến năm 2026, mô hình biên giới thường sẽ chạy trên một nhiệm vụ đơn lẻ từ vài phút đến vài giờ. Time Horizon 1.1 của METR được đánh giá bằng cách chuẩn mực.
 
 **Type:** Learn
-**Languages:** Python (stdlib, horizon-curve simulator)
+**Languages:** Python (stdlib, horizon-curve simulator), TypeScript
 **Prerequisites:** Phase 14 · 01 (The Agent Loop)
 **Time:** ~45 minutes
 

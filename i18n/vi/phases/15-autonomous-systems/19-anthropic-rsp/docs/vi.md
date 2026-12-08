@@ -3,7 +3,7 @@
 > RSP v3.0 được ban hành vào ngày 24 tháng 2 năm 2026, thay thế chính sách năm 2023  Mức độ giảm thiểu hai tầng: Các hành động của Hội đồng nhân tạo đơn phương, cũng như nội dung nào được diễn tả như các khuyến nghị trong phạm vi ngành công nghiệp (bao gồm RAND SL-4 tiêu chuẩn an toàn)  Bản đồ đường bộ an toàn biên giới và Báo cáo rủi ro mới được bổ sung, như một tài liệu thường xuyên, chứ không phải là một lần giao hàng  loại bỏ cam kết tạm dừng năm 2023  giới thiệu AI R&D-4  giá trị: một khi vượt quá mức giá trị này, Anthropic  phải phát hành một luận thuyết minh chứng, xác định đối với rủi ro và giảm thiểu các biện pháp  Claude Opus 4.6 chưa vượt qua mức độ này  Anthropic trong thông báo v3.0 cho biết,  giá trị có thể loại bỏ tình huống này là khó khăn   Antropic v Safer RSP 2023 sẽ không được đánh giá 2.0.3.
 
 **类型：**Học tập
-**语言：**Python(stdlib,RSP 值决策引擎)
+**语言：**Python(stdlib,RSP 值决策引擎), TypeScript
 **先修：**Giai đoạn 15 · 06(AAR),Giai đoạn 15 · 07(RSI)
 **时间：**~ 45 phút
 

@@ -3,7 +3,7 @@
 > Chuyện tự cải tiến nhỏ nhất nằm trong lý trí. Mô hình tạo ra một chuỗi suy nghĩ, giữ lại những kết quả được trả lời đúng, và điều chỉnh kết quả này. Đây là STaR. V-STaR.
 
 **Type:** 学习
-**Languages:** Python (stdlib, bootstrap-loop 模拟器)
+**Languages:** Python (stdlib, bootstrap-loop 模拟器), TypeScript
 **Prerequisites:** Phase 13 · 01-03 (Reasoning and CoT), Phase 15 · 01 (long-horizon 框架)
 **Time:** ~60 分钟
 

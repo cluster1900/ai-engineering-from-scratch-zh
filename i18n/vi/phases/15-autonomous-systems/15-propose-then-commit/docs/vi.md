@@ -3,7 +3,7 @@
 > 2026 năm về HITL sự đồng ý là cụ thể. Nó không phải là agent 发问, người dùng nhấn  phê duyệt ── nó là đề xuất-sau-thành động: đề xuất-sau-thành động sẽ kết nối với khóa vô hiệu hóa 持久化到耐用存储; với ý định, dòng dữ liệu, giấy phép được chạm vào, bán kính blast và kế hoạch lật ngược 呈现给评论家; chỉ trong xác định xác nhận sau khi tham gia; thực hiện sau khi xác minh lại, xác nhận tác dụng phụ 确实发生──`interrupt()`加 PostgreSQL kiểm tra điểm ✓ Microsoft Agent Framework của `RequestInfoEvent`, và Cloudflare `waitForApproval()`                                                                                                                                                                                                                                                              
 
 **Type:** 学习
-**Languages:** Python (stdlib，带 idempotency 的 propose-then-commit state machine)
+**Languages:** Python (stdlib，带 idempotency 的 propose-then-commit state machine), TypeScript
 **前置要求：**Giai đoạn 15 · 12 (Việc thực hiện lâu dài), Giai đoạn 15 · 14 (Tripwire)
 **Time:** ~60 分钟
 

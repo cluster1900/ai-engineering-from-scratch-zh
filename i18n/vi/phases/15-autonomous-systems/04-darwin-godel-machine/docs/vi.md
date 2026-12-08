@@ -3,7 +3,7 @@
 > Schmidhuber 2003 Godel Machine  yêu cầu trước khi chấp nhận bất kỳ sửa đổi nào, phải có bằng chứng chính thức  chứng minh rằng sửa đổi có lợi ích. Bằng chứng này không thể thực hiện được.
 
 **Type:** Learn
-**Languages:** Python (stdlib, archive-based self-modification toy)
+**Languages:** Python (stdlib, archive-based self-modification toy), TypeScript
 **先修要求：**Giai đoạn 15 · 03 (tạo mã hóa tiến hóa), Giai đoạn 14 · 01 (cuối tác nhân)
 **Time:** ~60 minutes
 

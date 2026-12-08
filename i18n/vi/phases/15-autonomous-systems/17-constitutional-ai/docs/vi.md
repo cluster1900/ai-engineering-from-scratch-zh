@@ -3,7 +3,7 @@
 > Anthropic 发表于 2026 年 1 月 22 日 Claude Constitution 共 79 页,采用 CC0 授权. Nó chuyển từ quy tắc dựa trên đối tác đối tác đối tác đối tác dựa trên lý luận, và thiết lập bốn cấp độ ưu tiên: 1) an toàn và hỗ trợ giám sát con người, 2) đạo đức, 3) hướng dẫn nhân văn, 4) có tính chất. Hành vi được phân chia thành lệnh cấm cứng mã hóa: n nâng cao khả năng vũ khí sinh học, CSAM) và mặc định mềm mã hóa: người dùng và người dùng đều không thể bao gồm, người dùng sau có thể xác định các biên giới trong phiên bản ban đầu của năm 2022 n định định nghĩa về bản quyền phê bình và RLAIF n tập độc hại.
 
 **Type:** Learn
-**Languages:** Python (stdlib, four-tier priority resolver)
+**Languages:** Python (stdlib, four-tier priority resolver), TypeScript
 **前置要求：**Giai đoạn 15 · 06 (định hướng tự động hóa nghiên cứu), Giai đoạn 15 · 10 (权限模式)
 **Time:** ~60 minutes
 

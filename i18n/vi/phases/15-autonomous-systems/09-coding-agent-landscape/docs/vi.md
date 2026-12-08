@@ -3,7 +3,7 @@
 > SWE-bench Verified trong vòng 3 năm từ 4%  nâng lên 80,9%。 cùng một Claude Sonnet 4.5 trên SWE-agent v1 đạt 43,2%, trên Cline tự trị đạt 59,8%  Ngày nay xung quanh mô hình của trình bọc và mô hình chính nó cũng quan trọng như vậy。 OpenHands(đã được gọi là OpenDevin) là nền tảng được cấp phép MIT hoạt động nhất, nó có CodeAct loop sẽ trực tiếp thực hiện các hành động của Python trong hộp rác, chứ không phải là cuộc gọi JSON。头条数字 công cụ che giấu một phương pháp học vấn đề 个 SWE-bench Verified 任务中有 161 任务 chỉ cần 1:52 行 sửa đổi, trong khi SWE-bench Pro10 行任务) trên cùng một biên giới mô hình nhận được chỉ 2359%。
 
 **类型：**Học tập
-**语言：**Python(stdlib,CodeAct vs JSON tool-call đối với)
+**语言：**Python(stdlib,CodeAct vs JSON tool-call đối với), TypeScript
 **先修要求：**Giai đoạn 14 · 07(sử dụng công cụ),Giai đoạn 15 · 01(Các chất có tầm nhìn dài)
 **时间：**45 phút
 

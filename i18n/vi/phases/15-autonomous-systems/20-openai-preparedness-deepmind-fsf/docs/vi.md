@@ -3,7 +3,7 @@
 > OpenAI Preparedness Framework v2(4月 năm 2025) giới thiệu Các loại nghiên cứu: Tự trị dài hạn, Lái tạo rác và thích nghi, Tự trị sao chép và điều chỉnh, chúng khác với các loại được theo dõi. Các loại được theo dõi sẽ kích hoạt các báo cáo về năng lực và các báo cáo về bảo mật, được kiểm tra bởi nhóm cố vấn về an toàn FSF v3 ((9月 năm 2025, Capacity Levels được theo dõi 于 2026 4月 17日加入) sẽ tự trị 纳入 ML lĩnh vực R&D và Kỹ thuật toán (ML R&D) cấp độ 1 như đối với con người + có công cụ cạnh tranh, hoàn toàn tự động hóa R&D pipeline) FSF 明三 v3 thông qua các biện pháp điều chỉnh đối với các loại thông tin lừa dối được sử dụng để theo dõi chính sách tự động hóa; nếu như chính sách nghiên cứu sẽ không bao gồm các biện pháp kiểm soát tự động, Mn sẽ không thể giải quyết được các biện pháp kiểm soát tự động;
 
 **Type:** Learn
-**Languages:** Python (stdlib, three-framework decision-table diff tool)
+**Languages:** Python (stdlib, three-framework decision-table diff tool), TypeScript
 **Prerequisites:** Phase 15 · 19 (Anthropic RSP)
 **Time:** ~45 minutes
 

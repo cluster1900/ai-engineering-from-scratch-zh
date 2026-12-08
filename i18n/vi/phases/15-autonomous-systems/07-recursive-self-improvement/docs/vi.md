@@ -3,7 +3,7 @@
 > Tự cải thiện tái phát (RSI) đã không còn là đoán nữa. 里约 ICLR 2026 RSI Workshop (((4月23-27日) sẽ được định nghĩa là một vấn đề kỹ thuật có công cụ cụ cụ thể. Demis Hassabis trong WEF 2026 上公开提出, vòng lặp có thể đóng trong trường hợp không có con người trong vòng lặp.
 
 **Type:** Learn
-**Languages:** Python (stdlib, capability-vs-alignment race simulator)
+**Languages:** Python (stdlib, capability-vs-alignment race simulator), TypeScript
 **Prerequisites:** Phase 15 · 04 (DGM), Phase 15 · 06 (AAR)
 **Time:** ~60 分钟
 

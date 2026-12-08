@@ -3,7 +3,7 @@
 > 权限阶梯 từ kiểm tra từng động tác đến phê duyệt mọi thứ 是利用 管控自主代理 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能执行的模式. 无需询问的模式.`auto`权限模式 dùng mô hình phân loại độc lập 取代 từng động tác phê duyệt: nó kiểm tra trước mỗi động tác, và ngăn chặn bất kỳ nâng cấp nào vượt quá phạm vi yêu cầu.`max_turns`和 `max_budget_usd`强制执行――`auto`Có hay không có tùy thuộc vào kế hoạch, tổ chức có được bật, mô hình và nhà cung cấp Anthropic 已明确表示,classifier 单独使用并不足──
 
 **类型：**Học tập
-**语言：**Python(stdlib,两阶段 phân loại mô phỏng)
+**语言：**Python(stdlib,两阶段 phân loại mô phỏng), TypeScript
 **先修要求：**Giai đoạn 15 · 01(Các tác nhân đường dài),Giai đoạn 15 · 09(Tình cảnh tác nhân mã hóa)
 **时间：**45 phút
 

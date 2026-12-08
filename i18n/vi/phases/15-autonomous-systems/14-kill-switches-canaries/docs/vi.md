@@ -3,7 +3,7 @@
 > Kill switch là một đại lý duy trì  sửa đổi mặt ngoài boolean  Redis key ✓ pha tính năng ✓ ký kết cấu hình  sử dụng cho hoàn toàn tắt đại lý  Circuit breaker 粒度更细: nó sẽ kích hoạt theo một chế độ cụ thể (ví dụ: liên tục năm lần gọi cùng một công cụ), tạm dừng có vấn đề, và nâng cấp lên nhân tạo  Canary token 继承经典 lừa dối kỹ thuật: một giấy chứng nhận giả hoặc bản ghi honeypot, đại lý không có lý do hợp lý nào để chạm vào nó; một lần truy cập sẽ phát hành cảnh báo  Dữ liệu eBPF của các node (ví dụ: Cilium) có thể được phát hành trong các node bị cách ly trong lõi  Dữ liệu pháp lý công cộng của các node;  Phòng lưu của Cilium  Báo cáo giới hạn, không được gọi là các giới hạn, trong việc tải dữ liệu của P99 độ trễ thấp 1 giây dựa trên chính sách truyền thông của bạn                                                                                                                                              
 
 **Type:** Learn
-**Languages:** Python (stdlib, three-detector simulator: kill switch, circuit breaker, canary)
+**Languages:** Python (stdlib, three-detector simulator: kill switch, circuit breaker, canary), TypeScript
 **先修要求：**Giai đoạn 15 · 13 (chế độ chi phí), Giai đoạn 15 · 10 (Phương thức cho phép)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > ChatGPT đại lý ([[7 tháng 7 năm 2025) sẽ Operator và nghiên cứu sâu  hợp nhất làm một trình duyệt / đại lý thiết bị, và trên BrowseComp lên 68.9% 创下 SOTA。OpenAI 于 2025 8 月 31 日关闭 Operator đây là sự tích hợp cấp sản phẩm。Anthropic 收购 Vercept 之后, sẽ Claude Sonnet trong OSWorld kết quả trên trên trên dưới 15%  nâng lên 72.5% Web ・Arena-Verified.
 
 **Type:** Learn
-**Languages:** Python (stdlib, indirect prompt-injection attack surface model)
+**Languages:** Python (stdlib, indirect prompt-injection attack surface model), TypeScript
 **先修要求：**Giai đoạn 15 · 10 (Phương thức cho phép), Giai đoạn 15 · 01 (Các chất có tầm nhìn dài)
 **Time:** ~45 minutes
 

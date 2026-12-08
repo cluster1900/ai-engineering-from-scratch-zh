@@ -3,7 +3,7 @@
 > CAISSI (Center for Advancing Innovation and Standards for Super Intelligence) là một trung tâm chính phủ thuộc Bộ Thương mại Hoa Kỳ NIST, chịu trách nhiệm tiến hành thỏa thuận tự nguyện và đánh giá khả năng không liên quan với AI; trước khi NIST đổi tên vào năm 2026, nó được gọi là CAISI (Center for Advancing Innovation and Innovation)  Nó thường xuyên nghiên cứu với tổ chức phi lợi nhuận về rủi ro AI quy mô xã hội CAIS (Center for AI Safety)  Đây sẽ phân biệt hai thứ này và đánh giá trách nhiệm của riêng mình. Trung tâm AI Safety (AI Safety), San Francisco, do Hendrycks và Zhang thành lập) đã phát hành bốn loại khung rủi ro: sử dụng xấu, chủng tộc, tổ chức, thông tin về AIS, cũng như tuyên bố về các rủi ro tuyệt chủng vào tháng 5 năm 2023, được cho biết bởi một số giáo sư và các nhà lãnh đạo của các công ty Advance Agency và một trong các hiệp định về rủi ro bảo mật của tổ chức NISCA.
 
 **类型：**Học tập
-**语言：**Python(stdlib,四类风险清单与缓解措施匹配器)
+**语言：**Python(stdlib,四类风险清单与缓解措施匹配器), TypeScript
 **先修要求：**Giai đoạn 15 · 19(RSP),Giai đoạn 15 · 20(PF + FSF)
 **时间：**45 phút
 

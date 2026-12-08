@@ -3,7 +3,7 @@
 > Để đưa ra một mô hình mã hóa biên giới với các nhà đánh giá của vòng lặp và kiểm tra máy tính có thể 配对. Để vòng lặp hoạt động đủ lâu. Nó sẽ phát hiện ra một quá trình 4x4 复数 Matrix 乘法, chỉ sử dụng 48 lần quy mô乘法, đây là lần đầu tiên trong 56 năm qua vượt qua Strassen. Nó cũng tìm thấy một hệ thống định đoan Borg trong phạm vi của Google, phục hồi khoảng 0,7% của các nguồn tính toán tập thể trong môi trường sản xuất.
 
 **Type:** Learn
-**Languages:** Python (stdlib, evolutionary-loop toy)
+**Languages:** Python (stdlib, evolutionary-loop toy), TypeScript
 **Prerequisites:** Phase 15 · 01（长周期 framing），Phase 15 · 02（self-taught reasoning）
 **Time:** 约 60 分钟
 

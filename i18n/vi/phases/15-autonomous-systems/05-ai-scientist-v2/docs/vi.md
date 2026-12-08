@@ -3,7 +3,7 @@
 > Sakana's AI Scientist v2 (Yamada et al., arXiv:2504.08066) 运行完整的研究循环:假设,代码,实验,图表,写作,投稿――它是第一让生成论文通过ICLR 2025 研讨会同学评审的系统――独立评估 (Beel et al.) 发现,42% của các thí nghiệm因编码错误失败,文献评审也经常把既有概念错误标记为小说――Sakana 自己的 doc 警告说,该代码库会执行 LLM 编写的代码,并建议使用Docker 隔离――这两幅图景共同构成重点――
 
 **Type:** Learn
-**Languages:** Python (stdlib, research-loop state-machine toy)
+**Languages:** Python (stdlib, research-loop state-machine toy), TypeScript
 **Prerequisites:** Phase 15 · 03 (AlphaEvolve), Phase 15 · 04 (DGM)
 **Time:** ~60 minutes
 

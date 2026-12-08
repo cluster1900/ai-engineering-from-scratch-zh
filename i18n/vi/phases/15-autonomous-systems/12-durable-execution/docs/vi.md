@@ -3,7 +3,7 @@
 > Các đại lý không hoạt động trong vòng chu kỳ sản xuất`while True`Trung Quốc, mỗi lần LLM 调用都将成为一个带有检查点、retry 和重播的活动.`thread_id`Để kiểm soát chính thức mới nhất của 恢复.  Một cách dễ sử dụng mới, một mô hình cũ.  Phòng lưu lượng công việc 编排.  Chỉ cần thêm một mục nhập mới.
 
 **Type:** Learn
-**Languages:** Python (stdlib, minimal durable-execution state machine)
+**Languages:** Python (stdlib, minimal durable-execution state machine), TypeScript
 **先修要求：**Giai đoạn 15 · 10 (Phương thức cho phép), Giai đoạn 15 · 01 (Các chất có tầm nhìn dài)
 **Time:** ~60 minutes
 

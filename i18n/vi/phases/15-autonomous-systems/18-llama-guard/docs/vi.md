@@ -3,7 +3,7 @@
 > Llama Guard 3(Meta,Llama-3.1-8B cơ sở, nhằm mục đích nội dung an toàn được điều chỉnh) sẽ theo phân loại MLCommons 13-hăm dọa, sẽ được thực hiện cho LLM 输入输出 trong 8 种语言. Một biến thể lượng tử 1B-INT4 có thể hoạt động trên các CPU di động với tốc độ trên 30 token / giây. Llama Guard 4 là Multimodal.
 
 **Type:** Learn
-**Languages:** Python (stdlib, category-tagged classifier simulator)
+**Languages:** Python (stdlib, category-tagged classifier simulator), TypeScript
 **前置要求：**Giai đoạn 15 · 10 (权限模式), Giai đoạn 15 · 17 (Hiến pháp)
 **Time:** ~45 minutes
 
