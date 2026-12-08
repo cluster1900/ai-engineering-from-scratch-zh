@@ -3,7 +3,7 @@
 > Chaque modèle d'image, modèle de texte, modèle vidéo et modèle 3D appartient à l'une des cinq catégories.
 
 **类型:**Apprendre à apprendre
-**语言:**Python
+**语言:**Python, type script
 **先修要求:**Phase 2 (fonctionnalités de l'enseignement supérieur), phase 3 (centre d'apprentissage profond), phase 7 · 14 (transformateurs)
 **时间:**- 45 minutes
 

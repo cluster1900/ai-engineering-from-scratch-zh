@@ -3,7 +3,7 @@
 > 音频是16-48 kHz du signal 1-D. Dans un fragment de cinq secondes, il y a 80-240k de l'échantillon. Aucun transformateur ne sera directement présent à cette séquence.
 
 **类型：**Construction
-**语言：**Python
+**语言：**Python, type script
 **先修要求：**Phase 6 · 02(Fonctions audio) Phase 6 · 04(ASR) Phase 8 · 06(DDPM)
 **时间：**Il est 45 minutes.
 

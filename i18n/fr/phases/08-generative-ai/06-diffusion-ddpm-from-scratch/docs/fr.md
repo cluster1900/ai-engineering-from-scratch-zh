@@ -3,7 +3,7 @@
 > Ho、Jain、Abbeel(2020) a donné à ce domaine une méthode inébranlable―utiliser le bruit 经过一千个小步骤摧毁数据―trainer un réseau neural pour prédire le bruit―en inference 时反转这个过程―aujourd'hui, chaque image, vidéo、3D和音乐模型都运行在这个循环上,可能还在上面叠加流量匹配或一致性技巧―
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 8 · 02 (VAE)
 **Time:** ~75 分钟
 

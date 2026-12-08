@@ -3,7 +3,7 @@
 > Bon compagnon, les techniques de 2014 ont complètement sauté la densité. Deux réseaux. Un fabricant de faux. Un les capture. Ils s'opposent les uns aux autres jusqu'à ce que les faux ne soient pas distingués du vrai.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 3 · 08 (Optimizers), Phase 8 · 02 (VAE)
 **Time:** ~75 minutes
 

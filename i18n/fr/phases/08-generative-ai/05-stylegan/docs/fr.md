@@ -3,7 +3,7 @@
 > La plupart des générateurs vont le faire.$z$En même temps, dans chaque étage.$z$映射到中间表示 $w$, puis par AdaIN dans chaque niveau de résolution * injection * $w$ Ce changement a ouvert l'espace latent, et fait de la photo un problème résolu pendant sept ans.
 
 **类型：**Construction
-**语言：**Python
+**语言：**Python, type script
 **前置要求：**La phase 8 · 03 (ANG), la phase 4 · 08 (normalité), la phase 3 · 07 (CNN)
 **时间：**- 45 minutes
 

@@ -3,7 +3,7 @@
 > Le texte à l'image va créer de nouvelles choses. La peinture va réhabiliter les vieilles choses. Dans l'environnement de production, 70% des images sont éditées.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 07 (Latent Diffusion), Phase 8 · 08 (ControlNet & LoRA)
 **Time:** ~75 minutes
 

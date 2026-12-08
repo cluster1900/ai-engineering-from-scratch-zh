@@ -3,7 +3,7 @@
 > Chaque classement de modèles générés cite le score FID, CLIP, ainsi que le taux de victoire des préférences humaines. Chaque chiffre a un modèle d'échec utilisé par les chercheurs. Si vous ne comprenez pas ces modèles d'échec, vous ne pouvez pas distinguer entre une amélioration réelle et une mise à jour de fonctionnement.
 
 **类型:**Construire
-**语言:**Python
+**语言:**Python, type script
 **先修:**La phase 8 · 01 (taxonomie), la phase 2 · 04 (métrie d'évaluation)
 **时间:**- 45 minutes
 

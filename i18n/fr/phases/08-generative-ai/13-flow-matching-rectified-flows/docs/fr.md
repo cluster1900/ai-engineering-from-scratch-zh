@@ -3,7 +3,7 @@
 > Les modèles de diffusion ont besoin de 20 à 50 étapes de mise en œuvre, car ils vont suivre le chemin du bruit vers les données.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 06 (DDPM), Phase 1 · Calculus
 **Time:** ~45 minutes
 

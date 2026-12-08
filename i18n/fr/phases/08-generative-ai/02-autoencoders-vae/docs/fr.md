@@ -3,7 +3,7 @@
 > Ordinary Autoencoder pré-compression re-construction. Il se souviendra. Il ne se générera pas. Ajouter une technique.$z = \mu + \sigma \cdot \epsilon$La réparamétrisation, c'est pourquoi chaque modèle d'image de diffusion latente et de correspondance de flux utilisé en 2026 a un VAE à l'entrée.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 3 · 07 (CNNs), Phase 8 · 01 (Taxonomy)
 **Time:** ~75 分钟
 

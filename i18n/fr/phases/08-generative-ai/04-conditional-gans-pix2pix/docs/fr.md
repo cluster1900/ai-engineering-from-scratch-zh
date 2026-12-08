@@ -3,7 +3,7 @@
 > La première percée majeure de 2014-2017 est de contrôler GAN 生成什么──附加一个标签、一张图像,或一个句子──Pix2Pix fait une version image, et sur une tâche étroite d'image à image, elle a encore gagné chaque modèle général de texte à image──
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 03 (GANs), Phase 4 · 06 (U-Net), Phase 3 · 07 (CNNs)
 **Time:** ~75 分钟
 

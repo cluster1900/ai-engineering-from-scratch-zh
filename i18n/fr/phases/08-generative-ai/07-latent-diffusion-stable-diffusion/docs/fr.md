@@ -3,7 +3,7 @@
 > Rombach et al. (2022) notent que la production d'une image ne nécessite pas la totalité des 786k dimensions, vous avez besoin de suffisamment pour capturer la dimension de la structure de la langue, ainsi qu'un décodeur unique pour traiter le reste de la partie.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 02 (VAE), Phase 8 · 06 (DDPM), Phase 7 · 09 (ViT)
 **Time:** ~75 minutes
 
