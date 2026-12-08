@@ -3,7 +3,7 @@
 > CVE-2025-32711 "EchoLeak" (CVSS 9.3) es la primera inyección de inmediato de cero-clic en el registro público de Microsoft 365 Copilot 系统. Fue descubierto por Aim Labs (Aim Security), que lo reveló al MSRC, y se realizó en junio de 2025 a través de una actualización del lado del servidor 修复.
 
 **类型：**El aprendizaje
-**语言：**Python (stdlib, reconstrucción de la pista de violación de alcance)
+**语言：**Python (stdlib, reconstrucción de la violación de alcance), TypeScript
 **先修要求：**Fase 18 · 15 (injección indirecta inmediata)
 **时间：** 45 minutos
 

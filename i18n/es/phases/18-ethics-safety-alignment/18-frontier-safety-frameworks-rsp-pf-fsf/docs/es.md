@@ -3,7 +3,7 @@
 > Tres principales marcos de laboratorio definen la gestión de la capacidad fronteriza de la industria en 2026: Política de Escalación Responsable Antrópica v3.0 (((2 月 de 2026) introduce niveles de seguridad de IA de nivel separado ((ASL-1 hasta ASL-5+), en los que ASL-3 inicia su implementación en mayo de 2025 en relación con el modelo CBRN  Marco de Preparación de IA abierta v2 ((4 月 de 2025) define el estándar de capacidad de seguimiento, y los informes de capacidades y las garantías se dividen entre sí.
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **Prerequisites:** Phase 18 · 17 (WMDP), Phase 18 · 07-09 (deception failures)
 **Time:** ~75 分钟
 

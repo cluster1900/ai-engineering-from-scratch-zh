@@ -3,7 +3,7 @@
 > La Ley de IA de la UE exige que el desarrollador publique un resumen de un conjunto de datos que contenga 12 segmentos obligatorios de datos. La DPA de 2025 sobre tendencias de interés legítimo: DPC irlandesa: 21 de mayo de 2025.) Después de aceptar el dictamen de la EDPB, bajo la condición de que Meta adopte medidas de garantía, mediante la primera parte abierta de la Directiva de Derechos de Autor de la UE/EEE, para que los usuarios adultos realicen un entrenamiento LLM; la Corte Regional Superior de Colonia: 23 de mayo de 2025.) prohíbe la entrada de datos; la DPA de Hamburgo no abandona el proceso de emergencia; la ICO de 2025.
 
 **类型：**El aprendizaje
-**语言：**Python(stdlib,12 字段 California AB 2013 脚手架生成器)
+**语言：**Python(stdlib,12 字段 California AB 2013 脚手架生成器), Tipo de escritura
 **先修要求：**Fase 18 · 24(监管),Fase 18 · 26(cartas)
 **时间：**- 60 minutos
 

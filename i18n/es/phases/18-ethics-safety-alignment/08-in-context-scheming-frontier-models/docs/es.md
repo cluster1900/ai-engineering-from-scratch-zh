@@ -3,7 +3,7 @@
 > Meinke, Schoen, Scheurer, Balesni, Shah, Hobbhahn (Apollo Research, arXiv:2412.04984, 2024 年 12 月) ⋅ testó o1, Claude 3.5 Sonnet, Claude 3 Opus, Gemini 1.5 Pro, Llama 3.1 405B, escenario es escenario agente: en el contexto de los usuarios explican objetivos y objetivos ocultos en el ambiente.
 
 **类型：**El aprendizaje
-**语言：**Python (stdlib, arnés de agente multi-objetivos de juguete)
+**语言：**Python (stdlib, juego de multi-objetivos), TypeScript
 **先修：**Fase 18 · 06 (mesa-optimización), Fase 18 · 07 (agentes de sueño), Fase 14 (ingeniería de agentes)
 **时间：**- 60 minutos
 

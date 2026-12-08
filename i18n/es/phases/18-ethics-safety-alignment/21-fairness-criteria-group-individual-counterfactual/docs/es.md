@@ -3,7 +3,7 @@
 > Tres familias constituyen la equidad 文献的结构──Grupo equidad:paridad demográfica、cotas igualadas、acurateza de uso condicional igualdad  En un sentido medio, entre grupos protegidos tiene similar tasa de diferencia──Individual equidad(Dwork et al. 2012: similar personalidad obtenida similar decisión;对决策映射施加 Lipschitz condición。Justicia contrafactual(Kusner et al. 2017): Si en contrafacto el cambio de la posición de la tierra en la decisión se mantiene en constante, entonces la decisión sobre el individuo es justo. El resultado teórico del año 2024 es el siguiente: La corrección de la información existente entre la precisión y la corrección de la información. Un método modelo-agnóstico puede convertir el predictor óptimo pero injusto en predictor de la información, y hacer que la precisión pierda un límite.
 
 **类型：**Aprende
-**语言：**Python (stdlib, comparación de tres criterios)
+**语言：**Python, computación de tres criterios, TypeScript
 **先修：**Fase 18 · 20 ((previación),Fase 02 ((clásico ML)
 **时间：** 60 minutos
 

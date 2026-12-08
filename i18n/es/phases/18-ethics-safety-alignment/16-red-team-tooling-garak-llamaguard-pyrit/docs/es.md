@@ -3,7 +3,7 @@
 > Tres herramientas de producción constituyen el marco de la pila de equipo rojo de 2026 años. La Guardia de Lama (Meta)  Una Llama-3.1-8B 分类器, basada en 14 MLCommons 危害类别进行调整; La Guardia de Lama 4 de 2025 es un 12B Multimodal de origen, de Llama 4 Scout 剪剪而来来. Garaka (NVIDIA)  开源 LLM 漏洞扫描器, proporcionar estático、 dinámico 和 adaptive probes, para hallucinación, jail data leakage、injección、toxicidad 和breaks.
 
 **类型：**Construir
-**语言：**Python (stdlib, simulador de arquitectura de herramientas y simulación de clasificador de estilo Llama Guard)
+**语言：**Python (stdlib, simulador de arquitectura de herramientas y simulación de clasificador de estilo Llama Guard), TypeScript
 **先修要求：**Fase 18 · 12-15 (prisioneros y IPI)
 **时间：**~ 75 minutos
 

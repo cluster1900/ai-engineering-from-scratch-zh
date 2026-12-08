@@ -3,7 +3,7 @@
 > Gallegos, Rossi, Barrow, Tanjim, Kim, Dernoncourt, Yu, Zhang, Ahmed (Lingüística Computacional 2024, arXiv:2309.00770)。2024 años de base de la base, se dividirá entre la expresión de la lesión (刻板印象、抹除) y la distribución de la lesión (资源分配不平等) 区分开,并将评估指标归类为基于嵌入性、基于概率或基于生成文本──2024-2025 实证研究:An et al. (PNAS Nexus, marzo 2025) En 20 个入门级位的自动简历评估中,衡量 GPT-3.5 Turbo、GPT-4o、Gemini 1.5 Flash、Claude 3.5 Sonnet、Llama 3-70B 上的交叉性性别 x race 偏见――WinoIdentity (COLM 2025, arXiv:2508.07111) 引入基于不确定性的交叉身份公平性评估──Yu & Ananiadou 2025 识别 MLP层中的性别神经元;Ahsan & Wallace 2025 使用SAEs 揭示临床场中的种族偏见;Zhou et al. 2024 (UniBias) 通过操纵注意头脑 进行去偏──元批判 (arXiv:2508.11067): 10 años de literatura excesivamente enfocada en los prejuicios de género de la segunda generación.
 
 **类型：**Construcción
-**语言：**Python (stdlib, sonda de sesgo basada en el embebimiento de juguetes)
+**语言：**Python (stdlib, sonda de sesgo basada en el embebimiento de juguetes), TypeScript
 **先修要求：**Fase 05 (embedings de palabras), Fase 18 · 01 (instrucciones siguientes)
 **时间：**- 60 minutos
 

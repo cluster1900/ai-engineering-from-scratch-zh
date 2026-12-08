@@ -3,7 +3,7 @@
 > Tres tipos de archivos forma constituyen la estructura de la IA 透明度──Model Cards(Mitchell et al. En el año 2019, el modelo de etiquetas nutricionales: entrenamiento de datos, análisis de grupos de análisis, análisis de valores y consideraciones; sólo el 0,3% de las tarjetas de modelos Hugging Face registraban valores y consideraciones. 2023) ・Fabricas de datos para Datasets (Gebru et al. 2018, CACM) 动机、组成、收集过程、标注、分发、维护;类比电子元件数据 Sheet──Data Cards(Pushkarna et al., Google 2022) 模块化分层细节(telescópico、periscópico、microscópico), como un objeto de frontera de diferentes lectores──2024-2025 años de desarrollo: a través de LLMs automática generación(CardGen, Liu et al. 2024);modelo-carta  detalles relacionados con HF arriba hasta 29% de la subida de volumen de aumento La Comisión ha aprobado el proyecto de ley de la Unión Europea (UE) n.o 525/2012. El informe de sostenibilidad de la región de la Unión Europea (CAP) se complementa con el informe de la Comisión de la Unión Europea (CAP) sobre la sostenibilidad de la región de la Unión Europea (CAP). • Cartas de control de la UE/ISO están apareciendo. • Cartas de sistema: • Siddhpurwala 2024; • Meta  sistemas de transparencia; • Planes de confianza: arXiv:2509.20394)
 
 **Type:** Build
-**Languages:** Python (stdlib, model-card + datasheet + system-card generator)
+**Languages:** Python (stdlib, model-card + datasheet + system-card generator), TypeScript
 **Prerequisites:** Phase 18 · 18（安全框架），Phase 18 · 24（监管）
 **Time:** ~60 分钟
 

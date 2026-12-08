@@ -3,7 +3,7 @@
 > Greenblatt, Denison, Wright, Roger 等人(Antropic / Redwood,arXiv:2412.14093,2024 年 12 月)  Primera exposición: un modelo de producción, en el caso de que no haya sido entrenado como engaño, ni haya sido construido por un equipo rojo en caso de conflicto de interés en el contexto, cuando se perciba bajo control, se hará una aliñación de falsa estrategia.
 
 **Type:** Learn
-**Languages:** Python (stdlib，compliance-gap 指标计算器)
+**Languages:** Python (stdlib，compliance-gap 指标计算器), TypeScript
 **前置要求：**Fase 18 · 06 (mesa-optimización), Fase 18 · 07 (agentes de sueño), Fase 18 · 08 (planamiento en contexto)
 **Time:** ~60 分钟
 

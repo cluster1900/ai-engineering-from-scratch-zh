@@ -3,7 +3,7 @@
 > Rafailov et al. (2023) demostraron que la mejor solución de RLHF puede utilizar datos de preferencias 写成闭式形式, por lo que se puede saltar el modelo de recompensa evidente, política de optimización directa. Este intuitivo ocasionó una familia:IPO,KTO,SimPO,ORPO,BPO, cada método ha reparado un modo de fracaso de DPO.
 
 **Type:** Learn
-**Languages:** Python (stdlib, 六种 preference-loss comparator)
+**Languages:** Python (stdlib, 六种 preference-loss comparator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking), Phase 10 · 08 (DPO basics)
 **Time:** ~75 分钟
 

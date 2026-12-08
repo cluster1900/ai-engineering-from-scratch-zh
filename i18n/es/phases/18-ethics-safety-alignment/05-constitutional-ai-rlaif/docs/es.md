@@ -3,7 +3,7 @@
 > Bai et al. (arXiv:2212.08073, 2022) plantearon un problema: si sustituimos a los marcadores humanos en una lista de principios de IA, ¿cómo? La IA constitucional tiene dos etapas: primero en la constitución 约束下进行自我批判和修改, luego en la AI Feedback 进行 RL. Esta tecnología creó RLAIF Este término, y se utilizó en la línea de tubería post-entrenamiento de Claude 1.
 
 **Type:** Learn
-**语言：**Python (stdlib, bucle de autocrítica y revisión de juguete)
+**语言：**Python (stdlib, bucle de autocrítica y revisión de juguete), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking)
 **Time:** ~60 minutes
 

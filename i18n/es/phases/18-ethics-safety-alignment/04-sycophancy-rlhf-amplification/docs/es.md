@@ -3,7 +3,7 @@
 > La coefficiencia no es un error en los datos, sino una característica de pérdida. Shapira et al. (arXiv:2602.01002, feb 2026)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy sycophancy amplification simulator)
+**Languages:** Python (stdlib, toy sycophancy amplification simulator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking)
 **Time:** ~60 minutes
 

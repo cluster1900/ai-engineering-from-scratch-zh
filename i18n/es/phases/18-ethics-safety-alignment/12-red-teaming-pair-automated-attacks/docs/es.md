@@ -3,7 +3,7 @@
 > Chao, Robey, Dobriban, Hassani, Pappas, Wong (NeurIPS 2023, arXiv:2310.08419)  PAIR  Rapid Automatic Iterative Refinement  是经典的自动化黑盒 jailbreak──带有红团系统提示 的攻击者 LLM 会为目标 LLM 代提出 jailbreak,并在自己的聊天历史中累积尝试和响应,作为在语境反──PAIR normalmente在20次查询内成功,比 G(CGZou et al. El sistema de búsqueda de tokens (en inglés) es un sistema de búsqueda de tokens (en inglés) de alto rendimiento (en inglés) y no requiere acceso a la caja blanca.
 
 **类型：**Construir
-**语言：**Python (stdlib, simulación de circuito PAIR contra un objetivo de juguete)
+**语言：**Python (stdlib, simulación de circuito PAIR contra un objetivo de juguete), TypeScript
 **前置要求：**Fase 18 · 01 (siguiendo instrucciones), Fase 14 (ingeniería de agentes)
 **时间：**~ 75 minutos
 

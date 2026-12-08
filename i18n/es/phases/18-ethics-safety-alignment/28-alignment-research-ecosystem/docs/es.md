@@ -3,7 +3,7 @@
 > 五个组织定义了2026年非实验室排列研究层──MATS (ML Alignment & Theory Scholars): desde finales de 2021 ha formado 527+ investigadores, publicado 180+ artículos, obtuvo 10K+ 次引用,h-index 47; 2024年夏季队以 501(c) 3) 形式注册成立,约有90名学者和40名导师;2025年前的校友中有80%从事安全/安全工作,其中200+的人在人类智能,OpenAI、英国AISI、RAND、Redwood、METR、Approvision Research:Redwood Research:Buck Shlegeris 创立任务评估实验室;提出了AI的任务评估实验室;Lesson 与英国AISI合作开展安全研究研究研究研究与监督研究的研究框架;开展研究研究研究,评估,评估,评估,评估, 基于 AI的研究模式;编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写, 编写
 
 **Type:** 学习
-**Languages:** 无
+**Languages:** 无, Python, TypeScript
 **Prerequisites:** Phase 18 · 01-27（前面的 Phase 18 课程）
 **Time:** ~45 分钟
 

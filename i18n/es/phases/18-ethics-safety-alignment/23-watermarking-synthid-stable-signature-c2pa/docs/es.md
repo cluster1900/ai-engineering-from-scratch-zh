@@ -3,7 +3,7 @@
 > Tres tecnologías constituyen la base para el seguimiento de la fuente de contenido de la IA en 2026: SynthID (Google DeepMind)  Marca de agua de imágenes  Lanzamiento en agosto de 2023, texto + video  Lanzamiento en mayo de 2024: Gemini + Veo, texto  Lanzamiento en octubre de 2024  Aplicación de la herramienta GenAI  Open Source, 统一的多媒体探测器  Lanzamiento en noviembre de 2025: Gemini 3 Pro  Lanzamiento de un mismo año:  Marca de agua de texto  En simultáneo, será difícil ajustar las probabilidades de muestreo de los siguientes tokens; imagen / vídeo marcas de agua pueden soportar la compresión  Copping  cambios  Frames  Filtros  Finación estable (Fernandez y otros, ICCV 2023, arXiv:2303.15435)  Marcas de información  Desincronización de agua  Desincronización                                                                                                                                       
 
 **Type:** Build
-**Languages:** Python (stdlib, token-watermark embed + detect)
+**Languages:** Python (stdlib, token-watermark embed + detect), TypeScript
 **Prerequisites:** Phase 10 · 04 (sampling), Phase 01 · 09 (information theory)
 **Time:** ~75 分钟
 

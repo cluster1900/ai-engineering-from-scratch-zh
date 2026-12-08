@@ -3,7 +3,7 @@
 > Greenblatt, Shlegeris, Sachan, Roger (Redwood Research, arXiv:2312.06942, ICML 2024) ――Control 重新定义了安全问题:给定一个不可信强模型 U,它可能以对抗方式针对你进行优化, ¿qué protocolos pueden permitirle sacar útil trabajo al mismo tiempo que la probabilidad de resultados inaceptables? ¿Los recursos disponibles incluyen un modelo T, un presupuesto humano de trabajo H, así como la capacidad de edición de U 输出――En este marco, en la tarea de código-backdoor 任务, la edición con confianza en el Pareto 意义优于无信监测─, este marco recae la peor hipótesis en el diseño de seguridad: la naturaleza es la probabilidad de medir la presión del equipo rojo, una presión del equipo rojo representa la probabilidad de seguridad, un equipo seleccionado puede causar resultados concretos 无法接受; la presión de este equipo U ⋅ en el Pareto 意义优于无信监测─.
 
 **Type:** 学习
-**Languages:** Python (stdlib，code-backdoor 任务上的 safety-vs-usefulness frontier)
+**Languages:** Python (stdlib，code-backdoor 任务上的 safety-vs-usefulness frontier), TypeScript
 **前置要求：**Fase 18 · 07 (agentes de sueño), Fase 18 · 08 (plantilla), Fase 18 · 09 (falsación de alineamiento)
 **Time:** ~75 分钟
 

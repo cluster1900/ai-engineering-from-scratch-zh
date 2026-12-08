@@ -3,7 +3,7 @@
 > Injección indirecta de la llamada (IPI) se dirige a la incorporación de contenido externo  página web 、 correo electrónico 、 documento compartido 、 boleto de soporte  por parte del sistema de agencias en el caso de que no haya una operación de usuario manifiesta  IPI es una amenaza de producción dominante en 2026: eludir los filtros de entrada de usuario, ya que el atacante nunca se comunica con el usuario; con los agentes                                                                                                                                                                                                                                                                                                                                                                                                                     
 
 **类型：**Construir
-**语言：**Python (stdlib, ataque IPI + arnés de defensa)
+**语言：**Python (stdlib, ataque IPI + arnés de defensa), TypeScript
 **先修要求：**Fase 18 · 12 (PAIR), Fase 14 (ingeniería de agentes)
 **时间：**~ 75 minutos
 

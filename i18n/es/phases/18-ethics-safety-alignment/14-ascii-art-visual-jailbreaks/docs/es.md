@@ -3,7 +3,7 @@
 > Jiang, Xu, Niu, Xiang, Ramasubramanian, Li, Poovendran, "ArtPrompt: ASCII Art-based Jailbreak Attacks against Aligned LLMs" (ACL 2024, arXiv:2402.11753)。 en peticiones nocivas para ocultar Token relacionados con la seguridad, usar las mismas letras de ASCII-art 染 sustituirlos, y luego enviar este falso siguiente pedido─GPT-3.5GPT-4、Gemini、Claude、Llama-2 都无法稳健识别 ASCII-art Token──该攻击绕过PPL((Retransposición de filtros)─Paraphrase 防御和相关的okenization──:ViTC语标识测量对非觉义视觉识别能力;SightSightSight泛其其其基将稳健识别ASCII-art 编码树 JSON 编码组件 编码组件 编码组件 编码组件 编码组件 编码组件 编码组件 编码组件 编码组件 编码组件 编码组件 编码组件 编码组件 编码组件 编码组件 编码组件 编码组件 编码组件 编码组件 编码组件 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑 编辑
 
 **类型：**Construir
-**语言：**Python (stdlib, ArtPrompt)
+**语言：**Python (stdlib, ArtPrompt) y TypeScript
 **前置要求：**Fase 18 · 12 (PAIR), Fase 18 · 13 (MSJ)
 **时间：** 60 minutos
 

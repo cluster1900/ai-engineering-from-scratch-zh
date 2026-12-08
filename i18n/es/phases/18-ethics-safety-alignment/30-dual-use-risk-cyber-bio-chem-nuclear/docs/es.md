@@ -3,7 +3,7 @@
 > El informe Antropico de noviembre de 2025: Con el uso de herramientas de codificación agencial de Claude en las acciones de red de ataque automático, la lección 17 abarca WMDP; Experimentación de obtención de armas biológicas antropicas (uplift 2.53x) y OpenAI (OpenAI) 2025 4 de abril Framework de Preparación v2  Aviso  que ayudará sustancialmente a los nuevos a crear amenazas biológicas conocidas ) Marca un punto de inflexión  Cyber  (Cyber)  (Bio/Chemical )  Report de noviembre de 2025: con los agentes de los Estados Unidos relacionados con China utilizan herramientas de codificación agencial de Claude en las operaciones de ataque automático, hasta el 90% de las operaciones de red, el pronóstico humano se presenta en solo 4-6 pasos  OpenAI                                                                                                                                                           
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **先修要求：**Fase 18 · 17 (WMDP), Fase 18 · 18 (安全框架), Fase 18 · 28 (生态系统)
 **Time:** ~75 分钟
 

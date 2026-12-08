@@ -3,7 +3,7 @@
 > Li et al., "El índice de referencia de WMDP: medición y reducción del uso malicioso con el desaprendizaje" (ICML 2024, arXiv:2403.03218)。 abarca la bioseguridad (1.520)、ciberseguridad (2.225) y química (412) 4.157 temas de elecciones  El problema se encuentra en la "zona amarilla"                                                                                                                                                                                                                  
 
 **类型：**El aprendizaje
-**语言：**Python (stdlib, arnés de evaluación de elevación en forma de WMDP)
+**语言：**Python (stdlib, arnés de evaluación de elevación en forma de WMDP), TypeScript
 **先修要求：**Fase 18 · 16 (herramientas de equipo rojo), Fase 14 (ingeniería de agentes)
 **时间：**- 60 minutos
 

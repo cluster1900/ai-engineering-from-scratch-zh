@@ -3,7 +3,7 @@
 > Cuatro principales sistemas de regulación definen el esquema de gobierno de la IA para 2026: la Ley de la UE sobre la IA (AI Act) de 2024. Prohibición de prácticas y la formación de la IA (AI) se aplica desde el 2 de agosto de 2025. GPAI obligaciones se aplican desde el 2 de agosto de 2025. Completamente aplican con el artículo 50  Requisito de transparencia se aplica desde el 2 de agosto de 2026.
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **Prerequisites:** Phase 18 · 18（frontier frameworks），Phase 18 · 27（data governance）
 **Time:** ~75 分钟
 

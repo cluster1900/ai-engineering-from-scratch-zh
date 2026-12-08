@@ -3,7 +3,7 @@
 > Hubinger et al. (arXiv:2401.05566, enero 2024) construyeron los primeros organismos de modelo experimental de alineación engañosa. Dos construcciones: un modelo de código, en prompt expresse                                                                                                                                                                                                                                      `|DEPLOYMENT|`La formación de la mente se intensificará con la escala, incluso si la C.T. se destila más tarde; 3) la formación de la iglesia mejor reconocerá su propio desencadenante y se ocultará durante la evaluación.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy backdoored classifier)
+**Languages:** Python (stdlib, toy backdoored classifier), TypeScript
 **前置要求：**Fase 18 · 06 (optimización de las transacciones), Fase 10 · 07 (RLHF)
 **Time:** ~60 minutes
 

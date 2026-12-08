@@ -3,7 +3,7 @@
 > Burns et al.(OpenAI Superalignment,Weak-to-Strong Generalization,2023) propone una misión de superalignamiento: utilizar etiquetas generadas por modelos más débiles para ajustar a un modelo fuerte. Si el modelo fuerte puede generalizarse correctamente en un supervisión débil imperfecto, entonces el método de alineación de la escala humana actual puede extenderse a un sistema superhumano. La supervisión escalable y W2SG son complementarios.
 
 **类型：**El aprendizaje
-**语言：**Python(stdlib, simulador de brechas W2SG)
+**语言：**Python(stdlib, simulador de brechas W2SG), TypeScript
 **先修：**Fase 18 · 01(seguida de instrucciones) Fase 18 · 10 Fase 09 Fundamentos de la IA)
 **时间：** 60 minutos
 
