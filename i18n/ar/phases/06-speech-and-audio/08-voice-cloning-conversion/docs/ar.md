@@ -3,7 +3,7 @@
 > إن تمتلك صوتك لتتبع صوت شخص آخر لتقرأ نصك. سيتم تحويل الصوت في الوقت الذي يتم فيه حفظ ما تقولينه.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 06 (Speaker Recognition), Phase 6 · 07 (TTS)
 **Time:** ~75 分钟
 

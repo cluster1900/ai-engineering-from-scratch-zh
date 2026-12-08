@@ -3,7 +3,7 @@
 > 语音识别 هو إجراء كل مرحلة من مراحل الفصول الصوتية، ثم من خلال نموذج تسلسل من فهم اللغة الإنجليزية والصوتية يربطها معا.
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 02 (Spectrograms & Mel), Phase 5 · 08 (用于文本的 CNNs & RNNs), Phase 5 · 10 (Attention)
 **Time:** ~45 分钟
 

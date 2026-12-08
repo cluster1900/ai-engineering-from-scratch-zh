@@ -3,7 +3,7 @@
 > فيسبر هو مُعدل مُعدل النوافذ المُعدل لـ 30 ثانية، تدرب على 680 ألف زوج من النص الصوتي والنصي المتعدد اللغات الضعيفة الإشراف عليها.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 04 (ASR), Phase 5 · 10 (Attention), Phase 7 · 05 (Full Transformer)
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > 2026 سنة من الموسيقى إنتاج:Suno v5 و Udio v4 主导商业市场;MusicGen, Stable Audio Open و ACE-Step 引领开源方向──技术问题基本已解决──法律问题(Warner Music $500M 和解、UMG 和解) في 2025-2026 سنة أعادت تشكيل المجال بأكمله──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 02 (Spectrograms), Phase 4 · 10 (Diffusion Models)
 **Time:** ~75 minutes
 

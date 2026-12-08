@@ -3,7 +3,7 @@
 > كل وكيل صوت نجاح يعتمد على حكمين: المستخدم الآن هل في الكلام، و هم هل يقولون قد انتهوا؟ VAD  الإجابة على السؤال الأول.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 11（Real-Time Audio），Phase 6 · 12（Voice Assistant）
 **Time:** ~45 分钟
 

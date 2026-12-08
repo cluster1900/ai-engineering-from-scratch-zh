@@ -3,7 +3,7 @@
 > 2026 سنة الصوت توليد تقريبا كل من الـ Token. EnCodec、SNAC、Mimi 和 DAC 会把连续波形转换为变former 可以预测的离散序列──语义对音频 拆分,即第一代码书 作为语义,其余作为音频,是自变former 以来音频领域最重要的结构转变──
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 02 (Spectrograms), Phase 10 · 11 (Quantization), Phase 5 · 19 (Subword Tokenization)
 **Time:** ~60 minutes
 

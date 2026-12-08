@@ -3,7 +3,7 @@
 > 2024-2026 سنة أعيد تعريف语音 AI。 موشي  أصدرت نموذجًا واحدًا ، يمكن أن يتم بـ 200 ms 延迟同时听和说。Hibiki 逐块完成 speech-to-speech 翻译。
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 13 (Neural Audio Codecs), Phase 6 · 11 (Real-Time Audio), Phase 7 · 05 (Full Transformer)
 **Time:** ~75 分钟
 
