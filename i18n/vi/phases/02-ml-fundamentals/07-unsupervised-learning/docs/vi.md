@@ -3,7 +3,7 @@
 > Không có nhãn, không có giáo viên.
 
 **类型:**构建
-**语言:**Python
+**语言:**Python, TypeScript
 **前置条件:**Giai đoạn 1(Công thức & Khoảng cách、Khả năng & Phân phối)
 **时间:**~ 90 phút
 

@@ -3,7 +3,7 @@
 > Cây quyết định chỉ là một biểu đồ quy trình. Nhưng một khu rừng được tạo thành từ nhiều cây, là một trong những công cụ mạnh nhất trong ML.
 
 **类型：**Xây dựng
-**语言：**Python
+**语言：**Python, TypeScript
 **先修要求：**Giai đoạn 1 ((Dạy 09 Lý thuyết thông tin, 06 xác suất)
 **时间：**约90分钟
 

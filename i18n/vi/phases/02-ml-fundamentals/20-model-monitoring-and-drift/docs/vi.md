@@ -3,7 +3,7 @@
 > Mô hình đã được triển khai có thể thất bại trong trường hợp không báo cáo sai lầm. Thực tế dần dần rời khỏi dữ liệu đào tạo, mô hình vẫn tiếp tục quay lại số điểm, chỉ có giám sát mới có thể tiết lộ sự khác biệt này.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 阶段 2，第 09 课（模型评估）、第 16 课（异常检测）和第 19 课（ML 系统设计）
 **Time:** 约 110 分钟
 

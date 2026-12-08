@@ -3,7 +3,7 @@
 > Sự lùi lại hậu cần sẽ được chuyển thành đường thẳng của đường cong S, với tỷ lệ xác suất trả lời câu hỏi là hay không.
 
 **类型：**Xây dựng
-**语言：**Python
+**语言：**Python, Rust, Julia
 **先修要求：**Giai đoạn 2 Bài học 1-2 (Điều gì là ML, Khôi phục tuyến tính)
 **时间：**约90分钟
 

@@ -3,7 +3,7 @@
 > Sự lùi ngược tuyến tính sẽ vẽ ra đường thẳng tốt nhất trong dữ liệu của bạn. Đó là thế giới hello của máy học.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust, Julia
 **Prerequisites:** Phase 1 (Linear Algebra, Calculus, Optimization), Phase 2 Lesson 1
 **Time:** ~90 minutes
 
