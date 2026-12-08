@@ -3,7 +3,7 @@
 > - 1 không phải là một con đường vuông. Nó là một trong những yếu tố quan trọng trong lĩnh vực xử lý tín hiệu.
 
 **Type:** Learn
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04（linear algebra, calculus）
 **Time:** ~60 分钟
 

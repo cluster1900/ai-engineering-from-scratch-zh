@@ -3,7 +3,7 @@
 > Thống kê cho bạn biết mô hình của bạn thực sự hiệu quả, hoặc chỉ là ngẫu nhiên chạy.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **前置要求：**Giai đoạn 1, Bài học 06 (Tình lí và phân phối),07 (Định lý Bayes)
 **Time:** ~120 分钟
 

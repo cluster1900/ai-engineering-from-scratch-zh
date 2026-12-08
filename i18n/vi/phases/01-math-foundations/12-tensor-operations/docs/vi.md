@@ -3,7 +3,7 @@
 > Các tensor là ngôn ngữ chung giữa dữ liệu và Deep Learning. Mỗi hình ảnh, mỗi câu, mỗi cấp độ đều di chuyển qua chúng.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **前置要求：**Giai đoạn 1, Bài học 01 (Linear Algebra Intuition),02 (Vectors, Matrices & Operations)
 **Time:** ~90 分钟
 

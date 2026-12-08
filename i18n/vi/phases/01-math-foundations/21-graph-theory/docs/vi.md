@@ -3,7 +3,7 @@
 > Hình đồ là cấu trúc dữ liệu của mối quan hệ. Nếu dữ liệu của bạn chứa các liên kết, bạn cần lý thuyết đồ đồ đồ.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-03（linear algebra, matrices）
 **Time:** ~90 分钟
 

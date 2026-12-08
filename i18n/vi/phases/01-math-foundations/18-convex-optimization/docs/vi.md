@@ -3,7 +3,7 @@
 > 凸问题 chỉ có một cục cốt lõi. 网络神经网络有数百万.
 
 **类型：**构建
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Giai đoạn 1, Bài học 04 ((Làm toán cho ML) 、08 ((Tích cực)
 **时间：**约90分钟
 

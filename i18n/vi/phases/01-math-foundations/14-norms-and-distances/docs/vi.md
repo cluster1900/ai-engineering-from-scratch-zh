@@ -3,7 +3,7 @@
 > Nhiệm vụ khoảng cách của bạn định nghĩa cái gì gọi là giống như.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **前置要求：**Giai đoạn 1, Bài học 01 (Linear Algebra Intuition),02 (Vectors, Matrices & Operations)
 **Time:** ~90 分钟
 

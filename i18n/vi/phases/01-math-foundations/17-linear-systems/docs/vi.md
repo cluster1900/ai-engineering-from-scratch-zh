@@ -3,7 +3,7 @@
 > 求解 $Ax = b$Đó là một trong những vấn đề cổ xưa nhất trong toán học, và nó vẫn đang hoạt động trên mạng thần kinh của bạn.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **前置要求：**Giai đoạn 1,Dạy 01 (Linear Algebra Intuition),02 (Vectors & Matrices),03 (Matrix Transformations)
 **Time:** ~120 minutes
 

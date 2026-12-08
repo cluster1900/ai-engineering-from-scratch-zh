@@ -3,7 +3,7 @@
 > Khả năng  quan tâm đến những gì bạn mong đợi sẽ xảy ra.
 
 **类型：**Xây dựng
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Giai đoạn 1, Bài học 06 (Thông ngữ cơ bản về xác suất)
 **时间：**~ 75 phút
 

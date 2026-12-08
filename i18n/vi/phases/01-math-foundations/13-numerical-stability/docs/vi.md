@@ -3,7 +3,7 @@
 > Điểm nổi là một sự trừu tượng bị rò rỉ. Nó sẽ cắn bạn trong quá trình tập luyện, và bạn sẽ không nhận ra trước.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04
 **Time:** ~120 分钟
 

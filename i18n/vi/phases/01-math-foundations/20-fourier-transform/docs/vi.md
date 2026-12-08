@@ -3,7 +3,7 @@
 > Mỗi tín hiệu đều là sự lồng độ của sóng âm. Chuyển đổi Fourier sẽ cho bạn biết đó là gì.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04, 19 (complex numbers)
 **Time:** ~90 分钟
 
