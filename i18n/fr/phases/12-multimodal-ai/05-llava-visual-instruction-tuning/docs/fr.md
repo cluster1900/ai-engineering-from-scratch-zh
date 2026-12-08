@@ -3,7 +3,7 @@
 > LLaVA(4 mois de 2023) est la plus grande architecture multimodale à avoir été rédigée sur Terre. Elle a remplacé le Q-Former de BLIP-2 par une MLP à 2 couches, avec une simple concaténation de jetons. Elle a remplacé l'attention croisée fermée de Flamingo et a effectué des exercices visuels à 158 000 pages, ces données ont été créées par GPT-4 à partir de titres de texte pur.
 
 **类型：**Construction
-**语言：**Python(stdlib、projecteur + constructeur de modèles d'instructions)
+**语言：**Python(stdlib、projecteur + constructeur de modèles d'instructions), TypeScript
 **先修：**Phase 12 · 02(CLIP),Phase 11(LLM Engineering  réglage des instructions)
 **时间：**- 180 minutes
 

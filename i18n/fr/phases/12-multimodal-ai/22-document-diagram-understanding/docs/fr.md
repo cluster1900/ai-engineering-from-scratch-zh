@@ -3,7 +3,7 @@
 > Le document n'est pas une photo, mais un PDF, un article scientifique, un échange de billets ou une liste de manuels qui contient des lignes, des lignes, des notes, des pages et des structures, ce qui est une série de lignes directes: Tesseract OCR + LayoutLMv3 + 表格抽取演学, VLM 浪潮使用 OCR-free models 取代它, Donut (2022) Nougat (2023) DocLLM (2023)  模型 能直接输出结构化标记.
 
 **Type:** Build
-**Languages:** Python (stdlib, layout-aware document parser skeleton)
+**Languages:** Python (stdlib, layout-aware document parser skeleton), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA), Phase 5 (NLP)
 **Time:** ~180 minutes
 

@@ -3,7 +3,7 @@
 > GPT-4o a un impact sur la présentation de produits en mai 2024, non pas à cause du modèle de base, mais à cause de la forme du produit: une interface vocable, vous dites, le modèle voit ce que la caméra voit, et en 250ms en interne.
 
 **Type:** Build
-**Languages:** Python（stdlib，streaming pipeline 延迟模拟器 + VAD 循环）
+**Languages:** Python（stdlib，streaming pipeline 延迟模拟器 + VAD 循环）, TypeScript
 **Prerequisites:** Phase 12 · 19（audio-LLMs），Phase 12 · 16（any-to-any）
 **Time:** ~180 分钟
 

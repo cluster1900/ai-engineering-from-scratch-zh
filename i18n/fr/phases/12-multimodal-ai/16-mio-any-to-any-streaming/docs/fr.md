@@ -3,7 +3,7 @@
 > GPT-4o  livrait une majorité de modèles ouverts  impossible à reproduire produits: un en réalité à entendre le语音、 voir le vidéo et ouvrir la réponse de l'agent。 jusqu'à la fin de l'année 2024, l'écosystème ouvert est MIO(Wang et al., septembre 2024)。MIO Tokenize 文本、图像、语音和音乐, entraîne un transformateur causale sur une séquence de交错,并能从任意模式 生成任意 modality。AnyGPT(Zhan et al., février 2024) est la preuve du concept;MIO est une mise à l'échelle;Unified-IO 2(Allen AI, décembre 2023) est doté d'une vision + action de proximité.
 
 **Type:** Learn
-**Languages:** Python (stdlib, four-modality token allocator + streaming decode loop)
+**Languages:** Python (stdlib, four-modality token allocator + streaming decode loop), TypeScript
 **Prerequisites:** Phase 12 · 11 (Chameleon), Phase 6 (Speech and Audio)
 **Time:** ~120 minutes
 

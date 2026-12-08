@@ -3,7 +3,7 @@
 > La première fois que le modèle a été mis en œuvre dans les machines de cuisine, c'est RT-2 (Google DeepMind, 2023 juillet) ⋅ RT-2 va se démarquer en texte Token, co-finitionner les données Web avec les données d'action robot sur VLM, et prouver que le langage de vision à l'échelle Web la connaissance peut être transférée au contrôle des machines. OpenVLA (OpenVLA) a publié en juin 2024, une référence ouverte à la réalisation de la série 7B ⋅ Physical Intelligence ⋅ π0 ⋅ 2024-2025) ⋅ rejoindre des experts en action de parallèle de flux ⋅ NVIDIA GR00T N1 ⋅ 2025 3 mois) ⋅ Système 1 / Système 2) ⋅ Système 2 ⋅ VLA contrôle d'action primitive, langage de vision, un module de l'action entre les deux phases ⋅ Read-B ⋅ Modèle ⋅ Modèle de l'action de la phase 15 ⋅ See module de l'action de l'action de la phase 1 ⋅ NVIDIA GR00T N1 ⋅ 3 mois de 2025 ⋅ Nvidia ⋅ 3 ⋅ 2025 ⋅ 3 mois ⋅
 
 **Type:** 学习
-**语言：**Python (stdlib, action Tokenizer + VLA)
+**语言：**Python(stdlib, action Tokenizer + VLA 推理骨架), TypeScript
 **Prerequisites:** Phase 12 · 05（LLaVA），Phase 15（Autonomous Systems，已引用）
 **Time:** ~180 分钟
 

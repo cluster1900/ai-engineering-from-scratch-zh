@@ -3,7 +3,7 @@
 > La famille Qwen-VL  Qwen-VL (2023) ✓ Qwen2-VL (2024) ✓ Qwen2.5-VL (2025) ✓ Qwen3-VL (2025) ✓ est le modèle de langage de vision ouvert le plus influent de 2026 ✓ Chaque génération a fait un pari architectural déterminant et a copié d'autres projets en mode ouvert en 12 mois: à travers M-RoPE ✓ Réalisation de la résolution de l'état d'esprit de l'état d'esprit original ✓ Avec une fenêtre d'attention absolue pour le prélèvement de l'échantillonnage FPS dynamique ✓ ViT, ainsi que l'agent de sortie ✓ Formation ✓ Formation ✓ Qwen3-VL ✓ En cours, ce ensemble est déjà stable: un ensemble de base de haute résistance à la sortie 2D-ViT, qui va intégrer un grand projet de langage MLP ✓ OCP ✓ Lire la suite et comprendre les objectifs de chaque classe de formation ✓ Lire la suite ✓
 
 **Type:** Learn
-**Languages:** Python (stdlib, M-RoPE encoder + dynamic-FPS sampler)
+**Languages:** Python (stdlib, M-RoPE encoder + dynamic-FPS sampler), TypeScript
 **Prerequisites:** Phase 12 · 06 (patch-n'-pack)
 **Time:** ~120 minutes
 

@@ -3,7 +3,7 @@
 > Vidéo-LLaMA, Zhang et al., juin 2023) a publié la première vidéo ouverte dotée de fondement audiovisuel LLM, Vidéo-Chat et Vidéo-LLaVA ont élargi ce modèle. Jusqu'en 2025, M-RoPE aligné sur le temps de Qwen2.5 VL a réduit la différence entre les modèles propriétaires frontaliers. Chaque système a été créé pour résoudre les jetons temporaux: Q-former par clip, M-RoPE aligné sur le temps, M-RoPE par jeton.
 
 **Type:** Build
-**Languages:** Python (stdlib, frame sampler + temporal-grounding evaluator)
+**Languages:** Python (stdlib, frame sampler + temporal-grounding evaluator), TypeScript
 **Prerequisites:** Phase 12 · 08 (LLaVA-OneVision)
 **Time:** ~180 minutes
 

@@ -3,7 +3,7 @@
 > Emu3(Wang et al., 2024 9 月) est le résultat de la dispute de diffusion et autorégressive 之争的2024年本应终结 Diffusion与autoregressive 之争的结果── un transformateur décodeur de style Llama unique, uniquement entraîné dans la prédiction du prochain jeton 目标, couvrant le texte + jetons d'image VQ + jetons vidéo 3D VQ, battre SDXL sur la génération d'images, sur le sensation de battre LLaVA-1.6── pas de perte CLIP── pas de guide gratuit de diffusion dans la raisonnerie, mais c'est le but de l'entraînement central qui est de forcer le professeur à prévoir le jeton suivant── publié dans la Nature── Le thème de l'Emu3 sur la nature, c'est pourquoi un meilleur jeton à la taille de votre jeton, vous pouvez lire tout ce que vous pouvez faire avec Diffusion, et il y aura une comparaison entre les méthodes de diffusion et la diffusion.
 
 **Type:** Learn
-**语言：**Python(stdlib,3D vidéo Tokenizer math + schéma de l'échantillon autorégressif)
+**语言：**Python(stdlib,3D vidéo Tokenizer math + schéma de l'échantillon autorégressif), TypeScript
 **Prerequisites:** Phase 12 · 11（Chameleon）
 **Time:** ~120 分钟
 

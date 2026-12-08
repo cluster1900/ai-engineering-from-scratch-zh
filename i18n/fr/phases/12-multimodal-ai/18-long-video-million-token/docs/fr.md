@@ -3,7 +3,7 @@
 > Un film en 4K de 1 heure, 24 FPS, par le biais de patchings et d'embedding, produira environ 6 millions de tokens. Un enregistrement de 2 heures de diffusion de 2 heures de diffusion de 2 heures de diffusion de 2 heures de diffusion de 2 heures de diffusion de 4K de 1 heure de diffusion de 1 heure de diffusion de 24 FPS. Un film en Blu-ray, même avec un regroupement de compression dynamique, aura des centaines de milliers de tokens. Google Gemini 1.5 (mars 2024) a été lancé dans un contexte de 1 000 000 de tokens.
 
 **Type:** Build
-**Languages:** Python (stdlib, needle-in-haystack simulator + agentic-retrieval router)
+**Languages:** Python (stdlib, needle-in-haystack simulator + agentic-retrieval router), TypeScript
 **Prerequisites:** Phase 12 · 17 (video temporal tokens)
 **Time:** ~180 minutes
 

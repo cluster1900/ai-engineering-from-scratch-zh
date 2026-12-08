@@ -3,7 +3,7 @@
 > 统一 Multimodal 模型 existe un pouvoir inévitable. 了解需要语义特征,即 SigLIP ou DINOv2 输出矢量,富含概念级信息. 生成需要有利于重建代码,即能够重新组合清晰像素的 VQ Tokens. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 统一 模拟模型. 模拟模型. 模拟模型. 模拟模型. 模拟模型. 模拟模型. 模拟模型. 模拟模型. 模拟模型. 模拟模型. 模拟模型. 模拟模型. 模拟模型. 模拟模型. 模拟模型. 模拟. 模拟. 模拟. 模拟. 模拟. 模拟. 模拟. 模拟. 模拟. 模拟. 模具. 模具. 模具. 模具. 模. 模具. 模. 模. 模. 模. 模. 模. 模. 模. 模. 模. 模. 模. 模. 模. 模. 模. 模. 模. 模. 模
 
 **类型：**Construire
-**语言：**Python(stdlib, routage à double encodeur + signal de corps partagé)
+**语言：**Python(stdlib, routage à double encodeur + signal de corps partagé), TypeScript
 **先修：**Phase 12 · 13(Transfusion),Phase 12 · 14(Montre-o)
 **时间：**À environ 120 minutes
 

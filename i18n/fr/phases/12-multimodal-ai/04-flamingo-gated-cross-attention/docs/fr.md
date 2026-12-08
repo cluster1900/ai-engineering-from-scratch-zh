@@ -3,7 +3,7 @@
 > Le modèle de DeepMind a réalisé deux choses plus tôt que les autres. Il prouve qu'un seul modèle peut traiter des images, des vidéos et des textes en séquence de synchronisation arbitraire. Il prouve également que les VLM peuvent être effectués dans le contexte.
 
 **Type:** Learn
-**Languages:** Python (stdlib, gated cross-attention + Perceiver resampler demo)
+**Languages:** Python (stdlib, gated cross-attention + Perceiver resampler demo), TypeScript
 **Prerequisites:** Phase 12 · 03 (BLIP-2 Q-Former)
 **Time:** ~120 minutes
 

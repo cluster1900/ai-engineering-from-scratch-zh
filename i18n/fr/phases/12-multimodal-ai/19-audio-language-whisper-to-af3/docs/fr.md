@@ -3,7 +3,7 @@
 > Whisper(Radford etc. (2022 12 mois) faire connaître le langage: 680.000 heures de faible surveillance de plusieurs langues.
 
 **类型：**Construire
-**语言：**Python (stdlib, spectrogramme log-Mel + audio Q-ancien squelette)
+**语言：**Python (stdlib, spectrogramme log-Mel + audio Q-ancien squelette), TypeScript
 **前置要求：**Phase 6 (speech and audio), phase 12 · 03 (Q-Former)
 **时间：**À environ 180 minutes
 

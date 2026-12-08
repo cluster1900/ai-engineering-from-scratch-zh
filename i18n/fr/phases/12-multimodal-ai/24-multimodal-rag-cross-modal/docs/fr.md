@@ -3,7 +3,7 @@
 > Le document RAG n'est qu'un morceau. La production de RAG multimodale est plus large: récupération entre textes, images, audio et vidéo, pour la planification de voyages.
 
 **Type:** Build
-**语言:**Python (stdlib,带 fusion + générateur à terre de récupérateur cross-modal)
+**语言:**Python (stdlib,带 fusion + générateur à terre de récupérateur cross-modal), TypeScript
 **先修要求：**Phase 12 · 23 (ColPali), phase 11 (bases du RAC)
 **Time:** ~180 分钟
 

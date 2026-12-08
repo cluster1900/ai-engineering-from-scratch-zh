@@ -3,7 +3,7 @@
 > LLaVA-OneVision est un modèle de langage visuel open source (VLM) capable de traiter simultanément des tâches de vidéo et d'image en utilisant un seul modèle. Dans ce cours, vous décomposerez son modèle de vidéo Token  Budget et Training Course, et vous construirez vous-même des Token  Budget Solver et programmeur, pour comprendre pourquoi les compétences de vidéo en image unique peuvent être transférées vers la vidéo.
 
 **Type:** Build
-**Languages:** Python (stdlib, token budget solver + curriculum planner)
+**Languages:** Python (stdlib, token budget solver + curriculum planner), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA), Phase 12 · 06 (any-resolution)
 **Time:** ~180 minutes
 

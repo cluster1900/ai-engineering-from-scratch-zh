@@ -3,7 +3,7 @@
 > La littérature VLM en poids ouvert de 2024-2026 est une série de tables d'ablation de la forêt. La MM1 d'Apple a testé 13 types d'encodeurs d'images, de connecteurs et de mélanges de données.
 
 **Type:** Learn + lab
-**Languages:** Python (stdlib, ablation table parser + recipe picker)
+**Languages:** Python (stdlib, ablation table parser + recipe picker), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA baseline)
 **Time:** ~180 分钟
 

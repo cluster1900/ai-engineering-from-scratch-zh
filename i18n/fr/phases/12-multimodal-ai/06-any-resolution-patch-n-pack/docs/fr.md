@@ -3,7 +3,7 @@
 > La réponse de VLM est de redimensionner tout le contenu en forme carrée fixe  a perdu la compréhension OCR DATA et de haute résolution de la scène de résolution de signal réel. NaViT(Google,2023) a montré un masking à diagonale de blocage va changer de résolution des patchs Package dans un seul lot de transformateur  M-RoPE du Qwen2-VL 2024) a complètement supprimé la table de position absolue  Les classes de LVA-NeXT  Resolution d'image à haute résolution va être coupée en base + sous-images  SigLIP 2 NaF 2025) maintenant ouvert par un aspect de VLM en encoder est utilisé pour réaliser un seul point de contrôle 
 
 **Type:** Build
-**Languages:** Python (stdlib, patch packer + block-diagonal mask)
+**Languages:** Python (stdlib, patch packer + block-diagonal mask), TypeScript
 **Prerequisites:** Phase 12 · 01 (ViT patches), Phase 12 · 05 (LLaVA)
 **Time:** ~120 minutes
 

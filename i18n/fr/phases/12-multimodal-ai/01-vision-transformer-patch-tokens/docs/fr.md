@@ -3,7 +3,7 @@
 > Avant tout traitement multimodal, les images doivent être transformées en transformateur 序列 de jetons pouvant être traités. Le texte de 2020 de ViT 论文 utilise 16x16 像素补丁、线性投影和位置 Embedding 回答这个问题.
 
 **Type:** Learn
-**Languages:** Python (stdlib, patch tokenizer + geometry calculator)
+**Languages:** Python (stdlib, patch tokenizer + geometry calculator), TypeScript
 **Prerequisites:** Phase 7 (Transformers), Phase 4 (Computer Vision)
 **Time:** ~120 分钟
 

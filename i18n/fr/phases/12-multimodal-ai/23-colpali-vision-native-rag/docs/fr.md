@@ -3,7 +3,7 @@
 > Tradition RAG va utiliser les PDF pour résoudre des textes, les couper en morceaux, les emplacer en morceaux, et les stocker dans des vecteurs. Chaque étape va perdre un signal: OCR va perdre des données de graphique, couper en morceaux des lignes de table, les emplacements de texte va ignorer les chiffres. ColPali, Fayse et al., juillet 2024) pose une question plus simple: pourquoi doit-il retirer des textes? directement par PaliGemma pour faire une image de page, faire une emplacement, utiliser une interaction tardive à la mode Colbert, faire une récupération, et conserver tous les fichiers, les figures, les polices et le signal de formatage.
 
 **Type:** Build
-**Languages:** Python (stdlib, multi-vector indexer + MaxSim scorer)
+**Languages:** Python (stdlib, multi-vector indexer + MaxSim scorer), TypeScript
 **先修要求：**Phase 11 (LLM Engineering  RAG 基础), phase 12 · 05 (LLaVA)
 **Time:** ~180 minutes
 

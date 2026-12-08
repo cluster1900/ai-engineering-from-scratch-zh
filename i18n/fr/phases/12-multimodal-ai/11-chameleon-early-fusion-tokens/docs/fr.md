@@ -3,7 +3,7 @@
 > Jusqu'à présent, nous avons vu chaque VLM qui a traité des images et du texte séparément. Les jetons visuels sont fournis par un encodeur de vision, qui se déploie dans un projecteur, puis dans le LLM. L'interne rencontre avec le texte. Les jetons visuels et du texte sont fournis en un seul type de perte autorégressive. Les effets secondaires sont: le modèle peut générer des modèles mixtes en sortie, c'est-à-dire qu'une fois qu'il est possible de générer des jetons et des jetons.
 
 **类型：**Construire
-**语言：**Python(stdlib, jeton VQ-VAE + décodeur interligé)
+**语言：**Python(stdlib, jeton VQ-VAE + décodeur interligé), TypeScript
 **先修：**Phase 12 · 05, phase 8 (IA générative)
 **时间：**À environ 180 minutes
 

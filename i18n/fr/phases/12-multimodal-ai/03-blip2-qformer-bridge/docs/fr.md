@@ -3,7 +3,7 @@
 > CLIP pour les images et le texte, mais ne peut pas générer de sous-titre, répondre aux questions ou de faire des conversations. BLIP-2 (Salesforce, 2023) a résolu ce problème avec un petit trainage de pontes:32 个学习查询 Vecteur 通过跨重视 关注结结 ViT的特点,然后直接插入结 ViT的输入流──188M 参数的桥接将 ViT-g/14 连接到最大11B(Flan-T5-XXL) 结结结LLLL的LLM──直到2026年, chaque VLM  MiniGPT-4 基于适配器的InstructBLIPL•LaVA 的近亲是它的后代──本课阅读Q-Former的架构,解释并其两个阶段的训练,构建一个玩具,构建一个视觉版本 输入结结文字中──
 
 **Type:** Build
-**Languages:** Python (stdlib, cross-attention + learnable-query demo)
+**Languages:** Python (stdlib, cross-attention + learnable-query demo), TypeScript
 **前置要求:**Phase 12 · 02 (CLIP), phase 7 (transformateurs)
 **Time:** ~180 minutes
 
