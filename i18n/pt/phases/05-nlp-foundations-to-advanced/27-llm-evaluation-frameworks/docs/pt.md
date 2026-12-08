@@ -3,7 +3,7 @@
 > O teste de avaliação artificial não pode ser dimensionado. O LLM como juiz é a resposta para o ambiente de produção.
 
 **类型：**Construção
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Fase 5 · 13 (Resposta à pergunta), Fase 5 · 14 (Recebida de informações)
 **时间：**- 75 minutos.
 

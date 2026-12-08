@@ -3,7 +3,7 @@
 > O sistema extractivo diz-te o que o documento diz. O sistema abstractivo diz-te o autor quer expressar o que.
 
 **类型：**Construir
-**语言：**Python
+**语言：**Python, TypeScript
 **先修：**Fase 5 · 02 (BoW + TF-IDF), Fase 5 · 11 (Tradutora automática)
 **时间：**- 75 minutos.
 

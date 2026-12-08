@@ -3,7 +3,7 @@
 > Antes de mais, repensar. Até 2026, a TF-IDF continua a vencer em suas missões definidas.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Fase 5 · 01 (文本处理), Fase 2 · 02 (Regressão linear a partir do zero)
 **Time:** ~75 分钟
 

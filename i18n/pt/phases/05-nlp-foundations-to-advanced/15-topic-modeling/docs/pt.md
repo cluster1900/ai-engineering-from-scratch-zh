@@ -3,7 +3,7 @@
 > LDA:documentos são tópicos de mistura, tópicos são palavras 上的分布──BERTópicos:documentos em embutidos espaços 中聚类, clusters são tópicos──objectivos são os mesmos, modo diferente de se deslocar──
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 02 (BoW + TF-IDF), Phase 5 · 03 (Word2Vec)
 **Time:** ~45 分钟
 

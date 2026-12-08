@@ -3,7 +3,7 @@
 > NER 找到了 "Paris"──Entidade que liga 必須決定:Paris, França?Paris Hilton?Paris, Texas?Paris(príncipe troiano)?Se não estiver ligando, seu Grafico de Conhecimento 仍然是模糊的──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 06 (NER), Phase 5 · 24 (Coreference Resolution)
 **Time:** ~60 分钟
 

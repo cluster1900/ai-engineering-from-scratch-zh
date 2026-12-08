@@ -3,7 +3,7 @@
 > A tradução é uma tarefa que foi realizada durante 30 anos para o estudo da PNL e continua a ser realizada.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Fase 5 · 10 (Attenção), Fase 5 · 04 (GloVe, FastText, Subword)
 **Time:** ~75 minutes
 

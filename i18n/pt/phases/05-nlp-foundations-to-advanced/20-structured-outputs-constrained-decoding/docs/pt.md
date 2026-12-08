@@ -3,7 +3,7 @@
 > Para LLM Peça JSON。 a maioria das vezes vai obter JSON。 em ambiente de produção, a maioria é o problema onde o decodificador restringido 会在采样前编辑逻辑,把 a maioria 变成总是。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 17 (Chatbots), Phase 5 · 19 (Subword Tokenization)
 **Time:** ~60 minutes
 

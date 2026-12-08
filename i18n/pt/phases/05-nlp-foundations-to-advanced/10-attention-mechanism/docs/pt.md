@@ -3,7 +3,7 @@
 > O decodificador não se torna um resumo de resumo comprimido, mas começa a ver toda a fonte.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Fase 5 · 09(Modelos de sequência em sequência)
 **Time:** ~45 分钟
 

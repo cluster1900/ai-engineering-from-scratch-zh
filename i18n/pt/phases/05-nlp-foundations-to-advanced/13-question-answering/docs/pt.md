@@ -3,7 +3,7 @@
 > Três tipos de sistemas moldaram a moderna QA. Extrativa encontra espaços. A recuperação aumentou a sua base em documentos.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Fase 5 · 11 (Tradutora automática), Fase 5 · 10 (Atento)
 **Time:** ~75 minutes
 

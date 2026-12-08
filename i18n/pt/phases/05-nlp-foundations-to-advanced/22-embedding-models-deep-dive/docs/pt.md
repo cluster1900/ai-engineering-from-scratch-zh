@@ -3,7 +3,7 @@
 > Word2Vec para cada palavra fornece um vetor. Modelos de incorporação moderna para cada parágrafo fornecem um vetor.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 03 (Word2Vec), Phase 5 · 14 (Information Retrieval)
 **Time:** ~60 minutes
 

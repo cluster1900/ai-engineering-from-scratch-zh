@@ -3,7 +3,7 @@
 > ELIZA Use pattern matches 回复──DialogFlow 映射意向──GPT 从重量 中作答──Claude 运行工具 并进行验证──每个时代都解决了上一代最严重失败──
 
 **类型：**- aprendizagem
-**语言：**Python
+**语言：**Python, TypeScript
 **先修要求：**Fase 5 · 13 (Resposta à pergunta), Fase 5 · 14 (Recebida de informações)
 **时间：**Cerca de 75 minutos
 

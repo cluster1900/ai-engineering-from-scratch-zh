@@ -3,7 +3,7 @@
 > Convolções, aprendizagem de n-gramas, recorrências, responsabilidade da memória, ambos já foram substituídos, ambos ainda são importantes em hardware restringido.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Fase 3 · 11 (PyTorch 入门), Fase 5 · 03 (Incêndios de Palavras), Fase 4 · 02 (Convergências a partir do zero)
 **Time:** ~75 分钟
 
