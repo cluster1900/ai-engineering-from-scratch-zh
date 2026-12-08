@@ -3,7 +3,7 @@
 > ELIZA Utilise des correspondances de motifs 回复──DialogFlow 映射意向──GPT 从重量 中作答──Claude 运行工具 并进行验证──每个时代都解决了上一代最严重失败──
 
 **类型：**Apprendre à apprendre
-**语言：**Python
+**语言：**Python, type script
 **先修要求：**Phase 5 · 13 (Réponses à la question), phase 5 · 14 (Récupération des informations)
 **时间：**À environ 75 minutes.
 

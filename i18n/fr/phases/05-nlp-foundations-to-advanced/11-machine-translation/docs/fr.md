@@ -3,7 +3,7 @@
 > La traduction est une tâche qui a duré 30 ans et qui continue à se poursuivre.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**La phase 5 · 10 (attention), la phase 5 · 04 (glove, texte rapide, sous-mot)
 **Time:** ~75 minutes
 

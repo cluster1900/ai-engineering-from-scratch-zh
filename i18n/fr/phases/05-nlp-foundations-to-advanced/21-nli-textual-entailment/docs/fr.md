@@ -3,7 +3,7 @@
 > "t implique h" signifie que l'homme qui lit t 后会得出 h 为真结论──NLI est une tâche de prédiction / contradiction / neutralité── sur le dessus sèche, mais qui joue un rôle clé dans la production──
 
 **类型：**Apprendre à apprendre
-**语言：**Python
+**语言：**Python, type script
 **先修：**La phase 5 · 05 (analyse des sentiments), la phase 5 · 13 (réponse à la question)
 **时间：**- 60 minutes
 

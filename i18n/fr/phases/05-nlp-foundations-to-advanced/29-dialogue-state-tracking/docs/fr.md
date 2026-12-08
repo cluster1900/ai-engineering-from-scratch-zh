@@ -3,7 +3,7 @@
 > 我想要一家北边的便宜餐厅......其实改成中等价位......再加上意大利── 三轮对话,三次状态更新──DST 会让插槽-value dict 保持同步,这样预订才能正确执行──
 
 **类型：**Construire
-**语言：**Python
+**语言：**Python, type script
 **先修要求：**La phase 5 · 17 (Chatbots), la phase 5 · 20 (sorties structurées)
 **时间：**À environ 75 minutes.
 

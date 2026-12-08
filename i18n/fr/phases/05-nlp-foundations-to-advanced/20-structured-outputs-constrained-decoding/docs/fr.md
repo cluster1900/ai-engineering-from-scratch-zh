@@ -3,7 +3,7 @@
 > Pour le LLM, demandez JSON. La plupart des fois, vous obtenez JSON. Dans l'environnement de production, la plupart des fois, le décodage est un problème.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 17 (Chatbots), Phase 5 · 19 (Subword Tokenization)
 **Time:** ~60 minutes
 

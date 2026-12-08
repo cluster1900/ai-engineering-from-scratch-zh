@@ -3,7 +3,7 @@
 > Deux RNN 假装自己是翻译器── elles se heurtent à un goulet d'étranglement, c'est la raison pour laquelle l'attention existe──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 08 (CNNs + RNNs for Text), Phase 3 · 11 (PyTorch Intro)
 **Time:** ~75 minutes
 

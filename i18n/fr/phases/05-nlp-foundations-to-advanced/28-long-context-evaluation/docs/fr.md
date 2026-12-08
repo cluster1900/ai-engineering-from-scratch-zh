@@ -3,7 +3,7 @@
 > Gemini 3 Pro 宣称拥有10M代币的背景──在1M代币下,8-针 MRCR 降至26.3%──宣称 ≠可用──长文文评估 会告诉你正在上线的模型的实际容量──
 
 **类型：**Apprendre à apprendre
-**语言：**Python
+**语言：**Python, type script
 **先修要求：**Phase 5 · 13  Réponses à la question  Phase 5  23  Stratégies de déchiquetage)
 **时间：**À environ 60 minutes.
 

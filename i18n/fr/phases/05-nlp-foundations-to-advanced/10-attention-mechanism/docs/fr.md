@@ -3,7 +3,7 @@
 > Le décodeur ne se tourne plus vers un résumé comprimé, mais commence à regarder l'ensemble de la source.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Phase 5 · 09(Modèles de séquence en séquence)
 **Time:** ~45 分钟
 

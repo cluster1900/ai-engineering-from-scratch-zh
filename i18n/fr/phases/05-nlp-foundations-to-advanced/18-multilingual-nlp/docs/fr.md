@@ -3,7 +3,7 @@
 > Un modèle, plus de 100 langues, dont la plupart ne disposent pas de données d'entraînement.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**La phase 5 · 04 (GloVe, FastText, Subword), la phase 5 · 11 (traduction automatique)
 **Time:** ~45 分钟
 

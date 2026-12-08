@@ -3,7 +3,7 @@
 > Word2Vec pour chaque mot fournit un vecteur. Modèles modernes d'intégration pour chaque segment fournissent un vecteur.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 03 (Word2Vec), Phase 5 · 14 (Information Retrieval)
 **Time:** ~60 minutes
 

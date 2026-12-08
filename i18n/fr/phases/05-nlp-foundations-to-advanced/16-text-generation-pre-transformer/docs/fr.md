@@ -3,7 +3,7 @@
 > Si un mot est surprenant, le modèle est mauvais. La perplexité, la surprise, la numérotation.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Phase 5 · 01 (文本处理), phase 2 · 14 (Naive Bayes)
 **Time:** ~45 分钟
 

@@ -3,7 +3,7 @@
 > Avant de compter, de réfléchir, jusqu'en 2026, le FDI-TF sur les missions de définition de la définition continue de surmonter les embedding.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Phase 5 · 01 (文本处理), phase 2 · 02 (régrésion linéaire à partir de zéro)
 **Time:** ~75 分钟
 

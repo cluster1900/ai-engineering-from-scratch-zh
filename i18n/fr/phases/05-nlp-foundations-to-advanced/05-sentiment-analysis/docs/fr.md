@@ -3,7 +3,7 @@
 > La classique de la PNL 任务── concernant la classification du texte traditionnel, la plupart du contenu que vous devez maîtriser, apparaîtra ici──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 02 (BoW + TF-IDF), Phase 2 · 14 (Naive Bayes)
 **Time:** ~75 minutes
 

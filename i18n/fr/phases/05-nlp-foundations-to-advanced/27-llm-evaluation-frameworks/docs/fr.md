@@ -3,7 +3,7 @@
 > L'évaluation artificielle est impossible à mesurer. L'évaluation de l'équipe de formation est la réponse de l'environnement de production.
 
 **类型：**Construction
-**语言：**Python
+**语言：**Python, type script
 **前置要求：**Phase 5 · 13 (Réponses à la question), phase 5 · 14 (Récupération des informations)
 **时间：**- 75 minutes
 

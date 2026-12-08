@@ -3,7 +3,7 @@
 > LDA:documents sont des sujets mélangés, les sujets sont des mots 上的分布──BERThomic:documents dans l'espace de mise en place 中聚类, clusters 就是 topics──目标相同,分解方式不同──
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 02 (BoW + TF-IDF), Phase 5 · 03 (Word2Vec)
 **Time:** ~45 分钟
 

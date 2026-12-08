@@ -3,7 +3,7 @@
 > Les trois types de systèmes ont façonné la QA moderne. L'extraction trouve des espaces. La récupération accrue les amène à s'appuyer sur des documents.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**La phase 5 · 11 (traduction automatique), la phase 5 · 10 (attention)
 **Time:** ~75 minutes
 

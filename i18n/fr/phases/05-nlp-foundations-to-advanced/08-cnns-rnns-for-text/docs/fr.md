@@ -3,7 +3,7 @@
 > Les conversions, les n-grammes, les récurrents, les responsabilités de mémoire, les deux sont déjà pris en compte, les deux sont encore importants sur les appareils limités.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Phase 3 · 11 (PyTorch 入门), Phase 5 · 03 (Inpéditions de mots), Phase 4 · 02 (Conversions à partir de zéro)
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > NER 找到了 "Paris"──Entité reliant 必須決定:Paris, France?Paris Hilton?Paris, Texas?Paris(Prince de Troie?
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 06 (NER), Phase 5 · 24 (Coreference Resolution)
 **Time:** ~60 分钟
 
