@@ -3,7 +3,7 @@
 > 求解   ¿ Qué es esto ?$Ax = b$Es uno de los problemas más antiguos de las matemáticas, y todavía funciona en tu red neuronal.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **前置要求：**Fase 1, Lecciones 01 (Intucción de álgebra lineal),02 (Vectores y matrices),03 (Transformaciones de matriz)
 **Time:** ~120 minutes
 

@@ -3,7 +3,7 @@
 > 凸问题只有一个谷底――Neural Network 拥有数百万个――了解这种差异很重要――
 
 **类型：**Construcción
-**语言：**Python
+**语言：**Python, Tipo de escritura
 **前置要求：**Fase 1, Lecciones 04 ((Calculo para ML) 、08 ((Optimización)
 **时间：**90 minutos
 

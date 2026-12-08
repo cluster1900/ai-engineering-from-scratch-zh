@@ -3,7 +3,7 @@
 > El gráfico es la estructura de datos de la relación. Si sus datos contienen conexiones, usted necesita la teoría de gráficos.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-03（linear algebra, matrices）
 **Time:** ~90 分钟
 

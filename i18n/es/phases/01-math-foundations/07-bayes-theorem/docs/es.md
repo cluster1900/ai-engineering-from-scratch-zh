@@ -3,7 +3,7 @@
 > La probabilidad  preocupación es lo que espera que suceda―. Teorema de Bayes  preocupación es lo que has aprendido―.
 
 **类型：**Construir
-**语言：**Python
+**语言：**Python, Tipo de escritura
 **前置要求：**Fase 1, Lección 06
 **时间：**~ 75 minutos
 

@@ -3,7 +3,7 @@
 > El punto flotante es un abstracto de fuga. Te picará un bocado durante el entrenamiento y no lo notarás.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04
 **Time:** ~120 分钟
 

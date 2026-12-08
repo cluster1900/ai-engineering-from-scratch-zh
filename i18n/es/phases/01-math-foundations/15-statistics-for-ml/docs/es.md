@@ -3,7 +3,7 @@
 > Las estadísticas te hacen saber si tu modelo es realmente efectivo o simplemente por casualidad.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **前置要求：**Fase 1, Lecciones 06 (Probabilidad y distribución),07 (Teorema de Bayes)
 **Time:** ~120 分钟
 

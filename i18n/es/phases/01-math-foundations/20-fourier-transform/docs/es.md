@@ -3,7 +3,7 @@
 > Cada señal es una superposición de ondas sinusoideas. La transformación de Fourier te dirá cuáles son.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04, 19 (complex numbers)
 **Time:** ~90 分钟
 
