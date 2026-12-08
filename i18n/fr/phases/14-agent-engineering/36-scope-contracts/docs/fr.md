@@ -3,7 +3,7 @@
 > Le contrat de scope est un fichier par tâche, pour expliquer le travail à partir de où il commence, où il se termine, et une fois le processus de réintégration terminé.
 
 **类型:**Construire
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), TypeScript
 **先修:**Phase 14 · 32 (Pôle de travail minimal), phase 14 · 33 (Règles comme contraintes)
 **时间:**- 50 minutes
 

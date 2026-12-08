@@ -3,7 +3,7 @@
 > Les corps intelligents ne peuvent économiser de temps physique que lorsqu'ils travaillent vraiment indépendamment les uns des autres. Sinon, ils ne font qu'envoyer une tâche claire en coordonnées plus coûteuses, plus rapide à la défaite et plus rapide à la catastrophe.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 39 课与第 44 课
 **Time:** ~70 分钟
 

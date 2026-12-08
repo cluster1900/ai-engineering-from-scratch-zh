@@ -3,7 +3,7 @@
 > Le SIG de la génération de Télémetry (OpenTelemetry) a défini le schéma standard de la télémétrie des agents. Les noms de domaine, les attributs et les règles de capture de contenu sont utilisés entre les fournisseurs, de sorte que les traces des agents dans Datadog, Grafana, Jaeger et Honeycomb signifient la même chose.
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 13 (LangGraph), Phase 14 · 24 (Observability Platforms)
 **Time:** ~60 分钟
 

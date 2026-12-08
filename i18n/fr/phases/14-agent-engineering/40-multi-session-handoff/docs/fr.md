@@ -3,7 +3,7 @@
 > La session doit se terminer. Le travail n'est pas encore terminé. Le paquet de remise est un artefact, il a transformé l'agent en une session.
 
 **类型:**Construire
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), TypeScript
 **先修:**Phase 14 · 34 (mémoire de rapport), phase 14 · 38 (vérification), phase 14 · 39 (réviseur)
 **时间:**- 50 minutes
 

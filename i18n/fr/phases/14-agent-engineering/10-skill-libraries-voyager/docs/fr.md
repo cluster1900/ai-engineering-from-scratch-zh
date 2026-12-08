@@ -3,7 +3,7 @@
 > Voyager (Wang et coll., TMLR 2024) va être utilisé comme un code de compétence.
 
 **类型：**Construire
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**La phase 14 · 07 (MemGPT), la phase 14 · 08 (blocs de retard)
 **时间：**- 75 minutes
 

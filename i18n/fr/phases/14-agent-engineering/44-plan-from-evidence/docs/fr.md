@@ -3,7 +3,7 @@
 > Le plan n'est pas une liste d'attente plus belle (à faire) ⋅ c'est une liste de dépendances: chaque modification a une raison, chaque terminal a une preuve de validation claire ⋅
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 43 课
 **Time:** ~65 分钟
 

@@ -3,7 +3,7 @@
 > MASFT (Berkeley, 2025) va regrouper 14 modes d'échec d'agents différents en 3 catégories. La taxonomie de Microsoft a enregistré les défaillances d'IA existantes.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**Phase 14 · 05 (auto-réfigurabilité et critique), phase 14 · 24 (observabilité)
 **Time:** ~60 minutes
 

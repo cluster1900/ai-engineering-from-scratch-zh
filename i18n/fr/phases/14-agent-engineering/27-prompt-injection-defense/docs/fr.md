@@ -3,7 +3,7 @@
 > Greshake et al. (AISec 2023) va installer une Injection de Rapide Indirect comme agent.
 
 **类型:**Construction
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), TypeScript
 **前置要求:**Phase 14 · 06 (Utilisation des outils), phase 14 · 21 (Utilisation de l'ordinateur)
 **时间:**- 75 minutes
 

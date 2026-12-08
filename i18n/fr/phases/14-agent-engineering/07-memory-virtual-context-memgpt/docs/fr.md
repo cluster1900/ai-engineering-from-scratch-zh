@@ -3,7 +3,7 @@
 > La fenêtre de contexte est limitée. Dialogue, archives et outils trace Non. MemGPT (Packer et coll., 2023) la classifie comme étant la mémoire virtuelle du système d'exploitation: le contexte principal est la RAM, le stockage externe est le disque, l'agent entre les deux effectue la page.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 06 (Tool Use)
 **Time:** ~75 minutes
 

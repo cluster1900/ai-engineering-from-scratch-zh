@@ -3,7 +3,7 @@
 > L'agent de rédaction de code ne peut pas le donner. Le réviseur est un deuxième cycle, il utilise différents systèmes de prompt, des objectifs différents, et tout le contenu produit par le constructeur est uniquement accessible à la lecture.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 38 (Verification Gate)
 **Time:** ~55 分钟
 

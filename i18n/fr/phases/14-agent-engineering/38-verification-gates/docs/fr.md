@@ -3,7 +3,7 @@
 > L'agent ne peut pas mettre son propre travail à jour pour terminer. La porte de vérification Lire le champ de contrat, le journal de rétroaction, le rapport de règles et la différence, et répondre à une question: cette tâche a-t-elle vraiment été terminée?
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 33 (Rules), Phase 14 · 36 (Scope), Phase 14 · 37 (Feedback)
 **Time:** ~55 分钟
 

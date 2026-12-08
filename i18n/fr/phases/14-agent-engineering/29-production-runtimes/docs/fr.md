@@ -3,7 +3,7 @@
 > L'agent de production 运行在六种运行时形上:request-response、streaming、durable execution、queue-based background、event-driven 和 scheduled──先选择形,再选择 framework──Observability 在每种形中都是载荷──
 
 **类型：**Apprendre à apprendre
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修要求：**La phase 14 · 13 (graphe longitudinale), la phase 14 · 22 (voix)
 **时间：**- 60 minutes
 

@@ -3,7 +3,7 @@
 > L'évaluation de l'anthropie n'est pas la dernière étape. Elle est le moteur de tous les autres cycles de choix de la phase 14.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 全部内容。
 **Time:** ~60 分钟
 

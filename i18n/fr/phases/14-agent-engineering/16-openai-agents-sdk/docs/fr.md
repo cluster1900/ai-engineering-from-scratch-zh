@@ -3,7 +3,7 @@
 > OpenAI Agents SDK est basé sur les réponses API de construction de cadres multi-agents de petite taille.`transfer_to_<agent>`Les outils de la garde sont en entrée ou sortie.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 06 (Tool Use)
 **Time:** ~75 minutes
 

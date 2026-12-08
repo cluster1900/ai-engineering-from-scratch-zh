@@ -3,7 +3,7 @@
 > Le plus petit tableau de travail disponible  n'a que trois fichiers: un routeur d'instructions racine  un fichier d'état, ainsi qu'un tableau de tâches  Tout le reste est superposé dessus.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 31（为什么强大的模型仍然失败）
 **Time:** ~45 分钟
 

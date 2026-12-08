@@ -3,7 +3,7 @@
 > Self-Refine(Madaan et al., 2023) permet à un LLM de jouer dans le cycle trois rôles: générer, feedback, raffiner. Average profit: sur 7 tâches, il est absolument amélioré +20―CRITIC.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 03 (Reflexion)
 **Time:** ~60 分钟
 

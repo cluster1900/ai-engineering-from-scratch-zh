@@ -3,7 +3,7 @@
 > 单条链-of-thought trajectory 没有回溯空间──ToT(Yao et al., 2023) va le raisonnement 变成 un arbre, et à chaque nœud effectuer une auto-évaluation──LATS(Zhou et al., 2024)
 
 **类型：**Construire
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**Phase 14 · 01 (loculier d'action), phase 14 · 03 (réflexion)
 **时间：**- 75 minutes
 

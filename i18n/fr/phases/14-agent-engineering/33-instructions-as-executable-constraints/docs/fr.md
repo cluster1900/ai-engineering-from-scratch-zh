@@ -3,7 +3,7 @@
 > L'ordre écrit avec des essais est un souhait. L'ordre écrit avec des essais est un test.
 
 **类型：**Construction
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置要求：**Phase 14 · 32 (Pôle de travail minimum)
 **时间：**Une cinquantaine de minutes.
 

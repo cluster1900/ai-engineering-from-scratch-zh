@@ -3,7 +3,7 @@
 > Les vrais besoins ne seront jamais vraiment vieux assis dans les salles de réunion comme vous venez à les rassembler. Ils se dispersent dans les mouvements réels des gens, les moyens de changement, les archives historiques et les divers divisions.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 47 课
 **Time:** ~70 分钟
 

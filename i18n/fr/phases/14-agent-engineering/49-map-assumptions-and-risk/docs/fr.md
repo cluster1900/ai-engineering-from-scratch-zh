@@ -3,7 +3,7 @@
 > Le modèle de la carte routière (produit route) est souvent caché dans la liste des fonctions; le modèle de la carte présomptive (Assumption Map) révèle: avant que ces fonctions soient construites, il faut d'abord vérifier quelles conditions préalables sont établies.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 48
 **Time:** ~65 minutes
 

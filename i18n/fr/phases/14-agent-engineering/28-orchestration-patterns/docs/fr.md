@@ -3,7 +3,7 @@
 > Dans le cadre de l'année 2026, quatre types de modèles d'orchestration sont régulièrement apparus: superviseur-travailleur, groupe de travail / groupe de travail, hiérarchie et débat.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Phase 14 · 12 (Patrons de flux de travail), phase 14 · 25 (débat multi-agents)
 **Time:** ~60 分钟
 

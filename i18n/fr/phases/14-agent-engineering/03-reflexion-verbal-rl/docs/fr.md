@@ -3,7 +3,7 @@
 >  Basé sur un RL de Gradient  nécessite des milliers d'essais et un cluster de GPU 才能修复一种 défaillance mode──Réflexion(Shinn et al., NeurIPS 2023) avec un langage naturel pour terminer cette chose: après chaque défaillance de l'essai, agent 写下一段反思,将其存储在节目内存,并让下一次试验基于这个段内存──这是Letta's sleep-time computation、Claude Code's CLAUDE.md apprentissages, ainsi que le modèle d'apprentissage du pro-workflow 背后模式──
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 02 (ReWOO)
 **Time:** ~60 minutes
 

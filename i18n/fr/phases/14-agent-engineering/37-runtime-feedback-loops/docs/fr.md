@@ -3,7 +3,7 @@
 > Il est possible de deviner le fonctionnaire qui effectue les commande en fonction de la situation, mais il est possible de deviner le fonctionnaire qui effectue les commande en fonction de la situation.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**Phase 14 · 32 (tableau de travail minimum), phase 14 · 35 (scripte initiale)
 **Time:** ~50 minutes
 

@@ -3,7 +3,7 @@
 > Cette mini-track est une que vous pouvez mettre dans n'importe quel paquet de repos.`cp -r`Le lendemain matin, on fait travailler l'agent. C'est le véritable objet de la formation.
 
 **类型：**Construire
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置要求：**Les phases 14 · 31 à 14 · 41
 **时间：**- 75 minutes
 

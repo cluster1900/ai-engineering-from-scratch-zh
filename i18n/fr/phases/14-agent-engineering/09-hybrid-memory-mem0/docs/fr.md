@@ -3,7 +3,7 @@
 > Mem0 (Chhikara et coll., 2025) va considérer la mémoire comme trois lignes de stockage: vecteur utilisé pour la synonymie, KV utilisé pour la recherche rapide de faits, graphe utilisé pour la théorie de relations physiques.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 07 (MemGPT), Phase 14 · 08 (Letta Blocks)
 **Time:** ~75 minutes
 

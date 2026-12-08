@@ -3,7 +3,7 @@
 > Les normes de valeur doivent être fixées en fonction de l'immutabilité et de la preuve, tout en restant ouvertes à la possibilité de réaliser des changements inversés.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 50
 **Time:** ~75 minutes
 

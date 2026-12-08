@@ -3,7 +3,7 @@
 >  un modèle de capacité forte n'est pas suffisant.  un agent fiable  un bureau de travail: instructions, état, champ de travail, feedback, vérification, révision et remise en main  enlevez ces éléments, même si le modèle frontalier ne convient pas à la publication 
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 26 (Failure Modes)
 **Time:** ~45 minutes
 

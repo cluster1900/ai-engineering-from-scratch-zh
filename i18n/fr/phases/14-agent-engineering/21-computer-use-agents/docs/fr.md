@@ -3,7 +3,7 @@
 > Les trois niveaux de production de l'utilisation de l'ordinateur de 2026 sont basés sur la visualisation. Les trois niveaux de production de l'utilisation de l'ordinateur sont basés sur la visualisation.
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**Phase 14 · 20 (WebArena, OSWorld), phase 14 · 27 (injection rapide)
 **Time:** ~60 minutes
 

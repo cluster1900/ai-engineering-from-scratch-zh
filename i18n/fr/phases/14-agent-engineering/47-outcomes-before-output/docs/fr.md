@@ -3,7 +3,7 @@
 > La capacité de réalisation du code de la vitesse a augmenté le coût du problème de sélection.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** None
 **Time:** ~60 分钟
 

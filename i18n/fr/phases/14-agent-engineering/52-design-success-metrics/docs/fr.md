@@ -3,7 +3,7 @@
 > Les indicateurs de mesure doivent servir à la prise de décision, et non seulement à la décoration du tableau de bord.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lessons 47 and 51
 **Time:** ~70 minutes
 

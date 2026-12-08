@@ -3,7 +3,7 @@
 > Schluntz et Zhang ont distingué les flux de travail entre les agents et les flux de travail.
 
 **类型：**apprendre + construire
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修要求：**Phase 14 · 01 (loupage de l'agent)
 **时间：**À environ 60 minutes.
 

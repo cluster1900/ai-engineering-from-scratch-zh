@@ -3,7 +3,7 @@
 > Il est possible de modifier les corrections de l'enregistrement de chat uniquement pour la première fois. En se fondant sur les tests, les stratégies de bordure, les exemples ou les mécanismes de contrôle des outils, il est possible de faire mieux chaque opération ultérieure.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 37 至 41 课
 **Time:** ~65 分钟
 

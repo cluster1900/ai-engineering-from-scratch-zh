@@ -3,7 +3,7 @@
 > Si les cours sur la surface du bureau ne peuvent pas être testés avec une base de code réelle, ils n'ont aucune valeur.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phases 14 · 32 to 14 · 40
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > Chaque session de démarrage à froid doit payer un prix. L'agent va lire le même document, réessayer le même processus de recherche, et retrouver le même chemin.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**Phase 14 · 32 (tableau de travail minimum), phase 14 · 34 (mémoire de référencement)
 **Time:** ~45 分钟
 
