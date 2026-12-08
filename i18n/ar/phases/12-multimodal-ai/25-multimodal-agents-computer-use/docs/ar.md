@@ -3,7 +3,7 @@
 > 2026 عام منتج الحدود هو وكيل متعدد الحركات:它能读取截图屏、点击按、浏览网UI、填写表格,并端到端完成工作流程。SeeClick 和 CogAgent(2024) يثبت GUI-grounding primitives──Ferret-UI 增加手机──ChartAgent 引入用于图表的视觉工具-استخدام──VisualWebArena 和 AgentVista(2026) هو مقياس الحدود، و حتى Gemini 3 Pro 和 Claude Opus 4.7 في أعلى كلواصفة AgentVista الصعبة                                                                                                                                                                                         
 
 **Type:** Capstone
-**语言：**Python(stdlib、خطط العمل + العاملة الحلقة العظم)
+**语言：**Python(stdlib、خطط العمل + هيكل الحلقة العميل) ، TypeScript
 **Prerequisites:** Phase 12 · 05（LLaVA）、Phase 12 · 09（Qwen-VL JSON）、Phase 14（Agent Engineering）
 **Time:** 约 240 分钟
 

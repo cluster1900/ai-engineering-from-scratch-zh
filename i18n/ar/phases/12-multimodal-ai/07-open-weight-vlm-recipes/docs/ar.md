@@ -3,7 +3,7 @@
 > كتابة VLM مفتوحة الوزن لعام 2024-2026 هي قطعة من الجداول التجهيزية من الغابة. تم اختبار MM1 من Apple 13 نوعا من مرموز الصورة والتواصلات ومزيج البيانات. تم اختبار Molmo من Allen AI ، تمثيل تفاصيل البشر فاز على GPT-4V نزيفها. تمثيل كامبريان-1 قام بإنشاء 20+ عنوانة مرموزة على 5 مقارنات. سيتم وضع أدوات2 على مساحة التصميم. تم تقييمها. تم تقييم 27 نوعا من وصفات التدريب.
 
 **Type:** Learn + lab
-**Languages:** Python (stdlib, ablation table parser + recipe picker)
+**Languages:** Python (stdlib, ablation table parser + recipe picker), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA baseline)
 **Time:** ~180 分钟
 

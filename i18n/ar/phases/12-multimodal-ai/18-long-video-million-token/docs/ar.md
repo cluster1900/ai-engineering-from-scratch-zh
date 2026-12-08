@@ -3,7 +3,7 @@
 > في 1 ساعة من الفيديو 4K، 24 فبكس، من خلال تصفيح ووضع فيديو، سوف تنتج حوالي 6000،000 Token. في 2 ساعات من التسجيل بعد 2 ساعات من التسجيل، سيكون هناك 30،000 Token. في فيلم بلو راي، حتى لو استخدم التجميع الحثوري. فيديو التجميع، سوف يكون هناك مئات الآلاف من Token. في جوجل جيمين 1.5 ((مارس 2024) ، تم افتتاح هذا الوقت، قادرة على إكمال إبرة فيديو على مستوى ساعة على نحو موثوق في محطة العشب.
 
 **Type:** Build
-**Languages:** Python (stdlib, needle-in-haystack simulator + agentic-retrieval router)
+**Languages:** Python (stdlib, needle-in-haystack simulator + agentic-retrieval router), TypeScript
 **Prerequisites:** Phase 12 · 17 (video temporal tokens)
 **Time:** ~180 minutes
 

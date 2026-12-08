@@ -3,7 +3,7 @@
 > النقل 混合连续和离散表示。Show-o(Xie et al., 2024 年 8 月)走的是另一条路: رمز النص استخدام التنبؤ التالي الوتار السببية، رمز الصورة استخدام MaskGIT 思路 تحت التوزيع المختلف المخفي.
 
 **Type:** Learn
-**Languages:** Python (stdlib, masked-discrete-diffusion sampler)
+**Languages:** Python (stdlib, masked-discrete-diffusion sampler), TypeScript
 **Prerequisites:** Phase 12 · 13 (Transfusion)
 **Time:** ~120 minutes
 

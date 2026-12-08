@@ -3,7 +3,7 @@
 > LLaVA-OneVision هو نموذج لغة رؤية مفتوحة (((VLM) ، قادر على معالجة نموذج واحد في وقت واحد من مواعيد الصور والصور والفيديو. في هذه الدورة ، سوف تفكيكها في نموذج التكنولوجيا الفيديو  ميزانية ومنهاج تدريبات (((المنهاج) ، ومساعدة على بناء رموز  ميزانية طلب حل ومخططات الدور ، لفهم لماذا تمكن مهارات الصور الفيدرالية من الانتقال إلى الفيديو. في LLaVA-OneVision ، والآخرين ، في أغسطس من عام 2024, وضع في VLM العالم التكتيبات المفصلة بين بعضها البعض: لاستخدامات الصور الفيدرالية LLaVA-1.5, Mantis و VILA مثل نموذج التكنولوجيا الفيدرالية، وكذلك نموذج الفيديو مثل Video-LVA و Video-LMA. كل منهج يقدم لنفسه الخاص في تحليل الصور في المواقع الأخرى ، ولكن في المشهدات الأخرى يفس الفوز.
 
 **Type:** Build
-**Languages:** Python (stdlib, token budget solver + curriculum planner)
+**Languages:** Python (stdlib, token budget solver + curriculum planner), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA), Phase 12 · 06 (any-resolution)
 **Time:** ~180 minutes
 

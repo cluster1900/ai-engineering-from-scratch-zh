@@ -3,7 +3,7 @@
 > 传统RAG 会把 PDFs 解析成文本,切成块,Embedding chunks,并存储矢量──每一步都会丢失信号:OCR会丢失图表数据,chunking会断断表行,text embeddings会忽略数字──ColPali(Faysse et al., July 2024) طرح سؤال أبسط: لماذا يجب أن تستخدم提取文本؟ مباشرة من خلال PaliGemma لصفحة الصورة做 Embedding، استخدام ColBERT نمط التفاعل متأخرة做 استرداد،并保留档案 المتحملة جميع التخطيطات، الأرقام، المصادر والإشارات التنسيقية── إصدار مرميزات 显示: في ورق غنية بصريا، إصدار آخر إلى آخر دقة مقارنة باستخدام النص RAG عال 20-40%──Colwen2S 和 Colwen  Colwer  
 
 **Type:** Build
-**Languages:** Python (stdlib, multi-vector indexer + MaxSim scorer)
+**Languages:** Python (stdlib, multi-vector indexer + MaxSim scorer), TypeScript
 **先修要求：**المرحلة 11 (LLM Engineering  RAG 基础) ، المرحلة 12 · 05 (LLaVA)
 **Time:** ~180 minutes
 

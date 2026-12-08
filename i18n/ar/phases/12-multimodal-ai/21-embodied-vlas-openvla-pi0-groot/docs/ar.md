@@ -3,7 +3,7 @@
 > أول مرة من قبل النموذج من الموقع قراءة النصوص و تنفيذها في المطبخ ، هو RT-2 ((Google DeepMind,2023 سبتمبر)  RT-2 سوف تنفصل الحركة إلى نص Token ، في بيانات الويب مع بيانات العمل الروبوت على VLM إجراء التنسيق المشترك على VLM ، وإثبات على نطاق الويب لغة الرؤية معرفة يمكن الانتقال إلى إدارة الجهاز.
 
 **Type:** 学习
-**语言：**Python(stdlib,action Tokenizer + VLA 推理骨架)
+**语言：**Python(stdlib,action Tokenizer + VLA 推理骨架), TypeScript
 **Prerequisites:** Phase 12 · 05（LLaVA），Phase 15（Autonomous Systems，已引用）
 **Time:** ~180 分钟
 

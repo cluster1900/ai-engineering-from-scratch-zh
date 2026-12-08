@@ -3,7 +3,7 @@
 > كليب OpenAI ((2021) يثبت فكرة جوهرية كافية لدفع التالي خمس سنوات: استخدام فقط杂ة شبكة الانترنت الصور-تسمية أزواج 和 خسارة معادلة، وضع رمز الصور و رمز النص على التوافق مع نفس مساحة المتجهة.
 
 **Type:** Build
-**Languages:** Python（stdlib，InfoNCE + sigmoid loss 实现）
+**Languages:** Python（stdlib，InfoNCE + sigmoid loss 实现）, TypeScript
 **Prerequisites:** Phase 12 · 01（ViT patches），Phase 7（Transformers）
 **Time:** ~180 分钟
 

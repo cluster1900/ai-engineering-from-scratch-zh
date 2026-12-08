@@ -3,7 +3,7 @@
 > فيديو ليس على الفوتوغرافية. فيديو واحد 5 ثانية المقطع لديه ترتيبات التأثيرات. الحركة动词和事件时序, هذه هي نماذج الصورة لا يمكن أن تعبر عنها. فيديو-LLaMA(Zhang et al., يونيو 2023) نشر أول فيديو مفتوحة ذات الأساس الصوتي والبصري LLM. فيديو دردشة و فيديو-LLaVA وسعت هذا النموذج. حتى عام 2025، قوان2.5 - VL المتحالفة في الوقت M-RoPE قللت من الفجوة مع النماذج الملكية الحدود. في كل نظام مختلفة الطريقة لحل الرموز الزمنية: Q-former لكل مقطع.
 
 **Type:** Build
-**Languages:** Python (stdlib, frame sampler + temporal-grounding evaluator)
+**Languages:** Python (stdlib, frame sampler + temporal-grounding evaluator), TypeScript
 **Prerequisites:** Phase 12 · 08 (LLaVA-OneVision)
 **Time:** ~180 minutes
 

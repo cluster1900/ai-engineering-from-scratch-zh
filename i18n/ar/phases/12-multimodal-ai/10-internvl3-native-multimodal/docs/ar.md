@@ -3,7 +3,7 @@
 > يتبع كل مصدر مفتوح قبل InternVL3 نفس الصيغة الثلاثة: أخذ واحد في بلايين رموز نصية تم تدريبها على برنامج LLM ، ثم إضافة مرموز الرؤية ، ثم ضبط الدقة على الجهاز .
 
 **Type:** Learn
-**Languages:** Python (stdlib, training-corpus mixer)
+**Languages:** Python (stdlib, training-corpus mixer), TypeScript
 **Prerequisites:** Phase 12 · 05, Phase 12 · 07 (recipes)
 **Time:** ~120 minutes
 

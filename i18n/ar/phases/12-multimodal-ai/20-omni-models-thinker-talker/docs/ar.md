@@ -3,7 +3,7 @@
 > GPT-4o في عرض المنتج في مايو 2024 لسبب لهذه القوة الغازية ، ليس بسبب النموذج الأساسي ، ولكن بسبب شكل المنتج: واجهة صوتية ، تقول ، النموذج يرى المحتوى الذي يراه الكاميرا ، ويقوم في 250ms داخل استجابة صوتية.
 
 **Type:** Build
-**Languages:** Python（stdlib，streaming pipeline 延迟模拟器 + VAD 循环）
+**Languages:** Python（stdlib，streaming pipeline 延迟模拟器 + VAD 循环）, TypeScript
 **Prerequisites:** Phase 12 · 19（audio-LLMs），Phase 12 · 16（any-to-any）
 **Time:** ~180 分钟
 

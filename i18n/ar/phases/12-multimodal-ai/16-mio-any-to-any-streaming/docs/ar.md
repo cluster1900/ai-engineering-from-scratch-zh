@@ -3,7 +3,7 @@
 > GPT-4o  تسليم معظم النماذج المفتوحة  ناقصاً للرد على المنتجات: a能实时听到语音、看视频并开口回应的代理──到 2024 年末, open-ecosystem 的答案是MIO(وانغ وغيرها، سبتمبر 2024)──MIO Tokenize 文本、图像、语音和音乐,在交错序列上训练一个因果变革器,并能从任意模式生成任意模式──AnyGPT(Zhan et al., فبراير 2024) 是概念证明;MIO 是扩展;Unified-IO 2(Allen AI, ديسمبر 2023) 是带有视觉+动作基近亲的.
 
 **Type:** Learn
-**Languages:** Python (stdlib, four-modality token allocator + streaming decode loop)
+**Languages:** Python (stdlib, four-modality token allocator + streaming decode loop), TypeScript
 **Prerequisites:** Phase 12 · 11 (Chameleon), Phase 6 (Speech and Audio)
 **Time:** ~120 minutes
 

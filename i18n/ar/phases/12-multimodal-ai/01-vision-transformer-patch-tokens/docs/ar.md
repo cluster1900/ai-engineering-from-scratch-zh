@@ -3,7 +3,7 @@
 > قبل أي معالجة متعددة الحركات ، يجب أن تصبح الصور جميعها محولة إلى محول يمكن معالجةها من خلال تسلسل الوهم . في عام 2020 ، تم استخدام 16x16 像素补丁、线性投影和位置 Embedding 回答这个问题. بعد خمس سنوات ، كل نموذج حدود 2026 عام ، تمت قراءة اللغة الأصلية إلى النطاقات ، وتم استخدام Python 建立它 ، دع المرحلة 12 后续内容 对视觉 Token 构建它 ,让第二阶段 后续内容 对视觉 Token 构建一个具体的模型.
 
 **Type:** Learn
-**Languages:** Python (stdlib, patch tokenizer + geometry calculator)
+**Languages:** Python (stdlib, patch tokenizer + geometry calculator), TypeScript
 **Prerequisites:** Phase 7 (Transformers), Phase 4 (Computer Vision)
 **Time:** ~120 分钟
 

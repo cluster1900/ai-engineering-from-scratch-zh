@@ -3,7 +3,7 @@
 > عائلة Qwen-VL  Qwen-VL (2023) ✓ Qwen2-VL (2024) ✓ Qwen2.5-VL (2025) ✓ Qwen3-VL (2025)  هو أكثر النماذج التشكلات المفتوحة تأثيرًا في عام 2026  كل جيل قام بتمويل بنية محددة ، وتم نسخ مشاريع أخرى في أسلوب حيوي مفتوح خلال 12 شهرا: من خلال M-RoPE لتحقيق تقييم الحيوي الأصلي ✓带绝对齐齐齐动动-FPS عينات ✓ ViT نافذة الاهتمام ، وكذلك وكيل المخرجات التشكلات  إلى Qwen3-VL  في وقت الدراسة ، تم تحديد هذه الصيغة: قاعدة دعمية للمخرجات المفتوحة 2D-ViTode ، وسوف تقوم بتوصيلها إلى لغة M-RoPE ككل قاعدة كبيرة ، وذلك على تدريب كل جزء من الأسلوبات ، وذلك على سبيل المثال ، ويمكنك فهم كل جزء من هذه التدريبات.
 
 **Type:** Learn
-**Languages:** Python (stdlib, M-RoPE encoder + dynamic-FPS sampler)
+**Languages:** Python (stdlib, M-RoPE encoder + dynamic-FPS sampler), TypeScript
 **Prerequisites:** Phase 12 · 06 (patch-n'-pack)
 **Time:** ~120 minutes
 

@@ -3,7 +3,7 @@
 > كاميليون و Emu3 وضع كل المجموعة المخصصة للعمل في التنشر التكنولوجيا 上──它们能工作,但量化瓶 واضح: الصورة质量会在低于连续空间扩散 模型的位置进入平台期.Transfusion(Meta,Zhou et al.,2024年8月) وضع في الاتجاه المقابل: الحفاظ على الصورة连续, القضاء على VQ-VAE بالكامل,并用两个 الخسائر 训练一个变压器──文本 Token 使用下一个代码预测──图像补丁 使用流量匹配 /扩散损失──两个目标优化相同组权重──稳定扩散 3层架构MMDiT) 阅读一本课程.
 
 **Type:** Build
-**Languages:** Python（stdlib，MNIST-scale 玩具双 loss trainer）
+**Languages:** Python（stdlib，MNIST-scale 玩具双 loss trainer）, TypeScript
 **Prerequisites:** Phase 12 · 11（Chameleon），Phase 8（Generative AI）
 **Time:** ~180 minutes
 

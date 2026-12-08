@@ -3,7 +3,7 @@
 > الصورة الحقيقية ليست مربعة 224x224. الاستلام هو 1:3, الصورة هي 16: 9، مسح الطبية قد يكون 4096x4096, قطع الهاتف هو 9:19.5. 2024 قبل عام VLM  إجابة إعادة تحديد حجم كل المحتوى إلى مربع ثابت  فقدت جعل OCR  فهم الملفات ووضع عالية الصلة حل المشهد يمكن استخدامها بشكل حقيقي.
 
 **Type:** Build
-**Languages:** Python (stdlib, patch packer + block-diagonal mask)
+**Languages:** Python (stdlib, patch packer + block-diagonal mask), TypeScript
 **Prerequisites:** Phase 12 · 01 (ViT patches), Phase 12 · 05 (LLaVA)
 **Time:** ~120 minutes
 

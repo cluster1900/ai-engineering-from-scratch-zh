@@ -3,7 +3,7 @@
 > الملفات ليست صور. PDF، دراسات علمية، إصدارات أو رسومات يدوية. تتضمن ترتيبات، رسومات، رسومات، كلمات، ورق و صيغ، وهذه هي الصور العادية التي لا يمكن فهمها.
 
 **Type:** Build
-**Languages:** Python (stdlib, layout-aware document parser skeleton)
+**Languages:** Python (stdlib, layout-aware document parser skeleton), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA), Phase 5 (NLP)
 **Time:** ~180 minutes
 
