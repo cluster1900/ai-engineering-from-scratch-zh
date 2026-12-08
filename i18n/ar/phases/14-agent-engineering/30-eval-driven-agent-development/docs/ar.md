@@ -3,7 +3,7 @@
 > التوجيهات الإنسانية: من البدء في عملية التشغيل البسيطة، مع تقييم شامل لتحسينها، وتضيف المزيد من الخطوات للنظام الوكلي فقط عندما يكون هناك حاجة. التقييم ليس الخطوة الأخيرة.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 全部内容。
 **Time:** ~60 分钟
 

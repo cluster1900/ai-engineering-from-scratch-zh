@@ -3,7 +3,7 @@
 > تعتمد OpenAI Agents SDK على الإجابات API بناء إطار متعدد الوكلاء من الدرجة الخفيفة.`transfer_to_<agent>`أدوات: غاردريل 会在输入或输出 上触发: تتبع: افتتاح:
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 06 (Tool Use)
 **Time:** ~75 minutes
 

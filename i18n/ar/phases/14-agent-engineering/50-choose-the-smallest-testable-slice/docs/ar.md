@@ -3,7 +3,7 @@
 > فقط عندما تكون الصغرى قادرة على إثبات المشكلة الرئيسية، فإن التحليل ليس له قيمة.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 49
 **Time:** ~65 minutes
 

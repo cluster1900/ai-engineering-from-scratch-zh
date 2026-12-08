@@ -3,7 +3,7 @@
 > ثلاثة معايير تشكل 2026 سنة تقييم العملاء  نقاط.SWE-bench 测试代码补丁.GAIA 测试一般主义工具的使用.
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 06 (Tool Use)
 **Time:** ~60 minutes
 

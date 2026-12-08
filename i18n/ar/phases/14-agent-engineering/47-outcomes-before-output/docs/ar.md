@@ -3,7 +3,7 @@
 > وقدرت التنفيذ الكودية السريعة على عكس ذلك زادت من تكلفة مشاكل الاختيار.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** None
 **Time:** ~60 分钟
 

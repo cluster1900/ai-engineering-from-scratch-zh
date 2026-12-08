@@ -3,7 +3,7 @@
 > Mem0 (Chhikara et al., 2025) سوف يعد الذاكرة ثلاثة أدوات مخزن: متجه يستخدم للفصائح التماثيل، KV يستخدم لتحقيق الحقائق السريعة، الرسم البياني يستخدم للاستنتاجات في العلاقات الفعلية.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 07 (MemGPT), Phase 14 · 08 (Letta Blocks)
 **Time:** ~75 minutes
 

@@ -3,7 +3,7 @@
 > ثلاث فئات إنتاج استخدام الكمبيوتر في عام 2026 模型──三者都基于视觉──三者都把截图、DOM 文本和工具输出视为不可信的输入──只有直接用户指令才算作授权──逐步安全服务是常态──
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**المرحلة 14 · 20 (WebArena، OSWorld) ، المرحلة 14 · 27 (الحقن الفوري)
 **Time:** ~60 minutes
 

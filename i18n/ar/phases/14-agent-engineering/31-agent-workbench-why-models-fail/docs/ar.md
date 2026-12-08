@@ -3,7 +3,7 @@
 >  نموذج قوي فقط ليس كافيا ً  وكيل موثوق به ‬ يحتاج إلى منصة عمل: تعليمات ‬الوضع ‬المجال ‬التغذية ‬التحقق ‬المراجعة ‬التسليم ‬التسليم ‬التخلص منها، حتى إذا كان النموذج الحدودي أيضاً سوف يظهر غير مناسب للعمل المنشرو ‬
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 26 (Failure Modes)
 **Time:** ~45 minutes
 

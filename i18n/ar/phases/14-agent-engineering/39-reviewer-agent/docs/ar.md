@@ -3,7 +3,7 @@
 > وكيل كتابة الكود غير قادر على إعطائه المقاطعة. المراجع هو الدورة الثانية، يستخدم مختلف النظام على عجلة مختلف الأهداف، وكل المحتوى الذي ينتج عنه المبني يحتوي على إمكانية الوصول فقط.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 38 (Verification Gate)
 **Time:** ~55 分钟
 

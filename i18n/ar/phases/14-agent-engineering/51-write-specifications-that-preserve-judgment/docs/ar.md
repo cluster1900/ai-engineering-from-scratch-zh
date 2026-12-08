@@ -3,7 +3,7 @@
 > يجب أن يكون القواعد ذات القيمة ثابتة مع الأدلة، مع الاحتفاظ بالفتوح في اختيار التحقق من العكس.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 50
 **Time:** ~75 minutes
 

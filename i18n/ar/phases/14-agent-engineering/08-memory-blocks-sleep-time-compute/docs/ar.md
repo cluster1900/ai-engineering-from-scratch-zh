@@ -3,7 +3,7 @@
 > تمت إضافة النموذج إلى فكرة اثنين في التطورات لعام 2024 لتصبح Letta. في عام 2026، يمكن أن يتم تحرير نماذج مباشرة من كتلة الذاكرة المفصلة الوظيفية، وكذلك وكيل وقت النوم في الذاكرة المتكاملة في الوكيل الأساسي 空时异步步的记忆.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 07 (MemGPT)
 **Time:** ~75 minutes
 

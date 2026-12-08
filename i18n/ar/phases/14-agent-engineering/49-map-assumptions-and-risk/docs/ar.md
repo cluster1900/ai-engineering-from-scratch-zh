@@ -3,7 +3,7 @@
 > 产品路线图 (路线图)  roadmap) 往往把不确定性掩盖在功能列表中;而假设图谱 (假设图谱) 假设图) 则会揭示: قبل أن يتم بناء هذه الوظائف، يجب أولاً تأكيد ما هي الظروف المسبقة التي يتم وضعها.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 48
 **Time:** ~65 minutes
 

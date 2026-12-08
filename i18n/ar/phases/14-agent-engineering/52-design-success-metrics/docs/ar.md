@@ -3,7 +3,7 @@
 > يجب أن يكون مؤشر القياس خدمة في اتخاذ القرارات، وليس مجرد تزيين للوحة.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lessons 47 and 51
 **Time:** ~70 minutes
 

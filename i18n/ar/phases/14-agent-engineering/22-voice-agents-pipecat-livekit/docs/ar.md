@@ -3,7 +3,7 @@
 > وكلاء الصوت هي فئة واحدة من فئة أولى درجة الإنتاج في عام 2026. Pipecat 提供基于 Python frame的管道(VAD → STT → LLM → TTS → نقل)
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 12 (Workflow Patterns)
 **Time:** ~60 minutes
 

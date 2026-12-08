@@ -3,7 +3,7 @@
 > 十一节 حول دروس سطح سطح سطح سطح المكتب، إذا لم تتمكن من تحمل اختبار قاعدة برمجة حقيقية، فهي بلا قيمة.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phases 14 · 32 to 14 · 40
 **Time:** ~60 minutes
 

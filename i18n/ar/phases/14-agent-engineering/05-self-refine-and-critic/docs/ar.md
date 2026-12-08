@@ -3,7 +3,7 @@
 > التكرير الذاتي(Madaan et al., 2023) جعل LLM في الدورة تلعب ثلاثة أدوار: توليد الرجوع والتعليقات、كشف. متوسط المكاسب: في 7 مهمات مطلقًا ارتفاع +20。Critic(Gou et al., 2023) من خلال إمكانية التحقق من خلال أدوات خارجية لتعزيز الرجوع.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 03 (Reflexion)
 **Time:** ~60 分钟
 

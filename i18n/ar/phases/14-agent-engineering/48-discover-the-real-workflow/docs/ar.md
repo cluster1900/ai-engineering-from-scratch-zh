@@ -3,7 +3,7 @@
 > الحاجة الحقيقية لن تجلس أبداً في غرف الاجتماعات التي تأتي لتجمعها.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 47 课
 **Time:** ~70 分钟
 

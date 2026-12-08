@@ -3,7 +3,7 @@
 > OpenTelemetry's GenAI SIG (((2024 سنة 4 أشهر) حددت النظام المعياري للسيارة التلفزيونية للعميل. أسماء المجال، وصفات ومبادئ استيراد المحتوى تحدث بين البائعين، وبالتالي فإن آثار العميل تعبر عن نفس المعنى في Datadog、Grafana、Jaeger 和 Honeycomb.
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 13 (LangGraph), Phase 14 · 24 (Observability Platforms)
 **Time:** ~60 分钟
 

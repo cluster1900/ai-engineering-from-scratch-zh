@@ -3,7 +3,7 @@
 > فقط البقاء في سجلات المحادثة يمكن أن تصحيح فقط هذه المرة الحالية، بينما التوقف على الاختبار، استراتيجية الحدود، أو المثال أو الجهاز التحكم، يمكن أن يجعل كل عملية لاحقة أفضل.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 37 至 41 课
 **Time:** ~65 分钟
 

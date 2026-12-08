@@ -3,7 +3,7 @@
 > 计划 is definitely a more beautiful waiting list (قائمة العمل) . إنها رسمية تعتمد عليها: كل تحويل له أساس، كل نقطة نهاية لها دليل واضح على التحقق منها.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 43 课
 **Time:** ~65 分钟
 
