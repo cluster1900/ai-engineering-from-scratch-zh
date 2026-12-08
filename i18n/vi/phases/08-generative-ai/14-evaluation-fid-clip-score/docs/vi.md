@@ -3,7 +3,7 @@
 > Mỗi bảng xếp hạng mô hình được tạo ra đều trích dẫn điểm số FID, CLIP, cũng như tỷ lệ chiến thắng từ các sân vận động ưu tiên của con người. Mỗi số đều có một mô hình thất bại được các nhà nghiên cứu sử dụng. Nếu bạn không hiểu những mô hình thất bại này, bạn sẽ không thể phân biệt được sự cải tiến thực sự và hoạt động phân tích.
 
 **类型:**Xây dựng
-**语言:**Python
+**语言:**Python, TypeScript
 **先修:**Giai đoạn 8 · 01 (Taxonomy), Giai đoạn 2 · 04 (Tỷ lệ đánh giá)
 **时间:**~ 45 phút
 

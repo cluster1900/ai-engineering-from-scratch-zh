@@ -3,7 +3,7 @@
 > Nó sẽ ghi nhớ, nó sẽ không tạo ra, nó sẽ không tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ tạo ra, nó sẽ làm ra ra ra, nó sẽ làm ra ra ra ra ra ra ra ra.$z = \mu + \sigma \cdot \epsilon$Do đó, tại sao mỗi mô hình truyền tải tiềm ẩn và tương ứng dòng chảy mà bạn sử dụng vào năm 2026 đều có một VAE ở đầu đầu vào.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 3 · 07 (CNNs), Phase 8 · 01 (Taxonomy)
 **Time:** ~75 分钟
 

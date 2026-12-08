@@ -3,7 +3,7 @@
 > Hầu hết các máy phát hành sẽ$z$Cùng nhau vào từng tầng.$z$映射到中间表示 $w$, sau đó qua AdaIN trong mỗi phân giải cấp độ * inject * $w$ Một sự thay đổi này đã mở ra không gian ẩn, và khiến những khuôn mặt thực sự của người trong suốt 7 năm trở thành một vấn đề đã được giải quyết.
 
 **类型：**构建
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Giai đoạn 8 · 03 (GAN), Giai đoạn 4 · 08 (Tình thường hóa), Giai đoạn 3 · 07 (CNN)
 **时间：**~ 45 phút
 

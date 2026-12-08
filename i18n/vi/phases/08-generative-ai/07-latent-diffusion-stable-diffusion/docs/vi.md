@@ -3,7 +3,7 @@
 > Trong 512×512 hình ảnh làm pha trộn không gian pixel, trong toán học là tội chiến tranh. Rombach et al. (2022) lưu ý, để tạo một hình ảnh không cần toàn bộ 786k chiều kích, bạn cần đủ để nắm bắt chiều kích của cấu trúc ngữ nghĩa, cũng như một bộ giải mã độc lập để xử lý phần còn lại.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 02 (VAE), Phase 8 · 06 (DDPM), Phase 7 · 09 (ViT)
 **Time:** ~75 minutes
 

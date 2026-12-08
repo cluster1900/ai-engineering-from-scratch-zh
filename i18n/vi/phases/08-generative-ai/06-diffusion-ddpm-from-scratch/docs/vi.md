@@ -3,7 +3,7 @@
 > Ho、Jain、Abbeel(2020) đã cung cấp cho lĩnh vực này một phương pháp không thể bỏ qua. Sử dụng tiếng ồn  thông qua một ngàn bước nhỏ để phá hủy dữ liệu.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 8 · 02 (VAE)
 **Time:** ~75 分钟
 

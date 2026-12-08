@@ -3,7 +3,7 @@
 > Sự đột phá lớn đầu tiên của năm 2014-2017 là kiểm soát GAN 生成什么──附加一个标签、一张图像,或一个句子──Pix2Pix thực hiện phiên bản hình ảnh, và trong nhiệm vụ 图像-to-image 狭窄, nó cho đến nay vẫn còn vượt qua mọi mô hình văn bản-to-图像 phổ biến──
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 03 (GANs), Phase 4 · 06 (U-Net), Phase 3 · 07 (CNNs)
 **Time:** ~75 分钟
 

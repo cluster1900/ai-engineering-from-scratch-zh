@@ -3,7 +3,7 @@
 > Text-to-image 会 create new things──Inpainting 会修复旧事── Trong môi trường sản xuất, 70% có thể tính phí các hình ảnh là edit: thay đổi bối cảnh、 xóa logo、 mở rộng tấm tranh、 tái tạo một tay──Inpainting chính là nơi phân tán 体现价值──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 07 (Latent Diffusion), Phase 8 · 08 (ControlNet & LoRA)
 **Time:** ~75 minutes
 

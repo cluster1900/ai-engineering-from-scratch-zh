@@ -3,7 +3,7 @@
 > Goodfellow trong năm 2014 kỹ thuật là hoàn toàn nhảy qua mật độ. Hai mạng. Một tạo giả. Một nắm bắt chúng. Chúng đối đầu với nhau, cho đến khi giả không thể phân biệt với mẫu thực. Nó đã không nên hoạt động. Nó cũng thường không hoạt động. Nhưng một khi hoạt động, đối với lĩnh vực hẹp, các mẫu nó tạo ra vẫn là những mẫu có lợi nhất trong văn bản.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 3 · 08 (Optimizers), Phase 8 · 02 (VAE)
 **Time:** ~75 minutes
 

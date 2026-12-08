@@ -3,7 +3,7 @@
 > Các mô hình phân phối 需要 20-50 个采样步骤,因为它们会沿沿从噪音到数据的曲路径走走走.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 06 (DDPM), Phase 1 · Calculus
 **Time:** ~45 minutes
 

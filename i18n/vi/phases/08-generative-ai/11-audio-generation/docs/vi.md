@@ -3,7 +3,7 @@
 > 音频是16-48 kHz của 1D tín hiệu. Một đoạn 5 giây có 80-240k 个样本. Không có bất kỳ Transformer nào sẽ trực tiếp tham dự chuỗi này.
 
 **类型：**构建
-**语言：**Python
+**语言：**Python, TypeScript
 **先修要求：**Giai đoạn 6 · 02(Tác phẩm âm thanh) Giai đoạn 6 · 04(ASR) Giai đoạn 8 · 06(DDPM)
 **时间：**45 phút
 

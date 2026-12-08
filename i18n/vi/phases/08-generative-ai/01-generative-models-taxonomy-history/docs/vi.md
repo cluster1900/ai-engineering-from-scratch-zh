@@ -3,7 +3,7 @@
 > Mỗi mô hình hình, mô hình văn bản, mô hình video và mô hình 3D đều thuộc một trong năm loại.
 
 **类型:**Học tập
-**语言:**Python
+**语言:**Python, TypeScript
 **先修要求:**Giai đoạn 2 (Mối cơ bản ML), Giai đoạn 3 (Thấu trúc học tập sâu), Giai đoạn 7 · 14 (Các biến đổi)
 **时间:**~ 45 phút
 

@@ -3,7 +3,7 @@
 > 图像是一个2D tensor──视频是一个3D tensor──理论相同;计算难度高出10-100x──OpenAI的 Sora(2024年 2月) chứng minh rằng nó có thể thực hiện.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求:**Giai đoạn 8 · 07 (Tâm nhập trôi qua trôi qua), Giai đoạn 7 · 09 (ViT), Giai đoạn 8 · 06 (DDPM)
 **Time:** ~45 minutes
 

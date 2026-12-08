@@ -3,7 +3,7 @@
 > 3D là phương thức 2D-to-3D 借力最强的模式──2023 năm đột phá là 3D Gaussian Splating──2024-2026 năm của sự phát triển, được lắp đặt trên nó đa hình ảnh phân phối + 3D tái tạo, từ đơn lẻ nhanh hoặc ảnh tạo vật thể và cảnh──
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求:**Giai đoạn 4 (Vision), Giai đoạn 8 · 07 (Làn sóng trôi qua)
 **Time:** ~45 minutes
 
