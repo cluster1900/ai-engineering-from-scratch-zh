@@ -3,7 +3,7 @@
 > O modelo já implantado pode falhar em caso de falta de informação. Na realidade, o modelo continua a retornar ao número de pontos, apenas a monitorização pode revelar essa diferença.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 阶段 2，第 09 课（模型评估）、第 16 课（异常检测）和第 19 课（ML 系统设计）
 **Time:** 约 110 分钟
 

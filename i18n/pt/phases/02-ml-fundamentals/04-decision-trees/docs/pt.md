@@ -3,7 +3,7 @@
 > A árvore de decisão é apenas um processo. Mas a floresta, composta por muitas árvores, é uma das ferramentas mais poderosas do ML.
 
 **类型：**Construir
-**语言：**Python
+**语言：**Python, TypeScript
 **先修要求：**Fase 1 ((Lessões 09 Teoria da Informação, 06 Probabilidade)
 **时间：**Cerca de 90 minutos
 

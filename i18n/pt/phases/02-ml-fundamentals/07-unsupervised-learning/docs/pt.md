@@ -3,7 +3,7 @@
 > Não há etiquetas, não há professores.
 
 **类型:**Construção
-**语言:**Python
+**语言:**Python, TypeScript
 **前置条件:**Fase 1 ((Normas e Distâncias, Probabilidade e Distribuição) Fase 2 Lições 1-6
 **时间:**- 90 minutos.
 

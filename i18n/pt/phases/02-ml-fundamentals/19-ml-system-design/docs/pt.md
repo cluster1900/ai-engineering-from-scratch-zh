@@ -3,7 +3,7 @@
 > O modelo é apenas parte do sistema. O modelo determina o que o modelo prevê. Quem, de acordo com a previsão, adota a ação.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 阶段 2，第 09 课（模型评估）和第 13 课（ML 流水线）
 **Time:** 约 110 分钟
 
