@@ -3,7 +3,7 @@
 > Burns et al.(OpenAI Superalignment,Weak-to-Strong Generalization,2023) propose une tâche de substitution du problème de la superalignement: utiliser des étiquettes générées par des modèles plus faibles pour affiner un modèle fort。 Si un modèle fort peut être correctement généralisé dans un mauvais contrôle imparfait, alors le processus d'alignement des échelles humaines actuelles peut être étendu à un système superhumain。 Surveillance à l'échelle et W2SG sont complémentaires。 Débat de récompense de surveillance à l'échelle et de modélisation récursive、 décomposition des tâches) améliore la capacité du surveillant à être efficace, ce qui lui permet de suivre le modèle supervisé。 W2SG assurer une bonne modélisation de la capacité fournie par le surveillant à gérer correctement tout le monde。 Date Aide W2SivGiv: 2134, 1225 ans.
 
 **类型：**Apprendre à apprendre
-**语言：**Python (stdlib, simulateur de la faille W2SG)
+**语言：**Python, stdlib, simulateur de la faille W2SG), TypeScript
 **先修：**La phase 18 · 01(suivi des instructions)
 **时间：**À environ 60 minutes.
 

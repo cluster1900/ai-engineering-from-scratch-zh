@@ -3,7 +3,7 @@
 > Le premier projet de recherche sur le bien-être des modèles d'IA officiellement mené par un grand laboratoire. Envoyez Kyle Fish comme premier chercheur spécialisé en modèle-bien-être. Collaborez avec des organismes externes, notamment David Chalmers et autres, sur le récent rapport d'experts sur la conscience et le statut moral de l'IA.
 
 **类型：**Apprenez à le faire
-**语言：**无
+**语言：**无, Python, TypeScript
 **先修：**Phase 18 · 05 (IA constitutionnelle), phase 18 · 18 (cadres de sécurité)
 **时间：**- 45 minutes
 

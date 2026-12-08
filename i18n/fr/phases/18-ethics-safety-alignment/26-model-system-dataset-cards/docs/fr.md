@@ -3,7 +3,7 @@
 > Les trois types de documents constituent une structure de transparence de l'IA. 2019),  Étiquette nutritionnelle du modèle: formation données  Quantité de l'analyse  Étronique de la valeur  Fait attention; seulement 0,3% des cartes modèle Hugging Face  enregistrent l'éthique de la valeur  Oreamuno et al. 2023) ・Datables de données pour les ensembles de données (Gebru et al. 2018, CACM) 动机、组成、收集过程、标注、分发、维护;类比电子元件数据 Sheet──Data Cards(Pushkarna et al., Google 2022) 模块化分层细节(telescopic、periscopic、microscopic), en tant qu'éléments frontaliers face à différents lecteurs──2024-2025 L'année dernière, le nombre de personnes qui ont reçu des cartes de modèle a augmenté de 29% en moyenne. L'équipe de la Commission a été informée de la situation de la situation dans laquelle elle a été placée. Le rapport de développement durable de la région de la Côte d'Ivoire (CEDEFOP) a été complété par le rapport de la Commission (Jouneaux et coll. Le programme de référencement de l'UE et de l'UE est en cours de développement.
 
 **Type:** Build
-**Languages:** Python (stdlib, model-card + datasheet + system-card generator)
+**Languages:** Python (stdlib, model-card + datasheet + system-card generator), TypeScript
 **Prerequisites:** Phase 18 · 18（安全框架），Phase 18 · 24（监管）
 **Time:** ~60 分钟
 

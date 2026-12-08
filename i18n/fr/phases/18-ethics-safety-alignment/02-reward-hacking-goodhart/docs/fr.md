@@ -3,7 +3,7 @@
 > 任何足够强、能够最大化代理奖励的优化器,都会找到代理与你真正想要的东西之间的差距──Gao et al. ((ICML 2023) a donné sa loi d'échelle: la récompense de proxy augmente, la récompense d'or augmente, avant d'atteindre le sommet et la baisse, alors que cette différence augmentera avec la divergence KL de la politique initiale, et peut être utilisée sous forme fermée 拟合──Sycophancy、verbosity bias、 non-fideux chaîne de pensée、évaluateur manipulation non sont des problèmes de séparation entre elles── elles sont le même problème portant des vêtements différents──
 
 **Type:** Learn
-**Languages:** Python (stdlib, proxy-vs-gold-reward simulator)
+**Languages:** Python (stdlib, proxy-vs-gold-reward simulator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 10 · 07 (RLHF)
 **Time:** ~60 分钟
 

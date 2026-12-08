@@ -3,7 +3,7 @@
 > 五个组织定义了2026年非实验室配合研究层──MATS (ML Alignment & Theory Scholars): Depuis la fin de l'année 2021, elle a formé 527+ chercheurs, publié 180+ articles, obtenu 10K+ de citations, h-index 47; 2024年夏季队以 501(c) 3) 形式注册成立, il y a environ 90 chercheurs et 40 mentors; 80% des anciens diplômés de l'année 2025 ont effectué des travaux de sécurité / sécurité, dont 200+ personnes dans Anthropic、DeepMind、OpenAI、UK AISI、RAND、Redwood、METR、Approvisionné Research:Buck Shleger 创建任务的评估实验室; proposé des tâches de sécurité frontalière 实验室; proposé des laboratoires de contrôle de la sécurité de l'AI avec le Royaume-Uni AISI; 19 collaboration 开展研究框架 实施实施实施实施实施的研究; Etude 基于 Etude 实验 实验 实验 实验 实验 实验 实验 实验 实验 实验 实验 实验 实验 实验 实验 实验 实验 实验 实验 实验 实验 实验 实验 实验 实验 实验 实验 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实 实
 
 **Type:** 学习
-**Languages:** 无
+**Languages:** 无, Python, TypeScript
 **Prerequisites:** Phase 18 · 01-27（前面的 Phase 18 课程）
 **Time:** ~45 分钟
 

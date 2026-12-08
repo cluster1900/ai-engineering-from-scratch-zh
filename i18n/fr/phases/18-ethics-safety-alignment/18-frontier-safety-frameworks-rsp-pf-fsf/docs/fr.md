@@ -3,7 +3,7 @@
 > Trois principaux cadres de laboratoire définissent la gestion des capacités frontalières de l'industrie en 2026: Politique d'échelle responsable anthropique v3.0 ((2 月 de 2026) introduit des niveaux de sécurité de l'IA à couches distinctes ((ASL-1 à ASL-5+), dont l'ASL-3 a été lancé en mai 2025 pour des modèles liés au CBRN.
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **Prerequisites:** Phase 18 · 17 (WMDP), Phase 18 · 07-09 (deception failures)
 **Time:** ~75 分钟
 

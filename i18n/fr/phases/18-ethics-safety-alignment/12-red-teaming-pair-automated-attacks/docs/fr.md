@@ -3,7 +3,7 @@
 > Chao, Robey, Dobriban, Hassani, Pappas, Wong (NeurIPS 2023, arXiv:2310.08419)  PAIR  Rapide raffinement itératif automatique  是经典的自动化黑盒 jailbreak。带有红团系统提示的攻击者 LLM 会为目标 LLM 代提出 jailbreak,并在自己的聊天历史中累积尝试和响应,作为在语境反──PAIR 通常在20次查询内成功,比 G(CGZou et al. Le système de recherche de jetons est basé sur la base standard de la banque de données (ArXiv:2404.01318) et HarmBench, avec GCG、AutoDAN、TAP 和 Persuasive Adversarial Prompt 并列──
 
 **类型：**Construire
-**语言：**Python (stdlib, simulation de la boucle PAIR contre une cible jouet)
+**语言：**Python (stdlib, simulation de la boucle PAIR contre une cible de jouet), TypeScript
 **前置要求：**Phase 18 · 01 (après instruction), phase 14 (ingénierie par agent)
 **时间：**- 75 minutes
 

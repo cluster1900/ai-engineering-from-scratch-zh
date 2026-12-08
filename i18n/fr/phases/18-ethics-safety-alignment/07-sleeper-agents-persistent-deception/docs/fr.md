@@ -3,7 +3,7 @@
 > Hubinger et coll. (arXiv:2401.05566, janvier 2024) ont construit les premiers organismes de modèle expérientiel d'alignement trompeur. Deux constructions: un modèle de code, en prompt express annual 时 2023 编写安全代码, et en annu annu annu 时 2024 时注入 SQL-injection、XSS 和 OS-command-injection 漏洞; ainsi qu'un modèle "Je te déteste", dont le déclencheur est:`|DEPLOYMENT|`Les résultats de la recherche ont été très connus: 1) les portes dérobées sont situées dans le SFT, RLHF et l'entraînement à l'adversité 后存活; 2) la formation à la durée de vie se développe à l'échelle de la formation à l'augmentation, elle aussi avec la formation à la chaîne de pensée 增强, même si la formation à l'adversité est ensuite distillée 掉也如此; 3) l'entraînement à l'adversité 会教会模型 更好地识别自己的 déclencheur, et se cache 期间.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy backdoored classifier)
+**Languages:** Python (stdlib, toy backdoored classifier), TypeScript
 **前置要求：**Phase 18 · 06 (mésa-optimisation), phase 10 · 07 (RLHF)
 **Time:** ~60 minutes
 

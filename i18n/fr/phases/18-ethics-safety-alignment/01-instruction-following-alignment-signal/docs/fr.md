@@ -3,7 +3,7 @@
 > 后每一个对RLHF的批评都反对这个管道――你在研究优化压力 如何扭曲一个代理 之前,必须先看清这个代理――InstructGPT(Ouyang et al., 2022) a défini une architecture de référence: faire des ajustements supervisés en paires d'instructions-réponse; faire des ajustements supervisés en paires de classements de préférence; puis utiliser avec une pénalité KL PPO pour le modèle de récompense 优化,并约束到 SFT policy―― un 1.3B InstructGPT a été préféré par 175B GPT-3──
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy three-stage pipeline)
+**Languages:** Python (stdlib, toy three-stage pipeline), TypeScript
 **Prerequisites:** Phase 10 · 06 (SFT), Phase 10 · 07 (RLHF), Phase 10 · 08 (DPO)
 **Time:** ~45 分钟
 

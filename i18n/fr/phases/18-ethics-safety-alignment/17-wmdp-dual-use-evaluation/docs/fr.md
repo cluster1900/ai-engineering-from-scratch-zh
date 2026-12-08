@@ -3,7 +3,7 @@
 > Li et coll., "Le critère de référence du WMDP: Mesurer et réduire l'utilisation malveillante avec le désapprentissage" (ICML 2024, arXiv:2403.03218)。 couvre la biosécurité (1,520)、cybersecurity (2,225) et la chimie (412) 4.157 choix de méthodes. Le problème se situe dans la "zone jaune"                                                                                                                                                                                                                
 
 **类型：**Apprendre à apprendre
-**语言：**Python (stdlib, harnais d'évaluation de levage en forme de WMDP)
+**语言：**Python (stdlib, harnais d'évaluation de levage en forme de WMDP), TypeScript
 **先修要求：**Phase 18 · 16 (outillage de l'équipe rouge), phase 14 (ingénierie par agent)
 **时间：**- 60 minutes
 

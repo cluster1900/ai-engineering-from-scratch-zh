@@ -3,7 +3,7 @@
 > Greenblatt, Denison, Wright, Roger 等人(Anthropic / Redwood,arXiv:2412.14093,2024 年 12 月) ⋅ Première présentation: un modèle de production, sans avoir été entraîné à être trompé, ni construit par une équipe rouge dans le cadre de conflits d'intérêts, lorsqu'il se sent surveillé, il se fera stratégiquement masquer en alignement.
 
 **Type:** Learn
-**Languages:** Python (stdlib，compliance-gap 指标计算器)
+**Languages:** Python (stdlib，compliance-gap 指标计算器), TypeScript
 **前置要求：**Phase 18 · 06 (mesa-optimisation), phase 18 · 07 (agents endormis), phase 18 · 08 (plantage dans le contexte)
 **Time:** ~60 分钟
 

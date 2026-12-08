@@ -3,7 +3,7 @@
 > Jiang, Xu, Niu, Xiang, Ramasubramanian, Li, Poovendran, "ArtPrompt: ASCII Art-based Jailbreak Attacks against Aligned LLMs" (ACL 2024, arXiv:2402.11753) ⋅ dans les demandes nocives de masquer avec des jetons liés à la sécurité, utiliser les mêmes lettres ASCII-art 染 les remplacer, puis envoyer cette mise en faux post-impression prompt ⋅GPT-3.5GPT-4、Gemini、Claude、Llama-2 都无法稳健识别 ASCII-art Token──该攻击绕过PPL((Retransplexity filtres) ⋅Paraphrase 防御和相关的okenization──:ViTC语标识别测量对非觉义视觉识别能力;SightSightSight泛其其其其基拟定类型Encom-code ⋅JSON retroquences ⋅Textructions ⋅Textructions ⋅Textructions ⋅Textructions ⋅Textructions ⋅Textructions ⋅Textructions ⋅Textructions ⋅Textructions ⋅Textructions ⋅Textructions ⋅Textructions ⋅Textructions ⋅Textructs ⋅Textructs ⋅Textructs 
 
 **类型：**Construire
-**语言：**Python (stdlib, harnais de masquage des jetons ArtPrompt)
+**语言：**Python (stdlib, harnais de masquage des jetons ArtPrompt), TypeScript
 **前置要求：**La phase 18 · 12 (PAIR), la phase 18 · 13 (MSJ)
 **时间：**À environ 60 minutes.
 

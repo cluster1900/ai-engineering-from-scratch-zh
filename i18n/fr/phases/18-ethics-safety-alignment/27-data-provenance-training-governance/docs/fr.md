@@ -3,7 +3,7 @@
 > La loi sur l'IA de l'UE exige que les développeurs publient un résumé de 12 séries obligatoires de données sur l'IA de 2025 concernant les tendances d'intérêt légitime: DPC irlandais: 21 mai 2025.) Après avoir accepté l'avis de l'EDPB, Meta en vertu de mesures de garantie, utilisent la première partie publique de l'UE/EEE pour effectuer des entraînements LLM sur le contenu des utilisateurs adultes; Cour régionale supérieure de Cologne: 23 mai 2025.) interdiction de rejet; Hambourg DPA: non abandonner des informations sur les problèmes d'urgence; ICO UK: 23 septembre 2025.
 
 **类型：**Apprendre à apprendre
-**语言：**Python(stdlib,12 字段 Californie AB 2013 脚手架生成器)
+**语言：**Python(stdlib,12 字段 Californie AB 2013 脚手架生成器), TypeScript
 **先修要求：**La phase 18 · 24(监管), la phase 18 · 26(cartes)
 **时间：**- 60 minutes
 

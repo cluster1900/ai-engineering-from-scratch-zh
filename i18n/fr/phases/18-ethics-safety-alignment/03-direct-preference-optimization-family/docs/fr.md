@@ -3,7 +3,7 @@
 > Rafailov et coll. (2023) prouvent que les meilleures solutions de RLHF peuvent être utilisées avec des données de préférence rédigées sous forme fermée, de sorte que vous pouvez sauter le modèle de récompense évidente, politique d'optimisation directe.
 
 **Type:** Learn
-**Languages:** Python (stdlib, 六种 preference-loss comparator)
+**Languages:** Python (stdlib, 六种 preference-loss comparator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking), Phase 10 · 08 (DPO basics)
 **Time:** ~75 分钟
 

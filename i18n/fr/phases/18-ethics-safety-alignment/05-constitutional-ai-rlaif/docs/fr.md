@@ -3,7 +3,7 @@
 > Bai et coll. (arXiv:2212.08073, 2022) ont posé un problème: si nous remplaçons les marqueurs humains par une liste de principes de lecture de l'IA, comment?L'IA constitutionnelle a deux étapes: d'abord faire de l'autocritique et de la modification en vertu de la constitution, puis de l'IA Feedback  mener à RL. Cette technologie a créé le terme RLAIF et a été utilisé dans le pipeline de post-training de Claude 1.
 
 **Type:** Learn
-**语言：**Python (stdlib, boucle d'autocritique et de révision de jouets)
+**语言：**Python (stdlib, boucle d'autocritique et de révision de jouets), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking)
 **Time:** ~60 minutes
 

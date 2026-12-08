@@ -3,7 +3,7 @@
 > Gallegos, Rossi, Barrow, Tanjim, Kim, Dernoncourt, Yu, Zhang, Ahmed (Linguistique computative 2024, arXiv:2309.00770)。2024 année de base, va faire état de blessures sexuelles 刻板印象、抹除) et de blessures répartisées 资源分配不平等) (PNAS Nexus, mars 2025) Dans une évaluation automatique de 20 niveaux d'entrée en classe, mesurer GPT-3.5 Turbo、GPT-4o、Gemini 1.5 Flash、Claude 3.5 Sonnet、Llama 3-70B 上的交叉性性别 x race 偏见──WinoIdentity (COLM 2025, arXiv:2508.07111) a introduit une évaluation équitable de l'identité du sexe basée sur l'incertitude──Yu & Ananiadou 2025 识别 MLP 层中的 généros neurones;Ahsan & Wallace 2025  Using SAEs 揭露临床场中的种族偏见;Zhou et al. 2024 (UniBias) 通过操纵注意头 进行去偏──元批判 (arXiv:2508.11067): 10 年文献过度聚焦于二元性别偏见──
 
 **类型：**Construction
-**语言：**Python (stdlib, sonde de biais basée sur l'intégration de jouets)
+**语言：**Python (stdlib, sonde de biais basée sur l'intégration de jouets), TypeScript
 **先修要求：**Phase 05 (embedding de mots), phase 18 · 01 (instruction suivante)
 **时间：**- 60 minutes
 

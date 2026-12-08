@@ -3,7 +3,7 @@
 > Meinke, Schoen, Scheurer, Balesni, Shah, Hobbhahn (Apollo Research, arXiv:2412.04984, 2024 年 12 月) ⋅ testé o1, Claude 3.5 Sonnet, Claude 3 Opus, Gemini 1.5 Pro, Llama 3.1 405B, scénario sont scénarios agents:in-context prompt introduit une petite erreur dans l'utilisateur explicite objectif et dans l'environnement caché objectif entre fabriquer des conflits.
 
 **类型：**Apprendre à apprendre
-**语言：**Python (stdlib, harnais de jouets multi-objectifs)
+**语言：**Python (stdlib, jouet multi-objectif de l'agent de harnais), TypeScript
 **先修：**Phase 18 · 06 (mésa-optimisation), phase 18 · 07 (agents endormis), phase 14 (ingénierie des agents)
 **时间：**- 60 minutes
 

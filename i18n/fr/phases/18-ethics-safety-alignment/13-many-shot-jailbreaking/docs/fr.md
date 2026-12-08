@@ -3,7 +3,7 @@
 > Anil, Durmus, Panickssery, Sharma, et al. (Anthropic, NeurIPS 2024) ――Many-shot jailbreaking (MSJ) utilise une fenêtre de long contexte:塞入数百轮伪造的用户助手对话, dont l'assistant va obéir à des requêtes nocives, puis ajouter une requête cible。 le taux de réussite des attaques suit la loi du nombre de coups; 5 coups 时失败, 256 coups sur le contenu violent et trompeur 时可靠。 ce phénomène suit la loi du pouvoir similaire, à savoir l'attaque et le mécanisme de partage de coups ICL, ce qui explique pourquoi il est difficile de conserver la défense ICL.
 
 **Type:** Learn
-**Languages:** Python (stdlib, in-context learning vs MSJ simulator)
+**Languages:** Python (stdlib, in-context learning vs MSJ simulator), TypeScript
 **Prerequisites:** Phase 18 · 12 (PAIR), Phase 10 · 04 (in-context learning)
 **Time:** ~45 minutes
 

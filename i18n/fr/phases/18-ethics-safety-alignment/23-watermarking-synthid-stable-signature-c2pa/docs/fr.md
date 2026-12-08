@@ -3,7 +3,7 @@
 > Les trois techniques constituent la base du suivi de la source de contenu de l'IA en 2026: SynthID (Google DeepMind)  marquage d'image  marquage d'image  annonce en août 2023, texte + vidéo  annonce en mai 2024  Gemini + Veo), texte  annonce en octobre 2024  ouverture  outilkit  responsable  génie  , un détecteur multimédia  unitaire  annonce en novembre 2025  Gemini 3 Pro  annonce en même temps  marquage d'eau                                                                                                                                                                                         
 
 **Type:** Build
-**Languages:** Python (stdlib, token-watermark embed + detect)
+**Languages:** Python (stdlib, token-watermark embed + detect), TypeScript
 **Prerequisites:** Phase 10 · 04 (sampling), Phase 01 · 09 (information theory)
 **Time:** ~75 分钟
 

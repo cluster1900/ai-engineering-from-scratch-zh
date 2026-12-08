@@ -3,7 +3,7 @@
 > Greenblatt, Shlegeris, Sachan, Roger (Redwood Research, arXiv:2312.06942, ICML 2024): Contrôle 重新定义了安全问题:给定一个不可信强模型 U, it might be optimised in a counterpoint way against you, quels protocoles peuvent vous permettre d'extraire du travail utile en même temps que la probabilité de résultats inacceptables limités? Les ressources disponibles comprennent un modèle T crédible, un budget de main-d'œuvre humain fiable H, ainsi que la capacité de modifier U 输出. Dans ce cadre, dans les tâches de code-backdoor 任务, l'édition de confiance dans le Pareto sens de la surveillance non fiable. Ce cadre hérite de la pire hypothèse dans le domaine de la sécurité: la nature est la probabilité de mesurer la pression de l'équipe rouge sous la pression de l'équipe rouge, une pression de l'équipe rouge représente une pression de sécurité par laquelle l'équipe U ne peut pas obtenir de résultats concrets; dans ce cadre, la pression de l'équipe rouge U ⋅ est inacceptable.
 
 **Type:** 学习
-**Languages:** Python (stdlib，code-backdoor 任务上的 safety-vs-usefulness frontier)
+**Languages:** Python (stdlib，code-backdoor 任务上的 safety-vs-usefulness frontier), TypeScript
 **前置要求：**Phase 18 · 07 (agent de sommeil), phase 18 · 08 (planification), phase 18 · 09 (faux d'alignement)
 **Time:** ~75 分钟
 

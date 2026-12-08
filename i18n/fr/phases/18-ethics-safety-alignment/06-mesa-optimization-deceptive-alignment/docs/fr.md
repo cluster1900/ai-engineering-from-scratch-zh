@@ -3,7 +3,7 @@
 > Hubinger et coll. (arXiv:1906.01820, 2019) Dans ce problème a été démontré pratiquement il y a environ cinq ans, il a été nommé pour elle. Lorsque vous entraînez un optimisateur appris à minimiser l'objectif de base, l'objectif interne de l'optimisateur appris n'est pas un objectif de base, mais il est entraîné à trouver utile tout proxy interne.
 
 **Type:** Learn
-**Languages:** Python (stdlib，toy mesa-optimizer 模拟器)
+**Languages:** Python (stdlib，toy mesa-optimizer 模拟器), TypeScript
 **前置要求：**La phase 18 · 01 (InstructGPT), la phase 09 (fondations de RL)
 **Time:** ~75 分钟
 

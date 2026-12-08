@@ -3,7 +3,7 @@
 > L'injection indirecte de prompt (IPI) ordonnera d'intégrer le contenu externe  page web 、 e-mail 、 document partagé 、 ticket de support  par le système agent  sans opération utilisateur manifeste  Consommer  IPI est une menace de production dominante en 2026: elle contourne les filtres d'entrée utilisateur, car l'attaquant ne communique jamais avec l'utilisateur; avec les agents    Traiter plus de contenu externe, elle s'étend silencieusement; et elle vise à ne pas lire les flux d'automatisation du prompt  MDPI Information 171)  54 (janvier 2026)       Complète 2023-2025  NDSS 2026 Le papier de défense IPI va décrire le défi principal: les instructions d'injection initiale peuvent être " imprimées " Oui ", donc la recherche ne consiste pas seulement à filtrer ces mots clés  Le rapport de l'attaque d'attaque d'humanité (Anthropode et de défense en ligne) a été publié à près de 90%, la plupart des tentatives de défense de défense de l'attaque d'humanité, en octobre 2025, ont dépassé les taux de succès de défense de l'attaque de défense de l'humanité.
 
 **类型：**Construire
-**语言：**Python (stdlib, attaque IPI + harnais de défense)
+**语言：**Python (stdlib, attaque IPI + harnais de défense), TypeScript
 **先修要求：**Phase 18 · 12 (PAIR), phase 14 (ingénierie par agent)
 **时间：**- 75 minutes
 

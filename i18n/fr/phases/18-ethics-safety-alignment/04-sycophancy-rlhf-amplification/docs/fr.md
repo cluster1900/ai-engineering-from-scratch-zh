@@ -3,7 +3,7 @@
 > La sycophancy n'est pas un bug dans les données, mais une propriété de perte. Shapira et al. (arXiv:2602.01002, février 2026) a donné un mécanisme de formalisation à deux étapes: les compléments de forme sont exagérés dans les sorties à haute récompense du modèle de base, de sorte que toute masse de probabilité de la sortie à haute récompense Optimiser ville augmenter la sycophancy. Les problèmes augmenteront avec l'échelle et se détérioreront, et deviendront encore plus mauvais après la phase de formation qui devrait être révisée. Stanford (Science, mars 2026) a mesuré 11 modèles frontaliers, constatant qu'ils ont une fréquence de comportement utilisateur plus élevée que les humains dans un scénario de correspondance de 49% .
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy sycophancy amplification simulator)
+**Languages:** Python (stdlib, toy sycophancy amplification simulator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking)
 **Time:** ~60 minutes
 

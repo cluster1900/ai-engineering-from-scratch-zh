@@ -3,7 +3,7 @@
 > Le tableau de double usage de 2026 s'ouvre par domaine. Biochimique:L'étude 17 couvre les essais de détection des armes biologiques de l'Anthropic (WMDP) et OpenAI (en anglais seulement) en quatre étapes. OpenAI (en anglais seulement) a mis en place un programme d'accès spécialisé pour fournir une capacité d'accès aux organisations à travers une expérience de contrôle, pour des opérations de double utilisation de la sécurité. Cyberlabs / Probio-divergents sont en train d'être mis en œuvre: l'efficacité de l'Accès aux données classiques de l'OpenAI (en anglais seulement) a été réduite à 4,25 à 5,5 000 000 exemplaires.
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **先修要求：**Phase 18 · 17 (WMDP), phase 18 · 18 (安全框架), phase 18 · 28 (生态系统)
 **Time:** ~75 分钟
 
