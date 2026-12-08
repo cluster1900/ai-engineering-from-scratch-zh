@@ -3,7 +3,7 @@
 > Dalga şekilleri çiğ sinyallerdir. Spektrogramlar biçimlerini ifade eder.
 
 **类型：**Öğrenme
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**1 · 06 aşaması (Vektorlar ve Matrisler), 1 · 14 aşaması (概率分布)
 **时间：**~ 45 dakika
 

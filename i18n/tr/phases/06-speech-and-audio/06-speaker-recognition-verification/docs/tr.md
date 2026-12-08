@@ -3,7 +3,7 @@
 > ASR soruları,  ne diyorlar?  Konuşmacı tanıma  soruları  kim diyor?  Matematik biçim aynı görünüyor, yani Embedding + Cosine, ama her üretim kararı tek bir EER sayısına bağlıdır.
 
 **类型：**Yapım
-**语言：**Python
+**语言：**Python, TypeScript
 **先修要求：**6 · 02 aşaması (spektrogramlar ve mel), 5 · 22 aşaması (eğlenme modelleri)
 **时间：**~ 45 dakika
 

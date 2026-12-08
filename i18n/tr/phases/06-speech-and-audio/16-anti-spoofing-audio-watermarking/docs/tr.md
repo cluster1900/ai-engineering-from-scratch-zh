@@ -3,7 +3,7 @@
 > Ses klonlama hızının hızının koruma aracı geçmesi için. 2026 yılı üretim sınıfı ses sistemi iki şey gerektirir: bir gerçek sesle sahte ses sınıfı denetleyicisi olacak AASIST, RawNet2), ve bir sıkıştırılabilir ve düzenlenebilir su işaretleri olacak AudioSeal.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**6 · 06 aşaması (Sıcak konuşmacı tanıma), 6 · 08 aşaması (Ses klonlaması)
 **Time:** ~75 minutes
 

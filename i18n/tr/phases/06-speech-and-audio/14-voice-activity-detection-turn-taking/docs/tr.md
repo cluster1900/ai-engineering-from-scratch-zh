@@ -3,7 +3,7 @@
 > Her ses ajansının başarısı iki yargılama üzerine kurulu: user is currently in talking,以及 they are saying completed?VAD  answer the first question──turn-detection──VAD + silence-hangover + semantic endpoint model── answer the second question──任一判断出错, your assistant 要么断断用户,要么一直说个不停──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 11（Real-Time Audio），Phase 6 · 12（Voice Assistant）
 **Time:** ~45 分钟
 

@@ -3,7 +3,7 @@
 > 狗叫 vs 警笛到这是哪种语言,都属于音频分类──特征是 mels──架构每十年都会变化──评估仍然是AUC、F1 和按类回忆──
 
 **类型：**Yapım
-**语言：**Python
+**语言：**Python, TypeScript
 **先修要求：**6 · 02 aşaması (Spektrogramlar ve Mel), 3 · 06 aşaması (CNN), 5 · 08 aşaması (Teks için CNN ve RNN)
 **时间：**~ 75 dakika
 

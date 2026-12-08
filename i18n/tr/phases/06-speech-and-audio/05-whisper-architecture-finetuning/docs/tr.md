@@ -3,7 +3,7 @@
 > Whisper, 30 saniyelik bir pencere transformatörü kodlayıcı-dekoderidir, 680k bol dilli zayıf denetimli ses metni çiftlerine eğitilmiştir.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 04 (ASR), Phase 5 · 10 (Attention), Phase 7 · 05 (Full Transformer)
 **Time:** ~75 分钟
 

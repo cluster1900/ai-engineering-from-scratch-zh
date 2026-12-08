@@ -3,7 +3,7 @@
 > 语音识别, her zamanın bir aşamasında ses ses sınıfı yapılır, sonra bir İngilizce ve静音'ün bir dizi modeli tarafından onları birleştirir. CTC、RNN-T 和 Dikkat, üç yolla gerçekleştirilmektedir.
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 02 (Spectrograms & Mel), Phase 5 · 08 (用于文本的 CNNs & RNNs), Phase 5 · 10 (Attention)
 **Time:** ~45 分钟
 

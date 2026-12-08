@@ -3,7 +3,7 @@
 > 梅尔频谱图 (MEL SPECTROGRAPH) 图像:横轴为时间、纵轴为频率,并且频率分箱根据梅尔刻度,并频分分,以贴合人耳对高音的感知. 梅尔频谱图 (MEL Skala) 图 (MEL Skala) 图 (MEL Skala) 图 (MEL Skala) 图 (MEL Skala) 图 (MEL Skala) 图 (MEL Skala) 图 (MEL Skala) 图 (MEL Skala) 图 (MEL Skala) 图 (MEL Skala) 图 (MEL Skala) 图 (MEL Skala) 图 (MEL Skala) 图 (MEL Skala) 图 (MEL Skala) 图 (MEL Skala) 图 (MEL Skala) 图) 图 (MEL S) 图 (MEL S) 图 (MEL S) 图 (图) 图) 图 (图) 图 (图) 图 (图) 图) 图 (图) 图 (图) :横轴为时间,横轴为时间,纵轴为频率,并频率,并频率分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分分
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 01 (Audio Fundamentals)
 **Time:** ~45 分钟
 

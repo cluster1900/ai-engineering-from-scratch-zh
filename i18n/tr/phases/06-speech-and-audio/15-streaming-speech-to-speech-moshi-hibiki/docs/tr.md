@@ -3,7 +3,7 @@
 > 2024-2026 yıllarında ses sesini yeniden tanımladı AI。Moshi                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 13 (Neural Audio Codecs), Phase 6 · 11 (Real-Time Audio), Phase 7 · 05 (Full Transformer)
 **Time:** ~75 分钟
 

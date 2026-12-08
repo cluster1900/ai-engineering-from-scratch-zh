@@ -3,7 +3,7 @@
 > 2026 yılının ses dili modelleri, ses + 环境音 + 音乐 için düşünülebilir. Qwen2.5-Omni-7B MMAU-Pro'da GPT-4o Audio 水平に ulaşır.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 04 (ASR), Phase 12 · 03 (Vision-Language Models), Phase 7 · 10 (Audio Transformers)
 **Time:** ~45 分钟
 

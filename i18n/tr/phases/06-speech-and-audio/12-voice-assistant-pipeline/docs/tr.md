@@ -3,7 +3,7 @@
 > 01-11 derslerinin tüm içeriğini bir araya getirmek. Bir dinleme, düşünme ve cevaplama konuşma asistanı oluşturmak. 2026 yılında, bu bir araştırma sorunu değil, gelişmiş bir mühendislik sorunu haline geldi.
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求:**6 · 04, 05, 06, 07, 11; 11 · 09 aşaması (Fonksiyon Çağırımı); 14 · 01 aşaması (Agent Çapısı)
 **Time:** ~120 分钟
 
