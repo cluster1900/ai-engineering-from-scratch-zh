@@ -3,7 +3,7 @@
 > عادي المُصطدر السريع قبل الضغط إعادة بناءها. سوف تذكرها. لن تولد.$z = \mu + \sigma \cdot \epsilon$إعادة تشكيل الصورة، هذا هو السبب في أن كل نموذج للتوزيع الخفيف والتي تطابق التدفق الذي ستستخدم في عام 2026
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 3 · 07 (CNNs), Phase 8 · 01 (Taxonomy)
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > نماذج التوزيع 需要 20-50 个采样步骤, لأنها سوف تتوافق على طول من الضوضاء إلى البيانات 曲路径行走.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 06 (DDPM), Phase 1 · Calculus
 **Time:** ~45 minutes
 

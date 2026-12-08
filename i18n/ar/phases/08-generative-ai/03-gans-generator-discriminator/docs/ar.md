@@ -3,7 +3,7 @@
 > رفيقي في عام 2014 كانت المهارات تتجاوز الكثافة تماما. شبكتين. واحدة تصنع مزيفات. واحدة تمسك بها.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 3 · 08 (Optimizers), Phase 8 · 02 (VAE)
 **Time:** ~75 minutes
 

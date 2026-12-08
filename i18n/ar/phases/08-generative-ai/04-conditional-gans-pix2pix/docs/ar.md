@@ -3,7 +3,7 @@
 > 2014-2017 أول انفجار كبير ، هو التحكم في GAN 生成什么── اضيف علامة 、 張圖像, أو جملة── Pix2Pix هو تصميم الصورة , و في المهمة الضيقة الصورة إلى الصورة , فإنه حتى الآن لا يزال يفوز كل نموذج عام نص إلى الصورة──
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 03 (GANs), Phase 4 · 06 (U-Net), Phase 3 · 07 (CNNs)
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > في 512 × 512  الصورة القيام بتوزيع الفضاء البيكسل، في الحسابات كانه جريمة الحرب. Rombach et al. (2022) لاحظ، إن إنتاج صورة لا يحتاج إلى جميع 786k  طول، تحتاج فقط إلى ما يكفي لالتقاط طول هيكل القسم، فضلا عن جهاز تشكيل منفصل لمعالجة بقية الجزء.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 02 (VAE), Phase 8 · 06 (DDPM), Phase 7 · 09 (ViT)
 **Time:** ~75 minutes
 

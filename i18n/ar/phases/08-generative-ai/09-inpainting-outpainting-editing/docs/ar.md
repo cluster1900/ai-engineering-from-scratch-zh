@@ -3,7 +3,7 @@
 > نص إلى الصورة سوف تخلق أشياء جديدة. التلوين سوف يعيد الأشياء القديمة. في بيئة الإنتاج، 70% من عمليات الصورة المفروضة هي التحرير: استبدال الوضع الراهن.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 07 (Latent Diffusion), Phase 8 · 08 (ControlNet & LoRA)
 **Time:** ~75 minutes
 
