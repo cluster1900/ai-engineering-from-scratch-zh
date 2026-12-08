@@ -3,7 +3,7 @@
 > أصدرت جوجل A2A في أبريل 2025؛ حتى أبريل 2026، تم تطوير المواصفات الرسمية إلى 1.0.1، وحصلت على دعم من 150+ مؤسسة بما في ذلك AWS  Microsoft  Salesforce وغيرها. A2A هو بروتوكول متكامل متكامل لـ MCP: MCP 聚焦  وكيل  أدوات) ، بينما A2A 聚焦 横向点对点  وكيل  وكيل) .
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `http.server`, `json`)
+**Languages:** Python (stdlib, `http.server`, `json`), TypeScript
 **Prerequisites:** Phase 16 · 04（原语模型）
 **Time:** ~75 分钟
 

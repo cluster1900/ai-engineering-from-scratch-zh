@@ -3,7 +3,7 @@
 > أنظمة متعددة الوكلاء  توسيع إلى آلاف و تشغيل، تحتاج **durable execution**◊ وقت تشغيل LongGraph 会在每一个超级步骤 后写入一个由 `thread_id`标识的检查站 (默认使用 Postgres);工人 崩会释放租,另一个工人 会接手恢复──代理可以无限休息,等待人工输入──**MegaAgent**(arXiv:2408.09955) 运行 划分的生产消费者队列,包含三种状态(Idle / Processing / Response) 和两层协调(组内聊天 + 组间管理聊天)**Fiber/async**优于线程-per-job:threads 99% of the time都在空等待令牌,而纤维会在 I/O 上协作式让出――反方观点:Ashpreet Bedi "توسيع البرمجيات الوكالة" 主张在载证明需要之前使用**FastAPI + Postgres + nothing else**، simple architecture went farther than expected. هذا الدراسة سوف تكوين سجل نقطة التفتيش الدائمة.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `asyncio`, `sqlite3`)
+**Languages:** Python (stdlib, `asyncio`, `sqlite3`), TypeScript
 **前置要求：**المرحلة 16 · 09 (شبكات الجماعة المتوازية) ، المرحلة 16 · 13 (الذاكرة المشتركة)
 **Time:** ~75 minutes
 

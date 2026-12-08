@@ -3,7 +3,7 @@
 > منسكي في 1986 على افتراض أن الذكاء هو مجتمع يتكون من خبراء، كل عقد من الزمن سيتم اكتشافه مرة أخرى. في عام 2023, Du et al. سوف تحوّل إلى خوارزمية محددة: العديد من الحالات LLM  طرح الإجابة، قراءة الإجابة على بعضها البعض، النقد، ومحديث.**multiple agents**和 **multiple rounds**مدون مستقلة تبرعها. المجتمع: فوز على النقاش الذي يقدم بواسطة وكيل واحد.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~60 minutes
 

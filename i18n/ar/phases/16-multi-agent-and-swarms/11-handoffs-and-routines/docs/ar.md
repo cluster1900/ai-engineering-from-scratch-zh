@@ -3,7 +3,7 @@
 > OpenAI's Swarm ((2024 年 10 月)) سوف تتكون من وكلاء متعددين 编排提炼为两个原语:**routines**(كإرشادات + أدوات على نظام التشغيل) و **handoffs**(عودة إلى أداة أخرى من الوكيل)。 لا وجود لجهاز حالة، لا وجود لجهاز DSLLLM 通过调用正确的手机工具 来路由。OpenAI Agents SDK(2025年 3月) هو خليفه الأخير للقيام بالإنتاج.‬ السلالة نفسها لا تزال هي أكثر مفهوم واضحاً.‬
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~60 minutes
 

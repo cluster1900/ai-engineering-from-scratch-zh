@@ -3,7 +3,7 @@
 > قبل MCP ، قبل A2A ، كان هناك FIPA-ACL. في عام 2000 ، مؤسسة الوكلاء الفيزيائيين الذكاء. في عام 2005 أصبحت اللجنة القياسية لمجتمع الكمبيوتر IEEE) وافقت على لغة اتصال وكيل ، منها 20 لغة أداء.
 
 **Type:** 学习
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 01（Why Multi-Agent）
 **Time:** ~60 分钟
 

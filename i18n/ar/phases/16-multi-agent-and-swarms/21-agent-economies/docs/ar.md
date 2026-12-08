@@ -3,7 +3,7 @@
 > 长周期自主代理人 (METR) 1 小时到 8 小时工作曲线) تحتاج إلى قدرة على العمل الاقتصادي.**5-layer stack**نعم:**DePIN**(حسابات جسدية) →**Identity**(W3C DIDs + 声誉资本) →**Cognition**(RAG + MCP) →**Settlement**(مصدر حساب) →**Governance**(دائوس عملاء)  تدفع الوكلاء للإنتاج 网络包括 **Bittensor**(شبكات تابعة لـ TAO  نماذج مكافأة محددة للمهمة)**Fetch.ai / ASI Alliance**(ASI-1 Mini LLM + FET token) و **Gonka**(بناء على محولات PoW، سوف يحسب إعادة توزيعها إلى مهمة AI ذات قيمة إنتاجية)**Shapley-value credit attribution**لتمويل المكافآت المساواة للعملاء المساهمين في مجال أبحاث جوجل، تم طرح آلية لتصميم نماذج لغة كبيرة، في مجتمع واحد، باستخدام دفع الثمن الثاني.**token auctions** 本课会构建一个最小代理市场,将Shapley-value credit attribution 应用于多代理管道,并运行二价代币拍卖,让游戏理论 机制具体落地──
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**المرحلة 16 · 16(المفاوضات والمفاوضات)
 **Time:** ~75 分钟
 
