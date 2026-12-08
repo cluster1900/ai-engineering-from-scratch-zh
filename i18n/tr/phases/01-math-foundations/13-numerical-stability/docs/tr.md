@@ -3,7 +3,7 @@
 > Dalga noktası, bir sıçanın bir ifadesi. Eğitim sürecinde seni ısırır ve bunu fark etmezsin.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04
 **Time:** ~120 分钟
 

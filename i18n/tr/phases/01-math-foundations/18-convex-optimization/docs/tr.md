@@ -3,7 +3,7 @@
 > 凸 sorun sadece bir çukurun altında. Neural Network'de milyonlarca kişi var. Bu farkı anlamak çok önemlidir.
 
 **类型：**Yapım
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Eğitim: 1. aşama, Ders 04
 **时间：**90 dakika kadar .
 

@@ -3,7 +3,7 @@
 > Sizin mesafe işlevi, size benzerlik gösterdi.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **前置要求：**1. Fase Dersler 01 (Hattı Cevabı İntüyüsü),02 (Vektörler, Matrisler ve İşlemler)
 **Time:** ~90 分钟
 

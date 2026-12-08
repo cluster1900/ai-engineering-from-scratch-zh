@@ -3,7 +3,7 @@
 > Çözüm arayın .$Ax = b$Matematikte en eski sorunlardan biri, ve bugün bile sinir ağını çalıştırıyor.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **前置要求：**1. Fase Dersler 01 (Hattı Cevabı İntüyüsü),02 (Vektörler ve Matrisler),03 (Matrix Transformations)
 **Time:** ~120 minutes
 

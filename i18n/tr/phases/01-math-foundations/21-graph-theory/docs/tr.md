@@ -3,7 +3,7 @@
 > Graf bir ilişki verisi yapısıdır. Eğer verileriniz bağlantıları içerirse, size grafik teorisi gerekmektedir.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-03（linear algebra, matrices）
 **Time:** ~90 分钟
 

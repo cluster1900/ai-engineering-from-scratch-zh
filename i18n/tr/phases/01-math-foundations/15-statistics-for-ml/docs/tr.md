@@ -3,7 +3,7 @@
 > İstatistikler senin modelinin gerçekten işe yarıyor mu, yoksa sadece tesadüflerle mi olduğunu gösterir.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **前置要求：**1. aşama06 ders (Mümkünlük ve dağıtımlar),07 (Bayes teoremi)
 **Time:** ~120 分钟
 

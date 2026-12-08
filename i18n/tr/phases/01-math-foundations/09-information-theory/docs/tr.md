@@ -3,7 +3,7 @@
 > Bilgi Teorisi Surprise ölçmek―Fonksiyon kaybı Buğday üzerinde inşa edilmek―
 
 **Type:** Learn
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lesson 06 (Probability)
 **Time:** ~60 分钟
 

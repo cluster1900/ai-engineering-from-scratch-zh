@@ -3,7 +3,7 @@
 > Muhtemelenlik  Sorun senin beklediğin şeyle ilgili. Bayes teoremi  Sorun senin ne öğrendiğin şeyle ilgili.
 
 **类型：**Yapım
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Eğitim 1 Fase, Ders 06
 **时间：**~ 75 dakika
 

@@ -3,7 +3,7 @@
 > Örnekleme, AI'nin olasılık alanını keşfetme şeklidir.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 06-07 (Probability, Bayes' Theorem)
 **Time:** ~120 minutes
 

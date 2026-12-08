@@ -3,7 +3,7 @@
 > -1'in kare kökü boş değildir. Bu, dönüm, frekans ve yarım sinyal işleme alanının anahtarıdır.
 
 **Type:** Learn
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04（linear algebra, calculus）
 **Time:** ~60 分钟
 
