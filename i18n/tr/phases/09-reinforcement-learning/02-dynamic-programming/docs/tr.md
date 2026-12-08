@@ -3,7 +3,7 @@
 > Dinamik programlama RL'nin bir parçası. Sen geçiş ve ödül fonksiyonlarını biliyorsun.$V$Ya da$\pi$Sürekli değişim. Her örnekleme tabanlı yöntemin temeline yaklaşmaya çalışması.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 01 (MDPs)
 **Time:** ~75 minutes
 

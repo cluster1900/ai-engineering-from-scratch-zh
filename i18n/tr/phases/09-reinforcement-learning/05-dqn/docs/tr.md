@@ -3,7 +3,7 @@
 > 2013: Mnih, ilk pixellerde bir Q-öğrenme ağı geliştirdi, yedi Atari oyununda tüm klasik RL ajanını yendi. 2015: 49 oyuna yayımlandı, Nature'da yayınlandı, derin-RL çağını başlattı.
 
 **类型：**Yapım
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**3 · 03 aşaması (Dönüştürme), 9 · 04 aşaması (Q-öğrenme, SARSA)
 **时间：**~ 75 dakika
 

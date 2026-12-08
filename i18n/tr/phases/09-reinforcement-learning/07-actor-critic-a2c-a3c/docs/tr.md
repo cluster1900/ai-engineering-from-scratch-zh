@@ -3,7 +3,7 @@
 > DİYİNİŞ  Çok gürültülü。添加一个学习 $\hat{V}(s)$Bu, aktör-kritiklerin birbiriyle aynı ama farklılıkları olan daha az avantajı vardır. A2C aynı şekilde çalışır. A3C, birbiriyle aynı şekilde çalışır.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 04 (TD Learning), Phase 9 · 06 (REINFORCE)
 **Time:** ~75 分钟
 

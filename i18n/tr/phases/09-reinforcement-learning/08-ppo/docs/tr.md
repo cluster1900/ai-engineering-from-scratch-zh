@@ -3,7 +3,7 @@
 > A2C bir güncelleştirme sonrasında her dağıtımdan vazgeçer.PPO'nun, politikayı 10+ dönemden fazla bir süre boyunca aynı veri grupunda yapabilmek için, önemlilik oranının azaltılmasını kullanır.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 06 (REINFORCE), Phase 9 · 07 (Actor-Critic)
 **Time:** ~75 分钟
 

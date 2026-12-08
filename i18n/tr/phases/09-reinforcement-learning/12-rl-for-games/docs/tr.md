@@ -3,7 +3,7 @@
 > 1992: TD-Gammon Pure TD ile İnsan Şampiyonasını Yüceltmek için Backgammon'da. 2016: AlphaGo Lee Sedol'u Yüceltmek için: 2017: AlphaZero Zero'dan Çeki, Shogi ve Go'yu yönetmeye başladı. 2025: DeepSeek-R1  Düşünme üzerinde aynı yöntemin kanıtlanmıştı.
 
 **类型：**Yapım
-**语言：**Python
+**语言：**Python, TypeScript
 **先修要求：**9. Aşama · 05 (DQN)  9. Aşama · 08 (PPO)  9. Aşama · 09 (RLHF)  9. Aşama · 10 (MARL)
 **时间：**120 dakika kadar .
 

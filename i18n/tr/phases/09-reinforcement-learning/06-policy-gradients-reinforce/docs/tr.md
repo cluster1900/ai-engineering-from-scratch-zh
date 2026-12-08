@@ -3,7 +3,7 @@
 > 停止估值──直接 parameterizate policy, calculate expected return of Gradient, then along up坡方向更新── Williams (1992) bir teoremle 写清了它──这是PPO、GRPO以及每个LLM RL循环的存在的原因──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 03 (Backpropagation), Phase 9 · 03 (Monte Carlo), Phase 9 · 04 (TD Learning)
 **Time:** ~75 分钟
 

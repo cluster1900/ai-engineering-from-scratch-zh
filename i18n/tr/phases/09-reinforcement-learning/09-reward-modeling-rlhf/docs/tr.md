@@ -3,7 +3,7 @@
 > İnsanların iyi bir yardımcı cevabı için imkanı yok  el yazma ödül fonksiyonu, ama onlar iki cevabı karşılaştırır, daha iyi olanı seçer.                                                                                                                                                                                                                                            
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 05 (Sentiment), Phase 9 · 08 (PPO)
 **Time:** ~45 分钟
 

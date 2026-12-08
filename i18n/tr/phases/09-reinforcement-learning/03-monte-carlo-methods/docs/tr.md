@@ -3,7 +3,7 @@
 > Dinamik programlama  model gerektirir──Monte Carlo bölümler dışında 什么都不需要──运行政策,观察返回,取平均──这是RL'deki en basit fikir,也是解锁后续一切的想法──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 01 (MDPs), Phase 9 · 02 (Dynamic Programming)
 **Time:** ~75 minutes
 

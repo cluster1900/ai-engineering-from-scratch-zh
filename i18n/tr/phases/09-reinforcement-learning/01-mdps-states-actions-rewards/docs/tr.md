@@ -3,7 +3,7 @@
 > Markov Karar Verimleri 5 şeyden oluşur: devletler, eylemler, geçişler, ödüller, indirimler.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1 · 06 (Probability & Distributions), Phase 2 · 01 (ML Taxonomy)
 **Time:** ~45 minutes
 
