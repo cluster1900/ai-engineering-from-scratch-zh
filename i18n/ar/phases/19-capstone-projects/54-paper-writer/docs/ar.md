@@ -3,7 +3,7 @@
 > العقد بين الباحث و المستخدم هو العقد. إذا تم تدمير العقد، فإن الوثيقة لن تتمكن من تجميعها، والفشل سيكون واضحا.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 50-53
 **Time:** ~90 minutes
 

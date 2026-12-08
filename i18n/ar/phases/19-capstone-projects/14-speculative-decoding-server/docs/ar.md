@@ -3,7 +3,7 @@
 > في vLLM 0.7 EAGLE-3 في التدفق الحقيقي جلب 2.5-3x 吞吐量.P-EAGLE (AWS 2026)  قدم المزيد من التكهنات الموازية.SGLang SpecForge تدرب على نطاق واسع على مسودة الرأس.
 
 **Type:** Capstone
-**Languages:** Python (serving), C++ / CUDA (kernel inspection), YAML (configs)
+**Languages:** Python (serving), C++ / CUDA (kernel inspection), YAML (configs), TypeScript
 **Prerequisites:** Phase 3 (Deep Learning), Phase 7 (Transformers), Phase 10 (LLMs from scratch), Phase 17 (infrastructure)
 **Phases exercised:**P3 · P7 · P10 · P17
 **Time:** 30 小时

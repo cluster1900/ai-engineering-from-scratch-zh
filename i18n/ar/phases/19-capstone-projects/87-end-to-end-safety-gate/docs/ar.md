@@ -3,7 +3,7 @@
 > السابق، الوسط، الظهر، كل طلب ثلاثة نقاط تفتيش، حكم، وحدة مراقبة
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第18期安全课程，第19期轨道A课程25-29
 **Time:** ~90 分钟
 

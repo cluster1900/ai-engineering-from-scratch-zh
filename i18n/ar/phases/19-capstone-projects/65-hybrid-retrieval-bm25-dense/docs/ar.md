@@ -3,7 +3,7 @@
 > 词汇和语义检索 في التوزيع على الاستفسارات في المقابل.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第 11 阶段课程 04（嵌入）、06（RAG）；第 19 阶段 Track B 基础（第 20-29 课）；第 19 阶段第 64 课（分块策略）
 **Time:** ~90 分钟
 

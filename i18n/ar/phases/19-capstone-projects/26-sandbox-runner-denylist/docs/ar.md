@@ -3,7 +3,7 @@
 > بوابة التحقق تقرر مرة واحدة دعوة الأداة نعم ينبغي أن تعمل. صناديق الرمل تقرر ما سيحدث عند تشغيلها.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 25（verification gates and observation budget），Phase 14 · 33（instructions as constraints），Phase 14 · 38（verification gates）
 **Time:** ~90 minutes
 

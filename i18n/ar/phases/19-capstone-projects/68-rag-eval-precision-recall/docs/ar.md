@@ -3,7 +3,7 @@
 > إذا لم تتمكن من تقييم البحث والإجابة في نفس الوقت، فلن تتمكن من إرسال النظام.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第11期第06课（RAG）、10（评估）；第 19 阶段 Track B 基础（第 20-29 课）；第 19 阶段课程 64, 65, 66, 67
 **Time:** ~90 分钟
 

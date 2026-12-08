@@ -3,7 +3,7 @@
 > 没有可观性的代理 harness 是一个会花钱的黑盒──本课会手写一个跨度构造商,发发出符合OpenTelemetry GenAI 语义公约的记录,把它们写到JSON-Lines 文件,每行一个跨度,并以 Prometheus 文本格式 暴露计和 histograms──整个实现都是 stdlib Python,并且可离线运行──
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 25 (verification gates), Phase 19 · 26 (sandbox), Phase 19 · 27 (eval harness), Phase 13 · 20 (OpenTelemetry GenAI), Phase 14 · 23 (OTel GenAI conventions)
 **Time:** ~90 minutes
 

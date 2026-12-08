@@ -3,7 +3,7 @@
 > مستوى وكيل التشفير، يعتمد على ما تستخدم به لقياس مجموعة مهامها. سيتم بناء حزمة تقييم: فإنه يتلقى مهام ثابتة.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 25 (verification gates), Phase 19 · 26 (sandbox runner), Phase 14 · 30 (eval-driven agent development), Phase 14 · 19 (SWE-bench and GAIA benchmarks)
 **Time:** ~90 minutes
 

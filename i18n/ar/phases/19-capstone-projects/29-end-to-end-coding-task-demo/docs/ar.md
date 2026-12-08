@@ -3,7 +3,7 @@
 > نتائج المسار A. بوصفه هذا البرنامج تصل سلسلة البوابة، سندبوكس، والحزمة الحيوانية و OTel تمتد 串接成一个可工作的编码代理، لتحديد أكثر من ملفات مشروع Python 中真实的(صغرى مقياس 尺寸) البغ. هذا الوكيل هو السياسة التحديدية، وليس LLM. هذا البدائل جعل البرنامج قابل للاستعادة، وموضح الحزمة 才始终是最关键部分──عقد 完全相同:
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 25 (verification gates), Phase 19 · 26 (sandbox), Phase 19 · 27 (eval harness), Phase 19 · 28 (observability), Phase 14 · 38 (verification gates), Phase 14 · 41 (workbench for real repos), Phase 14 · 42 (agent workbench capstone)
 **Time:** ~90 minutes
 

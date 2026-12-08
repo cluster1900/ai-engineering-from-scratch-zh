@@ -3,7 +3,7 @@
 > إذا سأل وكيل البحث نفس السؤال مرتين، فهي في إضاعة القطع.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 Track A lessons 20-29
 **Time:** ~90 分钟
 
