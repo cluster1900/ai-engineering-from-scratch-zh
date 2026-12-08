@@ -3,7 +3,7 @@
 > Bom amigo, em 2014 as técnicas foram completamente saltadas sobre a densidade. Duas redes. Uma fabricação de falsos. Um os pega. Eles se opõem uns aos outros até que falsos e amostras reais não podem ser distinguidos.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 3 · 08 (Optimizers), Phase 8 · 02 (VAE)
 **Time:** ~75 minutes
 

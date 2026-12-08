@@ -3,7 +3,7 @@
 > A maioria dos geradores vai fazer isso.$z$Sim, dentro de cada camada.$z$映射到中间表示 $w$Depois, através da AdaIN, em cada nível de resolução, injectam-se.$w$ Esta mudança abriu espaço latente, e fez com que a foto de um rosto de pessoa real em 7 anos continuas fosse um problema resolvido
 
 **类型：**Construção
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Fase 8 · 03 (GANs), Fase 4 · 08 (Normalização), Fase 3 · 07 (CNNs)
 **时间：**- 45 minutos.
 

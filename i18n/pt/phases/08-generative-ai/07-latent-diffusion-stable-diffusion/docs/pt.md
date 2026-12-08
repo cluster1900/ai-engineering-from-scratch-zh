@@ -3,7 +3,7 @@
 > Em 512×512 imagens para fazer difusão de pixel-espaço, em cálculo como guerra crimes. Rombach et al. (2022) observam, gerar uma imagem não precisa de todas as 786k dimensões, você precisa de suficiente para capturar a dimensão da estrutura linguística, bem como um decodificador único para tratar o resto do espaço latente do VAE.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 02 (VAE), Phase 8 · 06 (DDPM), Phase 7 · 09 (ViT)
 **Time:** ~75 minutes
 

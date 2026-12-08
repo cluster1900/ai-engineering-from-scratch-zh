@@ -3,7 +3,7 @@
 > Ho、Jain、Abbeel(2020) deu a este campo uma forma de não ser abandonada. Usando ruído 经过一千个小步骤摧毁数据── treinar uma rede neural para prever ruído── em inferência 时反转这个过程── hoje, cada modelo de imagem, vídeo, 3D e música opera neste ciclo, talvez também esteja sobre a par de fluxo ou de consistência 技巧──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 8 · 02 (VAE)
 **Time:** ~75 分钟
 

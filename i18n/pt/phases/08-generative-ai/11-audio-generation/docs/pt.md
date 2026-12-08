@@ -3,7 +3,7 @@
 > 音频是16-48 kHz de sinal 1-D. Em um pedaço de cinco segundos, há 80-240k de amostras. Nenhum transformador irá participar diretamente desta sequência.
 
 **类型：**Construção
-**语言：**Python
+**语言：**Python, TypeScript
 **先修要求：**Fase 6 · 02(Fonte de áudio) 、Fase 6 · 04(ASR) 、Fase 8 · 06(DDPM)
 **时间：**Cerca de 45 minutos
 

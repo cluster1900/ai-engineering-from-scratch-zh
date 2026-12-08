@@ -3,7 +3,7 @@
 > Cada modelo de imagem, modelo de texto, modelo de vídeo e modelo 3D pertencem a uma das cinco categorias.
 
 **类型:**- aprendizagem
-**语言:**Python
+**语言:**Python, TypeScript
 **先修要求:**Fase 2 (Fundamentos do ML), Fase 3 (Centro de Aprendizagem Profunda), Fase 7 · 14 (Transformadores)
 **时间:**- 45 minutos.
 

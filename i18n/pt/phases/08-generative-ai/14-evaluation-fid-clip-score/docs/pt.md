@@ -3,7 +3,7 @@
 > Cada classificação de modelos gerados cita a pontuação FID, CLIP, bem como a taxa de vitórias de um campo de competição de preferências humanas. Cada número tem um tipo de padrão de falha que os pesquisadores têm em mente para utilizar. Se você não entender esses padrões de falha, não pode distinguir a real melhoria e a melhor operação.
 
 **类型:**Construir
-**语言:**Python
+**语言:**Python, TypeScript
 **先修:**Fase 8 · 01 (Taxonomia), Fase 2 · 04 (Metricas de Avaliação)
 **时间:**- 45 minutos.
 

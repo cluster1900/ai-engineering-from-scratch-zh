@@ -3,7 +3,7 @@
 > Normal Autoencoder Pre-compressão Re-construção. É uma memória. Não gerará.$z = \mu + \sigma \cdot \epsilon$A reparametrização, é por que cada modelo de difusão latente e de correspondência de fluxo de imagem que você usará em 2026 tem um VAE no extremo de entrada.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 3 · 07 (CNNs), Phase 8 · 01 (Taxonomy)
 **Time:** ~75 分钟
 
