@@ -3,7 +3,7 @@
 > Iniciação errada, o treino não pode começar. Iniciação é uma forma de treino.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.04 (Activation Functions), Lesson 03.07 (Regularization)
 **Time:** ~90 minutes
 

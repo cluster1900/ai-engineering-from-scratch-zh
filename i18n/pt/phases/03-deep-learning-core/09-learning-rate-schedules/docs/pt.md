@@ -3,7 +3,7 @@
 > A taxa de aprendizagem é o único hiperparâmetro mais importante. Não é a arquitetura. Não é o tamanho do conjunto de dados.
 
 **类型：**Construção
-**语言：**Python
+**语言：**Python, TypeScript
 **先修：**Lição 03.06 (Optimização), Lição 03.08 (Peso Inicialização)
 **时间：**Cerca de 90 minutos
 

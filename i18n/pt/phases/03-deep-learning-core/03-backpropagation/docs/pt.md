@@ -3,7 +3,7 @@
 > A propagação de volta é fazer o aprendizado se tornar possível. Sem ela, a Rede Neural é apenas um caro gerador de números aleatórios.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust, Julia
 **Prerequisites:** Lesson 03.02 (Multi-Layer Networks)
 **Time:** ~120 minutes
 

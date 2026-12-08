@@ -3,7 +3,7 @@
 > Perceptron é o átomo da rede neural. Se o desligar, verás pesos, um viés e uma decisão.
 
 **类型：**Construção
-**语言：**Python
+**语言：**Python, Rust, Julia
 **先修要求：**Fase 1 ((Algebra Linear 直觉)
 **时间：**- 60 minutos.
 

@@ -3,7 +3,7 @@
 > Você já construiu neurônios, camadas, redes, backprops, ativações, perdas de função, optimizadores, regularização, inicialização e cronogramas LR.
 
 **类型:**Construção
-**语言:**Python
+**语言:**Python, TypeScript
 **前置知识:**Fase 03 Todos os conteúdos
 **时间:**- 120 minutos.
 
