@@ -3,7 +3,7 @@
 > Video không là một bức ảnh trên một đoạn phim 5 giây có kết quả 序列、动作动词和事件时序,这些是图像模型 无法表示的.Video-LLaMA(Zhang et al., June 2023) đã phát hành video mở đầu tiên có nền tảng trực tuyến-thính giác LLM.VideoChat 和 Video-LLaVA  mở rộng mô hình này. Đến năm 2025, M-RoPE đồng thời của Qwen2.5 - VL đã giảm thiểu khoảng cách với các mô hình độc quyền biên giới.
 
 **Type:** Build
-**Languages:** Python (stdlib, frame sampler + temporal-grounding evaluator)
+**Languages:** Python (stdlib, frame sampler + temporal-grounding evaluator), TypeScript
 **Prerequisites:** Phase 12 · 08 (LLaVA-OneVision)
 **Time:** ~180 minutes
 

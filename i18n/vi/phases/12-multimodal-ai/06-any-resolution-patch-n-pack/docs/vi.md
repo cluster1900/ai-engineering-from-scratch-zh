@@ -3,7 +3,7 @@
 > Trình ảnh thực sự không phải là hình vuông 224x224──trận dụng là 1:3, hình ảnh là 16:9, chụp y tế có thể là 4096x4096, đoạn cắt điện thoại là 9:19.5──2024 trước VLM 答案 để thay đổi kích thước của tất cả nội dung thành hình vuông cố định mất để OCR、 tài liệu hiểu và giải quyết các cảnh độ phân giải có thể thực sự sử dụng tín hiệu──NaViT(Google,2023) cho thấy có thể sử dụng khối hình đệm sẽ có thể thay đổi độ phân giải các bản vá trong một lô biến áp đơn lẻ──Qwen2-VL của M-RoPE(2024) hoàn toàn loại bỏ bảng xếp hạng vị trí tuyệt đối──Lav-NeXT của LVA sẽ có độ phân giải cao hình ảnh chia thành cơ sở + phụ hình ảnh──SigLIP 2 NaF 2025) hiện đang mở các khía cạnh của VLM, được sử dụng để thực hiện tỷ lệ kiểm tra đơn lẻ.
 
 **Type:** Build
-**Languages:** Python (stdlib, patch packer + block-diagonal mask)
+**Languages:** Python (stdlib, patch packer + block-diagonal mask), TypeScript
 **Prerequisites:** Phase 12 · 01 (ViT patches), Phase 12 · 05 (LLaVA)
 **Time:** ~120 minutes
 

@@ -3,7 +3,7 @@
 > Chameleon và Emu3 把全部筹码押在离散代币 上――它们能工作,但量化瓶很明显:图像质量会在低于连续空间扩散 模型的位置进入平台期.Transfusion(Meta,Zhou et al.,2024 年 8 月) 押相反的方向: giữ图像连续, hoàn toàn loại bỏ VQ-VAE,并用两个损失 训练一个变压器──文本代币 使用下一个代币预测──图像补丁 使用流量匹配 /扩散损失──两个目标优化相同权重──稳定扩散 3层架构MMDiT) 读一读一读一读一读一读一读一读一读一读 转变点,构建一个玩具双损失训练师,跟踪一读一读一读一读一读一读一读一读一读一读一读一读一读一读一读二类工作的面具──
 
 **Type:** Build
-**Languages:** Python（stdlib，MNIST-scale 玩具双 loss trainer）
+**Languages:** Python（stdlib，MNIST-scale 玩具双 loss trainer）, TypeScript
 **Prerequisites:** Phase 12 · 11（Chameleon），Phase 8（Generative AI）
 **Time:** ~180 minutes
 

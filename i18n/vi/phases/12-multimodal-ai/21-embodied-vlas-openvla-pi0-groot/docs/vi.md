@@ -3,7 +3,7 @@
 > Lần đầu tiên được mô hình thực hiện trên trang web là RT-2 (Google DeepMind, tháng 7 năm 2023) ⋅RT-2 sẽ phân tán động tác thành văn bản Token, co-fine-tuning trên dữ liệu web với dữ liệu robot-action trên VLM, và chứng minh rằng kiến thức trên quy mô web có thể di chuyển sang kiểm soát máy tính. OpenVLA (ngày 6 năm 2024) đã phát hành 7B mở để tham khảo thực hiện. Phương pháp trí tuệ thể chất của π0 ⋅2024-2025) gia nhập các chuyên gia hành động phù hợp dòng chảy.
 
 **Type:** 学习
-**语言：**Python(stdlib, Action Tokenizer + VLA 推理骨架)
+**语言：**Python(stdlib, Action Tokenizer + VLA 推理骨架), TypeScript
 **Prerequisites:** Phase 12 · 05（LLaVA），Phase 15（Autonomous Systems，已引用）
 **Time:** ~180 分钟
 

@@ -3,7 +3,7 @@
 > InternVL3  trước đây mỗi nguồn mở VLM đều theo cùng một kiểu hình thức ba bước: lấy một trong hàng tỷ mã thông báo văn bản được đào tạo trên một văn bản LLM, tiếp theo một mã thông báo tầm nhìn, sau đó chỉnh sửa tốt hơn 接处.
 
 **Type:** Learn
-**Languages:** Python (stdlib, training-corpus mixer)
+**Languages:** Python (stdlib, training-corpus mixer), TypeScript
 **Prerequisites:** Phase 12 · 05, Phase 12 · 07 (recipes)
 **Time:** ~120 minutes
 

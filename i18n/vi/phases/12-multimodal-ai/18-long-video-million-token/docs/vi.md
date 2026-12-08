@@ -3,7 +3,7 @@
 > Một bộ phim 4K 1 giờ, 24 FPS, thông qua việc dán và nhúng, sẽ tạo ra khoảng 6 triệu mã thông báo. Một bản chuyển tiếp 2 giờ播客 đơn tập là 30.000 mã thông báo. Một bộ phim Blu-ray dài, ngay cả khi sử dụng tích cực tập hợp ưng sút, cũng sẽ có hàng trăm ngàn mã thông báo. Google Gemini 1.5 tháng 3 năm 2024) đã mở ra trong bối cảnh 1.000.000 mã thông báo.
 
 **Type:** Build
-**Languages:** Python (stdlib, needle-in-haystack simulator + agentic-retrieval router)
+**Languages:** Python (stdlib, needle-in-haystack simulator + agentic-retrieval router), TypeScript
 **Prerequisites:** Phase 12 · 17 (video temporal tokens)
 **Time:** ~180 minutes
 

@@ -3,7 +3,7 @@
 > Vision-native document RAG 只是其中一片. Production level Multimodal RAG's scope is wider: 在文字,图像,音频,视频之间检索,用于旅行规划. 帮我找到一个安静的,有自然光的素食) 医疗分类. 什么伤害 匹配这张照片+这些笔记) 电子商务. 找和这张自拍 类似的,且符合我的尺度的服装) 以及现场服务. 根据这个引擎声音加上件照片来诊断问题篇) 等工作流程.
 
 **Type:** Build
-**语言:**Python (stdlib,带 fusion + máy phát điện đất của cross-modal retriever)
+**语言:**Python (stdlib,带 fusion + máy phát điện đất của cross-modal retriever), TypeScript
 **先修要求：**Giai đoạn 12 · 23 (ColPali), Giai đoạn 11 (tội chất RAG)
 **Time:** ~180 分钟
 

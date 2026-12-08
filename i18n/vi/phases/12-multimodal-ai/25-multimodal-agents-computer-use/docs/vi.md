@@ -3,7 +3,7 @@
 > 2026 năm biên giới sản phẩm là một đại lý đa phương thức: nó có thể đọc ảnh chụp màn hình, nhấp chuột nút, duyệt web UI, lấp đầy các biểu mẫu,并端到端 hoàn thành các dòng công việc. SeeClick 和 CogAgent(2024) chứng minh GUI-grounding nguyên thủy.
 
 **Type:** Capstone
-**语言：**Python(stdlib、action scheme + agent loop skeleton)
+**语言：**Python(stdlib、action schema + agent loop skeleton), TypeScript
 **Prerequisites:** Phase 12 · 05（LLaVA）、Phase 12 · 09（Qwen-VL JSON）、Phase 14（Agent Engineering）
 **Time:** 约 240 分钟
 

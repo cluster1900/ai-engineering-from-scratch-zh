@@ -3,7 +3,7 @@
 > Trong bất kỳ chế biến đa phương thức nào, hình ảnh đều phải trở thành Transformer có thể xử lý Token 序列. Năm 2020 ViT 论文 sử dụng 16x16 像素补丁,线性投影和位置嵌入  trả lời câu hỏi này. Năm sau, mỗi mô hình biên giới năm 2026 được tạo ra bởi Claude Opus 4.7 原生 2576px, Gemini 3.1 Pro, Quwen3.5-Omni) vẫn bắt đầu từ đây  mã hóa từ ViT trở thành DINOv2 tái SigLIP 2, gia nhập các mã đăng ký, vị trí trở thành 2D-RoPE, nhưng ngôn ngữ nguyên bản này đã được giữ lại dưới đây.
 
 **Type:** Learn
-**Languages:** Python (stdlib, patch tokenizer + geometry calculator)
+**Languages:** Python (stdlib, patch tokenizer + geometry calculator), TypeScript
 **Prerequisites:** Phase 7 (Transformers), Phase 4 (Computer Vision)
 **Time:** ~120 分钟
 

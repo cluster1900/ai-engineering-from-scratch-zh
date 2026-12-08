@@ -3,7 +3,7 @@
 > BAAI's Emu3(Wang et al.,2024 年 9 月) là kết quả của cuộc tranh chấp ưa thích và tự do phân tán 之争的2024年本应终结 Diffusion与autoregressive之争的结果── một bộ biến thể đơn lẻ kiểu Llama-style decoder-only Transformer, chỉ tập luyện trên dự đoán token tiếp theo 目标, bao gồm văn bản + token hình ảnh VQ + token video 3D VQ 统一词汇, trên hình ảnh tạo ra đánh bại SDXL, trên cảm giác đánh bại LLaVA-1.6── không có CLIP mất── không có kế hoạch phân tán miễn phí──Classifier không có hướng dẫn trong lý luận được sử dụng để nâng cao chất lượng, nhưng đó là mục tiêu tập trung tập luyện là đưa giáo viên bắt buộc dự đoán token tiếp theo── được xuất bản trên tạp chí.
 
 **Type:** Learn
-**语言：**Python(stdlib,3D video tokenizer toán + mô hình mẫu tự rút)
+**语言：**Python(stdlib,3D video tokenizer toán + mẫu tự rút xương), TypeScript
 **Prerequisites:** Phase 12 · 11（Chameleon）
 **Time:** ~120 分钟
 

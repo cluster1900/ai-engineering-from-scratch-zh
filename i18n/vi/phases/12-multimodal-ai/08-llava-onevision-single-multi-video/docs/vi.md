@@ -3,7 +3,7 @@
 > LLaVA-OneVision là một mô hình ngôn ngữ thị giác mở nguồn (VLM), có thể xử lý cùng một mô hình cùng một lúc với các nhiệm vụ hình ảnh đơn, nhiều hình ảnh và video. Trong bài học này, bạn sẽ phân giải các mô hình của nó. Địa chỉ thị trường ngân sách và khóa học đào tạo.
 
 **Type:** Build
-**Languages:** Python (stdlib, token budget solver + curriculum planner)
+**Languages:** Python (stdlib, token budget solver + curriculum planner), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA), Phase 12 · 06 (any-resolution)
 **Time:** ~180 minutes
 

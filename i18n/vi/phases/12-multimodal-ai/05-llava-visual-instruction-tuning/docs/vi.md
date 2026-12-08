@@ -3,7 +3,7 @@
 > LLaVA(4 tháng 4 năm 2023) là cấu trúc đa mô hình được sao chép nhiều nhất trên Trái đất. Nó sử dụng 2 tầng MLP thay thế BLIP-2 của Q-Former, sử dụng kết nối token đơn giản thay thế Flamingo của sự chú ý chéo cổng, và chuyển hướng hướng hướng dẫn trực quan lên đào tạo, dữ liệu này được tạo ra bởi GPT-4 từ các bản tóm tắt trong văn bản thuần túy.
 
 **类型：**构建
-**语言：**Python(stdlib、projector + trình tạo mẫu hướng dẫn)
+**语言：**Python(stdlib、projector + trình tạo mẫu hướng dẫn), TypeScript
 **先修：**Giai đoạn 12 · 02(CLIP),Giai đoạn 11(LLM Engineering  điều chỉnh hướng dẫn)
 **时间：**~ 180 phút
 

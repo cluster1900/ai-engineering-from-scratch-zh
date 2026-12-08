@@ -3,7 +3,7 @@
 > OpenAI CLIP(2021) chứng minh một ý tưởng cốt lõi đủ để thúc đẩy tiếp theo năm tiếp theo: chỉ sử dụng các cặp hình ảnh-chủ đề Web 杂 và một tổn thất tương phản, đưa mã hóa hình ảnh và mã hóa văn bản để phù hợp với cùng một không gian vector trong ∼零 nhãn giám sát.
 
 **Type:** Build
-**Languages:** Python（stdlib，InfoNCE + sigmoid loss 实现）
+**Languages:** Python（stdlib，InfoNCE + sigmoid loss 实现）, TypeScript
 **Prerequisites:** Phase 12 · 01（ViT patches），Phase 7（Transformers）
 **Time:** ~180 分钟
 

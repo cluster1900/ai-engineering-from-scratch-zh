@@ -3,7 +3,7 @@
 > Cho đến nay, mỗi VLM mà chúng ta đã thấy đã phân tách hình ảnh và văn bản từ một bộ xử lý khác nhau. Các mã hình ảnh được chuyển đổi từ mã hóa hình ảnh, chảy vào máy chiếu, sau đó trong LLM  bên trong với văn bản gặp gỡ.
 
 **类型：**Xây dựng
-**语言：**Python(stdlib, tokenizer VQ-VAE + decoder được nhét giữa nhau)
+**语言：**Python(stdlib, tokenizer VQ-VAE + decoder liên kết), TypeScript
 **先修：**Giai đoạn 12 · 05, Giai đoạn 8 (AI phát triển)
 **时间：**约180分钟
 

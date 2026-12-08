@@ -3,7 +3,7 @@
 > CLIP đối với hình ảnh và văn bản, nhưng không thể tạo bản ghi chú, trả lời câu hỏi hoặc tiến hành cuộc trò chuyện. BLIP-2 (Salesforce, 2023) sử dụng một cây cầu có thể đào tạo nhỏ để giải quyết vấn đề này: 32 个学习可调测量 Vector 通过横向关注 结结 ViT的功能,然后直接插入结 ViT的输入流. 188M 参数的桥接将 ViT-g/14 连接到最大11B(Flan-T5-XXL) 结结结 LLM──直到2026年,每个基于适配器的VLM  MiniGPT-4、InstructBLIPL•LaVA 亲近的 都是其后代. 本课阅读Q-Former的结构,解释并构建一个两个阶段的训练,构建一个玩具,构建一个视觉版本 输入结结的文中.
 
 **Type:** Build
-**Languages:** Python (stdlib, cross-attention + learnable-query demo)
+**Languages:** Python (stdlib, cross-attention + learnable-query demo), TypeScript
 **前置要求:**Giai đoạn 12 · 02 (CLIP), Giai đoạn 7 (Các máy biến đổi)
 **Time:** ~180 minutes
 

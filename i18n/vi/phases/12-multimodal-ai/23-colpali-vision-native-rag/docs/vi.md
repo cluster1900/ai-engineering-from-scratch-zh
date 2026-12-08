@@ -3,7 +3,7 @@
 > 传统RAG会把 PDF 解析成文本,切成块,Embedding chunks,并存载矢量──每一步都会丢失信号:OCR会丢失图表数据,chunking会断断表行,text embeddings会忽略数字──ColPali(Faysse et al., July 2024) đưa ra một câu hỏi đơn giản hơn:为什么一定要提取文本?
 
 **Type:** Build
-**Languages:** Python (stdlib, multi-vector indexer + MaxSim scorer)
+**Languages:** Python (stdlib, multi-vector indexer + MaxSim scorer), TypeScript
 **先修要求：**Giai đoạn 11 (LLM Engineering  RAG 基础), Giai đoạn 12 · 05 (LLaVA)
 **Time:** ~180 minutes
 

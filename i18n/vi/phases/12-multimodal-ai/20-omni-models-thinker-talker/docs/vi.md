@@ -3,7 +3,7 @@
 > GPT-4o trong năm 2024 tháng 5 của sản phẩm trình bày vì vậy có sức mạnh, không phải vì mô hình tầng dưới, mà vì hình dạng sản phẩm: một giao diện thoại, nói chuyện, mô hình nhìn thấy nội dung trong ảnh nhìn thấy, và 250ms trong nội dung thoại đáp ứng. Open生态 trong năm 2024 năm余下时间 và 2025 năm liên tục cạnh tranh, cố gắng đạt được mặt hàng của sản phẩm này.
 
 **Type:** Build
-**Languages:** Python（stdlib，streaming pipeline 延迟模拟器 + VAD 循环）
+**Languages:** Python（stdlib，streaming pipeline 延迟模拟器 + VAD 循环）, TypeScript
 **Prerequisites:** Phase 12 · 19（audio-LLMs），Phase 12 · 16（any-to-any）
 **Time:** ~180 分钟
 

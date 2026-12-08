@@ -3,7 +3,7 @@
 > Văn bản VLM trọng lượng mở năm 2024-2026 là một bộ bảng phân hủy của rừng. Apple của MM1 đã thử nghiệm 13 loại mã hóa hình ảnh, kết nối và kết hợp dữ liệu. Allen AI của Molmo chứng minh, chi tiết các bản tóm tắt nhân loại  thắng GPT-4V chưng cất. Cambrian-1 đã làm 20+ bài mã hóa đối với 5比. Idefics2 sẽ tạo không gian thiết kế  định dạng.
 
 **Type:** Learn + lab
-**Languages:** Python (stdlib, ablation table parser + recipe picker)
+**Languages:** Python (stdlib, ablation table parser + recipe picker), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA baseline)
 **Time:** ~180 分钟
 

@@ -3,7 +3,7 @@
 > GPT-4o  giao hàng một phần lớn các mô hình mở 无法复现的产品: một能实时听到语音、看视频并开口回应的代理── đến cuối năm 2024, giải pháp cho hệ sinh thái mở là MIO(Wang et al., tháng 9 năm 2024)──MIO Tokenize 文本、图像、语音和音乐, trên chuỗi giao lưu đào tạo một biến thể nhân quả,并能 từ bất kỳ chế độ nào 生成 đến bất kỳ chế độ nào──AnyGPT(Zhan et al., tháng 2 năm 2024) là bằng chứng về khái niệm; MIO là quy mô;Unified-IO 2(Allen AI, tháng 12 năm 2023) là mang tầm nhìn gần với hành động.
 
 **Type:** Learn
-**Languages:** Python (stdlib, four-modality token allocator + streaming decode loop)
+**Languages:** Python (stdlib, four-modality token allocator + streaming decode loop), TypeScript
 **Prerequisites:** Phase 12 · 11 (Chameleon), Phase 6 (Speech and Audio)
 **Time:** ~120 minutes
 

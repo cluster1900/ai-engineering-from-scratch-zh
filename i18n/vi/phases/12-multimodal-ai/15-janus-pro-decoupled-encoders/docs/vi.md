@@ -3,7 +3,7 @@
 > 统一多模模型存在一种不可避免的张力――理解需要语义特征,即 SigLIP或 DINOv2 输出矢量,富含概念级信息――生成需要有利于重建代码,即能够重新组合清晰像素的 VQ Tokens――这两个目标在单个编码器中不兼容――Janus(DeepSeek,2024年10月) 和 Janus-Pro(DeepSeek,2025年1月)认为修复方式是停止强奏统一:解两个编码器同时共享变压器体,但理解通过 SigLIP 路由,通过 VQ Tokenizer 路由.
 
 **类型：**Xây dựng
-**语言：**Python(stdlib, định tuyến mã hóa kép + tín hiệu shared-body)
+**语言：**Python(stdlib, định tuyến mã hóa kép + tín hiệu shared-body), TypeScript
 **先修：**Giai đoạn 12 · 13(Triết truyền),Giai đoạn 12 · 14(Show-o)
 **时间：**约120分钟
 

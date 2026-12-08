@@ -3,7 +3,7 @@
 > DeepMind của Flamingo(2022) đã hoàn thành hai điều sớm hơn mọi người khác. Nó chứng minh một mô hình đơn lẻ có thể xử lý hình ảnh, video và văn bản theo thứ tự của bất kỳ giao lưu nào. Nó cũng chứng minh rằng VLM có thể được thực hiện trong bối cảnh học tập.   cung cấp bao gồm ba hình ảnh, tiêu đề) ví dụ về một vài cú chấn động, mô hình sẽ có thể trong trường hợp không có bất kỳ bước cấp độ nào để tạo ra hình ảnh mới.
 
 **Type:** Learn
-**Languages:** Python (stdlib, gated cross-attention + Perceiver resampler demo)
+**Languages:** Python (stdlib, gated cross-attention + Perceiver resampler demo), TypeScript
 **Prerequisites:** Phase 12 · 03 (BLIP-2 Q-Former)
 **Time:** ~120 minutes
 

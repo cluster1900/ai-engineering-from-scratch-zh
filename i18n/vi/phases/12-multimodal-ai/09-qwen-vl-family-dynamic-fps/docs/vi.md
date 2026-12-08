@@ -3,7 +3,7 @@
 > Gia đình Qwen-VL  Qwen-VL (2023)、Qwen2-VL (2024)、Qwen2.5-VL (2025)、Qwen3-VL (2025)  là mô hình mô hình thị giác mở có ảnh hưởng nhất năm 2026 谱系. Mỗi thế hệ đã đặt cược vào một cấu trúc quyết định, và trong 12 tháng đã sao chép các dự án khác trong môi trường mở: thông qua M-RoPE 实现原生态分辨率、带绝对完整的动态-FPS sampling、ViT trong cửa sổ chú ý, cũng như đại lý xuất khẩu định dạng.
 
 **Type:** Learn
-**Languages:** Python (stdlib, M-RoPE encoder + dynamic-FPS sampler)
+**Languages:** Python (stdlib, M-RoPE encoder + dynamic-FPS sampler), TypeScript
 **Prerequisites:** Phase 12 · 06 (patch-n'-pack)
 **Time:** ~120 minutes
 
