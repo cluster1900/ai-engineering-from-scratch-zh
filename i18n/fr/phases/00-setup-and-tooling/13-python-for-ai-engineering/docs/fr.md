@@ -3,7 +3,7 @@
 > La plupart des codes de ce cours utilisent le même groupe de Python. Avant que les cours de mathématiques et de modèles suivants ne dépendent d'eux, il faut les maîtriser ici.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 开发环境、Python 环境
 **Time:** ~120 分钟
 
