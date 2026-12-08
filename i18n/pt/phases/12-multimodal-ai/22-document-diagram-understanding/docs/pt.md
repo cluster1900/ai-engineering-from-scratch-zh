@@ -3,7 +3,7 @@
 > O documento não é uma foto;. PDF, artigos científicos, embaixamentos ou cartas de escrita. Só contém layout, diagramas, notas, páginas e estruturas de texto, estas são imagens comuns que não podem ser capturadas. A pilha anterior do VLM é um pipeline:Tesseract OCR + LayoutLMv3 + 表格抽取演学学――VLM 浪潮使用OCR-free models 取代它――Donut (2022) Nougat (2023) DocLLM (2023) Modelos 能直接输出结构化标签── até 2026 anos, prática já é apenas 把页面图像以 2576课堂原生方式方式输入 Claude Opus 4.7, 结构化标签输出这些都得到自然本本本.
 
 **Type:** Build
-**Languages:** Python (stdlib, layout-aware document parser skeleton)
+**Languages:** Python (stdlib, layout-aware document parser skeleton), TypeScript
 **Prerequisites:** Phase 12 · 05 (LLaVA), Phase 5 (NLP)
 **Time:** ~180 minutes
 

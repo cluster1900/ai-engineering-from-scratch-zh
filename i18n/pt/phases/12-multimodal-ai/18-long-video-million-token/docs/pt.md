@@ -3,7 +3,7 @@
 > Uma 1 horas de vídeo 4K, 24 FPS, através de patching e embutida, gerará cerca de 6 milhões de tokens. Uma transcrição de 2 horas de programação em um vídeo em um vídeo em um vídeo em 24 FPS, gerará cerca de 6 milhões de tokens. Uma transcrição em um vídeo em um vídeo em 24 FPS gerará cerca de 6 milhões de tokens. Uma transcrição em um vídeo em um vídeo em 24 FPS gerará cerca de 30 mil tokens.
 
 **Type:** Build
-**Languages:** Python (stdlib, needle-in-haystack simulator + agentic-retrieval router)
+**Languages:** Python (stdlib, needle-in-haystack simulator + agentic-retrieval router), TypeScript
 **Prerequisites:** Phase 12 · 17 (video temporal tokens)
 **Time:** ~180 minutes
 

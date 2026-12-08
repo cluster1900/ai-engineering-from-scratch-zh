@@ -3,7 +3,7 @@
 > InternVL3                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
 
 **Type:** Learn
-**Languages:** Python (stdlib, training-corpus mixer)
+**Languages:** Python (stdlib, training-corpus mixer), TypeScript
 **Prerequisites:** Phase 12 · 05, Phase 12 · 07 (recipes)
 **Time:** ~120 minutes
 

@@ -3,7 +3,7 @@
 > GPT-4o  entregou uma maioria dos modelos abertos  incapazes de repetir produtos: um capaz de ouvir o som  ver o vídeo  abrir a resposta  agente. Até o final de 2024, a resposta do ecossistema aberto é MIO  Wang et al., setembro 2024)  MIO Tokenize 文本、图像、语音和音乐, train on交错序列  um transformador causal,并能从任意方式 生成任意方式.
 
 **Type:** Learn
-**Languages:** Python (stdlib, four-modality token allocator + streaming decode loop)
+**Languages:** Python (stdlib, four-modality token allocator + streaming decode loop), TypeScript
 **Prerequisites:** Phase 12 · 11 (Chameleon), Phase 6 (Speech and Audio)
 **Time:** ~120 minutes
 

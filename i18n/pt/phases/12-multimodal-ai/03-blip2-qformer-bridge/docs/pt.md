@@ -3,7 +3,7 @@
 > CLIP para imagens e texto, mas não pode gerar legendação, responder a problemas ou realizar um diálogo. BLIP-2 (Salesforce, 2023) resolveu este problema com um pequeno treinamento de ponteiros: 32 个学习可供接连接: 32 个学习可供接连接: 32 个学习可供接连接: 32 个学习可供接连接: 32 个学习可供接连接: 32 个学习可供接连接: 32 个学习可供接连接: 32 个学习可供接连接: 32 个可供接连接: 32 个可供接: 32 个可供接: 32 个可供接: 32 个可供接: 32 个可供接: 32 个可供学习可供接: 32 个可供接: 32 个可供学习可供接: 32 个可供学习可供接: 32 个可供学习可供接: 32 个可供接: 32 个可供接: 32 个可供接: 32 个可供接: 32 个可供接: 32 个可供接: 32 个可供接: 32 个可供接: 32 个接: 个接: 个接: 个接: 个接: 个接: 个接: 个接: 个接: 个接: 个接: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个: 个
 
 **Type:** Build
-**Languages:** Python (stdlib, cross-attention + learnable-query demo)
+**Languages:** Python (stdlib, cross-attention + learnable-query demo), TypeScript
 **前置要求:**Fase 12 · 02 (CLIP), Fase 7 (Transformadores)
 **Time:** ~180 minutes
 

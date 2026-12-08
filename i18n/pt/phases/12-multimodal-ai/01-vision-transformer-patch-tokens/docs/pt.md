@@ -3,7 +3,7 @@
 > Em qualquer Multimodal  processamento, imagens todos devem ser transformados em Transformer  sequência de Token  que podem ser processados. Em 2020, o ViT  artigo usa 16x16 像素补丁、线性投影和位置 Embedding  respondeu a essa questão.
 
 **Type:** Learn
-**Languages:** Python (stdlib, patch tokenizer + geometry calculator)
+**Languages:** Python (stdlib, patch tokenizer + geometry calculator), TypeScript
 **Prerequisites:** Phase 7 (Transformers), Phase 4 (Computer Vision)
 **Time:** ~120 分钟
 

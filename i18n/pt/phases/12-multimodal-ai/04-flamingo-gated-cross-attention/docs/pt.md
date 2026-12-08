@@ -3,7 +3,7 @@
 > O DeepMind's Flamingo (em inglês: DeepMind's Flamingo, em 2022) completou duas coisas mais cedo do que outros. Ele prova que um único modelo pode processar imagens, vídeos e textos em qualquer sequência de erros arbitrários. Ele também prova que os VLMs podem ser realizados em contexto.
 
 **Type:** Learn
-**Languages:** Python (stdlib, gated cross-attention + Perceiver resampler demo)
+**Languages:** Python (stdlib, gated cross-attention + Perceiver resampler demo), TypeScript
 **Prerequisites:** Phase 12 · 03 (BLIP-2 Q-Former)
 **Time:** ~120 minutes
 

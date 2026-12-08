@@ -3,7 +3,7 @@
 > O CLIP do OpenAI(2021) provou uma idéia central suficiente para impulsionar a próxima década: apenas usar pares de imagens-capção da Web e uma perda contrastiva, colocar o codificador de imagens e o codificador de texto em um mesmo espaço vetorial.
 
 **Type:** Build
-**Languages:** Python（stdlib，InfoNCE + sigmoid loss 实现）
+**Languages:** Python（stdlib，InfoNCE + sigmoid loss 实现）, TypeScript
 **Prerequisites:** Phase 12 · 01（ViT patches），Phase 7（Transformers）
 **Time:** ~180 分钟
 

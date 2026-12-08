@@ -3,7 +3,7 @@
 > Até agora, cada VLM que já vimos tem um visual em formato de imagem e texto em separado. Token de visão de um codificador de visão, fluindo para um projeto, e depois em LLM. interno em formato de texto.
 
 **类型：**Construir
-**语言：**Python(stdlib, tokenizer VQ-VAE + decodificador interligado)
+**语言：**Python(stdlib, tokenizer VQ-VAE + decodificador interligado), TypeScript
 **先修：**Fase 12 · 05, Fase 8 (AI geradora)
 **时间：**Cerca de 180 minutos
 

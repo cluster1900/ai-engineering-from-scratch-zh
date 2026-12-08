@@ -3,7 +3,7 @@
 > BAAI's Emu3(Wang et al., 2024 年 9 月) é o resultado de uma disputa de difusão e autoregressiva 之争的2024年本应终结 Diffusion与 autoregressive 之争的结果── um único Transformer de decodificador de estilo Llama, apenas em previsão de tokens próximos 目标上训练, abrangendo texto + tokens de imagem VQ + tokens de vídeo 3D VQ 统一词汇, derrotando SDXL na geração de imagens, derrotando LLaVA-1.6── no sentido de perda CLIP── no cronograma de difusão não há orientação livre em razões para melhorar a qualidade, mas é o objetivo do treinamento central que leva o professor a fazer a previsão de tokens próximos── publicado em Natureza── em livro de discussão sobre o Emu3 , que é o motivo de um melhor token de escala, e tudo o que você pode ler sobre a sua difusão, será comparado com o método de leitura.
 
 **Type:** Learn
-**语言：**Python(stdlib,3D vídeo tokenizer matemática + autoregressivo esqueleto de amostra)
+**语言：**Python(stdlib,3D vídeo tokenizer matemática + autoregressivo esqueleto de amostra), TypeScript
 **Prerequisites:** Phase 12 · 11（Chameleon）
 **Time:** ~120 分钟
 

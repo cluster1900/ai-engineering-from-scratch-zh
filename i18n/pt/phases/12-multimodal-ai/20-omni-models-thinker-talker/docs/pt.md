@@ -3,7 +3,7 @@
 > GPT-4o em 2024 apresentação de produto de maio é por isso que tem impacto, não por causa do modelo de fundo, mas por causa da forma do produto: uma interface de voz, você fala, o modelo vê o conteúdo que a câmera vê, e em 250ms internação de voz.
 
 **Type:** Build
-**Languages:** Python（stdlib，streaming pipeline 延迟模拟器 + VAD 循环）
+**Languages:** Python（stdlib，streaming pipeline 延迟模拟器 + VAD 循环）, TypeScript
 **Prerequisites:** Phase 12 · 19（audio-LLMs），Phase 12 · 16（any-to-any）
 **Time:** ~180 分钟
 

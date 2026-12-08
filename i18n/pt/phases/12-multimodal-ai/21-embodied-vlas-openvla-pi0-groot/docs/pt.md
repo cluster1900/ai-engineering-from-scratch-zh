@@ -3,7 +3,7 @@
 > A primeira vez que um modelo da web leu o menu e executa no kitchen machine, foi RT-2 ((Google DeepMind, 2023 7 月) ⋅RT-2 vai fazer uma operação de separação em texto Token, em dados web com dados de ação robô, para co-finitura de VLM, demonstrando que a linguagem de visão em escala web conhecimento pode ser transferido para o controle de máquinas. OpenVLA ((OpenVLA)) em 6 de 2024 lançou uma referência aberta a 7B ⋅ Realização de P0 série de Inteligência Física ⋅ 2024-2025) para participar de especialistas em ação de correspondência de fluxo.
 
 **Type:** 学习
-**语言：**Python(stdlib, Tokenizer de ação + VLA 推理骨架)
+**语言：**Python(stdlib, Tokenizer de ação + VLA 推理骨架), TypeScript
 **Prerequisites:** Phase 12 · 05（LLaVA），Phase 15（Autonomous Systems，已引用）
 **Time:** ~180 分钟
 

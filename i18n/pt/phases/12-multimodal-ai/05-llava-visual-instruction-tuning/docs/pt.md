@@ -3,7 +3,7 @@
 > LLaVA(4 de abril de 2023) é a mais replicada arquitetura multimodal da Terra. Ele substituiu o Q-Former do BLIP-2 com MLP de 2 camadas, com uma simples concatenação de tokens. Substituiu a atenção cruzada fechada do Flamingo e fez 158 mil instruções visuais para treinar. Estes dados foram produzidos pelo GPT-4 a partir de capções de texto puro.
 
 **类型：**Construção
-**语言：**Python(stdlib、projector + constructor de instruções-template)
+**语言：**Python(stdlib、projector + constructor de instruções-template), TypeScript
 **先修：**Fase 12 · 02(CLIP),Fase 11(LLM Engenharia  sintonização de instruções)
 **时间：**- 180 minutos.
 

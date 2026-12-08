@@ -3,7 +3,7 @@
 > O produto fronterio de 2026 é um agente multimodal: é capaz de ler capturas de tela, clicar em botões, navegar em UI da web, preencher formulários, e terminar de terminar os fluxos de trabalho. SeeClick e CogAgent (em 2024) demonstrou que o uso de ferramentas visuais para gráficos é primitivo.
 
 **Type:** Capstone
-**语言：**Python(stdlib、acção esquema + agente esqueleto de ciclo)
+**语言：**Python(stdlib、action schema + agente esqueleto de loop), TypeScript
 **Prerequisites:** Phase 12 · 05（LLaVA）、Phase 12 · 09（Qwen-VL JSON）、Phase 14（Agent Engineering）
 **Time:** 约 240 分钟
 

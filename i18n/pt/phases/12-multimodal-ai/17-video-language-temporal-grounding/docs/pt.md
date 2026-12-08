@@ -3,7 +3,7 @@
 > Video não é uma foto. O vídeo tem uma sequência de 5 segundos. O modelo de imagem não pode ser expresso. O vídeo-LLaMA, Zhang e outros, junho de 2023, publicaram o primeiro vídeo aberto com base audiovisual. O vídeo-LLM. VideoChat e Video-LLaVA expandiram este modelo. Até 2025, o M-RoPE alinhado em tempo do Qwen2.5 VL reduziu a diferença entre os modelos proprietários de fronteira. Cada sistema resolveu diferentes métodos para resolver os tokens temporais: Q-former por clip ̊concat-pool por frame ̊ M-RoPE alinhado em tempo por token.
 
 **Type:** Build
-**Languages:** Python (stdlib, frame sampler + temporal-grounding evaluator)
+**Languages:** Python (stdlib, frame sampler + temporal-grounding evaluator), TypeScript
 **Prerequisites:** Phase 12 · 08 (LLaVA-OneVision)
 **Time:** ~180 minutes
 

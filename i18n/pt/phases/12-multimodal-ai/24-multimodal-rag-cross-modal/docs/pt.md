@@ -3,7 +3,7 @@
 > O RAG é um dos mais amplos documentos nativos da visão. O RAG é um dos mais amplos de todos os tipos de RAG. O RAG é um dos mais amplos de todos os tipos de RAG.
 
 **Type:** Build
-**语言:**Python (stdlib,带 fusion + gerador em terra de retriever cross-modal)
+**语言:**Python (stdlib,带 fusion + gerador baseado de cross-modal retriever), TypeScript
 **先修要求：**Fase 12 · 23 (ColPali), Fase 11 (Bases básicas do RAG)
 **Time:** ~180 分钟
 
