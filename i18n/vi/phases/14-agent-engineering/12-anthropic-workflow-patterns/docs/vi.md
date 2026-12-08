@@ -3,7 +3,7 @@
 > Schluntz và Zhang (Anthropic,2024 年 12 月) phân biệt các dòng chảy công việc (预定义路径) và các đại lý (动态工具使用) 五种工作流模式 覆盖大多数情况――从直接 API调用开始――只有当步无法预测时,才添加代理――
 
 **类型：**Học tập + xây dựng
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修要求：**Giai đoạn 14 · 01 (Thử lý vận hành)
 **时间：**约60分钟
 

@@ -3,7 +3,7 @@
 > Các quy tắc có giá trị nên được xác định không thay đổi với chứng cứ, đồng thời giữ cho sự lựa chọn thực hiện ngược lại mở.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 50
 **Time:** ~75 minutes
 

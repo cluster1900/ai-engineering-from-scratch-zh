@@ -3,7 +3,7 @@
 > Và các cơ thể thông minh chỉ có thể tiết kiệm thời gian vật lý khi thực sự độc lập với nhau trong công việc. Nếu không, chúng chỉ biến một nhiệm vụ rõ ràng thành chi phí phối hợp cao hơn, tốc độ thất bại nhanh hơn và thảm họa phối hợp nhanh hơn.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 39 课与第 44 课
 **Time:** ~70 分钟
 

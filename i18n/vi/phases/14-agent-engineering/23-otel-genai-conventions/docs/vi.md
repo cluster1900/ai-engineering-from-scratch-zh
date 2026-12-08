@@ -3,7 +3,7 @@
 > OpenTelemetry's GenAI SIG(2024 年 4 月启动) đã xác định các quy tắc của điện toán đại lý.
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 13 (LangGraph), Phase 14 · 24 (Observability Platforms)
 **Time:** ~60 分钟
 

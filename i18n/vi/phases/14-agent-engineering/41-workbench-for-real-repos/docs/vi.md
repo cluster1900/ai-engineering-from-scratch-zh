@@ -3,7 +3,7 @@
 > 十一节 Về bề mặt bàn làm việc, nếu không thể chịu đựng kiểm tra cơ sở mã thực tế, thì không có giá trị.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phases 14 · 32 to 14 · 40
 **Time:** ~60 minutes
 

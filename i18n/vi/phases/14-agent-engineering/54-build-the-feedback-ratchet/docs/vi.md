@@ -3,7 +3,7 @@
 > Việc phát hành mã hóa kết thúc vòng xây dựng của thời gian hiện tại, đồng thời mở ra vòng học tập lâu dài.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lessons 46 and 53
 **Time:** ~75 minutes
 

@@ -3,7 +3,7 @@
 > Xem không đến thực tế lệnh xuất phát của Agent chỉ có thể đoán. Người chạy phản hồi sẽ xem stdout, stderr, code thoát và thời gian  nắm bắt để ghi lại cấu trúc, để tiếp theo.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**Giai đoạn 14 · 32 (Minimum Workbench), Giai đoạn 14 · 35 (Init Script)
 **Time:** ~50 minutes
 

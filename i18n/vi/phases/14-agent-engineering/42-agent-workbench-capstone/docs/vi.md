@@ -3,7 +3,7 @@
 > Bộ phim này được tạo ra bằng một bộ nhớ có thể được đặt trong bất kỳ gói repo nào.`cp -r`Và vào sáng hôm sau, chúng tôi sẽ cho đại lý làm việc ổn định.
 
 **类型：**Xây dựng
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置要求：**Các giai đoạn 14 · 31 đến 14 · 41
 **时间：**~ 75 phút
 

@@ -3,7 +3,7 @@
 > 三个可自托管的代理可观测性平台主导了 2026 年──Langfuse (MIT)  每月 6M+ cài đặt, theo dõi + quản lý nhanh chóng + đánh giá + phiên bản lặp lại──Arize Phoenix (Elastic 2.0)  深入的代理 专专用评估、RAG 相关性、OpenInference tự động dụng cụ──Comet Opik (Apache 2.0) 自动化提示 优化guardrails、LLM-judge 幻觉检测──
 
 **类型：**Học tập
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置要求：**Giai đoạn 14 · 23 (OTel GenAI)
 **时间：**45 phút
 

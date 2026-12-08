@@ -3,7 +3,7 @@
 > Thang điểm làm việc nhỏ nhất có thể sử dụng chỉ có ba file: một router hướng dẫn gốc, một file trạng thái, và một bảng nhiệm vụ. Tất cả mọi thứ khác đều được đặt trên chúng. Nếu một repo không chịu đựng được ba, không có mô hình nào có thể cứu nó.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 31（为什么强大的模型仍然失败）
 **Time:** ~45 分钟
 

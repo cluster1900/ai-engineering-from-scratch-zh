@@ -3,7 +3,7 @@
 > ReAct trong một dòng chảy trong giao lưu suy nghĩ và hành động。ReWOO sẽ phân chia chúng: trước tiên lập ra một kế hoạch lớn hoàn chỉnh, sau đó thực hiện。Token giảm 5x, nâng cao độ chính xác trên HotpotQA lên +4%, và bạn có thể đưa kế hoạch viên phân hủy thành một mô hình 7B。Plan-and-Execute sẽ phổ biến nó;Plan-and-Act sẽ mở rộng nó đến định hướng web。
 
 **类型：**构建
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修要求：**Giai đoạn 14 · 01 (Thử lý vận hành)
 **时间：**~ 60 phút
 

@@ -3,7 +3,7 @@
 > Mỗi phiên khởi động lạnh đều phải trả giá. Đại lý sẽ đọc cùng một tài liệu, thử lại cùng một tìm kiếm, và tìm lại cùng một đường.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**Giai đoạn 14 · 32 (Minimum Workbench), Giai đoạn 14 · 34 (Repo Memory)
 **Time:** ~45 分钟
 

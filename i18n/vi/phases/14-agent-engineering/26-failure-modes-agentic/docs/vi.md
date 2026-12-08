@@ -3,7 +3,7 @@
 > MASFT (Berkeley, 2025) sẽ phân loại 14 loại chế độ thất bại của đại lý thành 3 loại.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**Giai đoạn 14 · 05 (Tự tinh chỉnh và CRITIC), Giai đoạn 14 · 24 (Sự quan sát)
 **Time:** ~60 minutes
 

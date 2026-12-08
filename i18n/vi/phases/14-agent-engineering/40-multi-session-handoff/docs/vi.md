@@ -3,7 +3,7 @@
 > Trò chơi phải kết thúc. 工作还没有结束. 包包是一种文物,它把Agent 工作一个小时转化为下一个会议. 在第一分钟就能产出.
 
 **类型:**Xây dựng
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), TypeScript
 **先修:**Giai đoạn 14 · 34 (Tưởng nhớ báo cáo), Giai đoạn 14 · 38 (Tính xác), Giai đoạn 14 · 39 (Đánh giá)
 **时间:**~ 50 phút
 

@@ -3,7 +3,7 @@
 > Hướng dẫn của nhân chủng học: Từ đơn giản đơn giản  bắt đầu, sử dụng đánh giá toàn diện để tối ưu hóa chúng, và chỉ cần thêm nhiều bước vào hệ thống đại lý  đánh giá không phải là bước cuối cùng.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 全部内容。
 **Time:** ~60 分钟
 

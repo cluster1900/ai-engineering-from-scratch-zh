@@ -3,7 +3,7 @@
 > Kế hoạch biểu tượng  kế hoạch xử lý 可证明正确的场景──Evolutionary code search 处理健身功能 可由机器检查的场景──ChatHTN (2025) 和 AlphaEvolve (2025) 展示了二者与LLM 结合后分别能解锁什么能力──
 
 **类型:**构建
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), TypeScript
 **先修要求:**Giai đoạn 14 · 02 (ReWOO và kế hoạch và thực hiện)
 **时间:**~ 75 phút
 

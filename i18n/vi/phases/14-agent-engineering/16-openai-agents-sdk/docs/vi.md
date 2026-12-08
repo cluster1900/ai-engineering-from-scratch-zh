@@ -3,7 +3,7 @@
 > OpenAI Agents SDK dựa trên các ứng dụng của API xây dựng các hệ thống đa đại lý hạng nhẹ.`transfer_to_<agent>`Các công cụ. Guardrail 会在输入或输出 上触发.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 06 (Tool Use)
 **Time:** ~75 minutes
 

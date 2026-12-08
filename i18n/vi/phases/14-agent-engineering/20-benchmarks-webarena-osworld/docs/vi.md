@@ -3,7 +3,7 @@
 > WebArena trên bốn ứng dụng tự quản trên thử nghiệm web-agent 能力──OSWorld trên Ubuntu、Windows、macOS trên thử nghiệm máy tính để bàn-agent 能力──在发布时间(20232024), cả hai đều cho thấy sự khác biệt lớn giữa một đại lý hàng đầu và con người── khoảng cách đang giảm đi; các chế độ thất bại không thay đổi──
 
 **类型：**Học tập
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修要求：**Giai đoạn 14 · 19 (SWE-bench, GAIA)
 **时间：**约60分钟
 

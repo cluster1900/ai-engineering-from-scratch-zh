@@ -3,7 +3,7 @@
 > Chỉ số đo nên phục vụ cho các quyết định hành động, chứ không chỉ là trang trí của bảng thiết bị.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lessons 47 and 51
 **Time:** ~70 minutes
 

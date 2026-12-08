@@ -3,7 +3,7 @@
 > AutoGen v0.4 (Microsoft Research, tháng 1 năm 2025) xoay quanh mô hình diễn viên 重新设计了代理配套――Async message exchange、事件驱动的代理、故障隔离、自然并发──
 
 **类型：**Học tập + xây dựng
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**Giai đoạn 14 · 01 (Tình thức vận hành của các tác nhân), Giai đoạn 14 · 12 (Tình thức lưu lượng công việc)
 **时间：**约75分钟
 

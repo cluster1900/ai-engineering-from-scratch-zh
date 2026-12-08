@@ -3,7 +3,7 @@
 > Các đại lý thoại là một loại thứ nhất trong giai đoạn sản xuất năm 2026  Pipecat cung cấp đường ống dựa trên khung Python  VAD → STT → LLM → TTS → vận tải)  LiveKit Agents  Thông qua WebRTC sẽ kết nối các mô hình AI với người dùng  Advanced technology                                                                                                                                                                                                                                                                                                                                                                                                                                                         
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 12 (Workflow Patterns)
 **Time:** ~60 minutes
 

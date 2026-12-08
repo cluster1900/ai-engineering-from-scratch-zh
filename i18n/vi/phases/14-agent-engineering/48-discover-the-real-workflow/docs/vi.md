@@ -3,7 +3,7 @@
 > Những nhu cầu thực sự không bao giờ có thể ngồi trong phòng họp như bạn đến để thu thập. Chúng nằm nằm trong những hành động thực tế của người ta, những phương tiện thay đổi, những kỷ lục lịch sử và những sự phân chia khác nhau.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 47 课
 **Time:** ~70 分钟
 

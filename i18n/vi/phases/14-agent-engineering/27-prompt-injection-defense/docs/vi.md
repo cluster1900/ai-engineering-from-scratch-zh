@@ -3,7 +3,7 @@
 > Greshake et al. (AISec 2023) sẽ lập tức Injection Prompt                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
 
 **类型:**构建
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), TypeScript
 **前置要求:**Giai đoạn 14 · 06 (Việc sử dụng công cụ), Giai đoạn 14 · 21 (Việc sử dụng máy tính)
 **时间:**~ 75 phút
 

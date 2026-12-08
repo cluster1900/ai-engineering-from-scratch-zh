@@ -3,7 +3,7 @@
 > 单条 chuỗi tư tưởng quỹ đạo 没有回溯空间──ToT(Yao et al., 2023) sẽ suy luận 变成一棵树, và trên mỗi nút tiến hành tự đánh giá──LATS(Zhou et al., 2024) 在蒙特卡罗树搜索下统一了 ToT、ReAct 和 Reflection──Location of 24 từ 4%(CoT) nâng lên 74%(ToT);LATS 在 HumanEval 上 đạt 92.7% pass@1。
 
 **类型：**Xây dựng
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**Giai đoạn 14 · 01 (Thử lý vòng lặp), Giai đoạn 14 · 03 (Tình phản)
 **时间：**~ 75 phút
 

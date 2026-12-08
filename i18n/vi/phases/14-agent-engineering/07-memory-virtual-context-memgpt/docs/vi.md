@@ -3,7 +3,7 @@
 > Môn ngữ cửa sổ là giới hạn. Đối thoại, văn bản và công cụ theo dõi không. MemGPT (Packer et al., 2023) phân loại nó cho bộ nhớ ảo của hệ điều hành: ngữ cảnh chính là RAM, cửa hàng bên ngoài là đĩa, đại lý trong hai người.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 06 (Tool Use)
 **Time:** ~75 minutes
 

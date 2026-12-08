@@ -3,7 +3,7 @@
 > Khả năng thực hiện mã hóa của 飞速 thay vào đó làm tăng chi phí của vấn đề chọn sai. Chỉ có những kết quả thực chất mà bạn đang tìm kiếm.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** None
 **Time:** ~60 分钟
 

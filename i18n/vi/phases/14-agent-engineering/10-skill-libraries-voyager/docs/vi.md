@@ -3,7 +3,7 @@
 > Voyager (Wang et al., TMLR 2024) sẽ được thực hiện như một loại kỹ năng.
 
 **类型：**Xây dựng
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**Giai đoạn 14 · 07 (MemGPT), Giai đoạn 14 · 08 (Letta Blocks)
 **时间：**~ 75 phút
 

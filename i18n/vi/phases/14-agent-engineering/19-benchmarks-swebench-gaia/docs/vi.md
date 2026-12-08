@@ -3,7 +3,7 @@
 > 三个基准构成 2026 年代理评价的点──SWE-bench 测试代码 patching──GAIA 测试一般主义工具的使用──AgentBench 测试多环境推理──要了解它们的组成、污染 叙事,以及它们不衡量什么──
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 06 (Tool Use)
 **Time:** ~60 minutes
 

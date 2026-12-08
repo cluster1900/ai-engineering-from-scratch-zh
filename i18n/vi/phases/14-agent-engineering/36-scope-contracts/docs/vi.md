@@ -3,7 +3,7 @@
 > mô hình không biết công việc ở đâu kết thúc;. hợp đồng phạm vi là một tệp mỗi nhiệm vụ, để giải thích công việc từ đâu bắt đầu ≠ ở đâu kết thúc, cũng như một khi越界 phải rolloback;. hợp đồng này Đặt trong phạm vi                                                                                                                                                                                                                                  
 
 **类型:**Xây dựng
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), TypeScript
 **先修:**Giai đoạn 14 · 32 (Tổ số làm việc tối thiểu), Giai đoạn 14 · 33 (Điều lệ như các hạn chế)
 **时间:**~ 50 phút
 

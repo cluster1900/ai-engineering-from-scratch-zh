@@ -3,7 +3,7 @@
 > Chỉ khi một vấn đề quan trọng được chứng minh, thì sự tinh chỉnh mới có giá trị. Một cấu trúc nhỏ của một quyết định bước tiếp theo không thể thay đổi được, chỉ là một phần hoàn thành.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 49
 **Time:** ~65 minutes
 

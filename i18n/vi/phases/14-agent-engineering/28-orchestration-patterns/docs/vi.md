@@ -3,7 +3,7 @@
 > Trong khuôn khổ năm 2026 có 4 kiểu tổ chức: giám sát viên-người làm việc, nhóm người / người đồng nghiệp, phân cấp, tranh luận, triết lý.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Giai đoạn 14 · 12 (Tình mẫu lưu lượng làm việc), Giai đoạn 14 · 25 (Vấn đề đa tác nhân)
 **Time:** ~60 分钟
 

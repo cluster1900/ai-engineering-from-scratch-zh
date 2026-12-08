@@ -3,7 +3,7 @@
 > 基于 Gradient的RL 需要数千次试验和一个GPU cluster 才能修复一种失败模式――Reflection(Shinn et al., NeurIPS 2023) sử dụng ngôn ngữ tự nhiên để hoàn thành việc này: sau mỗi lần thất bại của một thử nghiệm, đại lý viết một đoạn suy nghĩ, sẽ lưu trữ nó vào bộ nhớ tập thể,并让下一次试验基于此段记忆──这是Letta's sleep-time computing、Claude Code's CLAUDE.md learning,以及 pro-workflow's learning-rule 背后的模式──
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 02 (ReWOO)
 **Time:** ~60 minutes
 

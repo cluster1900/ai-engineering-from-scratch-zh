@@ -3,7 +3,7 @@
 > Bản chất tự tinh chỉnh (Madaan et al., 2023) để một LLM trong vòng lặp đóng vai trò ba: tạo ra phản hồi hoặc tinh chỉnh.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 03 (Reflexion)
 **Time:** ~60 分钟
 

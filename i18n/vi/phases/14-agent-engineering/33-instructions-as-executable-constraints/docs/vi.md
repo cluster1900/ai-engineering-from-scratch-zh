@@ -3,7 +3,7 @@
 > Sử dụng văn bản viết ra chỉ thị là mong muốn. Sử dụng ràng buộc viết ra chỉ thị là kiểm tra.
 
 **类型：**构建
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置要求：**Giai đoạn 14 · 32 (Minimum Workbench)
 **时间：**约50分钟
 

@@ -3,7 +3,7 @@
 > Mem0 (Chhikara et al., 2025) sẽ xem trí nhớ như ba dòng lưu trữ: Vector dùng để ngữ义相似性, KV dùng để nhanh chóng thực tế tìm kiếm, Graph dùng để lý luận về quan hệ thực tế.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 07 (MemGPT), Phase 14 · 08 (Letta Blocks)
 **Time:** ~75 minutes
 

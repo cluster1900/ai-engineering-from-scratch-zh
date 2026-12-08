@@ -3,7 +3,7 @@
 > Claude Agent SDK là Claude Code harness 库形态──Built-in tools──用于 ngữ cảnh cách ly của các subagents、hooks、W3C trace propagation、session store parity──Claude Managed Agents is for long-running async work──được sử dụng cho các hosted alternative方案──
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 10 (Skill Libraries)
 **Time:** ~75 分钟
 

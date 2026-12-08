@@ -3,7 +3,7 @@
 > MemGPT vào năm 2024 trở thành Letta. Sự tiến triển năm 2026 đã kết hợp hai ý tưởng: mô hình có thể trực tiếp chỉnh sửa các khối bộ nhớ chức năng phân tán, cũng như đại lý thời gian ngủ của bộ nhớ trong đại lý chính 空时异步整合记忆. Đây là cách để mở rộng trí nhớ ra ngoài cuộc trò chuyện đơn lẻ.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 07 (MemGPT)
 **Time:** ~75 minutes
 

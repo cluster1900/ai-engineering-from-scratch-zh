@@ -3,7 +3,7 @@
 > Chỉ có mô hình mạnh mẽ không đủ. Một đại lý đáng tin cậy cần một bảng làm việc: hướng dẫn, trạng thái, phạm vi, phản hồi, xác minh, đánh giá và giao tiếp.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 26 (Failure Modes)
 **Time:** ~45 minutes
 

@@ -3,7 +3,7 @@
 > 计划绝对不是一个更美观的待办清单 (To-do list) . Nó là một biểu đồ phụ thuộc: mỗi thay đổi trong đó có lý do, mỗi nút cuối có chứng minh xác minh rõ ràng.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 43 课
 **Time:** ~65 分钟
 

@@ -3,7 +3,7 @@
 > 产品路线图 (路线图) 往往把不确定性掩盖在功能列表中;而假设图谱 (假设图谱) 则揭示: Trước khi các chức năng này có giá trị được xây dựng, trước tiên phải xác minh được những điều kiện tiên quyết nào được thiết lập.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 48
 **Time:** ~65 minutes
 

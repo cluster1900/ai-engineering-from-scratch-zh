@@ -3,7 +3,7 @@
 > 编码智能体(Coding Agent) có thể thực hiện một nhiệm vụ rõ ràng rất nhanh.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 31 课与第 36 课
 **Time:** ~60 分钟
 
