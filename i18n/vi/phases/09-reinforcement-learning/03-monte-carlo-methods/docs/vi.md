@@ -3,7 +3,7 @@
 > Quá trình lập trình động 需要模型──Monte Carlo ngoại trừ các tập 什么都不需要──运行政策,观察回报,取平均──这是 RL đơn giản nhất của ý tưởng, cũng là giải锁后续一切的想法──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 01 (MDPs), Phase 9 · 02 (Dynamic Programming)
 **Time:** ~75 minutes
 

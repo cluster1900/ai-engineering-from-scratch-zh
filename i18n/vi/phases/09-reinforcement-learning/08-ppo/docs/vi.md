@@ -3,7 +3,7 @@
 > A2C trong một lần cập nhật đã bỏ rơi mỗi rollout.PPO sử dụng tỷ lệ quan trọng cắt giảm 包住政策梯度, để bạn có thể thực hiện 10+ thời đại trên cùng một khối dữ liệu, mà không làm cho chính sách nổ.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 06 (REINFORCE), Phase 9 · 07 (Actor-Critic)
 **Time:** ~75 分钟
 

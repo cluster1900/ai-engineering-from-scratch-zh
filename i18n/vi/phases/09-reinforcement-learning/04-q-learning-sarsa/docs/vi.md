@@ -3,7 +3,7 @@
 > Monte Carlo 会一直等到集 结束──TD 通过bootstrap 下一个价值估计,在每一步后更新──Q-learning là ngoại chính sách 且偏乐观;SARSA là trên chính sách 且偏谨慎──两者都只是一行代码──两者也支着本阶段中的每种深度RL 方法──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **前置要求:**Giai đoạn 9 · 01 (MDPs), Giai đoạn 9 · 02 (Việc lập trình năng động), Giai đoạn 9 · 03 (Monte Carlo)
 **Time:** ~75 minutes
 

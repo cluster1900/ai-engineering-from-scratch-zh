@@ -3,7 +3,7 @@
 > Đăng cường  rất ồn ào.$\hat{V}(s)$Từ khi phê phán, từ khi trả lại trong giảm nó, bạn nhận được một kỳ vọng tương tự nhưng sự khác biệt  lợi thế thấp hơn nhiều. Đây là người diễn viên- phê phán.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 04 (TD Learning), Phase 9 · 06 (REINFORCE)
 **Time:** ~75 分钟
 

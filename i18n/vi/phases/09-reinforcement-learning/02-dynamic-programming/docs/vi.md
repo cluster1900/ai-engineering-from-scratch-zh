@@ -3,7 +3,7 @@
 > Quá trình lập trình động là RL của带作弊──你已经知道过渡和奖励函数;你只需要反复代贝尔曼方程,直到$V$Hoặc$\pi$Không thay đổi nữa. Nó là phương pháp dựa trên mẫu thử nghiệm.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 01 (MDPs)
 **Time:** ~75 minutes
 

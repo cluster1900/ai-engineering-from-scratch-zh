@@ -3,7 +3,7 @@
 > 2013: Mnih trong các pixel nguyên thủy lên đào tạo một mạng học Q, trong bảy Atari  game đánh bại tất cả các đại lý RL cổ điển. 2015: mở rộng đến 49 game, được xuất bản trên Nature, đốt cháy sâu-RL 时代.
 
 **类型：**Xây dựng
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Giai đoạn 3 · 03 (Tăng tiến), Giai đoạn 9 · 04 (Q-learning, SARSA)
 **时间：**~ 75 phút
 

@@ -3,7 +3,7 @@
 > Một đại lý RL  giả định môi trường là tĩnh của  Đưa hai đại lý đang học tập  vào cùng một thế giới, giả định này sẽ không hiệu quả: mỗi đại lý đều là một phần của môi trường của một đại lý khác  và cả hai đều đang thay đổi  Nhiều đại lý RL là một nhóm để học trong giả định Markov không tái tạo vẫn có thể nhận được các kỹ thuật 
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 04 (Q-learning), Phase 9 · 06 (REINFORCE), Phase 9 · 07 (Actor-Critic)
 **Time:** ~45 minutes
 

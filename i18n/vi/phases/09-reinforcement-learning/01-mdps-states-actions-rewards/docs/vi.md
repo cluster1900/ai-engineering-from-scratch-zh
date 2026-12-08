@@ -3,7 +3,7 @@
 > Quá trình quyết định Markov được tạo thành từ năm yếu tố: các trạng thái, hành động, chuyển đổi, phần thưởng, giảm giá.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1 · 06 (Probability & Distributions), Phase 2 · 01 (ML Taxonomy)
 **Time:** ~45 minutes
 
