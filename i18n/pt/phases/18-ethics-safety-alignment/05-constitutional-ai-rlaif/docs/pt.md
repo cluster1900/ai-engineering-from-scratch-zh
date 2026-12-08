@@ -3,7 +3,7 @@
 > Bai et al. (arXiv:2212.08073, 2022) apresentaram uma questão: se substituirmos o marcador humano em uma lista de princípios de AI, como será?A IA constitucional tem duas fases: primeiro, a autocrítica e a revisão sob a constituição, e depois, a partir do Feedback da AI.
 
 **Type:** Learn
-**语言：**Python (stdlib, brinquedo de autocrítica e revisão)
+**语言：**Python (stdlib, brinquedo autocrítica e revisão de loop), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking)
 **Time:** ~60 minutes
 

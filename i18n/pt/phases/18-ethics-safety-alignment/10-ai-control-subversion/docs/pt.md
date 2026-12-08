@@ -3,7 +3,7 @@
 > Greenblatt, Shlegeris, Sachan, Roger (Redwood Research, arXiv:2312.06942, ICML 2024) ――Control 重新定义安全问题:给定一个不可信强模型 U,它可能以对抗方式针对你进行优化, quais acordos podem te permitir tirar trabalho útil ao mesmo tempo que a probabilidade de resultados inaceitáveis é limitada?
 
 **Type:** 学习
-**Languages:** Python (stdlib，code-backdoor 任务上的 safety-vs-usefulness frontier)
+**Languages:** Python (stdlib，code-backdoor 任务上的 safety-vs-usefulness frontier), TypeScript
 **前置要求：**Fase 18 · 07 (agentes de dorme), Fase 18 · 08 (designação), Fase 18 · 09 (falsação de alinhamento)
 **Time:** ~75 分钟
 

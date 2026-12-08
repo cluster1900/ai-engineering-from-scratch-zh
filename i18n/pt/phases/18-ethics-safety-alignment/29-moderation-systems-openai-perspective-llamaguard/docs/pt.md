@@ -3,7 +3,7 @@
 > Os sistemas de moderação de nível de produção vão definir políticas de segurança em lições 12-16 操作化。OpenAI Moderation API:`omni-moderation-latest`(2024)  baseado em GPT-4o, pode ser usado numa única vez para texto + imagens 分类; em多语言测试集上上上一版本提升 42%; esquema de resposta 返回 13 个类别布鲁尔语  assédio, assédio/ameaça, ódio, ódio/ameaça, ilícito, ilícito/violento, auto-harm, auto-harm/intenção, auto-harm/instruções, sexual, sexual/minor, violência, violência/grafica; em relação à maioria dos desenvolvedores 免费。Layer retirado padrões: Moderação de entrada (pre-geração) ‧Output moderation (post-geração) ‧Customization (regras de domínio) ◦Assincronização de conteúdo pode ser feita em paralelo com a latência ocultação; em fase de moderação  Moderação de conteúdo  Moderação de segurança  Moderação de conteúdo  Moderação de conteúdo  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação  Moderação   Moderação   Moderação   Moderação                                
 
 **Type:** Build
-**Languages:** Python (stdlib, three-layer moderation harness)
+**Languages:** Python (stdlib, three-layer moderation harness), TypeScript
 **前置要求：**Fase 18 · 16 (Llama Guard / Garak / PyRIT)
 **Time:** ~60 minutes
 

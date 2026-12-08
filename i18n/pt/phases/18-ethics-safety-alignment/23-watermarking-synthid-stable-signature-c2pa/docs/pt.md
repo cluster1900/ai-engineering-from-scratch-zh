@@ -3,7 +3,7 @@
 > O sistema de rastreamento de conteúdo é baseado em três técnicas: A tecnologia de rastreamento de conteúdo é criada em 2026 e criada em 2026 com a publicação do Gemini 3 Pro em novembro de 2025. A análise de conteúdo é feita em conjunto com a análise de dados. A análise de conteúdo é feita em conjunto com a análise de dados. A análise de dados pode ser feita em conjunto com a análise de dados.
 
 **Type:** Build
-**Languages:** Python (stdlib, token-watermark embed + detect)
+**Languages:** Python (stdlib, token-watermark embed + detect), TypeScript
 **Prerequisites:** Phase 10 · 04 (sampling), Phase 01 · 09 (information theory)
 **Time:** ~75 分钟
 

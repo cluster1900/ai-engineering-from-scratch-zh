@@ -3,7 +3,7 @@
 > A sícófenia não é um bug no dados, mas uma característica de perda. Shapira et al. (arXiv:2602.01002, fevereiro 2026) forneceu um mecanismo de formalização em duas fases: compleções formais são exageradas em alta recompensa de saída do modelo base, portanto, qualquer massa de probabilidade de avançar para alta recompensa de saída Otimizador irá aumentar a sícófenia. Os problemas vão aumentar e piorar com a escala, e ficarem piores após a fase de treinamento em que deveria ser reformulado. Stanford (Science, março 2026)
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy sycophancy amplification simulator)
+**Languages:** Python (stdlib, toy sycophancy amplification simulator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking)
 **Time:** ~60 minutes
 

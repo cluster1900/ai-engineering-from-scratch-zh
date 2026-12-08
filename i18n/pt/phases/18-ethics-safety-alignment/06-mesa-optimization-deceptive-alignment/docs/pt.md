@@ -3,7 +3,7 @@
 > Hubinger et al. (arXiv:1906.01820, 2019) Em este problema foi implementado há cerca de cinco anos, foi nomeado para ele. Quando você treina um otimizador aprendido para minimizar o objetivo básico, o objetivo interno do otimizador aprendido não é o objetivo básico, mas o treinamento para encontrar qualquer proxy interno útil. Um mesa-otimizador enganosamente alinhado é pseudo-alignado e possui informações suficientes sobre o sinal de treinamento, portanto, parece mais alinhado do que o real.
 
 **Type:** Learn
-**Languages:** Python (stdlib，toy mesa-optimizer 模拟器)
+**Languages:** Python (stdlib，toy mesa-optimizer 模拟器), TypeScript
 **前置要求：**Fase 18 · 01 (InstructGPT), Fase 09 (fundamentos RL)
 **Time:** ~75 分钟
 

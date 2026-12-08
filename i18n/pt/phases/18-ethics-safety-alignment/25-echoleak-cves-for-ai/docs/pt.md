@@ -3,7 +3,7 @@
 > CVE-2025-32711 "EchoLeak" (CVSS 9.3) é a primeira injeção de prompt de cero-clique de registros públicos do sistema LLM (Microsoft 365 Copilot) de produção. Foi descoberto pelo Aim Labs (Aim Security), divulgado ao MSRC, em junho de 2025 através de uma atualização do lado do servidor 修复.
 
 **类型：**- aprendizagem
-**语言：**Python (stdlib, reconstrução de vestígios de violação de âmbito)
+**语言：**Python (stdlib, reconstrução de traços de violação de alcance), TypeScript
 **先修要求：**Fase 18 · 15 (injecção indirecta imediata)
 **时间：**Cerca de 45 minutos
 

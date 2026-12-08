@@ -3,7 +3,7 @@
 > Antropic,Exploring Model Welfare(((4月 de 2025)。 Primeiro projeto de estudo de bem-estar de modelos de IA formalmente realizado por grandes laboratórios。 contrate Kyle Fish  como o primeiro pesquisador especializado em modelo-bem-estar.  Colaboração com organismos externos, incluindo David Chalmers ‖ sobre o recente relatório de especialistas em consciência e estado moral de IA.  Representação específica: Claude Opus 4 和 4.1 pode terminar o diálogo em casos de extremo marginal.
 
 **类型：**Aprenda
-**语言：**Não
+**语言：**无, Python, TypeScript
 **先修：**Fase 18 · 05 (IA constitucional), Fase 18 · 18 (quadros de segurança)
 **时间：**- 45 minutos.
 

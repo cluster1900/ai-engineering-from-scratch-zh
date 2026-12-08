@@ -3,7 +3,7 @@
 > Gallegos, Rossi, Barrow, Tanjim, Kim, Dernoncourt, Yu, Zhang, Ahmed (Linguística Computacional 2024, arXiv:2309.00770)。2024 anos de base, 表征性伤害(刻板印象、抹除) e distribuição 资源分配不平等) distinção,并将评估指标归类为基于嵌入、基于概率或基于生成文本──2024-2025 实证研究:An et al. (PNAS Nexus, março 2025) Em 20 个入门级位的自动简历评估, medir GPT-3.5 Turbo、GPT-4o、Gemini 1.5 Flash、Claude 3.5 Sonnet、Llama 3-70B 上的交叉性性别 x race 偏见――WinoIdentity (COLM 2025, arXiv:2508.07111) 引入基于不确定性的交叉身份公平性评估――Yu & Ananiadou 2025 识别 MLP 层中的性别神经元;Ahsan & Wallace 2025 使用SAEs 揭露临床场中的种族偏见;Zhou et al. 2024 (UniBias) 通过操纵注意头进行去偏──元批判 (arXiv:2508.11067): 10 年文献过度聚焦于二元性别偏见──
 
 **类型：**Construção
-**语言：**Python (stdlib, sonda de preconceito baseada em inserção de brinquedos)
+**语言：**Python (stdlib, sonda de preconceito baseada em inserção de brinquedos), TypeScript
 **先修要求：**Fase 05 (embedings de palavras), Fase 18 · 01 (instruções seguintes)
 **时间：**- 60 minutos.
 

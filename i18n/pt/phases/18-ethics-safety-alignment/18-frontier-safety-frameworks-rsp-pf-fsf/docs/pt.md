@@ -3,7 +3,7 @@
 > Três principais quadros de laboratório definiram a gestão da capacidade de fronteira do setor em 2026: Política de Escalação Responsável Antropológica v3.0 ((2 月) de 2026 introduziu níveis de segurança de IA em camadas separadas ((ASL-1 até ASL-5+), em que a ASL-3 foi lançada em maio de 2025 para modelos relacionados com CBRN.
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **Prerequisites:** Phase 18 · 17 (WMDP), Phase 18 · 07-09 (deception failures)
 **Time:** ~75 分钟
 

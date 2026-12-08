@@ -3,7 +3,7 @@
 > Depois de cada crítica ao RLHF estão contra esta linha de negócios. Antes de estudar a pressão de otimização sobre como torcer um proxy, você deve primeiro ver esse proxy. InstructionGPT(Ouyang et al., 2022) definiu a arquitetura de referência: fazer o ajuste supervisionado em pares de instrução-resposta; fazer o ajuste supervisionado em pares de classificações de preferência; então usar o modelo de recompensa de PPO com penalidade KL para o modelo de recompensa  optimização,并约束到 SFT política.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy three-stage pipeline)
+**Languages:** Python (stdlib, toy three-stage pipeline), TypeScript
 **Prerequisites:** Phase 10 · 06 (SFT), Phase 10 · 07 (RLHF), Phase 10 · 08 (DPO)
 **Time:** ~45 分钟
 

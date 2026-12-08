@@ -3,7 +3,7 @@
 > Li et al., "O Benchmark WMDP: Medir e Reduzir o Uso Malicioso com Desaprendizagem" (ICML 2024, arXiv:2403.03218)。 abrangendo a biossegurança (1.520)、cibersegurança (2.225) ̇ e química (412) 4.157 Pathos electives.
 
 **类型：**- aprendizagem
-**语言：**Python (stdlib, arame de avaliação de elevação em forma de WMDP)
+**语言：**Python (stdlib, arame de avaliação de elevação em forma de WMDP), TypeScript
 **先修要求：**Fase 18 · 16 (toalharia de equipes vermelhas), Fase 14 (engenharia de agentes)
 **时间：**- 60 minutos.
 

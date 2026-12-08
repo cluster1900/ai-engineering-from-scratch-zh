@@ -3,7 +3,7 @@
 > Três ferramentas de produção compõem o quadro da pilha de equipe vermelha de 2026: Llama Guard (Meta)  Uma Llama-3.1-8B 分类器, baseada em 14 MLCommons 危害类别进行调整; Llama Guard 4 de 2025 é um 12B 原生多摩达分类器, de Llama 4 Scout 剪剪而来来来. Garak (NVIDIA)  开源 LLM 漏洞扫描器, fornecer probas estáticas, dinâmicas, 和适应性,用于幻觉, jail data leakage, 毒性和破裂.
 
 **类型：**Construir
-**语言：**Python (stdlib, simulador de arquitetura de ferramentas e simulação de classificador de estilo Llama Guard)
+**语言：**Python (stdlib, simulador de arquitetura de ferramentas e simulação de classificador de estilo Llama Guard), TypeScript
 **先修要求：**Fase 18 · 12-15 (prisioneros e IPI)
 **时间：**- 75 minutos.
 

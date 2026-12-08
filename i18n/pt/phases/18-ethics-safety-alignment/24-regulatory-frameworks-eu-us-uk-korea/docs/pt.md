@@ -3,7 +3,7 @@
 > O artigo 50 da Lei de Segurança da AI (AIE) foi adotado em 2026 e foi adotado em 2026 pelo Instituto de Segurança do Reino Unido (AISI) em 2025 para a implementação de normas de segurança e de segurança para a AI (AI) em 12 de janeiro de 2025.
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **Prerequisites:** Phase 18 · 18（frontier frameworks），Phase 18 · 27（data governance）
 **Time:** ~75 分钟
 

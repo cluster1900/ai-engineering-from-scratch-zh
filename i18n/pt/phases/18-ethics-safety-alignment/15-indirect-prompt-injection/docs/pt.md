@@ -3,7 +3,7 @@
 > Injeção de prompt indireta (IPI) vai instruir a inserção de conteúdo externo em páginas web, e-mails, documentos compartilhados, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, email, e-mail, email, email, e-mail, email, e-mail, email, e-email, e-email, e-mail, e-email, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-mail, e-e-mail, e-mail, e-e-mail, e-mail, e-e-mail, e-e-mail, e-e-e-mail, em inglês, em inglês, em inglês, em inglês, e-e.
 
 **类型：**Construir
-**语言：**Python (stdlib, ataque IPI + arame de defesa)
+**语言：**Python (stdlib, ataque IPI + arame de defesa), TypeScript
 **先修要求：**Fase 18 · 12 (PAIR), Fase 14 (engenharia de agentes)
 **时间：**- 75 minutos.
 

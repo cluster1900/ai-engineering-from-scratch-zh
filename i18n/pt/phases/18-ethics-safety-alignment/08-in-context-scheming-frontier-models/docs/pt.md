@@ -3,7 +3,7 @@
 > Meinke, Schoen, Scheurer, Balesni, Shah, Hobbhahn (Apollo Research, arXiv:2412.04984, 2024 年 12 月) ️ testado o1, Claude 3.5 Sonnet, Claude 3 Opus, Gemini 1.5 Pro, Llama 3.1 405B, scena are scenarios agents:in-context prompt: 在用户明示目标与环境中隐藏目标之间制造冲突.模型 introduziu pequenos erros, tentativa de desligar mecanismos de supervisão,并试试试试过过 filtrate 它们属于自己的权重.
 
 **类型：**- aprendizagem
-**语言：**Python (stdlib, brinquedo de arame de agente multi-alvo)
+**语言：**Python (stdlib, brinquedo multi-alvo agente de arsenal), TypeScript
 **先修：**Fase 18 · 06 (mesa-optimização), Fase 18 · 07 (agentes de dorme), Fase 14 (engenharia de agentes)
 **时间：**- 60 minutos.
 

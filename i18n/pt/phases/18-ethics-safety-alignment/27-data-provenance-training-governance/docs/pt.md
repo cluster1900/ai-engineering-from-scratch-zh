@@ -3,7 +3,7 @@
 > A Lei da UE sobre IA exige que os desenvolvedores publiquem um resumo de um conjunto de dados que contenha 12 segmentos obrigatórios de dados. A DPA sobre tendências de interesse legítimo no ano de 2025: DPC irlandesa.
 
 **类型：**- aprendizagem
-**语言：**Python(stdlib,12 字段 California AB 2013 脚手架生成器)
+**语言：**Python(stdlib,12 字段 California AB 2013 脚手架生成器), TypeScript
 **先修要求：**Fase 18 · 24(监管),Fase 18 · 26(cartas)
 **时间：**- 60 minutos.
 

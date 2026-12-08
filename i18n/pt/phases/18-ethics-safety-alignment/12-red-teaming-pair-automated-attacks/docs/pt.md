@@ -3,7 +3,7 @@
 > Chao, Robey, Dobriban, Hassani, Pappas, Wong (NeurIPS 2023, arXiv:2310.08419)  PAIR  Rapido Refinamento Iterativo Automático  是经典的自动化黑盒 jailbreak──带有红团系统提示的攻击者 LLM 会为目标 LLM 代提出 jailbreak,并在自己的聊天史中累积尝试和响应,作为在语境反──PAIR normalmente在20次查询内成功,比 G(CGZou et al. O PAIR agora é o JailbreakBench (arXiv:2404.01318) e o HarmBench no seu padrão de base, com GCG、AutoDAN、TAP 和 Persuasive Adversarial Prompt 并列──
 
 **类型：**Construir
-**语言：**Python (stdlib, simulação de circuito PAIR contra um alvo de brinquedo)
+**语言：**Python (stdlib, simulação de circuito PAIR contra um alvo de brinquedo), TypeScript
 **前置要求：**Fase 18 · 01 (segundo instrução), Fase 14 (engenharia de agentes)
 **时间：**- 75 minutos.
 

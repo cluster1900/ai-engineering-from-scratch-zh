@@ -3,7 +3,7 @@
 > Burns et al. ((OpenAI Superalignment,Weak-to-Strong Generalization,2023) propôs uma submissão de superalignment  problem : usar etiquetas geradas por modelos fracos para ajustar um modelo forte.
 
 **类型：**- aprendizagem
-**语言：**Python(stdlib,W2SG simulador de lacunas)
+**语言：**Python(stdlib, simulador de lacunas W2SG), TypeScript
 **先修：**Fase 18 · 01(seguição de instruções)
 **时间：**Cerca de 60 minutos
 

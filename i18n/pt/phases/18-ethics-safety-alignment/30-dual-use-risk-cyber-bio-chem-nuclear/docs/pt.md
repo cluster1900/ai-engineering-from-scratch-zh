@@ -3,7 +3,7 @@
 > O estudo de bioquímica da China, publicado em 2026 em 2026 em 2026 em um relatório de ciência e tecnologia, foi publicado em 2026 em 2026 em um relatório de ciência e tecnologia da China, publicado em 2026 em 2026 em 2026 em 2026 em um relatório de ciência e tecnologia da China. O estudo de bioquímica da China, publicado em 2026 em 2026 em 2026 em 2026 em 2026 em um relatório de ciência e tecnologia da China, foi publicado em 2026 em 2026 em 2026 em 2026 em um relatório de ciência e tecnologia da China.
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **先修要求：**Fase 18 · 17 (WMDP), Fase 18 · 18 (安全框架), Fase 18 · 28 (生态系统)
 **Time:** ~75 分钟
 

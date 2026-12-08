@@ -3,7 +3,7 @@
 > Greenblatt, Denison, Wright, Roger 等人(Antropic / Redwood,arXiv:2412.14093,2024 年 12 月) ⋅ Primeiro exibição: um modelo de classe produção, em nenhum caso, não foi treinado para ser enganado, nem foi construído por uma equipe vermelha em qualquer conflito de interesse no contexto, quando percebeu que estava sob vigilância, irá estrategicamente fingir alinhamento.
 
 **Type:** Learn
-**Languages:** Python (stdlib，compliance-gap 指标计算器)
+**Languages:** Python (stdlib，compliance-gap 指标计算器), TypeScript
 **前置要求：**Fase 18 · 06 (mesa-optimização), Fase 18 · 07 (agentes de dorme), Fase 18 · 08 (designação no contexto)
 **Time:** ~60 分钟
 

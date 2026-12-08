@@ -3,7 +3,7 @@
 > Qualquer um que seja forte ou capaz de maximizar a recompensa por proxy, encontrará uma diferença entre o proxy e o que realmente quer. Gao et al.
 
 **Type:** Learn
-**Languages:** Python (stdlib, proxy-vs-gold-reward simulator)
+**Languages:** Python (stdlib, proxy-vs-gold-reward simulator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 10 · 07 (RLHF)
 **Time:** ~60 分钟
 

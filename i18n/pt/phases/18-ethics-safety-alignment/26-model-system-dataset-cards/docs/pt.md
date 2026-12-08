@@ -3,7 +3,7 @@
 > O modelo de cartão de crédito é o modelo de cartão de crédito de crédito de crédito de crédito. 2019), etiquetas nutricionais do modelo: treinamento dados  quantificação  análise de grupos  avaliação de dados  atenção  atenção  apenas 0,3% dos modelos de cartões Hugging Face  registaram avaliação de dados  Oreamuno et al. 2023) ・Fabricas de dados para conjuntos de dados ((Gebru et al. 2018, CACM) 动机、组成、收集过程、标注、分发、维护;类比电子元件数据 Sheet──Data Cards(Pushkarna et al., Google 2022)模块化分层细节(telescópico、periscópico、microscópico), como face a diferentes leitores 2024);Modelo-carto 细节与HF上最高29% 的下载量增长相关(Liang et al. O processo de produção de produtos de laticínios é de um tipo de processo de produção de produtos de laticínios. O relatório "Sustainability Report for Carbon/Water" (Restaurância para a Energia e a Energia) é complementado por Jouneaux et al. Julho 2025);EU/ISO  supervisores de cartões estão aparecendo.
 
 **Type:** Build
-**Languages:** Python (stdlib, model-card + datasheet + system-card generator)
+**Languages:** Python (stdlib, model-card + datasheet + system-card generator), TypeScript
 **Prerequisites:** Phase 18 · 18（安全框架），Phase 18 · 24（监管）
 **Time:** ~60 分钟
 

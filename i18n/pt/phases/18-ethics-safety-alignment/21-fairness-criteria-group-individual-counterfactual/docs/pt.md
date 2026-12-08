@@ -3,7 +3,7 @@
 > Três famílias constituem a equidade 文献的结构──Grupo equidade: paridade demográfica  odds igualadas  condicional utilização precisão igualdade  2012:相似个体获得相似决策;对决策映射施加 Lipschitz condição。Facilidade contrafactual(Kusner et al. 2017): Se em contrafacto o terreno mudar de atributos sensíveis, a decisão manter-se inalterada, então essa decisão é justa para o indivíduo. O resultado teórico é: 2024 (NeurIPS 2024):CF e precisão existem entre dentro e fora; um método modelo-agnóstico pode transformar o preditor ideal, mas injusto, em preditor CF, e fazer a perda de precisão.
 
 **类型：**Aprenda
-**语言：**Python (stdlib, comparação de três critérios)
+**语言：**Python(stdlib, comparação de três critérios), TypeScript
 **先修：**Fase 18 · 20 ((precisão),Fase 02 ((clássica ML)
 **时间：**Cerca de 60 minutos
 
