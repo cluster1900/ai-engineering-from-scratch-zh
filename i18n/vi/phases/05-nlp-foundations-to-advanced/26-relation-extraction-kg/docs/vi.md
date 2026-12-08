@@ -3,7 +3,7 @@
 > NER 找到了实体――entity linking 定定了它们──relation extraction 找到它们之间的边缘──Knowledge Graph 是节点、边和其来源的总和──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 06 (NER), Phase 5 · 25 (Entity Linking)
 **Time:** ~60 分钟
 

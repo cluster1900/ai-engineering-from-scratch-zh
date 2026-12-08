@@ -3,7 +3,7 @@
 > Trong môi trường sản xuất, 大多数就是问题所在──Cần hạn chế giải mã 会在采样前编辑 logic,把大多数变成总是──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 17 (Chatbots), Phase 5 · 19 (Subword Tokenization)
 **Time:** ~60 minutes
 

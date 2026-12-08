@@ -3,7 +3,7 @@
 > Word2Vec 为每个词训练一个嵌入──GloVe đối với hiện tại Matrix thực hiện phân tích──FastText Embedding 词的组成片段──BPE 连接到了变体──
 
 **类型:**Xây dựng
-**语言:**Python
+**语言:**Python, TypeScript
 **先修要求:**Giai đoạn 5 · 03 (Word2Vec từ đầu)
 **时间:**~ 45 phút
 

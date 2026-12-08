@@ -3,7 +3,7 @@
 > BM25 精确但脆弱──Dense 覆盖面广,但会漏掉关键词──Hybrid là lựa chọn cố định năm 2026──其他都是调──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 02 (BoW + TF-IDF), Phase 5 · 04 (GloVe, FastText, Subword)
 **Time:** ~75 分钟
 

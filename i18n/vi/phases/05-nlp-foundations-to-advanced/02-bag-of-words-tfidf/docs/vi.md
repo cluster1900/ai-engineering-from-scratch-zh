@@ -3,7 +3,7 @@
 > Trước tiên tính toán, suy nghĩ lại. Đến năm 2026, TF-IDF vẫn thắng trong nhiệm vụ xác định rõ ràng.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Giai đoạn 5 · 01 (文本处理), Giai đoạn 2 · 02 (Liniary Regression from Scratch)
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > Sự phù hợp chính xác và F1 会漏掉语义等价――đánh giá nhân tạo không thể quy mô được―LLM-as-judge là câu trả lời cho môi trường sản xuất  前提是有足够的校准,让你能信任这个数字――
 
 **类型：**构建
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Giai đoạn 5 · 13 (Câu hỏi trả lời), Giai đoạn 5 · 14 (Hãy tìm thông tin)
 **时间：**~ 75 phút
 

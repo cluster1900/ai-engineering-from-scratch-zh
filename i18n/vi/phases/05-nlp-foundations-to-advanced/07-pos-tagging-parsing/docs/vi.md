@@ -3,7 +3,7 @@
 > ngữ pháp một lần không quá phổ biến. Sau đó mỗi dòng LLM đều cần phải chứng minh cấu trúc rút ra, nó lại trở lại.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Giai đoạn 5 · 01 (文本处理), Giai đoạn 2 · 14 (Naive Bayes)
 **Time:** ~45 minutes
 

@@ -3,7 +3,7 @@
 > "t entails h" có nghĩa là, người đọc t 后会得出 h 为真实的结论――NLI là dự đoán liên quan / mâu thuẫn / trung lập nhiệm vụ―― bề mặt khô, nhưng trong sản xuất chịu trách nhiệm quan trọng――
 
 **类型：**Học tập
-**语言：**Python
+**语言：**Python, TypeScript
 **先修：**Giai đoạn 5 · 05 (Phân tích cảm xúc), Giai đoạn 5 · 13 (Phân tích câu hỏi)
 **时间：**~ 60 phút
 

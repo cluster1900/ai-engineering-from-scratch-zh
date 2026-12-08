@@ -3,7 +3,7 @@
 > Decoder không còn dùng một tập hợp tập tin để xác định, mà bắt đầu xem toàn bộ nguồn.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Giai đoạn 5 · 09(Các mô hình theo dõi theo dõi)
 **Time:** ~45 分钟
 

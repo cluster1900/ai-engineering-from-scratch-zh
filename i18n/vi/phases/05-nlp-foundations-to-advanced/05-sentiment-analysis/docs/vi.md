@@ -3,7 +3,7 @@
 > 经典的NLP任务――关于传统文本分类你需要掌握的大部分内容,都会出现――
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 02 (BoW + TF-IDF), Phase 2 · 14 (Naive Bayes)
 **Time:** ~75 minutes
 

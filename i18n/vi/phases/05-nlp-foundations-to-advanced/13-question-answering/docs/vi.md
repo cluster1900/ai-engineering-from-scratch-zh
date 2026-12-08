@@ -3,7 +3,7 @@
 > 三类系统塑造了现代QA──Extractive 找到 spans──Retrieval-augmented 将它们地在文件中──Generative 生成答案──每一个现代AI助手都是这三者的混合──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Giai đoạn 5 · 11 (T dịch máy), Giai đoạn 5 · 10 (Lưu ý)
 **Time:** ~75 minutes
 

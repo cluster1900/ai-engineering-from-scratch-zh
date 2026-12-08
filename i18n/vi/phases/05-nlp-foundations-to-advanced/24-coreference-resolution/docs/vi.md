@@ -3,7 +3,7 @@
 > 她打电话给他──他没有接──医生在吃午饭── 三个参考,指向两个人,而且没有人被点名──Coreference Resolution 会弄清楚谁是谁──
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 06 (NER), Phase 5 · 07 (POS & Parsing)
 **Time:** ~60 分钟
 

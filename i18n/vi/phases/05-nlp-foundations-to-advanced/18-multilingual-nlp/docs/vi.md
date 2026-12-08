@@ -3,7 +3,7 @@
 > Một mô hình, 100+ ngôn ngữ, hầu hết các ngôn ngữ không có bất kỳ dữ liệu đào tạo nào.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Giai đoạn 5 · 04 (GloVe, FastText, Subword), Giai đoạn 5 · 11 (T dịch máy)
 **Time:** ~45 分钟
 

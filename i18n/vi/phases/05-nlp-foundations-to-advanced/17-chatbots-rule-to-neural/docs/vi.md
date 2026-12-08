@@ -3,7 +3,7 @@
 > ELIZA 用模式匹配 回复──DialogFlow 映射意图──GPT Từ trọng lượng 中作答──Claude 运行工具 并进行验证──每个时代都解决上一代最严重失败──
 
 **类型：**Học tập
-**语言：**Python
+**语言：**Python, TypeScript
 **先修要求：**Giai đoạn 5 · 13 (Câu hỏi trả lời), Giai đoạn 5 · 14 (Hãy tìm thông tin)
 **时间：**约75分钟
 

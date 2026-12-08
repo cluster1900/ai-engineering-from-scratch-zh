@@ -3,7 +3,7 @@
 > LDA:document is topics of mix,topics are words 上的分布──BERThomic:document 在嵌入空间 中聚类,集群就是 topics──目标相同,分解方式不同──
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 02 (BoW + TF-IDF), Phase 5 · 03 (Word2Vec)
 **Time:** ~45 分钟
 

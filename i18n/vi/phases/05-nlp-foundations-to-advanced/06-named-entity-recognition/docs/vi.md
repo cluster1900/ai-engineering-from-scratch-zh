@@ -3,7 +3,7 @@
 > Hãy lấy tên ra. Có vẻ đơn giản, cho đến khi bạn gặp được mờ giới hạn.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 02 (BoW + TF-IDF), Phase 5 · 03 (Word Embeddings)
 **Time:** ~75 minutes
 

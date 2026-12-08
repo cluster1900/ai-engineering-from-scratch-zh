@@ -3,7 +3,7 @@
 > Dịch là nhiệm vụ của nghiên cứu NLP trong ba thập kỷ, và hiện vẫn tiếp tục được tiếp tục.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Giai đoạn 5 · 10 (Cảnh sát), Giai đoạn 5 · 04 (GloVe, FastText, Subword)
 **Time:** ~75 minutes
 

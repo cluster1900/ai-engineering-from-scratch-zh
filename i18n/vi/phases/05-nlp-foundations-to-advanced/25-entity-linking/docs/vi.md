@@ -3,7 +3,7 @@
 > NER 找到了 "Paris"──entity linking 要决定:Paris, France?Paris Hilton?Paris, Texas?Paris(Trojan prince)? Nếu không có liên kết, Your Knowledge Graph  vẫn là mơ hồ của──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 06 (NER), Phase 5 · 24 (Coreference Resolution)
 **Time:** ~60 分钟
 

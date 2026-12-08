@@ -3,7 +3,7 @@
 > Gemini 3 Pro 宣称拥有10M token的背景──在1M token 下,8针 MRCR 降至26.3%──宣称 ≠可用──长文评会告诉你正在上线的模型的实际容量──
 
 **类型：**Học tập
-**语言：**Python
+**语言：**Python, TypeScript
 **先修要求：**Giai đoạn 5 · 13(Câu hỏi trả lời)
 **时间：**约60分钟
 

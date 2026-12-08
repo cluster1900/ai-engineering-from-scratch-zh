@@ -3,7 +3,7 @@
 > Extractive 系统告诉你文档说了什么――Abstractive 系统告诉你作者想表达什么―― nhiệm vụ khác,陷也不同――
 
 **类型：**Xây dựng
-**语言：**Python
+**语言：**Python, TypeScript
 **先修：**Giai đoạn 5 · 02 (BoW + TF-IDF), Giai đoạn 5 · 11 (Tạm dịch máy)
 **时间：**~ 75 phút
 

@@ -3,7 +3,7 @@
 > Word2Vec cho mỗi từ cung cấp một vector。Modern Embedding Models cho mỗi đoạn cung cấp một vector, hỗ trợ跨语言,并 cung cấp ít、 mật độ 和 đa vector 视图,尺寸可适应你的索引──选错了,你的RAG就会检查到错误内容──
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 03 (Word2Vec), Phase 5 · 14 (Information Retrieval)
 **Time:** ~60 minutes
 

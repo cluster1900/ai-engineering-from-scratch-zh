@@ -3,7 +3,7 @@
 > Chuyển đổi Học n-grams. Chuyển đổi 负责记忆.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Giai đoạn 3 · 11 (PyTorch 入门), Giai đoạn 5 · 03 (Thiết nhập từ), Giai đoạn 4 · 02 (Tình chuyển từ đầu)
 **Time:** ~75 分钟
 

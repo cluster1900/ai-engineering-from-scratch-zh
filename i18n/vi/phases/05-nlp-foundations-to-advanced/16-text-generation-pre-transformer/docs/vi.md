@@ -3,7 +3,7 @@
 > Nếu một từ bất ngờ, mô hình là không tốt.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Giai đoạn 5 · 01 (文本处理), Giai đoạn 2 · 14 (Naive Bayes)
 **Time:** ~45 分钟
 
