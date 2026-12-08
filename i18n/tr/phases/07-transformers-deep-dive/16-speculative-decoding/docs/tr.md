@@ -3,7 +3,7 @@
 > Autoregressive decoding is a series of lines── her token has to wait for a previous Token── Speküel decoding  break this chain: a cheap model first draft N 个 Token, expensive model in a single forward pass in verify 全部 N 个 Token── taslakta doğru olduğunda, bir büyük bir şekilde ileride N 次生成 tamamlanır.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**7 · 07 aşaması (GPT Sebep LM), 7 · 12 aşaması (KV Kaş ve Akşam Dikkat)
 **Time:** ~60 minutes
 

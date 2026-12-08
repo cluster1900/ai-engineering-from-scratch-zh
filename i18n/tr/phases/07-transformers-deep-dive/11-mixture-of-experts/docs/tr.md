@@ -3,7 +3,7 @@
 > Bir yoğun 70B Transformer her bir token için olacak  tüm parametreleri aktive edecektir― bir 671B MoE Her bir token sadece 37B  parametrelerini aktive edecektir, ama tüm referans marketi üzerinde onu üstesinden gelecektir― bu on yılın en önemli ölçekleme 思想──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**7. faz · 05 (Tüm Transformer), 7. faz · 07 (GPT)
 **Time:** ~45 minutes
 

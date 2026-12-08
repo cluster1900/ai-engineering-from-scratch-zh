@@ -3,7 +3,7 @@
 > BERT 能看到两侧──GPT 只有能看到过去──三角面具是现代AI中影响最深远的一行代码──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**7 · 02 aşaması (Öz dikkat), 7 · 05 aşaması (Tüm Transformer), 7 · 06 aşaması (BERT)
 **Time:** ~75 分钟
 

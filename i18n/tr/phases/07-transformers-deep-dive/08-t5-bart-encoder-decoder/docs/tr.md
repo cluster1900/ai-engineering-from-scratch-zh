@@ -3,7 +3,7 @@
 > Kodlayıcı  sorumlu anlamak. Dekoder  sorumlu üretmek. Onları yeniden bir araya getirmek, bir giriş için özel bir model elde etmek.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**7. · 05 aşaması (Tüm Transformer), 7. · 06 aşaması (BERT), 7. · 07 aşaması (GPT)
 **Time:** ~45 minutes
 

@@ -3,7 +3,7 @@
 > Tam Dikkat bir yuvarlaktır. Her bir token her bir token'ı görebilir, ve kayda değerleri ödenir.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**7 · 02 aşaması (Öz dikkat), 7 · 03 aşaması (Büyük baş), 7 · 12 aşaması (KV Kaş / Akşam Dikkat)
 **Time:** ~60 minutes
 

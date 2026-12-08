@@ -3,7 +3,7 @@
 > 訓練是并行且受FLOP 限制的──推理是串行且受内存带宽限制的──瓶不同,技巧也不同──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求：**7. · 02 aşaması (Öz dikkat), 7. · 05 aşaması (Tüm Transformer), 7. · 07 aşaması (GPT)
 **Time:** ~75 minutes
 

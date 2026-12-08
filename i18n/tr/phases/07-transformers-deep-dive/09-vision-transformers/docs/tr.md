@@ -3,7 +3,7 @@
 > Bir resim bir token tarafından oluşturulmuştur. Aynı bir transformator tarafından işlenmiştir.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**7. · 05 aşaması (Tüm Transformer), 4. · 03 aşaması (CNNs), 4. · 14 aşaması (Vision Transformers giriş)
 **Time:** ~45 minutes
 
