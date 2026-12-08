@@ -3,7 +3,7 @@
 > Um agente principal 负责规划和委派; especialistas em execução 并回报结果在并行背景中. É o padrão de trás do sistema de pesquisa antropópica.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `threading`)
+**Languages:** Python (stdlib, `threading`), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~75 minutes
 

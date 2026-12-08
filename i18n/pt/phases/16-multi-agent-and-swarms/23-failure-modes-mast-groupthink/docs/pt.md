@@ -3,7 +3,7 @@
 > Taxonomia de referência para 2026 é:**MAST**(Cemri et al., NeurIPS 2025, arXiv:2503.13657), originou-se de 7 state-of-the-art open-source MAS's 1642 条执行 trace,显示出 **41–86.7% 的失败率**❖ três raízes:**Specification Problems**(41,77%) 角色歧义、任务定义不清;**Coordination Failures**(36,94%) 通信中断、 estado desync;**Verification Gaps**(21.30%) 缺少验证、缺少质量检查──**Groupthink**Famili(arXiv:2508.05687) complementou: colapsos da monocultura(Same base model → 相关失败)  viés de conformidade(agentes 相互强化彼此的错误)  teoria de mente déficita、 dinâmica de motivos mistos、 cascada falhas de confiabilidade。级联示例:retry storms,其中一次支付失败 触发订单反复,进而触发库存反复,最终压库存服务几秒内 10x load  需要电路断断机)  Envenenamento da memória: alucinação de um agente 进入共享记忆,下游代理将准其当事率下降;确实逐渐,使根原因 诊断变得痛苦────**STRATUS**(NeurIPS 2025) relatório, através de agentes de detecção / diagnóstico / validação especializados, sucesso de mitigação 提升 1.5x──本课把失败模式 视为一等工程目标──
 
 **Type:** 学习
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求:**Fase 16 · 13 (Memória compartilhada), Fase 16 · 14 (Consenso e BFT), Fase 16 · 15 (Topologia de votação e debate)
 **Time:** ~75 分钟
 

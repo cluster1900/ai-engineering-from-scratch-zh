@@ -3,7 +3,7 @@
 > 长周期自主代理人 (METR) 长周期自主代理人 (METR) 长周期自主代理人 (METR) 长周期自主代理人) 长周期自主代理人 (METR) 长周期自主代理人 (METR) 长周期自主代理人) 长周期自主代理人 (METR) 长周期自主代理人 (METR) 长周期自主代理人 (METR) 长周期自主代理人) 长周期自主代理能力 (METR) 长周期自主代理能力 (METR) 长周期自主代理能力) 长周期自主代理能力 (METR) 长周期自主代理能力 (METR) 长周期自主代理能力) 长周期自主代理能力 (新兴的) 长周期自主代理能力 (新兴的) 长周期自主代理能力) 长周期自主代理能力 (新兴的)**5-layer stack**É:**DePIN**(computação física) →**Identity**(W3C DIDs + 声誉资本) →**Cognition**(RAG + MCP) →**Settlement**(abstração da conta) **Governance**(DEAO agentes)  produção de agentes-incentivos 网络包括 **Bittensor**(sub-redes da TAO  modelos específicos de tarefas de recompensa)**Fetch.ai / ASI Alliance**(ASI-1 Mini LLM + FET token)**Gonka**(Baseado em transformador de PoW, será calculado novamente distribuído em AI tasks com valor de produção)**Shapley-value credit attribution**Para um justo recompensas aos agentes que contribuem; Google Research Design do mecanismo para grandes modelos de linguagem  Proposto em agregação monótona **token auctions** Esta categoria irá construir um mercado de agentes mínimos, irá atribuir crédito de valor Shapley 应用于多代理管道,并运行一场第二价代币拍卖,让游戏理论 机制具体落地──
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Fase 16 · 16(Negociação e negociação),Fase 16 · 09(Redes de atração paralela)
 **Time:** ~75 分钟
 

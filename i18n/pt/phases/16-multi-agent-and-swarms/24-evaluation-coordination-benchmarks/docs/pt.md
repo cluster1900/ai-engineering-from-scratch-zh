@@ -3,7 +3,7 @@
 > Os cinco indicadores de referência para 2025-2026 abrangem o espaço de avaliação multiagente.**MultiAgentBench / MARBLE**(ACL 2025, arXiv:2503.01935) Utilizando KPI de marco  avaliar estrelas/cadeias/árvores/gráfico 拓;**graph 最适合 research**, Planejamento cognitivo  aumentou cerca de 3% das realizações de marcos **COMMA** avaliar Coordenação multimodal de informação asimétrica; incluindo GPT-4o.**MedAgentBoard**(arXiv:2505.12371) abrangem quatro tipos de missões médicas, e muitas vezes descobrem que multi-agente não é melhor do que um único LLM.**AgentArch**(arXiv:2509.10769) referência 结合 ferramenta-uso + memória + orquestração de arquiteturas de agentes empresariais。**SWE-bench Pro**([arXiv:2509.16941](https://arxiv.org/abs/2509.16941)O relatório de Claude Opus 4.7 (Abril 2026) mostra que os modelos de fronteira na Pro são mais de 70% e que os modelos de fronteira na Pro são mais de 23%.**64.3%**,并显式使用代理团队协调( ainda não publicado Antropic primary source  先视为初步结果);Verdent(agente andaime) 在 Verified 上 达到**76.1% pass@1**([Verdent technical report](https://www.verdent.ai/blog/swe-bench-verified-technical-report))。**AAAI 2026 Bridge Program WMAC**(https://multiagents.org/2026/）是2026 年社区焦点──本课基于 MARBLE 的指标,运行拓学-vs-指标扫,并固定仅通过SWE-bench Verified 不是概括证据 这条规则──
 
 **类型：**Aprenda
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**Fase 16 · 15 (Topologia de votação e debate), Fase 16 · 23 (Modos de falha)
 **时间：**Cerca de 75 minutos
 

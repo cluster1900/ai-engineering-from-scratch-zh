@@ -3,7 +3,7 @@
 > Antes do MCP, antes do A2A, havia FIPA-ACL, em 2000, Fundação para Agentes Físicos Inteligentes ((FIPA, em 2005 tornou-se o Comité Estandarte da IEEE Computer Society) ratificou uma linguagem de comunicação de agente, que incluiva vinte linguagens de conteúdo performativas, bem como um conjunto de protocolos de interação: contrato de rede, assinatura/notificação, quando-requestão.
 
 **Type:** 学习
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 01（Why Multi-Agent）
 **Time:** ~60 分钟
 

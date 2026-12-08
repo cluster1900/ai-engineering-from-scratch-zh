@@ -3,7 +3,7 @@
 > Hierárquica é o supervisor de um conjunto. Agentes gerentes estão em sub-gerentes.`Process.hierarchical`É um livro de texto.`manager_llm`动态委派任务并验证输出──LangGraph 中的等价形式是 `create_supervisor(create_supervisor(...))`Quando a tarefa em si é real, é um padrão natural. É também o padrão mais fácil de cair para o looping gerencial: agentes gerentes, distribuídos de trabalho mal, interpretam mal as sub-outputes, ou não conseguem chegar a um consenso.
 
 **类型：**学习 + 构建
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置要求：**Fase 16 · 05 (Patrão de supervisor)
 **时间：**- 60 minutos.
 

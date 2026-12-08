@@ -3,7 +3,7 @@
 > AutoGen GroupChat e AG2 GroupChat são distribuídos entre N 个代理; um selector 函数 (LLM、round-robin ou custom) 选择下一个发言人── é um protótipo emergente de conversação multi-agente: os agentes não sabem de si mesmos no gráfico em estado estático, eles apenas reagem ao grupo de partilha.
 
 **类型：**学习 + 构建
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置条件：**Fase 16 · 04 (Modelo primitivo)
 **时间：**- 60 minutos.
 

@@ -3,7 +3,7 @@
 > O Google lançou o A2A em abril de 2025; até abril de 2026, a norma oficial foi desenvolvida até 1.0.1, e obteve o apoio de mais de 150 organizações, incluindo AWS, Microsoft, Salesforce etc. A2A é o protocolo de complementaridade horizontal do MCP: MCP focalizado em torno de um ponto em relação a um agente, enquanto o A2A focalizado em torno de um ponto em relação a um agente.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `http.server`, `json`)
+**Languages:** Python (stdlib, `http.server`, `json`), TypeScript
 **Prerequisites:** Phase 16 · 04（原语模型）
 **Time:** ~75 分钟
 

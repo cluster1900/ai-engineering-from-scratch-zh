@@ -3,7 +3,7 @@
 > Li et al. (arXiv:2310.10701) 表明,合作型文本游戏中的 LLM agentes 会表现出**涌现式高阶 Theory of Mind**(ToM)                                                                                                                                                                                                                                                             **只有**A coordenação de emergência depende da coordenação de condições e modelos, não é gratuita. O programa permite a realização de um agente mínimo de consciência de TOM, executando uma tarefa de cooperação em caso de necessidade de TOM, e de acordo com o protocolo Riedl 2025.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Fase 16 · 07 (Sociedade da Mente e Debate), Fase 16 · 17 (Agentes Gerenativos)
 **Time:** ~75 minutes
 

@@ -3,7 +3,7 @@
 > Para ampliar os sistemas multi-agentes para milhares de operações, é necessário**durable execution**◊ O tempo de execução do LangGraph 会在每个超级步骤 后写入一个由 `thread_id`标识的检查点(默认使用 Postgres);trabalhador 崩会释租, outro trabalhador 会接手恢复──Agentes podem descansar indefinidamente, aguardar entrada artificial──**MegaAgent**(arXiv:2408.09955) 运行一个按代理 划分的生产者消费者队列,包含三种状态 (Idle / Processing / Response) 和两层协调 (组内聊天 + 组间管理聊天)**Fiber/async**优于线程-per-jobs:threads 99% of the time都在空等待令牌, enquanto fibras 会在 I/O 上协作式让出――反方观点:Ashpreet Bedi's "Scaling Agentic Software" 主张在载证明需要之前使用**FastAPI + Postgres + nothing else**, simples estrutura de avanço mais longo do que o esperado. Esta aula irá construir um log de checkpoint durável, uma fila de trabalho por agente com status de transformação, uma demonstração de sincronia contra fio, e implementar o processo real.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `asyncio`, `sqlite3`)
+**Languages:** Python (stdlib, `asyncio`, `sqlite3`), TypeScript
 **前置要求：**Fase 16 · 09 (Redes de Enxames Paralelas), Fase 16 · 13 (Memória Compartilhada)
 **Time:** ~75 minutes
 

@@ -3,7 +3,7 @@
 > Minsky em 1986 premissa, ou seja, a inteligência é uma sociedade composta por especialistas, cada década será redescoberta uma vez. Em 2023, Du et al. transformá-la em um algoritmo específico: várias instâncias de LLM  apresentar respostas, ler respostas um ao outro, crítica, e atualização.**multiple agents**和 **multiple rounds**Toda a sociedade  venceu um monólogo de agente único; intercâmbio de várias rondas  venceu um voto de um tiro 
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~60 minutes
 

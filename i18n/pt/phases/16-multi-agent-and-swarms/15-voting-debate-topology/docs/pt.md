@@ -3,7 +3,7 @@
 > A melhor forma de agregação: tomar N 个独立代理,然后多数投票――Wang et al. 2022 个自一致性 用一个模型采样 N 次来做这个事――Multi-agent 通过 通过**heterogeneous**Agentes  expandir, para escapar da monocultura, diferentes modelos, diferentes indicações, diferentes temperaturas, diferentes contextos.**graph 最适合 research**, e mais de cerca de 4 agentes ▌aparecerão ▌contribuição de coordenação ▌AgentVerse ▌ICLR 2024) registrou dois tipos emergentes de padrões, comportamentos voluntários e comportamentos de conformidade, enquanto a conformidade ▌é uma característica ▌a encontrar consenso), também é um risco ▌a reflexão em grupo,Lessão 24) ▌本课会绘画拓拓空间,构建每种变体,并测量协调税──
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Fase 16 · 07 (Sociedade da Mente e Debate), Fase 16 · 14 (Consenso e BFT)
 **Time:** ~75 minutes
 

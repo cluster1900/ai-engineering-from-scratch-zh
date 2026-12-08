@@ -3,7 +3,7 @@
 > Park et al. 2023 (UIST '23, arXiv:2304.03442) Use三部分架构填充了 **Smallville**, um contém 25 agentes de caixa de areia:**memory stream**(自然言語日志)**reflection**(Agente baseado em seu próprio fluxo de produção de mais alto nível)**plan**(日级行为,然后是子计划) ―― o resultado da festa foi a surgência de um agente implantado que quer organizar uma festa de São Valentino, sem mais script, já surgiu um convite de divulgação em grupos  समन्वय日期, e finalmente organizou um fest de 24 pessoas que começaram a não saber sobre este agente.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Fase 16 · 04 (Modelo primitivo), Fase 16 · 13 (Memória compartilhada)
 **Time:** ~75 minutes
 

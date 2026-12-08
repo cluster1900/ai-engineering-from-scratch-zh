@@ -3,7 +3,7 @@
 > Comparado com o supervisor: não há decider central. Agentes 读取共享事件bus,异步领取工作,并写回结果. LongGraph 明确支持面向去中心化、动态环境的"Swarm Architecture" (arXiv:2511.21686) Matrix (arXiv:2511.21686) 将控制流和数据流 都表示为通过分布式排列传递的串流,以消除乐队员 瓶──权衡很明确:用确定性和可追溯性 换可扩展性.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `threading`, `queue`)
+**Languages:** Python (stdlib, `threading`, `queue`), TypeScript
 **前置要求：**Fase 16 · 05 (patrão de supervisor), Fase 16 · 04 (modelo primitivo)
 **Time:** ~75 minutes
 

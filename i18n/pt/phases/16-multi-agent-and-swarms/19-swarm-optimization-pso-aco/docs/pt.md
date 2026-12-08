@@ -3,7 +3,7 @@
 > Otimizar a bio-iniciativa está em regresso ao campo do LLM.**LMPSO**(arXiv:2504.09247) usando PSO, a velocidade de cada partícula é um prompt, LLM 生成下一个候选人; ele é em estruturado processo de saída ([[expressão matemática]], processo) 上效果很好──**Model Swarms**(arXiv:2410.11163) Colocar cada especialista em LLM 视为模型权重多元 上一个PSO粒子,并报告在9数据集上相比12基线有**13.3% average gain**, e por turna só são necessárias 200 instâncias.**SwarmPrompt**(ICAART 2025) será utilizado para a otimização rápida o PSO + Grey Wolf 混合**AMRO-S**(arXiv:2603.12933) são especialistas em feromônios iniciados pela ACO, utilizados para o envio de LLM multi-agente  **4.7x speedup**、 explicação de evidências de roteamento, bem como a inferência e a atualização assíncrona de qualidade de aprendizagem                                                                                                                                                                                                                                               
 
 **类型：**Aprender + Construir
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**Fase 16 · 09 (Redes de Swarm paralelas), Fase 16 · 14 (Consenso e BFT)
 **时间：**- 75 minutos.
 

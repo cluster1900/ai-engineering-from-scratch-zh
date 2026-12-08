@@ -3,7 +3,7 @@
 > O conjunto de metas para o ano de 2026 já é muito claro: Arena de negociação (arXiv:2402.05863) mostra que os LLM podem ser manipulados por pessoas (desespero) aumentará os lucros em cerca de 20%;**OG-Narrator**(Generador de Ofertas Deterministas + Narrador de LLM) a taxa de troca será de 26,67% 提升到 88.88%;Concurso de Negociação Autônoma em Grande Escala (arXiv:2503.06416)  conduziu cerca de 180k vezes consultadas, descoberto **chain-of-thought-concealing**agentes 通过向对手隐藏推理而获胜;Bhattacharya et al. 2025  Based on Harvard Negotiation Project 指标进行排名,Llama-3 最有效,Claude-3 进攻性最强,GPT-4 最公平。本课实现 Contract Net Protocol(FIPA的前身,Lesson 02),连接一个LLM 风格的买家/卖家,运行OG-Narrator 风格的分解,并衡量每一种结构选择如何变化成交率──
 
 **类型：**学习 + 构建
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置要求：**Fase 16 · 02 (FIPA-ACL Heritage), Fase 16 · 09 (Redes de enxames paralelas)
 **时间：**Cerca de 75 minutos
 

@@ -3,7 +3,7 @@
 > Os sistemas distribuídos clássicos BFT encontraram LLMs de natureza aleatória.**CP-WBFT**(arXiv:2511.10400)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     **DecentLLMs**(arXiv:2507.14928) 采用无领导方式,并行工人提案与几何-median aggregation;**WBFT**(arXiv:2505.05103) Vai votar ponderado Com a Estrutura Hierárquica Clustering 结结,把节点分分为核心和边缘── 来源: Can AI Agents Agree? (arXiv:2603.01213) 诚实实证实结果是:即使是标量协议,今天也很脆弱,一个欺骗的代理就能破坏混合物.BFT不需要但不充分.本课构建一个最小的BFT协议,注入三种特种代理攻击(Byzantine lie、精神病学的合致、相关错误的单子文化),并衡每种共识 如何应对──
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Fase 16 · 07 (Sociedade da Mente e Debate), Fase 16 · 13 (Memória Compartilhada)
 **Time:** 约 75 分钟
 

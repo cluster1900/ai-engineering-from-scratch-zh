@@ -3,7 +3,7 @@
 > Três exemplos de referência de nível de produção que valem a pena aprender de ponta a ponta, cada um mostrando diferentes aspectos da engenharia multi-agente.**Anthropic's Research system**(orquestra-trabalhador ∙ 15x tokens ∙ comparado com o único agente Opus 4 +90.2% ∙ implantações do arco-íris) **MetaGPT / ChatDev**(Fação de especialização de papel codificado em SOP da engenharia de software;Delucinação comunicativa do ChatDev;MacNet  através de DAGs  expandindo para > 1000 agentes,arXiv:2406.07155) é um típico caso de decomposição de papel:**OpenClaw / Moltbook**(Inicialmente é o Clawdbot de Peter Steinberger, em 2025, 11 月; duas vezes mais tarde; até 2026 3 月 GitHub estrelas 达 247k; agents do local ReAct-loop; Moltbook  como rede social de apenas agentes, em alguns dias há cerca de 2,3 milhões de contas de agentes, em 2026-03-10 被 Meta 收购) mostrou a escala da população 下会发生什么: emergente atividade econômica 风险 冲刺 风险 州级监管(中国于 2026 年 3 月限制政府计算机使用OpenClaw)**Framework landscape April 2026:**LangGraph 和 CrewAI  liderar a produção;AG2 é a comunidade continuada de AutoGen;Microsoft AutoGen  entrar em modo de manutenção(并进入 Microsoft Agent Framework,2026 年 2 月 RC);OpenAI Agents SDK é a produção Swarm sucessor;Google ADK(2025 年 4 月) é um participante nativo A2A.
 
 **Type:** 学习（capstone）
-**Languages:** —
+**Languages:** —, Python, TypeScript
 **Prerequisites:** Phase 16 全部内容（Lessons 01-24）
 **Time:** 约 90 分钟
 
