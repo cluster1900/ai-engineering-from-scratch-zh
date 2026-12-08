@@ -3,7 +3,7 @@
 > 1992:TD-Gammon utilise purement TD dans le backgammon dans le jeu de hasard pour vaincre le champion de l'humanité.2016:AlphaGo vaincre Lee Sedol.2017:AlphaZero de zéro à zéro pour dominer les échecs, les shogi et les go.2025:DeepSeek-R1 prouve la même méthode de raisonnement.
 
 **类型：**Construire
-**语言：**Python
+**语言：**Python, type script
 **先修要求：**La phase 9 · 05 (DQN) La phase 9 · 08 (PPO) La phase 9 · 09 (RLHF) La phase 9 · 10 (MARL)
 **时间：**À environ 120 minutes
 

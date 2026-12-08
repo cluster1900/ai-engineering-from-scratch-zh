@@ -3,7 +3,7 @@
 > Une politique qui échoue dans le matériel, en fait, est de se rappeler le simulateur. La randomisation du domaine, l'adaptation du domaine et l'identification du système permettent aux contrôleurs d'apprendre à traverser les lacunes de la réalité.
 
 **Type:** 学习
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 08 (PPO), Phase 2 · 10 (Bias/Variance)
 **Time:** ~45 分钟
 

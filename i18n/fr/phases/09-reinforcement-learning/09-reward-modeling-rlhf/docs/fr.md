@@ -3,7 +3,7 @@
 > Les gens ne peuvent pas faire une bonne réponse assistante récompense de récompense à la main, mais ils peuvent comparer deux réponses, et choisir une meilleure.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 05 (Sentiment), Phase 9 · 08 (PPO)
 **Time:** ~45 分钟
 

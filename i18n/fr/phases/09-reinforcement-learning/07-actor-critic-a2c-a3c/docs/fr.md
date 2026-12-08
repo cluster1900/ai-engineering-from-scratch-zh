@@ -3,7 +3,7 @@
 > RENFORCE  Très bruyant。添加一个学习 $\hat{V}(s)$Le critiste, en le retranchant, vous obtenez une attente similaire mais avec une variance beaucoup plus faible. C'est le critiste-acteur.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 04 (TD Learning), Phase 9 · 06 (REINFORCE)
 **Time:** ~75 分钟
 

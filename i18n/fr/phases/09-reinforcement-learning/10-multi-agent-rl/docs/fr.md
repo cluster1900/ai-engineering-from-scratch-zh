@@ -3,7 +3,7 @@
 > L'agent unique RL 假设环境是静止的──把两个正在学习的代理 放进同一个世界,这个假设就会失效: chaque agent 作为另一个代理 环境的一部分,而且两者都在变化──多代理 RL 是一组让学习在马科夫假设不再成立时仍能收取技巧──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 04 (Q-learning), Phase 9 · 06 (REINFORCE), Phase 9 · 07 (Actor-Critic)
 **Time:** ~45 minutes
 

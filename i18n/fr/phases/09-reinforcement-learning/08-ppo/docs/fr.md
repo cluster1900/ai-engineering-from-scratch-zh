@@ -3,7 +3,7 @@
 > A2C, après une mise à jour, abandonne chaque déploiement. Utilisez un ratio d'importance réduit pour inclure un gradient de politique, de sorte que vous puissiez faire plus de 10 périodes sur le même volume de données, sans faire exploser la politique. Schulman et al. (2017);; Jusqu'en 2026, il reste un algorithme de gradation de politique par défaut.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 06 (REINFORCE), Phase 9 · 07 (Actor-Critic)
 **Time:** ~75 分钟
 

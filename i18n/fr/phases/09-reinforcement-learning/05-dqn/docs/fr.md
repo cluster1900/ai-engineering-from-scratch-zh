@@ -3,7 +3,7 @@
 > 2013: Mnih dans les premiers pixels 上 entraîne un réseau de Q-learning, dans sept Atari game a battu tous les agents classiques RL. 2015: étendu à 49 游戏, publié sur Nature 上,点燃了深度RL 时代.
 
 **类型：**Construire
-**语言：**Python
+**语言：**Python, type script
 **前置要求：**La phase 3 · 03 (répartition), la phase 9 · 04 (apprentissage Q, SARSA)
 **时间：**- 75 minutes
 
