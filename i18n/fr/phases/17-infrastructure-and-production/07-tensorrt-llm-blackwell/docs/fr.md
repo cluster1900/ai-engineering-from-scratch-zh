@@ -3,7 +3,7 @@
 > TensorRT-LLM  est uniquement réservé à NVIDIA, mais il est également disponible sur Blackwell                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     $0.012，而 H100 + vLLM 为 $Cette pile comporte deux formes de flotage avec deux types de serveurs: la technologie:FP8 pour le cache KV et les noyaux d'attention est encore essentielle car elle possède la gamme dynamique dont elles ont besoin; NVFP4 (microscalage à 4 bits) pour traiter le poids et la valeur d'activation; prédiction multi-token (MTP) et préfill/decode désagrégé.
 
 **Type:** 学习
-**Languages:** Python (stdlib，玩具级 FP8/NVFP4 内存与成本计算器)
+**Languages:** Python (stdlib，玩具级 FP8/NVFP4 内存与成本计算器), TypeScript
 **前置要求：**Phase 17 · 04 (VLLM Serving Internals), phase 10 · 13 (Quantification)
 **Time:** ~75 分钟
 

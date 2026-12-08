@@ -3,7 +3,7 @@
 > 模型演示有一个约定:输入、模型调用和输出──在分享链接之前,先为每部分设定限制──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 · 13（构建生产级 LLM 应用）、Phase 17 · 08（推理指标）、Phase 17 · 19（AI 网关）
 **Time:** ~90 分钟
 

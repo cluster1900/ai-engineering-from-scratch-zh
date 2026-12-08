@@ -3,7 +3,7 @@
 > Le format de quantification n'est pas un choix général, mais une fonction du moteur de hardware, du serveur et de la charge de travail. Le GGUF Q4_K_M ou Q5_K_M 通过 llama.cpp 和 Ollama 交付, occupant le CPU 和 edge 场景。 GPTQ dans vLLM 内部胜出, adapté à la situation où vous devez exécuter plusieurs LORA sur la même base。 Avec AWQ des noyaux Marlin-AWQ sur le modèle de classe 7B peut atteindre environ 741 tok/s, et dans le modèle INT4  have the best pass@1, 2026 year datacenter production par défaut                                                                                                                                                                                
 
 **Type:** 学习
-**Languages:** Python（stdlib，用于跨格式的 toy memory 和 throughput 比较）
+**Languages:** Python（stdlib，用于跨格式的 toy memory 和 throughput 比较）, TypeScript
 **Prerequisites:** Phase 10 · 13（Quantization 基础），Phase 17 · 04（vLLM Serving Internals）
 **Time:** 约 75 分钟
 

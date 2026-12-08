@@ -3,7 +3,7 @@
 > L'AWS Bedrock est un modèle de marché  Claude, Llama, Titan, Stabilité, Cohere  situé dans la même API 之后.Azure OpenAI est une coopération OpenAI exclusive, plus des unités de débit de production (PTU) de capacité spéciale utilisées.
 
 **Type:** Learn
-**语言：**Python (stdlib, comparateur de coûts et de latences de jouets)
+**语言：**Python (stdlib, comparateur de coûts et de latences de jouets), TypeScript
 **前置要求：**Phase 11 (ingénierie de la maîtrise de la technologie) et phase 13 (outils et protocoles)
 **Time:** ~60 minutes
 

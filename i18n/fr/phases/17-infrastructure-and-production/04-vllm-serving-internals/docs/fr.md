@@ -3,7 +3,7 @@
 > Le rôle dominant de vLLM en 2026 dépend de trois paramètres par défaut superposés, et non d'une seule technique. L'attention payée est toujours ouverte. Le batch continu se déroule entre les itérations de décode et la mise en place de nouvelles demandes.`code/main.py`Un jouet en continu en batcher, c'est fini, il va être comme vLLM, comme un pré-remplissage et décodeur.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy continuous batching scheduler)
+**Languages:** Python (stdlib, toy continuous batching scheduler), TypeScript
 **前置要求：**Phase 17 · 01 (service de modèle), phase 11 (ingénierie de l'enseignement supérieur)
 **Time:** ~75 minutes
 

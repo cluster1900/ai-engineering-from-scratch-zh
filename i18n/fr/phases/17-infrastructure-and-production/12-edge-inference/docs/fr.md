@@ -3,7 +3,7 @@
 > Le décodage est limité par la mémoire, donc cette différence est décisive. Jusqu'en 2026, la différence est décisive. Apple M4/A18 Neural Engine dans la mémoire unifiée (((pas de CPUNPU) est de 38 TOPS.
 
 **类型：**Apprenez à le faire
-**语言：**Python(stdlib, jouet décodage à bande passante liée 模拟器)
+**语言：**Python, stdlib, jouet décodage à bande passante 模拟器), TypeScript
 **前置要求：**Phase 17 · 04(vLLM Servant interne)
 **时间：**- 60 minutes
 

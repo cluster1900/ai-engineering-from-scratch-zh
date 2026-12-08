@@ -3,7 +3,7 @@
 > Pour les déductions de la gestion de cache, l'équilibrage de charge en roues est nocif. Une demande doit être effectuée si elle n'est pas réalisée sur le point de détenir son préfixe. Une demande doit être effectuée en préfixe complet.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy prefix-cache-aware router simulator)
+**Languages:** Python (stdlib, toy prefix-cache-aware router simulator), TypeScript
 **Prerequisites:** Phase 17 · 04 (vLLM Serving), Phase 17 · 06 (SGLang RadixAttention)
 **Time:** ~60 minutes
 

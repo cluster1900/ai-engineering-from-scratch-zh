@@ -3,7 +3,7 @@
 > Les tests A/B traditionnels ne sont pas pour des raisons indéterminées de LLM construction de ∙ Key difference:evals 回答模型能完成这项工作吗?A/B tests 回答用户意意吗?两者都必不可少;靠氛围检查 发布已结束.**Statsig**(en anglais seulement)**GrowthBook** open-source 倉庫-native Bayesian + Frequentist + Sequential 引擎、CUPED、SRM 检查、Benjamini-Hochberg + Bonferroni 校正── votre choix dépend de la préférence de votre organisation pour le SQL, ainsi que de la pertinence de votre organisation par l'OpenAI 收购──
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy sequential test simulator)
+**Languages:** Python (stdlib, toy sequential test simulator), TypeScript
 **Prerequisites:** Phase 17 · 13 (Observability), Phase 17 · 20 (Progressive Deployment)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > Le décodage spéculatif va être un modèle de projet rapide avec le modèle cible 配对──draft  proposer K 个 Token;target 个一次前进 中验证; accepté Token 个免费──到2026年,EAGLE-3 est une variante de classe de production, il entraîne le projet à l'état caché du modèle cible, plutôt que dans le train de la première Token, de sorte que dans la discussion générale, le taux d'acceptation alpha 推至 0.6-0.8 区间── le vrai problème n'est pas draft 个多快, mais  mon alpha 流量 个多是多少? Si c'est inférieur à environ 0.55, le décodage spéculatif en haute émission se transforme en bénéfice net négatif, car chaque projet rejeté consomme une deuxième fois le code cible 个书 读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读读
 
 **类型：**Apprendre à apprendre
-**语言：**Python(stdlib, simulateur de taux d'acceptation de jouets)
+**语言：**Python(stdlib, simulateur de taux d'acceptation de jouets), TypeScript
 **先修要求：**Phase 17 · 04(vLLM Servant Internes),Phase 10 · 18(Prédition multi-tokens)
 **时间：**À environ 60 minutes.
 

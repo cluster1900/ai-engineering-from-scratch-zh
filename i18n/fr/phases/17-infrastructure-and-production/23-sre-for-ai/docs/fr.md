@@ -3,7 +3,7 @@
 > L'AI SRE 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过使用基础基础数据 通过RAG 通过RAG 通过RAG RAG 通过RAG 通过RAG 通过RAG RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG 通过RAG RAG 通过使用
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy multi-agent incident triage simulator)
+**Languages:** Python (stdlib, toy multi-agent incident triage simulator), TypeScript
 **Prerequisites:** Phase 17 · 13 (Observability), Phase 17 · 24 (Chaos Engineering)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > Il peut éviter les pièges de distribution de 7 à 8 points en raison de l'absence d'un GPU et d'attendre et de brûler de l'argent. Application de l'autoscaler de NVIDIA Dynamo Planner, llm-d Workload Variant Autoscaler) basé sur la spécialité de la séquence de la séquence de la séquence de la profondeur de la séquence de la cache, la vitesse d'utilisation de la cache de la cache  plutôt que le cycle de travail du CPU / DCGM.`DCGM_FI_DEV_GPU_UTIL`C'est la mesure du cycle de tâche: 100% Peut être 10 requêtes, peut être aussi 100 个.`WhenEmptyOrUnderutilized`策略, car il mettra fin au travail de la GPU en cours de fonctionnement pendant le processus de dépistage.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy queue-depth autoscaler simulator)
+**Languages:** Python (stdlib, toy queue-depth autoscaler simulator), TypeScript
 **前置要求：**Phase 17 · 02 (économie des plateformes d'inférence), phase 17 · 04 (vLLM Serving Internals)
 **Time:** ~75 minutes
 

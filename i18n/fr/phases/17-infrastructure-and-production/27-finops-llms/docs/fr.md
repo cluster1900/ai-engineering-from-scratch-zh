@@ -3,7 +3,7 @@
 > Les coûts sont des transactions de jetons, et non des ressources en ligne. Les étiquettes ne peuvent pas être affichées, une appel d'API est une transaction, pas un actif.`user_id`) pour la fixation des prix des sièges, et pour l'expansion, par tâche`task_id`+ `route`) pour le coût et la priorité des produits en surface, par locataire`tenant_id`L'échelle d'application du produit: selon le taux de limitation du loyer: 2-3x de la valeur maximale prévue, une clarté de 429 + retrait après); dépense quotidienne: 1,5 à 3x de la limite de contrat; taux de rebond; taux d'alerte; dépense de z-score > 4 heures en activation:
 
 **类型：**Apprenez à le faire
-**语言：**Python(stdlib, avec commutateur de tuerie de jouets simulateur d'attribution des coûts)
+**语言：**Python(stdlib,带 kill switch 的玩具成本归属模拟器), TypeScript
 **先修：**La phase 17 · 13(Observabilité), la phase 17 · 14 ((Cachage)
 **时间：**À environ 60 minutes.
 

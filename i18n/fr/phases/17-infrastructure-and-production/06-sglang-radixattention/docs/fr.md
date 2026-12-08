@@ -3,7 +3,7 @@
 > Le mode de réglage change également avec le changement: différent de la stratégie de vLLM 默认的FCFS(first-come, first-served) stratégie, prédicateur de cache-conscient 会优先处理的请求具有更长的共享预音本质上是深度第一的基径,让热分支保持留在HBM中.`fcfs`, pour activer la plus longue précédente régulation de correspondance doit être clairement spécifiée `--schedule-policy lpm`(selon SGLang v1.0.0 验证,2026年12月) ⋅ Son article sur les différentes bases de données mises en œuvre par rapport à 2023 ⋅ s s'est avéré avoir atteint un taux de débit de 6,4 fois plus élevé, le taux de cageage de 50% à 99% ⋅ selon le document officiel de SGLang, son fonctionnement sur plus de 400 000 blocs de GPU ⋅ s'est trouvé dans le piège, lorsque la commande préfixe ne correspond pas, le bénéfice de la commande est le plus élevé des ingénieurs ⋅ s⋅ s⋅ s⋅ s⋅ s⋅ s⋅ s⋅ s
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy radix-tree cache + cache-aware scheduler)
+**Languages:** Python (stdlib, toy radix-tree cache + cache-aware scheduler), TypeScript
 **前置要求：**La phase 17 · 04 (service interne vLLM), la phase 14 (RAG agentique)
 **Time:** ~75 minutes
 

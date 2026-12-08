@@ -3,7 +3,7 @@
 > Le préfil est calculé; le décode est mémoire-lié. Sur le même bloc de GPU, le Planner Change + SLA Planner va gérer automatiquement un des deux par un débit de préfil: la désagrégation les séparera en un ensemble de ressources indépendants, et les séparera par NIXL. RDMA/InfiniBand ou TCP fallback) entre eux pour le transfert de KV cache. Nvidia Dynamo. GTC 2025: 1.0 GA) se trouve sur vLLM/SGLang/TRT-LLM. Son Planner Change + SLA Planner va donc passer automatiquement par un débit de préfil: le décode par exemple pour répondre à SLO.$2M 级别推理支出上节省 30–40%（即 $600-800K/an); ce qui est spécifique.$2M→$600-800K numéros sont composés internes, pas un seul cas d'étude publié, devrait être considéré comme un point de classe numérique, plutôt que de référence.
 
 **Type:** 学习
-**Languages:** Python（stdlib，玩具级 disaggregated-vs-colocated simulator）
+**Languages:** Python（stdlib，玩具级 disaggregated-vs-colocated simulator）, TypeScript
 **Prerequisites:** Phase 17 · 04（vLLM Serving Internals），Phase 17 · 08（Inference Metrics）
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > En 2026 année, l'orientation vers les LLM en génie du chaos est devenue une pratique indépendante. Dans la production, les conditions préalables de l'expérience sont: déjà définies SLI/SLO, trace+métrie+log observabilité, rollback automatisé, manuels de conduite, sur appel.
 
 **类型：**Apprendre à apprendre
-**语言：**Python, jouet et chaos, pilote d'expérience
+**语言：**Python, le type script, le type de jeu, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type script, le type type type type, le type script, le type type type type, le type type type type, le type type type, le type type type type, le type type type, le type type type, le type type type, le type type, le type type, le type type, le type type, le type type, le type type, le type, le type, le type type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type, le type,
 **前置条件：**Phase 17 · 23(SRE pour l'IA),Phase 17 · 13(Observabilité)
 **时间：**À environ 60 minutes.
 

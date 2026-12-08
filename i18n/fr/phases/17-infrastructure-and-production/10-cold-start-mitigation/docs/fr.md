@@ -3,7 +3,7 @@
 > Dans un monde sans serveur réel, ce n'est pas un réchauffement, mais une panne. Les mitigations interviennent sur les images de nœuds pré-sémentés de 5 niveaux.`min_workers=1`Le modèle de la mise en ligne de la ligne de téléphonie mobile est basé sur la ligne de téléphonie mobile.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy cold-start path simulator)
+**Languages:** Python (stdlib, toy cold-start path simulator), TypeScript
 **前置要求：**Phase 17 · 02 (économie des plateformes d'inférence), phase 17 · 03 (auto-estimation des GPU)
 **Time:** ~60 minutes
 
