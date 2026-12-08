@@ -3,7 +3,7 @@
 > Le graphique est une structure de données relationnelle. Si vos données contiennent des connexions, vous avez besoin de la théorie des graphiques.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-03（linear algebra, matrices）
 **Time:** ~90 分钟
 

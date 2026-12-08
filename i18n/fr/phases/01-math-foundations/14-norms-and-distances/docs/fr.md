@@ -3,7 +3,7 @@
 > Votre fonction de distance définit ce qu'on appelle une similitude.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **前置要求：**Phase 1, Leçons 01 (Intuition de l'algèbre linéaire),02 (Vecteurs, matrices et opérations)
 **Time:** ~90 分钟
 

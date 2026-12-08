@@ -3,7 +3,7 @@
 > La racine carrée de -1 n'est pas fausse. Elle est la clé du domaine de la rotation, de la fréquence et de la moitié du traitement des signaux.
 
 **Type:** Learn
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04（linear algebra, calculus）
 **Time:** ~60 分钟
 

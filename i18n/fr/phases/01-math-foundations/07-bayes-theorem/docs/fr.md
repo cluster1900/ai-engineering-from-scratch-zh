@@ -3,7 +3,7 @@
 > La probabilité est la préoccupation de ce que vous attendez de vous. Le théorème de Bayes est la préoccupation de ce que vous avez appris.
 
 **类型：**Construire
-**语言：**Python
+**语言：**Python, type script
 **前置要求：**Phase 1, leçon 06 (Fondamentaux de la probabilité)
 **时间：**- 75 minutes
 

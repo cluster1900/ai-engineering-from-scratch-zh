@@ -3,7 +3,7 @@
 > Les statistiques vous permettent de savoir si votre modèle est vraiment efficace ou simplement en cours de fonctionnement.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **前置要求：**Phase 1,Lémotions 06 (Probabilité et répartition),07 (théorème de Bayes)
 **Time:** ~120 分钟
 

@@ -3,7 +3,7 @@
 > Le point flottant est un extrait de fuite. Il vous mordra pendant l'entraînement, et vous ne le remarquerez pas.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04
 **Time:** ~120 分钟
 

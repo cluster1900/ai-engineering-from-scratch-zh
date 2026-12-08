@@ -3,7 +3,7 @@
 >                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              $Ax = b$C'est l'un des plus anciens problèmes de mathématiques, et il fonctionne encore aujourd'hui sur votre réseau neuronal.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **前置要求：**Phase 1,Léances 01 (Intuition de l'algèbre linéaire),02 (Vecteurs et matrices),03 (Transformations de matrice)
 **Time:** ~120 minutes
 

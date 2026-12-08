@@ -3,7 +3,7 @@
 > Il n'y a qu'un seul problème. Il y a des millions de réseaux neuraux.
 
 **类型：**Construction
-**语言：**Python
+**语言：**Python, type script
 **前置要求：**Phase 1, leçons 04 ((Calcul pour le ML)
 **时间：**À environ 90 minutes.
 

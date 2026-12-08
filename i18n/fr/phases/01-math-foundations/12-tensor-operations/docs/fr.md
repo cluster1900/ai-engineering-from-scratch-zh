@@ -3,7 +3,7 @@
 > Les tensors sont le langage commun entre les données et l'apprentissage profond. Chaque image, chaque phrase, chaque gradient les traverse.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **前置要求：**Phase 1, Leçons 01 (Intuition de l'algèbre linéaire),02 (Vecteurs, matrices et opérations)
 **Time:** ~90 分钟
 

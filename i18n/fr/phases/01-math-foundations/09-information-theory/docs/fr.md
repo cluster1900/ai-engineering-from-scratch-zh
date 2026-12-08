@@ -3,7 +3,7 @@
 > Théorie de l'information  Mesurer la surprise―Perte de fonctions  bâtir dessus―
 
 **Type:** Learn
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lesson 06 (Probability)
 **Time:** ~60 分钟
 
