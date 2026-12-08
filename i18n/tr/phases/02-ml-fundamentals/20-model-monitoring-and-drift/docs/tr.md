@@ -3,7 +3,7 @@
 > 已部署的模型可能在不报错的情况下失效──现实逐渐偏离训练数据,模型仍持续返回分数, ancak izleme bu farkı ortaya çıkarmak için mümkün──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 阶段 2，第 09 课（模型评估）、第 16 课（异常检测）和第 19 课（ML 系统设计）
 **Time:** 约 110 分钟
 

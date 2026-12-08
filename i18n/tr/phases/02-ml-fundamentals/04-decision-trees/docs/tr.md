@@ -3,7 +3,7 @@
 > Karar ağacı sadece bir süreçtir. Ama birçok ağaçtan oluşan orman, ML'nin en güçlü araçlarından biridir.
 
 **类型：**Yapım
-**语言：**Python
+**语言：**Python, TypeScript
 **先修要求：**Eğitim Fase 1 ((Düşünmeler 09 Bilgi Teorisi, 06 Muhtemelenlik)
 **时间：**90 dakika kadar .
 

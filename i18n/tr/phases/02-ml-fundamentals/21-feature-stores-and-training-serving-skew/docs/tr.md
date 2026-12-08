@@ -3,7 +3,7 @@
 > Bir özellik sadece tek bir tanımlama vardır, ancak iki okuma yolu vardır. Eğitim, her bir etiket zamanının tarihi değerini, çevrimiçi hizmet, en son değerleri okur.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 2，第 08 课（特征工程）、第 13 课（机器学习流水线）、第 15 课（时间序列）和第 19 课（机器学习系统设计）
 **Time:** ~100 分钟
 

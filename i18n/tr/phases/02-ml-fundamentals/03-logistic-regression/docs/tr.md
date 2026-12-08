@@ -3,7 +3,7 @@
 > Lojiistik geri dönüş S eğri içine bir düz çizgi getirecek, olasılık ile evet veya hayır sorusuna cevap verecektir.
 
 **类型：**Yapım
-**语言：**Python
+**语言：**Python, Rust, Julia
 **先修要求：**2. Fase 1-2 Ders (ML nedir, Düzsel Geri Dönüş)
 **时间：**90 dakika kadar .
 

@@ -3,7 +3,7 @@
 > 没有标签,没有老师──算法自发发现结构──
 
 **类型:**Yapım
-**语言:**Python
+**语言:**Python, TypeScript
 **前置条件:**1. aşama: Normalar ve mesafeler, olasılık ve dağılımlar, 2. aşama: 1-6 ders
 **时间:**~ 90 dakika
 
