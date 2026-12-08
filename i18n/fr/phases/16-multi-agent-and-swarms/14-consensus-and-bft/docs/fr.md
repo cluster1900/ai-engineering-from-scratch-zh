@@ -3,7 +3,7 @@
 > Les systèmes distribués classiques BFT ont rencontré des LLM aléatoires.**CP-WBFT**(arXiv:2511.10400) par enquête de confiance pour le droit de vote par année;**DecentLLMs**(arXiv:2507.14928)  adoption de la méthode sans leader, des propositions de travailleurs et de l'agrégation géométrique-médiane;**WBFT**(arXiv:2505.05103) Va être le vote pondéré avec la structure hiérarchique Clustering 结结,把节点分分为核心和边缘──来自 Can AI Agents Agree? (arXiv:2603.01213) 诚实实证实结果是:
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Phase 16 · 07 (Société de l'esprit et débat), phase 16 · 13 (mémoire partagée)
 **Time:** 约 75 分钟
 

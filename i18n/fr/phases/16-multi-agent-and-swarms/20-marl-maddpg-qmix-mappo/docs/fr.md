@@ -3,7 +3,7 @@
 > L'apprentissage de renforcement multi-agent  coordonnés  transmettre, en 2026 encore influencer LLM-agent 系统**MADDPG**(Lowe et al., NeurIPS 2017, arXiv:1706.02275)  introduit la formation centralisée, exécution décentralisée (CTDE): pendant la formation, chaque critique peut voir l'état et l'action de tous les agents; testes sont uniquement utilisés par les acteurs locaux.**QMIX**(Rashid et coll., ICML 2018, arXiv:1803.11485) est une valeur-décomposition du réseau de mélange monotonique; chaque agent de Q 会组合成 joint Q, donc `argmax`Il peut être distribué à chaque agent en priorité dans le StarCraft Multi-Agent Challenge (SMAC).**MAPPO**(Yu et al., NeurIPS 2022, arXiv:2103.01955) est une fonction de valeur centralisée de PPO; dans le monde des particules, SMAC, Google Research Football, Hanabi, il faut seulement très peu de modifications sur une efficacité étonnante.**2026 年 cooperative-MARL 的默认 baseline** Le cours se déroule à partir d'un petit jouet de réseau-monde  Construire chaque méthode, avant de contacter la formation de l'agent LLM , d'abord mettre ces trois idées en pratique dans la mémoire de la musculature 
 
 **类型：**Apprendre à apprendre
-**语言：**Python (stdlib,小型无 NumPy 实现)
+**语言：**Python (stdlib,小型无 NumPy 实现), TypeScript
 **先修：**Phase 09 (apprentissage par renforcement), phase 16 · 09 (réseaux de rassemblement parallèles)
 **时间：**- 90 minutes
 

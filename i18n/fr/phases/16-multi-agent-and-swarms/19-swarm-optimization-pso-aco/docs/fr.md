@@ -3,7 +3,7 @@
 > L'optimisation de la bioinitiation est en train de revenir dans le domaine de la maîtrise de la loi.**LMPSO**(arXiv:2504.09247) utilise PSO, dont la vitesse de chaque particule est un prompt, LLM 生成下一个候选人; il est dans la production de processus structurés ([[expression mathématique]], processus)**Model Swarms**(arXiv:2410.11163) Traiter chaque expert LLM 视为模型权重多元 上一个PSO particule,并报告在9数据集上相比12基线有**13.3% average gain**, et chaque tour ne nécessite que 200 instances.**SwarmPrompt**(ICAART 2025) sera utilisé pour l'optimisation rapide.**AMRO-S**(arXiv:2603.12933) sont des spécialistes en phéromones initiés par l'ACO, utilisés pour le parcours de la LLM multi-agent  **4.7x speedup**、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、    、 、    、 、                                                                                                              
 
 **类型：**Apprendre + construire
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**La phase 16 · 09 (réseaux parallèles de covoiturage), la phase 16 · 14 (consensus et BFT)
 **时间：**- 75 minutes
 

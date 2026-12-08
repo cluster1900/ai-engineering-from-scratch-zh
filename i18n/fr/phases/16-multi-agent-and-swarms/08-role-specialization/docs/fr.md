@@ -3,7 +3,7 @@
 > La décomposition multi-agents la plus commune de 2026: un agent responsable de la planification, de l'exécution, de la critique ou de l'évaluation.`Code = SOP(Team)` ChatDev (arXiv:2307.07924) 通过"chat chain" 串联设计者、程序员、评论员、测试员,并使用"communicative dehallucination"(agents 明确请求缺失细节)  Verifier 是承重角色:Cemri et al. (MAST, arXiv:2503.13657) 表明, chaque multi-agent 失败 可以追溯到缺失或损坏的验证称──PwC 报告,在 CrewAI使用结构化验证循环 后,准确率提升10% 7×( → 70%) 
 
 **类型：**Apprendre + construire
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**La phase 16 · 04 (modèle primitif), la phase 16 · 05 (superviseur)
 **时间：**- 60 minutes
 

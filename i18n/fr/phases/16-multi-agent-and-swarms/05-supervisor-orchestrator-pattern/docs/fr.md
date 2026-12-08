@@ -3,7 +3,7 @@
 > Un agent principal responsable de la planification et du mandat; des travailleurs spécialisés dans les contextes de mise en œuvre et de répercussion. C'est le modèle de l'Anthropic Research system.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `threading`)
+**Languages:** Python (stdlib, `threading`), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~75 minutes
 

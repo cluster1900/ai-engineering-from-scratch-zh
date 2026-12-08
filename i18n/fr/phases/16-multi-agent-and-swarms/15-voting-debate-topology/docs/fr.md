@@ -3,7 +3,7 @@
 > L'agrégation la plus rentable: la prise de contrôle par N 个独立代理, puis la majorité vote──Wang et al. 2022 ⋅ l'auto-cohérence de Wang et al.**heterogeneous**Les agents  élargir, pour échapper à la monoculture, différents modèles, différentes indications, différentes températures, différents contextes  en plus du vote majoritaire, la topologie du débat est également très importante:MultiAgentBench ((arXiv:2503.01935, ACL 2025) a évalué la coordination étoile / chaîne / arbre / graphique, découvert**graph 最适合 research**, et plus de 4 agents ▌ont ensuite émergé  Taxe de coordination──AgentVerse  ICLR 2024) ont enregistré deux types de modèles émergents, comportements volontaires et comportements de conformité, tandis que la conformité ▌est une caractéristique  trouver un consensus), est également un risque  groupe de pensée,Létion 24)──本课会绘画拓拓空间, construire chaque variante,并测量协调税──
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Phase 16 · 07 (Société de l'esprit et du débat), phase 16 · 14 (Consensus et BFT)
 **Time:** ~75 minutes
 

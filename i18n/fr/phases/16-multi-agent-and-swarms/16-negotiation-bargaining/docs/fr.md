@@ -3,7 +3,7 @@
 > Les résultats de la recherche ont été très positifs, et les résultats ont été très positifs. Les résultats de la recherche ont été très positifs, et les résultats ont été très positifs.**OG-Narrator**(Générateur d'offres déterministes + narrateur de LLM) le taux de conversion passera de 26,67% à 88,88%;Concours de négociation autonome à grande échelle (arXiv:2503.06416)  a été mené environ 180 000 fois consulté, trouvé **chain-of-thought-concealing**Les agents 通过向对手隐藏推理而获胜;Bhattacharya et al. 2025  Basé sur le Harvard Negotiation Project 指标进行排名,Llama-3 最有效,Claude-3 进攻性最强,GPT-4 最公平。本课实现 Contract Net Protocol(FIPA的前身,Lesson 02),连接一个LLM 风格的买家/卖家,运行OG-Narrator 风格的分解,并衡量每种结构选择如何变成交率──
 
 **类型：**apprendre + construire
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置要求：**La phase 16 · 02 (FIPA-ACL Heritage), la phase 16 · 09 (Réseaux parallèles de jonction)
 **时间：**À environ 75 minutes.
 

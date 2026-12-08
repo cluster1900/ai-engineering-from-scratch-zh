@@ -3,7 +3,7 @@
 > Minsky a prétendu en 1986 que l'intelligence est une société composée de spécialistes, qui sera redécouverte une fois par décennie. En 2023, Du et al. la transformeraient en un algorithme concret: plusieurs instances de LLM proposent des réponses, lisent les réponses, critiquent et se mettent à jour.**multiple agents**et **multiple rounds**Ils ont été récompensés par la participation de la société à un monologue monophonétique; par un échange multi-roundable; par un vote unique.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~60 minutes
 

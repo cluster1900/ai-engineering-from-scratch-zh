@@ -3,7 +3,7 @@
 > Trois exemples de référence de production à niveau à apprendre de bout en bout, chacun montrant les différents aspects de l'ingénierie multi-agent.**Anthropic's Research system**(orchestrateur-travailleur ∙ 15x tokens ∙ comparé à un seul agent Opus 4 +90.2% ∙ déploiements arc-en-ciel) **MetaGPT / ChatDev**(Façavant de l'ingénierie logicielle de la spécialisation du rôle codé SOP; de la déhallucination communicative de ChatDev; MacNet  via DAGs  étendu à > 1000 agents,arXiv:2406.07155) est un cas typique de décomposition du rôle ⋅**OpenClaw / Moltbook**(Initiellement c'est le Clawdbot de Peter Steinberger, 2025 11 月; deux fois renommé; jusqu'à 2026 3 月 GitHub étoiles 达 247k; agents ReAct-loop;Moltbook  en tant que réseau social à but exclusif, en ligne quelques jours environ 2,3 M de comptes d'agents,2026-03-10 被 Meta 收购) a montré à l'échelle de la population ce qui se passe: activité économique émergente, risque d'injection rapide, réglementation au niveau de l'État(**Framework landscape April 2026:**LangGraph et CrewAI  Leur production est en tête;AG2 est le réseau continu de l'AutoGen;Microsoft AutoGen  entre en mode maintenance(并进微软代理框架,2026年2月 RC);OpenAI Agents SDK est le successeur de la production Swarm;Google ADK(2025年4月) est un participant natif A2A.
 
 **Type:** 学习（capstone）
-**Languages:** —
+**Languages:** —, Python, TypeScript
 **Prerequisites:** Phase 16 全部内容（Lessons 01-24）
 **Time:** 约 90 分钟
 

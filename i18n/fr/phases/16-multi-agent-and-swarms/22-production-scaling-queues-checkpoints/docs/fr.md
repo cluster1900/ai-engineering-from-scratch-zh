@@ -3,7 +3,7 @@
 > Les systèmes multi-agents doivent être étendus à des milliers de systèmes de déploiement.**durable execution**◊ L'heure de fonctionnement de LangGraph 会在每一个超级步骤 后写入一个由 `thread_id`标识的检查点(默认使用 Postgres);travail 崩会释租,另一个工会接手恢复──Agentes peuvent faire une pause illimitée, attendre une entrée artificielle──**MegaAgent**(arXiv:2408.09955) 运行一个按代理 划分的生产者消费者队列,包含三种状态 (Idle / Processing / Response) 和两层协调 (组内聊天 + 组间管理聊天)**Fiber/async**优于线程-per-jobs:threads 99% du temps sont dans l'air, tandis que les fibres 会在 I/O 上协作式让出.**FastAPI + Postgres + nothing else**, simple architecture qui va plus loin que prévu. Cette classe construira un journal de contrôle durable, une file de travail par agent avec changement d'état, une démo asynchrone contre fil, et se déplace en réalité.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `asyncio`, `sqlite3`)
+**Languages:** Python (stdlib, `asyncio`, `sqlite3`), TypeScript
 **前置要求：**Phase 16 · 09 (réseaux parallèles de masse), phase 16 · 13 (mémoire partagée)
 **Time:** ~75 minutes
 

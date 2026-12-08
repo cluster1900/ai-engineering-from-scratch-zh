@@ -3,7 +3,7 @@
 > Avant le MCP, avant l'A2A, il y avait la FIPA-ACL. En 2000, la Fondation pour les agents physiques intelligents (FIPA, devenu le Comité standard de la Société informatique IEEE en 2005) a approuvé un langage de communication d'agent, qui comprend vingt langues de performance, deux langues de contenu, ainsi qu'un ensemble de protocoles d'interaction: contract net, subscription/notification, demande-quand.
 
 **Type:** 学习
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 01（Why Multi-Agent）
 **Time:** ~60 分钟
 

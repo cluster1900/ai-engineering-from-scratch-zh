@@ -3,7 +3,7 @@
 > OpenAI's Swarm (en anglais: OpenAI's Swarm) est un programme multi-agent de formation en deux langues originales:**routines**(en tant qu'instructions + outils de mise en œuvre du système)**handoffs**(retour à un autre outil d'agent) ⋅ pas de statut, pas de branching DSLLLM ⋅ par le biais de la régularisation de l'outil de remise de données 来路由──OpenAI Agents SDK(2025年 3月) est son successeur de production de classe de succession──Swarm 本身仍然是最清的概念参考
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~60 minutes
 

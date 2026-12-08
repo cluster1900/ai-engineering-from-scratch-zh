@@ -3,7 +3,7 @@
 > AutoGen GroupChat et AG2 GroupChat sont partagés entre N' 个代理; un sélecteur 函数LLM、round-robin或 custom) choisir le prochain intervenant。 c'est le modèle émergent de conversation multi-agent: les agents ne savent pas qu'ils sont eux-mêmes dans le graphique statique, ils ne font que réagir à la piscine de partage。 AutoGen v0.2 de GroupChat 语义 AG2 est conservé dans la fourchette; AutoGen v0.4 le réécrira comme un modèle d'acteur axé sur les événements。 Microsoft va mettre AutoGen en mode maintenance en 2026 en 2 mois, et le Kernel sémantique le fusionnera avec Microsoft Agent Framework RC en 2026 2 mois.
 
 **类型：**apprendre + construire
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置条件：**Phase 16 · 04 (modèle primitif)
 **时间：**- 60 minutes
 

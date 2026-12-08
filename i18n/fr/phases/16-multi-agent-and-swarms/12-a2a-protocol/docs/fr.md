@@ -3,7 +3,7 @@
 > Google a publié A2A en avril 2025; jusqu'en avril 2026, les normes officielles ont été développées à 1.0.1, et ont obtenu le soutien de plus de 150 organisations, y compris AWS, Microsoft, Salesforce, etc. A2A est le protocole de complément horizontal du MCP: MCP 聚焦纵向 (MCP  Tools), tandis que A2A 聚焦横向点对点 (MCP  Agent)  A2A est utilisé pour détecter les tâches  Transporter des documents structurés  多模多媒体)                                                                                                                                                                                             
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `http.server`, `json`)
+**Languages:** Python (stdlib, `http.server`, `json`), TypeScript
 **Prerequisites:** Phase 16 · 04（原语模型）
 **Time:** ~75 分钟
 

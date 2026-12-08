@@ -3,7 +3,7 @@
 > La hiérarchie est un superviseur en jeu. Les agents de gestion sont à la tête des sous-gérants.`Process.hierarchical`Il est un livre.`manager_llm`动态委派任务并验证输出──Langgraph 中的等价形式是 `create_supervisor(create_supervisor(...))` Lorsque la tâche elle-même est réelle, c'est un schéma naturel.  Elle est aussi le schéma le plus facile à tomber en panne de la boucle de gestion: les agents de gestion déploient des tâches mal, mal interprètent les sous-produits, ou ne peuvent pas parvenir à un consensus.
 
 **类型：**apprendre + construire
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置要求：**Phase 16 · 05 (pattern de superviseur)
 **时间：**- 60 minutes
 

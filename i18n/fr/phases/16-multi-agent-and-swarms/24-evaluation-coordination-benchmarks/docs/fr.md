@@ -3,7 +3,7 @@
 > Les cinq critères de référence pour les années 2025-2026 couvrent le domaine de l'évaluation multi-agents.**MultiAgentBench / MARBLE**(ACL 2025, arXiv:2503.01935) utilisant des indicateurs clés  évaluer l'étoile/chaîne/arbre/graphe 拓;**graph 最适合 research**, la planification cognitive augmente de 3% les réalisations de ces étapes.**COMMA**évaluer la coordination multimodal asymétrique-information; y compris GPT-4o, les modèles les plus avancés sont difficiles à dépasser la ligne de base aléatoire.**MedAgentBoard**Il est également fréquent de constater que le multi-agent n'est pas supérieur à un seul LLM.**AgentArch**(arXiv:2509.10769) référence 结合 outil-utilisation + mémoire + orchestration 的企业代理架构──**SWE-bench Pro**(le secteur de l'énergie)[arXiv:2509.16941](https://arxiv.org/abs/2509.16941)Il s'agit d'un test réel de la contamination. Selon le rapport de Claude Opus 4.7 (April 2026)**64.3%**,并显然使用代理-teams coordination(nu encore publié Source primaire anthropic  先视为初步结果);Verdent(agent échafaudage)**76.1% pass@1**(le secteur de l'énergie)[Verdent technical report](https://www.verdent.ai/blog/swe-bench-verified-technical-report))。**AAAI 2026 Bridge Program WMAC**(le secteur de l'énergie)https://multiagents.org/2026/）是2026 年社区焦点──本课基于 MARBLE 的指标,运行拓学-vs-指标扫,并固定仅通过SWE-bench Verified 不是通用化证据 这条规则──
 
 **类型：**Apprenez à le faire
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**Phase 16 · 15 (topologie du vote et du débat), phase 16 · 23 (modalités d'échec)
 **时间：**À environ 75 minutes.
 

@@ -3,7 +3,7 @@
 > Deux méthodes sont utilisées pour la mise en place d'un système multi-agents en 2026:**message pool**(tous les gens peuvent voir les messages de tous, comme AutoGen GroupChat ou MetaGPT) et**带 subscription 的 blackboard**(Agent 订阅相关事件, comme Context-Aware MCP ou Matrix framework) ⋅ Les deux sont la seule partie en état du système Multi-Agent  Cela signifie que des bugs intéressants sont également cachés dans ⋅ référence défaut mode est ⋅**memory poisoning**Un agent s'imagine un fait, un autre agent le considère comme un contenu vérifié, la précision diminue progressivement, et cette diminution est plus difficile à déboguer que l'effondrement immédiat.
 
 **类型：**Apprendre + construire
-**语言：**Python, le plus connu`threading`)
+**语言：**Python, le plus connu`threading`), TypeScript
 **先修：**Phase 16 · 04(Modèle primitif),Phase 16 · 09(Réseaux de masse parallèle)
 **时间：**À environ 75 minutes.
 

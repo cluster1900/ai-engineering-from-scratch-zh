@@ -3,7 +3,7 @@
 > Parque et coll. 2023 (UIST '23, arXiv:2304.03442) Uzh三部分架构填充了 **Smallville**, une boîte à sable contenant 25 agents:**memory stream**(en anglais)**reflection**(agent basé sur son propre flux de production plus haut niveau)**plan**(日级行为,然后是子计划) ―― le résultat de la fête de la Saint-Valentin est l'émergence d'un agent implanté qui veut organiser une fête de la Saint-Valentin, sans plus de scénarios, il a généré une invitation à se propager dans le groupe, coordonnant la journée, et finalement organisant une fête provenant de 24 personnes qui commencent à ne pas connaître cet agent Les accusations montrent que trois composants sont indispensables à la crédibilité Les erreurs du dossier sont des erreurs de norme spatiale dans les magasins fermés, les centres de santé individuels communs.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Phase 16 · 04 (modèle primitif), phase 16 · 13 (mémoire partagée)
 **Time:** ~75 minutes
 

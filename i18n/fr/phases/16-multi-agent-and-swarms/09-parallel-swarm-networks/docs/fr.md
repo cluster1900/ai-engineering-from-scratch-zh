@@ -3,7 +3,7 @@
 > L'analyse de la longueur d'onde de l'environnement est une méthode de calcul de la longueur d'onde de l'échantillon de données. La longueur d'onde est une méthode de calcul de la longueur d'onde de l'échantillon de données.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `threading`, `queue`)
+**Languages:** Python (stdlib, `threading`, `queue`), TypeScript
 **前置要求：**La phase 16 · 05 (pattern supervisor), la phase 16 · 04 (modèle primitif)
 **Time:** ~75 minutes
 

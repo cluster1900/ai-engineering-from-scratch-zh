@@ -3,7 +3,7 @@
 > 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长周期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长期 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长 长**5-layer stack**Oui:**DePIN**(computation physique) **Identity**(DIDs du W3C + 声誉资本) →**Cognition**(RAG + MCP) →**Settlement**(abstraction du compte) **Governance**(DAO agencés)  incitation aux agents de production 网络包括 **Bittensor**(sous-réseaux de TAO  modèles spécifiques à la tâche de récompense)**Fetch.ai / ASI Alliance**(ASI-1 Mini LLM + FET) et **Gonka**(basé sur la PoW du transformateur, sera calculé à nouveau répartis sur des tâches d'IA à valeur de production)**Shapley-value credit attribution**Pour une récompense équitable aux agents ayant contribué; Google Research Mécanisme de conception pour les grands modèles linguistiques  proposé dans l'agrégation monotone **token auctions** Le programme de formation de base est basé sur la création d'un marché de la plus petite valeur de l'agent, l'attribution de crédit à Shapley est utilisée pour le pipeline multi-agent, et le lancement d'une vente aux enchères de jetons à prix second, la mise en place d'un mécanisme de théorie du jeu.
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Phase 16 · 16(Negociation et négociation),Phase 16 · 09(Réseaux de concours parallèles)
 **Time:** ~75 分钟
 

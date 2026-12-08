@@ -3,7 +3,7 @@
 > Li et coll. (arXiv:2310.10701) 表明,合作型文本游戏中的 LLM agents 会表现出**涌现式高阶 Theory of Mind**(ToM)                                                                                                                                                                                                                                                             **只有**Les conditions de coordination ne sont pas gratuites. Il s'agit de réaliser un agent minimal conscient de la gestion de la gestion de la gestion, qui, en cas de nécessité, peut mener une mission de coopération et, selon le protocole Riedl 2025, mesurer les différences de coordination.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Phase 16 · 07 (Société de l'esprit et du débat), phase 16 · 17 (Agent générateur)
 **Time:** ~75 minutes
 
