@@ -3,7 +3,7 @@
 > 2026 yılına kadar, LLM'lerin Kaos Mühendisliği yönünde bir bağımsız uygulama haline gelmiştir. Üretim içinde çalışma çalışmalarının ön koşulları: Defined SLI/SLO izleme+metrik+log gözlemliliği、 otomatik devreye dönme、ezdirme defterleri、 çağrıda bulunma Arkitektür dört düzeyde vardır: kontrol eksperim programcısı; hedef servisler infra veri depoları güven koruyucuları avort + trafik filtreleri observability metrikler  izleme  logları feedback  SLOye girme Guardrails strong requirement: ChaChaChaburn günlük hatası- bütçe  2x  burn-alert interim deneyi ; suppression  trace-alert   koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu  koruyucu 
 
 **类型：**Öğrenme
-**语言：**Python, oyuncak kaosu deneyi koşucu)
+**语言：**Python, oynağı kaosu deneyi koşucu, TypeScript
 **前置条件：**17 · 23(SRE için AI),17 · 13
 **时间：**60 dakika kadar .
 

@@ -3,7 +3,7 @@
 > vLLM'nin üretim-buğumu, Kubernetes'in dağıtımına, yönlendiricilerin ve gözlemlenebilirliklerin birbirine bağlanmasına dayanır. LMCache, KV boşaltma aşamasıdır. GPU belleğinden KV boşaltma kaydını çıkarır ve sorular ve motorlar arasında tekrar kullanır. Önce CPU DRAM, sonra disk/Ceph.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy KV-spill simulator)
+**Languages:** Python (stdlib, toy KV-spill simulator), TypeScript
 **前置要求：**17 · 04 aşaması (vLLM Serving Internals), 17 · 06 aşaması (SGLang/RadixAttention)
 **Time:** ~60 minutes
 

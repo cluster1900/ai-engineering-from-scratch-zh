@@ -3,7 +3,7 @@
 > KV kasesi                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          `fcfs`, en uzun  uyum düzenini etkinleştirmek açıkça belirlenmiş olmalıdır `--schedule-policy lpm`(SGLang v1.0.0 doğrulama göre,2026 yıl 12 月) ⋅ Kılavuz sistemleri, çeşitli kılavuz görevleri karşılaştırıldığında 2023 yıl kılavuz sistemleri arasında en yüksek 6.4x'lik bir toplama yükseltme, %50 ila %99 arasında kasesi isabet oranını gerçekleştirdi. SGLang'ın resmi dosyalarına göre, 400.000'den fazla GPU üzerinde çalışmaktadır.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy radix-tree cache + cache-aware scheduler)
+**Languages:** Python (stdlib, toy radix-tree cache + cache-aware scheduler), TypeScript
 **前置要求：**17 · 04 aşaması (vLLM Serving Internals), 14 aşaması (Agentic RAG)
 **Time:** ~75 minutes
 

@@ -3,7 +3,7 @@
 > Büyük model soğuktan servisine kadar 需要数分钟:一个70B模型在全新节点上大约需要 3-8分才能产出第一个代币──在真正的无服务器世界里,这不是加热,而是停电──Mitigations 作用在五层:预种子节点图像(AWS 上的瓶块、双体弧) 模型流程(NVIDIA Run:ai Model Streamer,vLL、M 存储支持) GPU bellek anişeleri(Modal kontrol noktaları,重启 最多快 10x) 热池(`min_workers=1`)、Layered loading(ServerlessLLM'nin NVMe→DRAM→HBM boru hattı, gecikme                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy cold-start path simulator)
+**Languages:** Python (stdlib, toy cold-start path simulator), TypeScript
 **前置要求：**17 · 02 aşaması (Inference Platform Economics), 17 · 03 aşaması (GPU Otoscaling)
 **Time:** ~60 minutes
 

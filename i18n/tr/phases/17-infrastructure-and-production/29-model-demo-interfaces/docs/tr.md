@@ -3,7 +3,7 @@
 > Model gösterisi bir kısım vardır: input、model调用和输出── önce her bölüm için kısıtlamalar belirlenir.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 · 13（构建生产级 LLM 应用）、Phase 17 · 08（推理指标）、Phase 17 · 19（AI 网关）
 **Time:** ~90 分钟
 

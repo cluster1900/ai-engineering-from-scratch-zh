@@ -3,7 +3,7 @@
 > 2026 yılı için kurumsal anlaşmalar için, çok çerçeve kapsamı temel bir kapıdır.**EU AI Act**• 2024 yılından itibaren yüksek riskli bir sistem yükümlülüklerinin çoğu 2026 yılından itibaren uygulanmaktadır. Yüksek riskli bir sistem yükümlülüklerinin cezası en fazla 15 milyon Euro veya küresel yıllık işletme hacminin %3'üdir.**Colorado AI Act**:2026 yıl 6 月 30 日生效((den SB25B-004 tarafından 2026 yıl 2 月延期)  Yüksek riskli sistemlere  etkisi değerlendirmeleri yapma,并赋予申诉AI kararlarının hakları──Virginia 在信用/就业/住房/教育方面类似──**SOC 2 Type II**Gerçekte B2B AI 要求(fintech 需要Type II,而不是Type I) **GDPR**Kaydedilen en büyük AI-specifik ceza: 2024'te Clearview AI'ye yapılan 30.5 milyon Euro'dan İtalya'nın Garanti'si 2024'te yapılan 15 milyon Euro'dan OpenAI'ye yapılan Garanti'si.**HIPAA**:受医疗保健约束  没有BAA,不能将PHI 发送到外部AI服务──**PCI-DSS**:AI-interaksyon katman 覆盖配置 + 合同协议, otomatik olarak yerine gelmez.**ISO 42001**Yeni gelişmiş AI yönetimi 標準,正与ISO 27001 一起成为越来越常见的采购要求──参考资料:OpenAI 维持 SOC 2 Type 2、ISO/IEC 27001:2022、ISO/IEC 27701:2019、GDPR/CCPA/HIPAA (BAA) /FERPA,以及ChatGPT ödeme bileşenlerinin PCI-DSS──跨框架映射可减少审计疲劳:访问控制 映射到ISO 27001 A.5.15-5.18、GDPR Art. 32、HIPAA §164.312a((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((
 
 **类型：**Öğrenme
-**语言：**(Python 可选  uyumluluk politikası + süreç değil kod)
+**语言：**(Python 可选  uyumluluk politikası + süreç değil kod), TypeScript
 **前置要求：**17 · 25 · Güvenlik, 17 · 13 · Gözlemlilik
 **时间：**60 dakika kadar .
 

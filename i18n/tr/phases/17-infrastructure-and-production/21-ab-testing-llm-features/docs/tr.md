@@ -3,7 +3,7 @@
 > 傳統 A/B Testing 沒有不確定的 LLM 构建的──關鍵区别:evals 回答模型能完成這工作嗎?A/B test 回答用户意意吗?兩者都必不可少;基于氛围检查 發布已结束.2026 yılında test edilmesi gereken nedir: hızlı mühendislik 措辞) 模型選購 (GPT-4 vs GPT-3.5 vs OSS; 確率 vs 成本 vs 延迟) ‧生成參數 (temperatür ‧top-p) ‧ Gerçek örnek: bir sohbetçi ödül modeli 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 變体 变体 变体 变体 变体 变体 变体 变体 变体 变体**Statsig**(OpenAI tarafından 25 Eylül 2025'te 1.1 milyar dolarlık bir satın alma yapıldı)**GrowthBook** açık kaynaklı 、depo-devli 、Bayesian + Frequentist + Sequential  ইঞ্জিন、CUPED、SRM 检查、Benjamini-Hochberg + Bonferroni 校正── senin seçeneğin deponu-SQL'e tercih edip etmemesine ve  OpenAI tarafından satın alınmaya  kuruluşun için önemli olup olmamasına bağlıdır。
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy sequential test simulator)
+**Languages:** Python (stdlib, toy sequential test simulator), TypeScript
 **Prerequisites:** Phase 17 · 13 (Observability), Phase 17 · 20 (Progressive Deployment)
 **Time:** ~60 minutes
 

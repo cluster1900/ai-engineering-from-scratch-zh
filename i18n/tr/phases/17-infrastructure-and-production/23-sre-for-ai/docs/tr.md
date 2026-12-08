@@ -3,7 +3,7 @@
 > AI SRE RAG üzerinden altyapıya dayalı verilere dayanarak yapılan LLM'ler, hareketli araştırma, belge kayıtları ve koordinasyon aşamasından geliyor. 2026 yılının yapısal modeli çoklu ajan orkestrasyonudur.  Özel ajanlar.  日志, gösterge, çalışma kitapları. Yöneticisi tarafından koordine edilmektedir. AI, varsayım ve sorgular sunmaktadır. İnsan onayına ihtiyaç duyulan kararlar vermektedir.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy multi-agent incident triage simulator)
+**Languages:** Python (stdlib, toy multi-agent incident triage simulator), TypeScript
 **Prerequisites:** Phase 17 · 13 (Observability), Phase 17 · 24 (Chaos Engineering)
 **Time:** ~60 minutes
 

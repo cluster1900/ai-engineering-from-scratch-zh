@@ -3,7 +3,7 @@
 > Üç farklı strateji, üç farklı strateji. AWS Bedrock model pazarı  Claude, Llama, Titan, Stability, Cohere                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
 
 **Type:** Learn
-**语言：**Python (stdlib, oyuncak maliyeti ve gecikme karşılaştırıcısı)
+**语言：**Python (stdlib, oyuncak maliyeti ve gecikme karşılaştırıcısı), TypeScript
 **前置要求：**11 (LLM Mühendisliği) ve 13 (Açıntılar ve Protokoller) aşama
 **Time:** ~60 minutes
 

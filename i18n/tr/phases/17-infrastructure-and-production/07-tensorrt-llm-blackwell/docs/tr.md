@@ -3,7 +3,7 @@
 > TensorRT-LLM sadece NVIDIA ile sınırlı, ancak Blackwell'de üstesinden geliyor.$0.012，而 H100 + vLLM 为 $0.09/M, 7x'lik ekonomik fark oluşturur. Bu yığın iki farklı yuvarlak biçimi ve iki hizmet  tekniği üzerine kurulmuştur:FP8 KV kasesi ve dikkat çekirdeklerine göre hala önemli, çünkü ihtiyaç duydukları hareketli aralığı vardır;NVFP4(4-bit mikroskalyeleme) işlemleme ve etkinleştirme değeri;Multi-token tahmin (MTP) ve ayrıştırılmış prefill / dekod ayrıca bunun üzerine 2-3x daha fazla artırmak.
 
 **Type:** 学习
-**Languages:** Python (stdlib，玩具级 FP8/NVFP4 内存与成本计算器)
+**Languages:** Python (stdlib，玩具级 FP8/NVFP4 内存与成本计算器), TypeScript
 **前置要求：**17 · 04 aşaması (vLLM Serving Internals), 10 · 13 aşaması (Kvantisa)
 **Time:** ~75 分钟
 

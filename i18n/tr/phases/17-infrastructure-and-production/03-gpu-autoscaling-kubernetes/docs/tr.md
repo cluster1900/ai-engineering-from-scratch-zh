@@ -3,7 +3,7 @@
 > Yapılan çalışmaların bir kısmı olarak, bir GPU'nun eksikliği nedeniyle 7'den 8'in bölümü dağıtım tuzağından kaçınabilir.`DCGM_FI_DEV_GPU_UTIL`Bu yüzden hafıza asla 触発しない スケールダウンします 本课会教你组合这三层,并避开默认的Karpenter`WhenEmptyOrUnderutilized`策略, çünkü düşünme sürecinde çalışmakta olan GPU işini bitirecektir.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy queue-depth autoscaler simulator)
+**Languages:** Python (stdlib, toy queue-depth autoscaler simulator), TypeScript
 **前置要求：**17 · 02 aşaması (Inference Platform Economics), 17 · 04 aşaması (vLLM Serving Internals)
 **Time:** ~75 minutes
 

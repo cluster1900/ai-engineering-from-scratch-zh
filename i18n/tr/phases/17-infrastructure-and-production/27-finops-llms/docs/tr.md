@@ -3,7 +3,7 @@
 > 传统 FinOps 在 LLM 支出上会失效──成本是 Token 交易,而不是资源在线时长──标签无法映射,一个API通话是一笔交易,不是一个资产──工程决策(快速设计,文本窗口,输出长度)就是财务决策──2026 玩book 要求从第一天起就埋点三个归因维度:per-user:`user_id`) Oturum fiyatlandırması ve genişleme için, görev başına`task_id`+ `route`) Ürünlerin yüzey maliyetleri ve öncelikleri için, kiracıya göre`tenant_id`) için birim ekonomik ve süren. 四个代币层:快速、工具、记忆、响应,一个桶 会隐藏支出──多租户 产品的执行梯梯:按租户 设置率限:预期峰值的2-3x,清晰的429 + retry-after;日用支付 cap(合同上限的1.5-3x;触发率 收紧 + alert);当 spend z-score > 4 时启动杀开关 (自动暂停 + 调用页面)──归因模式:tag-and-aggregate;telemetry-joiner-trace-ID 发票;准确性最高) 样本-and-extrapolation;模型-based streaming time allocation;事件-real-source ‧报警; 标签: 标签, 漏洞; 标签, 标签, 标签, 标签, 标签, 标签, 标签, 标签, 标签, 标签, 标签, 标签, 标签, 标签, 标签, 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签 标签
 
 **类型：**Öğrenin
-**语言：**Python(stdlib,带 kill switch of oyuncak maliyet atribut simülatörü)
+**语言：**Python(stdlib,带 kill switch of玩具 cost-attribution simulator), TypeScript
 **先修：**17 · 13 · Gözlemlilik, 17 · 14 · Kaynaklama
 **时间：**60 dakika kadar .
 

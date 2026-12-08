@@ -3,7 +3,7 @@
 > 通過集中式 vault(HashiCorp Vault、AWS Secrets Manager、Azure Key Vault) Secrets 蔓延──绝不要把凭证存放在配置文件、VCS içindeki env dosyaları、spreadsheets 里── öncelikli olarak IAM rolleri kullanmak yerine sabit anahtarlar;CI/CD kullanmak OIDC──AI-gateway modeli modeli modeli 2026 yılının çözüm yolu:apps → gateway → model sağlayıcısı,gateway 拉取证凭凭 在库中轮换后,所有应用会在几分钟内获取更新,也不需要部署,也不需要保留专业有新承诺──ROTATION 政策 ≤90日;每次都都在特鲁夫特洛格Hog /GBAG /PCP 扫描;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;VB;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V;V`api.openai.com`- Evet.`api.anthropic.com`2026 yılının olayları: Vercel tedarik zinciri saldırısı, saldırıya uğradığı CI / CD kimliklerini  yüzlerce müşteri dağıtımının çevresini sızdırdı.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy PII-scrubber + audit-log writer)
+**Languages:** Python (stdlib, toy PII-scrubber + audit-log writer), TypeScript
 **Prerequisites:** Phase 17 · 19 (AI Gateways), Phase 17 · 13 (Observability)
 **Time:** ~60 minutes
 

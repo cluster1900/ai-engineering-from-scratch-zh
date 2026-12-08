@@ -3,7 +3,7 @@
 > 2026 yılı sonucu Piyasa artık sadece GPU                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    $1/hr，而 $4B  估值和每日 10T+ tokens 的处理量说明了量驱动的模型是可行的──Basen 于 2026 年 1 月 以$5B 估值完成了 $300M Serisi E。 竞争定位规则很简单:Fireworks 优化延迟,Together 优化目录宽度,Baseten 优化企业抛光,Modal 优化Python-native DX,Replicate 优化多模范围,Anyscale 优化分布式Python。本课会给你一个可以直接交给创始人的矩阵──
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy per-call economics comparator)
+**Languages:** Python (stdlib, toy per-call economics comparator), TypeScript
 **前置要求:**17 · 01 aşaması (Yönetilen LLM Platformları), 17 · 04 aşaması (vLLM Serving Internals)
 **Time:** ~60 minutes
 

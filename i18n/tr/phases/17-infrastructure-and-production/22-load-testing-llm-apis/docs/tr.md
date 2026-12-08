@@ -3,7 +3,7 @@
 > 传统载荷测试器不是为流媒体响应、可变输出长度、Token 级测量或 GPU 和而设计的──大多数团队将被两个陷咬住──GIL 陷:Locust 的Token 级测量在Python GIL 下运行代码化,在高并发时会与请求生成 竞争;tokenization backlog 随后将升高报告的交代代码延迟  瓶在您的客户端,而不是服务器──快速统一的陷:循环中的相同提示只测试代码分布上点;真流量有可变长度和多种前置配对──LLMPerf`--mean-input-tokens`+ `--stddev-input-tokens`修复这一点──2026年工具映射:LLM 专用工具(GenAI-Perf、LLMPerf、LLM-Locust、guidellm) Token 级准确性 için kullanılır;**k6 v2026.1.0**+ **k6 Operator 1.0 GA（2025 年 9 月）** streaming-aware、Kubernetes-native, TestRun/PrivateLoadZone CRD'ler üzerinden yapılmış 测试, en uygun CI/CD kapıları;Vegeta için kullanılır Go sabit oranı doymuşluk;Locust 2.43.3  Sadece birlikte LLM-Locust uzantısı 才适用于流媒体──负载模式:steady-state、ramp、spike(autoscaling test)、soak(memory leaks)。
 
 **Type:** Build
-**Languages:** Python (stdlib, toy realistic-prompt generator + latency collector)
+**Languages:** Python (stdlib, toy realistic-prompt generator + latency collector), TypeScript
 **前置要求：**17 · 08 aşaması (Inference Metrics), 17 · 03 aşaması (GPU Otoscaling)
 **Time:** ~75 minutes
 

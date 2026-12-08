@@ -3,7 +3,7 @@
 > 核心边缘 约束是内存带宽,而不是计算──Mobile DRAM 位于 50-90 GB/s;datacenter HBM3 超过 2-3 TB/s 差为 30-50x──Decode 受记绑定 限制,因此这个差为决定性的──到2026年,格局分成四类──Apple M4/A18 Neural Engine 在统一内存(无CPUNPU拷贝) 下峰值为38 TOPS──Qualcomm Snapdragon X Elite / 8 Gen 4 Hexagon 达到45 TOPS──WebGPU + WebM 在 M3 Max 上运行 Llama 3.1 8B ️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️
 
 **类型：**Öğrenin
-**语言：**Python(stdlib, oyuncak bant genişliği sınırlı dekode 模拟器)
+**语言：**Python(stdlib, oyuncak bant genişliği sınırlı dekode 模拟器), TypeScript
 **前置要求：**17 · 04(vLLM Servis İçeri)
 **时间：**~ 60 dakika
 

@@ -3,7 +3,7 @@
 > Kaydetme ile ilgili LLM sonuçlarına göre, döngü-robin yük dengeleme zararlıdır. Bir istek eğer öntanımlı bir nokta üzerinde düşmezse, tam önceden ödemek gerekir.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy prefix-cache-aware router simulator)
+**Languages:** Python (stdlib, toy prefix-cache-aware router simulator), TypeScript
 **Prerequisites:** Phase 17 · 04 (vLLM Serving), Phase 17 · 06 (SGLang RadixAttention)
 **Time:** ~60 minutes
 

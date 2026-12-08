@@ -3,7 +3,7 @@
 > Speküel dekodeleme, hızlı bir taslak modeli ile hedef modelle 配对──草案 提出 K 个 Token;target在一次前进 中验证;接受的 Token 是免费的──2026 yılına kadar, EAGLE-3 üretim sınıfı varyasyonudur, hedef modelin gizli durumlarında üstü üzerinde eğitimler kurar, orijinal token üzerinde eğitimler yerine, böylece genel sohbetlerde kabul oranını alfa 推至 0.6-0.8 区间── doğru soru draft 多快 değil,  Alpha 流量                                                                                                                                                                                                 
 
 **类型：**Öğrenme
-**语言：**Python(stdlib,玩具 kabul oranı simülatörü)
+**语言：**Python(stdlib,玩具 kabul oranı simülatörü), TypeScript
 **先修要求：**17 · 04(vLLM Serving Internals),10 · 18
 **时间：**60 dakika kadar .
 

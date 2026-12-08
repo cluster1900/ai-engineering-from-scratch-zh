@@ -3,7 +3,7 @@
 > Kvantisaj biçimi genel bir seçenek değil, ancak donanım、 hizmet eden motor、 iş yükü fonksiyonu¬GGUF Q4_K_M veya Q5_K_M  llama.cpp 和 Ollama 交付, CPU ve kenar 场景¬GPTQ vLLM 内部胜出, size uygun olarak aynı taban üzerinde multi-LoRA çalıştırma durumunda bulunmaktadır. Marlin-AWQ çekirdeklerinin AWQ'ı 7B sınıfı modelinde yaklaşık 741 tok/s'e ulaşabilmektedir ve INT4'de en iyi Pass@1, 2026 yılının veri merkezi üretiminin öntanımlı seçimi¬FP8 Adaper kışında, cache ve Blackwell'in üst kesiminde, benzersiz ve geniş destekle­tilmektedir. NVFP4 ve MXFP4 Blackwell mikroskobik üretiminin) her bir seri boyutunda, bir testin aşılması gerekir.
 
 **Type:** 学习
-**Languages:** Python（stdlib，用于跨格式的 toy memory 和 throughput 比较）
+**Languages:** Python（stdlib，用于跨格式的 toy memory 和 throughput 比较）, TypeScript
 **Prerequisites:** Phase 10 · 13（Quantization 基础），Phase 17 · 04（vLLM Serving Internals）
 **Time:** 约 75 分钟
 

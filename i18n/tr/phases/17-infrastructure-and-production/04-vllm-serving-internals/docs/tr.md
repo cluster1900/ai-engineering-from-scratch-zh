@@ -3,7 +3,7 @@
 > vLLM'nin 2026'da egemenliği, tek tek bir teknik yerine üç birbirine aşan öntanımlı ayarlara bağlıdır. PayedAttention 始终开启──Continuous batching 会在解码突变之间将新请求注入活批──Chunked prefill 会切分长提示,让解码令牌永远不会饿──把这三者全部打开后,单张H100 SXM5 上的Llama 3.3 70B FP8 在 128 并发下可达到2,200-2,400 tok/s,比 vLLM 自身默认值高约25%,约为朴素 PyTorch 的 3-4倍──本课会深入入到你能画图说明表和并关注内核层级,以`code/main.py`İçinde bir oyuncak sürekli batcher  sona erdi, vLLM gibi olacak
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy continuous batching scheduler)
+**Languages:** Python (stdlib, toy continuous batching scheduler), TypeScript
 **前置要求：**17 · 01 aşaması (Model Serving), 11 aşaması (LLM Mühendisliği)
 **Time:** ~75 minutes
 

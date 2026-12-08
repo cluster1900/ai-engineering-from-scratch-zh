@@ -3,7 +3,7 @@
 > Prefill ise hesaplama bağlıdır; decode ise bellek bağlıdır. Aynı GPU'da aynı anda çalışarak iki yönünün de bir kaynağı boşa gider. Ayrıntılar onları bağımsız kaynak kümesine ayırır ve NIXL üzerinden NVIDIA.com tarafından yayımlanan yayımlamaları arasında KV kasesi ile aktarılır. NVIDIA Dynamo.com tarafından yayınlanan 1.0 GA'da bulunan vLLM/SGLang/TRT-LLM'de, Planlayıcıları ise kendiliğinden bir kaynak kaybeder. Planlayıcılar ise aynı GPU'da çalışarak hızlandırma hızına göre bir kaynak kaybeder. Prefill:Discode örneği olarak SLO'yu karşılamak için NVIDIA tarafından yayımlanan yayımlamaları:nvidia.com tarafından yayımlanan yayımlamalar.$2M 级别推理支出上节省 30–40%（即 $600-800K/ yıl); bu spesifik $2M→$600-800K sayı iç iç bir bileşiktir, tek bir yayınlanmış durum çalışması değil, onu sayısal sınıfı  nokta olarak değerlendirmek gerekir, değil, kısa istekler 
 
 **Type:** 学习
-**Languages:** Python（stdlib，玩具级 disaggregated-vs-colocated simulator）
+**Languages:** Python（stdlib，玩具级 disaggregated-vs-colocated simulator）, TypeScript
 **Prerequisites:** Phase 17 · 04（vLLM Serving Internals），Phase 17 · 08（Inference Metrics）
 **Time:** ~75 分钟
 
