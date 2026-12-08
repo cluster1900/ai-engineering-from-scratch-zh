@@ -3,7 +3,7 @@
 > أنت لن تقوم أبدا بتنفيذ تطبيق ويب دون إجراء اختبار. أنت لن تقوم أبداً بإصدار هجرة قاعدة البيانات دون خطة إعادة التدوير. ولكن الآن، معظم الفريقات تنشر LLM  التطبيقات بالطريقة التي تقرأ بها 10 条输出 ثم تقول، تبدو غير خاطئة.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 Lesson 01 (Prompt Engineering), Lesson 09 (Function Calling)
 **Time:** ~45 minutes
 **Related:**المرحلة 5 · 27 (تقييم الـLLM  RAGAS، DeepEval، G-Eval) 覆盖框架 层面的概念(基于 NLI 的忠诚度、判断校准、RAG四)  المرحلة 5 · 28 (تقييم السياق الطويل) 覆盖用于背景-length regression of NIAH / RULER / LongBench / MRCR──本课聚焦 LLM engineering 特有内容:CI/CD 整合、成本-gated eval runs、 regression dashboards──

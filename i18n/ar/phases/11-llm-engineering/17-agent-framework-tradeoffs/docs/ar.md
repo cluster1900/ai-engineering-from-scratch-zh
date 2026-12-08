@@ -3,7 +3,7 @@
 > كل إطار تمت بيعه مع نفس الديمو (مُجربة البحث) ، وكل إطار تمت بيعه مع نفس البغغ (مُخطط الحالة وطبقة التنسيق) ، وكل إطار تمت بيعه مع نفس الإطار الذي يطابق صيغة المشكلة، وكل ما تبقى هو إصدار رمز اللصم مرتين.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 · 09 (Function Calling), Phase 11 · 16 (LangGraph)
 **Time:** ~45 minutes
 
