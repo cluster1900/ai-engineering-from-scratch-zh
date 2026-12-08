@@ -3,7 +3,7 @@
 > O simples manuseio de correções no registro de bate-papo só pode ser corrigido na execução anterior. Ao mesmo tempo que se depender do teste, da estratégia de fronteira, do exemplo ou do mecanismo de controle das ferramentas, pode fazer com que cada execução posterior seja melhor.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 37 至 41 课
 **Time:** ~65 分钟
 

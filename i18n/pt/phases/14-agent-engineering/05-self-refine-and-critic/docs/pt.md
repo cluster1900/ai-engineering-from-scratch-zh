@@ -3,7 +3,7 @@
 > Auto-refinamento(Madaan et al., 2023) deixar um LLM desempenhar três papéis no ciclo: gerar feedback、refinar。 average revenue: em 7 个任务绝对提升+20──CRITIC(Gou et al., 2023) através de将验证路由到外部工具来强化反步骤── até 2026 anos, este modelo é chamado de evaluator-optimizer
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 03 (Reflexion)
 **Time:** ~60 分钟
 

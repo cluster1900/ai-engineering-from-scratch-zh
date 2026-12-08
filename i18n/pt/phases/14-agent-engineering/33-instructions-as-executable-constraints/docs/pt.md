@@ -3,7 +3,7 @@
 > O trabalho da base de dados é um processo de avaliação e de avaliação, que é um processo de avaliação e de avaliação.
 
 **类型：**Construção
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置要求：**Fase 14 · 32 (Pantel de trabalho mínimo)
 **时间：**Cerca de 50 minutos
 

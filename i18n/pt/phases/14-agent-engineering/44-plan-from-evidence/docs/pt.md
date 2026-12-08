@@ -3,7 +3,7 @@
 > O plano não é uma lista de espera mais bonita (ou lista de tarefas a fazer) e é uma lista de dependências: cada uma das alterações tem um fundamento, cada ponto terminal tem uma prova de verificação clara.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 43 课
 **Time:** ~65 分钟
 

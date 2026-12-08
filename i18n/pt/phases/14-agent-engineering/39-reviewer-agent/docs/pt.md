@@ -3,7 +3,7 @@
 > O revisor é um segundo ciclo, usando diferentes sistemas de prompt 、 diferentes objetivos, e para o construtor todo o conteúdo produzido é apenas de acesso à leitura.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 38 (Verification Gate)
 **Time:** ~55 分钟
 

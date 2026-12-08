@@ -3,7 +3,7 @@
 > Schluntz 和 Zhang(Antropic,2024 年 12 月) distinguiu fluxos de trabalho(predefinido caminho) e agentes(motivo ferramenta uso)。 cinco tipos de padrões de fluxo de trabalho 覆盖大多数情况──从直接API calls 开始──只有当步骤无法预测时,才添加代理──
 
 **类型：**学习 + 构建
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修要求：**Fase 14 · 01 (Loop de Agentes)
 **时间：**Cerca de 60 minutos
 

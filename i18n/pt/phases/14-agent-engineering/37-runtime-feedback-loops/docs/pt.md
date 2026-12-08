@@ -3,7 +3,7 @@
 > Não há nenhuma saída de comando real do Agente, apenas pode adivinhar. O executor de feedback vai colocar o código de saída e o tempo de execução em um registro estruturado, para que o Agente possa reagir de acordo com o fato, e não com a sua própria reação de previsão.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**Fase 14 · 32 (Banco de Trabalho mínimo), Fase 14 · 35 (Escrito inicial)
 **Time:** ~50 minutes
 

@@ -3,7 +3,7 @@
 > Mem0 (Chhikara et al., 2025) vai considerar a memória como três conjuntos de armazenamento: vetor usado para linguagem semelhante, KV usado para rápida busca de fatos, gráfico usado para a teoria de relações físicas.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 07 (MemGPT), Phase 14 · 08 (Letta Blocks)
 **Time:** ~75 minutes
 

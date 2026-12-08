@@ -3,7 +3,7 @@
 > Só quando um pequeno problema é capaz de provar um problema fundamental, a simplificação só tem valor.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 49
 **Time:** ~65 minutes
 

@@ -3,7 +3,7 @@
 > Esta mini-track é uma que pode ser colocada em qualquer pacote de repo.`cp -r`E depois, na manhã seguinte, deixamos o agente trabalhar. Esta pedra fundamental é o artefato que realmente entregou o curso.
 
 **类型：**Construir
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置要求：**Fases 14 · 31 até 14 · 41
 **时间：**- 75 minutos.
 

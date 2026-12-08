@@ -3,7 +3,7 @@
 > Eles representam ambientes cognitivos claramente diferentes, e não simples diferenças de precisão.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lessons 50 to 52
 **Time:** ~70 minutes
 

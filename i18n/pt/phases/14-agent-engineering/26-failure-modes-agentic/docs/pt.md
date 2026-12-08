@@ -3,7 +3,7 @@
 > MASFT (Berkeley, 2025) irá classificar 14 diferentes modos de falha de agentes em 3 categorias. A taxonomia da Microsoft registra os falhas existentes de IA em cenários agenciais.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**Fase 14 · 05 (Auto-refinamento e CRITIC), Fase 14 · 24 (Observabilidade)
 **Time:** ~60 minutes
 

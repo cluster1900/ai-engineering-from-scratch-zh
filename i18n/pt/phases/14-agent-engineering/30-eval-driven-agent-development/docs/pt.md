@@ -3,7 +3,7 @@
 > A orientação antropológica: Começa com um simples prompt, com uma avaliação integral para otimizá-los, e apenas quando necessário adicionar vários passos ao sistema. A avaliação não é o último passo.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 全部内容。
 **Time:** ~60 分钟
 

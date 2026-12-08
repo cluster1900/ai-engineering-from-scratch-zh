@@ -3,7 +3,7 @@
 > As necessidades reais nunca se sentam na sala de conferências, como você vem para coletar.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 47 课
 **Time:** ~70 分钟
 

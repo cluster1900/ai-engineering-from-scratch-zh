@@ -3,7 +3,7 @@
 > Os três níveis de produção de uso de computador de 2026 são baseados em visão.
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**Fase 14 · 20 (WebArena, OSWorld), Fase 14 · 27 (Injecção Prontamente)
 **Time:** ~60 minutes
 

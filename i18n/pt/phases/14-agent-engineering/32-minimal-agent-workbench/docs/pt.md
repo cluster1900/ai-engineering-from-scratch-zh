@@ -3,7 +3,7 @@
 > O menor banco de trabalho disponível  apenas três arquivos: um roteador de instruções ▌ um arquivo de estado, bem como um painel de tarefas ▌ tudo o resto está sobre eles ▌ Se um repo  não suportar estes três, não há nenhum modelo que possa salvá-lo ▌
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 31（为什么强大的模型仍然失败）
 **Time:** ~45 分钟
 

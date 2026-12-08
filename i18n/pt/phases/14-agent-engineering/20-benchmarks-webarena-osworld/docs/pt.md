@@ -3,7 +3,7 @@
 > WebArena em quatro aplicativos autogestíveis 能力. OSWorld em Ubuntu, Windows, macOS 能力.
 
 **类型：**- aprendizagem
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修要求：**Fase 14 · 19 (banco SWE, GAIA)
 **时间：**Cerca de 60 minutos
 

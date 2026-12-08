@@ -3,7 +3,7 @@
 > Greshake et al. (AISec 2023) vai instalar o Injeção de Promete Indirecta como agente segurança de problema central. O atacante vai colocar as instruções de implantação de agente de verificação em dados; uma vez que ingeridos, estas instruções vão cobrir o desafio de desenvolvimento de prompt.
 
 **类型:**Construção
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), TypeScript
 **前置要求:**Fase 14 · 06 (Utilização de Ferramentas), Fase 14 · 21 (Utilização de Computadores)
 **时间:**- 75 minutos.
 

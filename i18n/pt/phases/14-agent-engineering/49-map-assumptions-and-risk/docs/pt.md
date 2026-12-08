@@ -3,7 +3,7 @@
 > O mapa de estrada (ou mapa de produtos) geralmente oculta incerteza na lista de funções; enquanto o mapa de suposição (ou mapa de supressão) revela que, antes que essas funções sejam construídas, é necessário primeiro verificar quais são as condições pré-concebidas.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 48
 **Time:** ~65 minutes
 

@@ -3,7 +3,7 @@
 > História do chat é fácil de perder. O relato é duradouro. O banco de trabalho irá armazenar o estado do agente em arquivos de versão, assim.
 
 **Type:** Build
-**Languages:** Python (stdlib + `jsonschema` optional)
+**Languages:** Python (stdlib + `jsonschema` optional), TypeScript
 **Prerequisites:** Phase 14 · 32 (Minimal Workbench)
 **Time:** ~60 minutes
 

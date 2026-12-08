@@ -3,7 +3,7 @@
 > 单条 chain-of-thought trajectory 没有回溯空间──ToT(Yao et al., 2023) vai o raciocínio transformar-se em uma árvore, e em cada nó para realizar auto-avaliação──LATS(Zhou et al., 2024)
 
 **类型：**Construir
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**Fase 14 · 01 (Loop de Agentes), Fase 14 · 03 (Reflexão)
 **时间：**- 75 minutos.
 

@@ -3,7 +3,7 @@
 > E os corpos inteligentes só conseguem economizar tempo físico quando trabalham realmente independentemente um do outro.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 39 课与第 44 课
 **Time:** ~70 分钟
 

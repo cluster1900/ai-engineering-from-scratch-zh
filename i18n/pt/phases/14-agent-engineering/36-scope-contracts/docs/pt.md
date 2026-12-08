@@ -3,7 +3,7 @@
 > modelo Não sabe o que é o trabalho em que termina. O contrato de alcance é um arquivo por tarefa, para explicar o trabalho a partir de onde começar, onde terminar, e assim que o limite de trabalho seja revertido.
 
 **类型:**Construir
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), TypeScript
 **先修:**Fase 14 · 32 (Punto de trabalho mínimo), Fase 14 · 33 (Regras como restrições)
 **时间:**- 50 minutos.
 

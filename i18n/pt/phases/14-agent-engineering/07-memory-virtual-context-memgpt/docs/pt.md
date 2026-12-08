@@ -3,7 +3,7 @@
 > O contexto da janela é limitado. Dialog, Documentos e ferramentas não são. MemGPT (Packer et al., 2023) classificou-o como memória virtual do sistema operacional: o contexto principal é RAM, a loja externa é disco, o agente entre os dois realiza a página.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 06 (Tool Use)
 **Time:** ~75 minutes
 

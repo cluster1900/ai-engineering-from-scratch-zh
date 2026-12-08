@@ -3,7 +3,7 @@
 > O SIG da OpenTelemetry (GenaSIG) (iniciado em 4 de abril de 2024) definiu o esquema padrão da telemetria do Agente.
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 13 (LangGraph), Phase 14 · 24 (Observability Platforms)
 **Time:** ~60 分钟
 

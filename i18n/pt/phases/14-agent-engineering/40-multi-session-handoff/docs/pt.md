@@ -3,7 +3,7 @@
 > Sessão deve terminar. O trabalho ainda não terminou. O pacote de entrega é um artefato, ele leva o agente a trabalhar durante uma hora.
 
 **类型:**Construir
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), TypeScript
 **先修:**Fase 14 · 34 (Repo Memory), Fase 14 · 38 (Verificação), Fase 14 · 39 (Reviewer)
 **时间:**- 50 minutos.
 

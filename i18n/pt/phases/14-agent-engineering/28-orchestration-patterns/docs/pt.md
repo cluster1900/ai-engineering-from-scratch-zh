@@ -3,7 +3,7 @@
 > Em 2026 aparecem quatro padrões de orquestração: supervisor-trabalhador, grupo de trabalhadores, grupo de pessoas, grupo de pessoas, debate e hierarquia.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Fase 14 · 12 (Patrões de fluxo de trabalho), Fase 14 · 25 (Debate multi-agente)
 **Time:** ~60 分钟
 

@@ -3,7 +3,7 @@
 > A capacidade de implementação de código de velocidade aumenta o custo do problema de seleção de erros.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** None
 **Time:** ~60 分钟
 

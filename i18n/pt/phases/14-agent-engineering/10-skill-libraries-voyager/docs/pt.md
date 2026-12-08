@@ -3,7 +3,7 @@
 > Voyager (Wang et al., TMLR 2024) vai executar código como uma habilidade. Habilidade: possui características de nomeamento, pesquisa e combinação, e passa pelo ambiente.
 
 **类型：**Construir
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**Fase 14 · 07 (MemGPT), Fase 14 · 08 (Letta Blocks)
 **时间：**- 75 minutos.
 

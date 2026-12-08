@@ -3,7 +3,7 @@
 > Os indicadores de medida devem servir a tomar decisões de acção, e não apenas como decoração de um painel de instrumentos.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lessons 47 and 51
 **Time:** ~70 minutes
 

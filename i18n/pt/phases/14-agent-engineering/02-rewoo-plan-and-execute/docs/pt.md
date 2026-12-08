@@ -3,7 +3,7 @@
 > ReAct em um fluxo de pensamento e ação. ReWOO irá separá-los: primeiro elaborar um grande plano completo, depois executar.
 
 **类型：**Construção
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修要求：**Fase 14 · 01 (Loop de Agentes)
 **时间：**- 60 minutos.
 

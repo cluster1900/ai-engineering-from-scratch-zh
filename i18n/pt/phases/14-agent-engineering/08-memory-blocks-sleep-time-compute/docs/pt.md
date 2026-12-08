@@ -3,7 +3,7 @@
 > MemGPT em 2024 tornou-se Letta. A evolução de 2026 adicionou duas ideias: o modelo pode editar diretamente blocos de memória funcionais separados, bem como o agente do tempo de sono do agente primário 空时异步整合记忆.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 07 (MemGPT)
 **Time:** ~75 minutes
 

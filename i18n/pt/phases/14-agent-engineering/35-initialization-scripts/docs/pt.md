@@ -3,7 +3,7 @@
 > Cada sessão de início a frio tem de pagar um preço. O agente vai ler o mesmo documento, tentar o mesmo processo de pesquisa, e encontrar o mesmo caminho.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**Fase 14 · 32 (Banco de Trabalho mínimo), Fase 14 · 34 (Repo Memory)
 **Time:** ~45 分钟
 

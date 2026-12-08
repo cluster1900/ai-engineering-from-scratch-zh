@@ -3,7 +3,7 @@
 > Du et al. ((ICML 2024,Society of Minds)) operar N 个模型实例, estes casos primeiro independentemente apresentar respostas, então em R 轮中相互代批判, para realizar recepção──它能提升事实性、规则遵循和推理──Sparse topology 在 Token 成本上优于全网──
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 12（Workflow Patterns），Phase 14 · 05（Self-Refine and CRITIC）
 **Time:** ~60 分钟
 
