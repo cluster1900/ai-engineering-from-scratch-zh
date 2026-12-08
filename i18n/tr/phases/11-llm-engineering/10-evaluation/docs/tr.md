@@ -3,7 +3,7 @@
 > Test olmadan web uygulamasını asla deploymayacaksınız. Ama şimdi, çoğu ekip LLM uygulamasını yayımlayan bir yöntem, 10 madde çıkış ve sonra , görünüşe göre yanlış değil. Bu değerlendirme değil. Bu bir umut. Bu bir inşaat uygulaması değildir.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 Lesson 01 (Prompt Engineering), Lesson 09 (Function Calling)
 **Time:** ~45 minutes
 **Related:**5 · 27 aşama (LLM Değerlendirme  RAGAS, DeepEval, G-Eval) 覆蓋 framework 层面的概念(NLI'nin sadakatine dayanıyor、 yargı kalibrasyonu、RAG dört)。 5 · 28 aşama (Uzun bağlam değerlendirme) 覆盖用于文脈-length regression  NIAH / RULER / LongBench / MRCR──本课聚焦 LLM mühendisliği 特有内容:CI/CD entegrasyon、成本-gated eval runs、regression dashboards──

@@ -3,7 +3,7 @@
 > Temel RAG'lar en benzer üst-k parçacıkları kontrol eder. Bu basit bir soruya uygundur. Ancak, çoklu hop mantıklandırma, bulanık sorular ve büyük çaplı korpuslar karşısında başarısız olur.
 
 **类型：**Yapım
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**11 Eylül, Ders 06 (RAG)
 **时间：**~ 90 dakika
 **相关：**5 · 23 (RAG için parçalanma stratejileri) tüm altı çeşit parçalanma algoritmasını kapsar: geri dönüşlü, semantik, cümle, ana belge, geç parçalanma, bağlamsal geri alınma, vectara/antropik bir referans içerir.

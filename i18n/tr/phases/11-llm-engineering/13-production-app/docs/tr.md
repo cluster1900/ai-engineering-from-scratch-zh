@@ -3,7 +3,7 @@
 > Bu yüzden, bu programın tümü, bir oyuncak değil, bir demo değil. Gerçek akımı işleyebilen bir sistemdir. Bu, 10.000 kullanıcıyı aşabildiği için Token'leri aktarma işlemini yapabilmek için kullanılabilir.
 
 **类型：**构建(Capstone)
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**11. aşama 01-15 dersleri
 **时间：**120 dakika kadar .
 **相关：**11 · 14(MCP), ortak anlaşma alternatif kendi kendini tanımlama araç sistemleri kullanmak için; 11 · 15(Hatırlı Kayıtlama), sabit önbölge üzerinde 50-90% oranında düşüş için kullanılır 成本──二者都是 2026 yılının her ciddi üretim seviyesinde 技术中的预期组成部分──

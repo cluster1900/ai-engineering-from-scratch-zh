@@ -3,7 +3,7 @@
 > MCP için AI Host                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 · 09 (函数调用), Phase 11 · 03 (结构化输出)
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > Sisteminiz hızlıca 4.000 Token var. RAG bağlamınızda 20.000 Token var. Her seferinde iki tane gönderin. Her seferinde iki tane ödeme yapın.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **前置要求:**11 · 01 aşaması (Hızlı Mühendislik), 11 · 05 aşaması (Kontext Mühendisliği), 11 · 11 aşaması (Kesinleme ve Maliyet)
 **Time:** ~60 分钟
 

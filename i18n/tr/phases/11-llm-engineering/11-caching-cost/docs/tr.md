@@ -3,7 +3,7 @@
 > Çoğu AI başlangıç şirketi kötü modelden değil kötü birim ekonomik modelden ölüyor. GPT-4o'nun bir kez kullanılması günde sadece birkaç sent bir sent dolarlık bir işlem olarak kullanılıyor. GPT-4o'nun her kullanıcısı günde 10 kez kullanıyor.
 
 **类型：**Yapım
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Eğlence 11 Ders 09 (Fonksiyon Çağırımı)
 **时间：**~ 45 dakika
 **相关：**Eğitim 15 (Hatırlı Kaşlama) Bu ders, uygulamanın aşamasını kapsar.

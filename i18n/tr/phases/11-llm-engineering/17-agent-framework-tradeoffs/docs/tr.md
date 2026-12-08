@@ -3,7 +3,7 @@
 > Her çerçeve aynı demo satıyor, araştırma ajanı oluşturmaktadır, aynı hata da var. Devlet şeması ve orkestrasyon katmanı birbirine çarpışmaktadır.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 · 09 (Function Calling), Phase 11 · 16 (LangGraph)
 **Time:** ~45 minutes
 
