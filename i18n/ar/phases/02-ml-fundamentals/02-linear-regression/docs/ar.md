@@ -3,7 +3,7 @@
 > التراجع الخطى سوف يظهر في بياناتك أفضل خط مستقيم.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust, Julia
 **Prerequisites:** Phase 1 (Linear Algebra, Calculus, Optimization), Phase 2 Lesson 1
 **Time:** ~90 minutes
 
