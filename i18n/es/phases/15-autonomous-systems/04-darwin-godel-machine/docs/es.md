@@ -3,7 +3,7 @@
 > La máquina Godel de Schmidhuber 2003  requirió que antes de aceptar cualquier modificación propia, se debe tener una prueba formal  demostrando que la modificación es beneficiosa. Esta prueba en la práctica es imposible.
 
 **Type:** Learn
-**Languages:** Python (stdlib, archive-based self-modification toy)
+**Languages:** Python (stdlib, archive-based self-modification toy), TypeScript
 **先修要求：**Fase 15 · 03 (codificación evolutiva), Fase 14 · 01 (el bucle de agentes)
 **Time:** ~60 minutes
 

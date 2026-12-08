@@ -3,7 +3,7 @@
 > En el año 2023, el chatbot responde a una pregunta en una ronda de conversaciones. Hasta el año 2026, el modelo fronterizo normalmente se ejecutará en una sola misión de minutos a horas. El punto de referencia Time Horizon 1.1 de METR muestra que Claude Opus 4.6 alcanza un nivel de fiabilidad del 50%. Desde el GPT-2, el horizonte se duplica aproximadamente cada siete meses.
 
 **Type:** Learn
-**Languages:** Python (stdlib, horizon-curve simulator)
+**Languages:** Python (stdlib, horizon-curve simulator), TypeScript
 **Prerequisites:** Phase 14 · 01 (The Agent Loop)
 **Time:** ~45 minutes
 

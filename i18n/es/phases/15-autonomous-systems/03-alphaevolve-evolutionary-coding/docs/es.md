@@ -3,7 +3,7 @@
 > Se trata de un modelo de codificación fronteriza con el evaluador de ciclo de evolución y inspección de máquinas 配对. 让循环运行足够久. . . ........................................................................................................................................................................................................................................
 
 **Type:** Learn
-**Languages:** Python (stdlib, evolutionary-loop toy)
+**Languages:** Python (stdlib, evolutionary-loop toy), TypeScript
 **Prerequisites:** Phase 15 · 01（长周期 framing），Phase 15 · 02（self-taught reasoning）
 **Time:** 约 60 分钟
 

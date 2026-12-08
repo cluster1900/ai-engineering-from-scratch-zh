@@ -3,7 +3,7 @@
 > 2026 años sobre HITL el consenso es concreto. No es agent 发问, usuario点击 Approve── é é é é é é proponer-then-commit: acciones propuestas 会连同无权关 持久化到可持久存储; con intención DATA lineage、permisos tocados、blast radius 和 rollback plan 呈现给评审员; sólo en明确确认后才 commit; ejecutar后再验证,确认副作用 确实发生──`interrupt()`Además de PostgreSQL de control de puntos de control, Microsoft Agent Framework de`RequestInfoEvent`, y Cloudflare `waitForApproval()`Todo lo que se ha logrado es un modo de fracaso típico: la aprobación de sello de goma:  Approve?  No ha pasado por revisión 
 
 **Type:** 学习
-**Languages:** Python (stdlib，带 idempotency 的 propose-then-commit state machine)
+**Languages:** Python (stdlib，带 idempotency 的 propose-then-commit state machine), TypeScript
 **前置要求：**Fase 15 · 12 (execución duradera), Fase 15 · 14 (Tripwires)
 **Time:** ~60 分钟
 

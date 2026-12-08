@@ -3,7 +3,7 @@
 > El último ciclo de auto-reforma se encuentra en la racionalidad 内部──模型生成一段思想链,保留那些得到正确答案的结果,并调整这些结果.
 
 **Type:** 学习
-**Languages:** Python (stdlib, bootstrap-loop 模拟器)
+**Languages:** Python (stdlib, bootstrap-loop 模拟器), TypeScript
 **Prerequisites:** Phase 13 · 01-03 (Reasoning and CoT), Phase 15 · 01 (long-horizon 框架)
 **Time:** ~60 分钟
 

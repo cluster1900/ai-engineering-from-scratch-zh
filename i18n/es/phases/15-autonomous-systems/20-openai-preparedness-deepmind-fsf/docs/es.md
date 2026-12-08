@@ -3,7 +3,7 @@
 > OpenAI Preparedness Framework v2(4月) introdujo las categorías de investigación:Autonomía de largo alcance, Sandbagging, Replicación Autónoma y Adaptación, Salvaguardias de minería, que son diferentes a las categorías rastreadas. Las categorías rastreadas se incitarán a informes de capacidades y así como a informes de salvaguardias, y revisadas por el Grupo Asesor de Seguridad. FSF v3 ((9月) del DeepMind del FSF de 2025 9月, Niveles de capacidad rastreadas 于 2026 4月 17日加入) se incorporará la autonomía 纳入 ML R&D y el ámbito de la Ciberseguridad (ML R&D autonomía nivel 1 en relación con el costo de competencia de las herramientas y las personas, la automatización total de la R&D del AI)  FSMV3  FSMV3  FSMV3  FSMV3  FSMV3  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSMV  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  FSM  F
 
 **Type:** Learn
-**Languages:** Python (stdlib, three-framework decision-table diff tool)
+**Languages:** Python (stdlib, three-framework decision-table diff tool), TypeScript
 **Prerequisites:** Phase 15 · 19 (Anthropic RSP)
 **Time:** ~45 minutes
 

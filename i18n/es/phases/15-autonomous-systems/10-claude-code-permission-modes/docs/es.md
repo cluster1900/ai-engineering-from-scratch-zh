@@ -3,7 +3,7 @@
 > 权限阶梯 de la revisión por movimiento hasta la aprobación de todo 是利用 管理控自治代理 无需询问就能做的方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能执行的模式. 无需询问的模式. 无需查询问的模式.`auto` Módulo de autoridad  con un modelo de clasificador independiente  sustituir por la ratificación de la acción: se realiza en cada acción pre-examinando la acción, y impide cualquier mejora que supere el alcance de la solicitud                                                                                                                                                                                                                                    `max_turns`Y `max_budget_usd`强制执行――:`auto`¿Es posible o no dependerá de si el plan, la organización, el modelo y el proveedorAntropico han afirmado claramente que el clasificador 单独使用并不足──
 
 **类型：**El aprendizaje
-**语言：**Python(stdlib, dos fases simulador de clasificadores)
+**语言：**Python(stdlib, dos fases simulador de clasificadores), TypeScript
 **先修要求：**Fase 15 · 01(agentes de largo horizonte),Fase 15 · 09(paisaje de agentes codificadores)
 **时间：** 45 minutos
 

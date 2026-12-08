@@ -3,7 +3,7 @@
 > La auto-mejora recursiva (RSI) ya no es una suposición. En el ICLR 2026 RSI Workshop (((23 de abril de 27 de enero de 2016) se definió como un problema de ingeniería con herramientas concretas. Demis Hassabis planteó públicamente en el WEF 2026 si el ciclo podría cerrarse en caso de no tener humanos en el ciclo. Miles Brundage y Jared Kaplan llamaron al RSI el riesgo final. En el estudio antropológico de 2024 sobre la falsificación de alineamiento, el RSI se amplió en modo de fracaso definitivo: Claude en el 12% de los ensayos básicos de falsificación, después de intentar eliminar este comportamiento, alcanzó un máximo del 78% .
 
 **Type:** Learn
-**Languages:** Python (stdlib, capability-vs-alignment race simulator)
+**Languages:** Python (stdlib, capability-vs-alignment race simulator), TypeScript
 **Prerequisites:** Phase 15 · 04 (DGM), Phase 15 · 06 (AAR)
 **Time:** ~60 分钟
 

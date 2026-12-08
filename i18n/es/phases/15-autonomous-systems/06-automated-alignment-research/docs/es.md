@@ -3,7 +3,7 @@
 > En el caso de los investigadores de la formación de los grupos de expertos de la Antropic, el rendimiento del AAR superó a los investigadores humanos. En el caso de los expertos de la formación de los grupos de expertos de la Antropic, el rendimiento del AAR superó a los investigadores humanos. En el caso de los expertos de la formación de los grupos de expertos de la Antropic, el rendimiento del AAR superó a los expertos de la investigación de la formación de los grupos de expertos de la Antropic.
 
 **Type:** Learn
-**Languages:** Python (stdlib, parallel-research-forum simulator)
+**Languages:** Python (stdlib, parallel-research-forum simulator), TypeScript
 **前置要求：**Fase 15 · 05 (científico de IA v2), Fase 15 · 04 (DGM)
 **Time:** ~60 minutes
 

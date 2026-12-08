@@ -3,7 +3,7 @@
 > El científico de IA de Sakana v2 (Yamada et al., arXiv:2504.08066) 运行完整的研究循环:假设、代码、实验、图表、写作、投稿。 es el primer que hace que un trabajo de producción a través del sistema de revisión por pares del taller ICLR 2025 独立评估 (Beel et al.) 发现,42% de los experimentos en el código de errores fracasaron, la revisión de literatura también a menudo se identifica como un concepto de errores como novela。 Sakana 自己的 doc 警告说,该代码库会执行 LLM 编写的代码,并建议使用Docker 隔离── estos dos ejemplos de imágenes juntos constituyen un punto de relieve。
 
 **Type:** Learn
-**Languages:** Python (stdlib, research-loop state-machine toy)
+**Languages:** Python (stdlib, research-loop state-machine toy), TypeScript
 **Prerequisites:** Phase 15 · 03 (AlphaEvolve), Phase 15 · 04 (DGM)
 **Time:** ~60 minutes
 

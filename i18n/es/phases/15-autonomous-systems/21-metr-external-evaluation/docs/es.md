@@ -3,7 +3,7 @@
 > METR(preventes para ARC Evals) desde el 12 de enero de 2023 se convertirá en un 501 (c) 3) independiente 组织──他们的时间视野1.1基准(2026年1月) 将任务成功概率与 log(专家人类完成时间) 拟合为一个物流曲线;在50% 概率处交点定义为模型的时间视野──20252026年的参与集 覆盖GPT-5.1GPT-5.1-Codex-Max,以及原型监控评估(监控评估(监视能力是否发现侧任务;代理能否规避) 基准套件:CASH MLT180+ 个别的测量;分钟到8小时) RE-Bench  71 专家带有基础任务的 MLWA 署的任务; AWA                                                                                                                                                             
 
 **类型：**Aprende
-**语言：**Python (stdlib, estimador de horizonte logístico)
+**语言：**Python (stdlib, estimador de horizonte logístico), TypeScript
 **先修：**Fase 15 · 01 (agentes de largo horizonte), Fase 15 · 19 (RSP)
 **时间：**- 60 minutos
 

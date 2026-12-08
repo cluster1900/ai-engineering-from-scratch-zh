@@ -3,7 +3,7 @@
 > 某中型电子商务代理的月度 LLM 成本, 在团队启动"orden-tracking"habilidad 后,从 $1,200 跳到了 $4,800── esto no es un error de fijación de precios── esto es un agente  detecta un nuevo ciclo, y continúa en el ciclo de gastos ‒ Microsoft's Agent Governance Toolkit ‒ 2026 4 月 2 日) ha estandarizado la línea de protección contra este tipo de problemas: por petición ‒`max_tokens`、 Token y USD de cada tarea presupuesto、 límite máximo de día/meses  límites de iteración  límites de modelo de rotación  caché de inmediato  ventanas de contexto  costosos controles HITL en operación  interruptores de ejecución en caso de incumplimiento de presupuesto  SDK de Claude Code de Antropic con diferentes nombres ofrece la misma capacidad básica  límites de velocidad financiera, por ejemplo, más de $ 50 en 10 minutos para cortar la visita, comparación de límite de la cantidad de tiempo más rápido para capturar el ciclo 
 
 **Type:** Learn
-**Languages:** Python (stdlib, layered cost-governor simulator)
+**Languages:** Python (stdlib, layered cost-governor simulator), TypeScript
 **先修要求：**Fase 15 · 10 (moduos de autorización), Fase 15 · 12 (execución duradera)
 **Time:** ~60 minutes
 

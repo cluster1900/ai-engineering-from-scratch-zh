@@ -3,7 +3,7 @@
 > Agente ChatGPT(Jul de 2025) combinará Operador y investigación profunda 合并为一个浏览器/终端代理, y se lanzó en BrowseComp 上 68.9% 创下 SOTA。OpenAI 于 2025 年 8 月 31 日关闭 Operador这是产品层整合──Anthropic 收购 后, Claude Sonnet en OSWorld su rendimiento en OSWorld pasará del 15% al menos a 72.5%Web──Arena-Verified.
 
 **Type:** Learn
-**Languages:** Python (stdlib, indirect prompt-injection attack surface model)
+**Languages:** Python (stdlib, indirect prompt-injection attack surface model), TypeScript
 **先修要求：**Fase 15 · 10 (Modos de autorización), Fase 15 · 01 (agentes de largo horizonte)
 **Time:** ~45 minutes
 

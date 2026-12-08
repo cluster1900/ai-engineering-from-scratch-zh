@@ -3,7 +3,7 @@
 > Cada vez que el gráfico-estado  transformación                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 
 **Type:** 学习
-**Languages:** Python（stdlib，checkpoint 与 rollback state machine）
+**Languages:** Python（stdlib，checkpoint 与 rollback state machine）, TypeScript
 **Prerequisites:** Phase 15 · 12（Durable execution），Phase 15 · 15（Propose-then-commit）
 **Time:** ~60 分钟
 

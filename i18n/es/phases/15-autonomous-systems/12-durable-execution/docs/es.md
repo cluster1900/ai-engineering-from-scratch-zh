@@ -3,7 +3,7 @@
 > Los agentes de producción no se ejecutarán en el`while True`En el marco de la aplicación de la ley, el programa de aprendizaje de código abierto (Code Cloud) se desarrolla en el marco de la aplicación de la ley de código abierto (Code Cloud) y se puede utilizar en el proceso de implementación de código abierto (Code Cloud).`thread_id`Por último, el nuevo punto de control 恢复──nova facilidad de uso, detrás, es un viejo modo Workflow 编排只是多一个新的输入:LLM 调用作为不确定性活动,必须在恢复时被确定性重播──
 
 **Type:** Learn
-**Languages:** Python (stdlib, minimal durable-execution state machine)
+**Languages:** Python (stdlib, minimal durable-execution state machine), TypeScript
 **先修要求：**Fase 15 · 10 (Modos de autorización), Fase 15 · 01 (agentes de largo horizonte)
 **Time:** ~60 minutes
 

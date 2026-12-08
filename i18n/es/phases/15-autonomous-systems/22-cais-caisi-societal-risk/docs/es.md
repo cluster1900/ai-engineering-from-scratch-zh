@@ -3,7 +3,7 @@
 > CAISSI (Centro para Avanzar la Innovación y los Estándares para la Superinteligencia) es un centro gubernamental bajo el NIST del Departamento de Comercio de los Estados Unidos, responsable de llevar a cabo un acuerdo voluntario y evaluación de las capacidades no relacionadas con la IA con el laboratorio de IA, San Francisco, por Hendrycks y Zhang. Antes de que el NIST cambiara su nombre en 2026, se llamaba CAISI (Centro de Estándares e Innovación de IA) (CAIS) (en inglés: Center for Advancing Innovation and Standards for AI) (en inglés: Center for AI Risk and Innovation).
 
 **类型：**El aprendizaje
-**语言：**Python(stdlib, cuatro clases de medidas de aceleración y aceleración)
+**语言：**Python (stdlib, 4 clases de medidas de aceleración y aceleración), TypeScript
 **先修要求：**Fase 15 · 19(RSP),Fase 15 · 20(PF + FSF)
 **时间：** 45 minutos
 

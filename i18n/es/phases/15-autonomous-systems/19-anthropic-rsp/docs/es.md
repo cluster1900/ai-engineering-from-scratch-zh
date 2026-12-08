@@ -3,7 +3,7 @@
 > RSP v3.0 se lanzó en 2026 y se ha puesto en vigencia el 24 de febrero de 2023. sustituye la política de 2023  Medidas de alivio de dos niveles: las acciones que se tomen en el conjunto de las reuniones antropológicas, así como los contenidos expresados como recomendaciones de la industria  Incluye RAND SL-4 seguridad estándar  Nuevo aumento de Hojas de ruta de seguridad fronteriza y informes de riesgos, como documentos de rodaje permanente, no como entregas de una sola vez  Eliminación de la promesa de suspensión de 2023  Introducción de R&D-4  Valores: una vez superada esta categoría, Anthropic  Debe publicar una declaración positiva, identificar el riesgo y medidas de alivio  Claude Opus 4.6  No ha superado  En el anuncio de v3.0 de Antropic  El valor de la Antropic  Eliminar este cambio es difícil    Safer RSP 2023  No se clasificará  1.0  Introducción de la categoría de 1.0  Introducción de las promesas de suspensión de la categoría de la ANTropic   Una de la menor vulnerabilidad  Determinación de la categoría de la ANTropic   Determinación de la vulnerabilidad 
 
 **类型：**El aprendizaje
-**语言：**Python (stdlib,RSP)
+**语言：**Python (stdlib,RSP) (en inglés)
 **先修：**Fase 15 · 06(AAR),Fase 15 · 07(RSI)
 **时间：**- 45 minutos
 

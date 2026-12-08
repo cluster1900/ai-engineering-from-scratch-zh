@@ -3,7 +3,7 @@
 > Antropic  Publicado el 22 de enero de 2026 en la Constitución de Claude 共 79 páginas, con CC0 授权. Se transfiere de la regulación basada en la regulación a la regulación basada en la racionalización, y establece cuatro niveles prioritarios: 1) seguridad y apoyo a la supervisión humana, 2) ética, 3) guía antropológica, 4) utilidad. El comportamiento se divide en prohibición codificada: la mejora de la capacidad de las armas biológicas, CSAM) y el código suave: los primeros operadores y usuarios no pueden cubrirlos, los últimos pueden definir las fronteras de la regulación. La versión original de 2022 de Bai et al. mediante la crítica de sí mismo y el entrenamiento de RLAIF contra el daño.
 
 **Type:** Learn
-**Languages:** Python (stdlib, four-tier priority resolver)
+**Languages:** Python (stdlib, four-tier priority resolver), TypeScript
 **前置要求：**Fase 15 · 06 (Automatización de la alineación de estudios), Fase 15 · 10 (权限模式)
 **Time:** ~60 minutes
 

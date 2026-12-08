@@ -3,7 +3,7 @@
 > SWE-bench Verified en no menos de tres años es el más activo de MIT-licenciado, su código-acto loop se ejecuta directamente en la caja de arena de Python, no en llamadas JSON.
 
 **类型：**El aprendizaje
-**语言：**Python(stdlib,CodeAct vs JSON herramienta de llamada
+**语言：**Python(stdlib,CodeAct vs JSON herramienta-llamada en comparación), TypeScript
 **先修要求：**Fase 14 · 07(uso de herramientas),Fase 15 · 01(agentes de largo horizonte)
 **时间：** 45 minutos
 
