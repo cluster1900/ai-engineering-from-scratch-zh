@@ -3,7 +3,7 @@
 > أنت في المرحلة الرابعة من الدرجة الثانية من الصفحة التجارية، وبناء نموذج مفتوح على هامش GPT-2 Small。2026 سنة  تنتمي إلى نفس العائلة، فقط هناك خمسة وستة تغييرات محددة。 باستخدام RMSNorm 取代 LayerNorm。 باستخدام SwiGLU 取代 GELU。 باستخدام RoPE 取代 المواقف المتعلمة。 باستخدام GQA أو MLA 取代 MHA كامل。 باستخدام مخلوط الخبراء。 أنت قد اكتسبت تغطية رياضية على نطاق واسع منها 95%。 本会并排阅读 Llama 3、DeepSeek-V3、Mixtral、Qwen 和 Gemma،并指出 كل بنية تحدث اختلافات محددة.
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 10, Lessons 04, 05, 12 (Pre-training, Scaling, Inference)
 **Time:** ~45 minutes
 

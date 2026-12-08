@@ -3,7 +3,7 @@
 > دروس 01 إلى 12 ، كل المحتويات ، هي واحدة من مراحل نفس الأنابيب. هذا هو تحويل هذه المراحل إلى خطة عمل واحدة من نهاية إلى نهاية: التوكينيز ، التوقيت ، التوسع ، المقياس ، التقييم ، الكمبيوتر الكمبيوتر.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** All Phase 10 lessons 01-12
 **Time:** ~120 minutes
 

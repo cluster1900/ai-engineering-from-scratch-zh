@@ -3,7 +3,7 @@
 > في 64k Token  下,Attention 会吞掉 70-80% من إعادة تشكيل 延迟. كل نموذج مفتوح 实验室 لديها إصلاحات لها. في DeepSeek NSA  ACL 2025 أفضل ورقة) هو حقاً وقف مستقيم 脚跟方案: ثلاثة موازين التفاصيل الاهتمام، أي إشارة البساطة بعد الضغط ‬التحفظ الخيارية ‬التفاصيل الاحتفاظية ‬التفاصيل الاحتفاظ، وكذلك لاستخدام النوافذ المنزلق في السياق المحلي، من خلال البوابة المكتسبة معا.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 7 · 12 (KV cache, flash-attention), Phase 7 · 15 (attention variants), Phase 10 · 16 (differential attention)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > نموذج الفضاء الحالي (SSM) 和 المحول 想要的东西不同── المحول 通过 Attention 换取质量,但代价是二次复杂性──SSM 通过递递推换取线性时间推理和常量内存,但质量落后──AI21 的Jamba(2024 年 3 月) 和Jamba 1.5 2024 年 8 月) وضعها في نفس النموذج: كل 7 طبقة من Mamba 配 1 طبقة من المحول, كل بلاك باستخدام MoE,并提供可在单张 80GB GPU 上运行的 256k 窗口──Mamba-3 ICLR 2026) 通过复制空间状态和MIMO 预测 强化 SSM 侧──本端值到端阅读这两类架构,并解释为什么这种纯 MSS 和 Transformer 长期未经过持续的混合配合, 继续在中延伸, 继续延伸.
 
 **Type:** Learn
-**Languages:** Python (stdlib, layer-mix calculator)
+**Languages:** Python (stdlib, layer-mix calculator), Rust
 **前置要求:**المرحلة 10 · 14 (عمارات النموذج المفتوح) ، المرحلة 10 · 17 (الاهتمام الأصلي النادر)
 **Time:** ~60 minutes
 
