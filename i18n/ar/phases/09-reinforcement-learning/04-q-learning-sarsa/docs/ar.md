@@ -3,7 +3,7 @@
 > مونت كارلو 会一直等到集 结束──TD 通过 bootstrap 下一个价值估计,在每一步后更新──Q-learning 是非政策 且偏乐观;SARSA 是在政策 且偏谨慎──两者都只是一行代码──两者也支着本阶段中每种深度RL 方法──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **前置要求:**المرحلة 9 · 01 (MDPs) ، المرحلة 9 · 02 (برمجة ديناميكية) ، المرحلة 9 · 03 (مونتي كارلو)
 **Time:** ~75 minutes
 

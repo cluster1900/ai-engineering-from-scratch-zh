@@ -3,7 +3,7 @@
 > الوكيل الواحد RL 假设环境是静止的──把两个正在学习的代理 放进同一个世界,这个假设就会失效: كل وكيل هو جزء من الوكيل الآخر 环境,而且都在变化──多 وكيل RL 是一组让学习在马科夫假设不再成立时仍能收取技巧──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 04 (Q-learning), Phase 9 · 06 (REINFORCE), Phase 9 · 07 (Actor-Critic)
 **Time:** ~45 minutes
 

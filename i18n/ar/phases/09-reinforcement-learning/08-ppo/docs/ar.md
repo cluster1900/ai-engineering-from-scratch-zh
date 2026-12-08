@@ -3,7 +3,7 @@
 > A2C في إحدى التطورات بعد التخلص من كل عملية تنفيذ.PPO باستخدام نسبة أهمية قصيرة الحفاظ على تراجيع السياسة، بحيث يمكنك القيام بـ 10+ فترات على نفس البيانات، دون أن تسبب في انفجار السياسة.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 06 (REINFORCE), Phase 9 · 07 (Actor-Critic)
 **Time:** ~75 分钟
 

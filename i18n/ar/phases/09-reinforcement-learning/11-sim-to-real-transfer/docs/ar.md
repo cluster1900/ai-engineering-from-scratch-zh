@@ -3,7 +3,7 @@
 > سياسة التدريب في المحاكاة ، ولكن الفشل في الأجهزة ، في الأساس هو حفظ المحاكاة.
 
 **Type:** 学习
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 08 (PPO), Phase 2 · 10 (Bias/Variance)
 **Time:** ~45 分钟
 

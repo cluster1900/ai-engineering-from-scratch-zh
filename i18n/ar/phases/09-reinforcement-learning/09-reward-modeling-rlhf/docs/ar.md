@@ -3,7 +3,7 @@
 > الناس لا يستطيعون الحصول على رد فعل مساعد جيد كتابة وظيفة مكافأة، ولكن يمكنهم مقارنة اثنين من الردود، ومع ذلك لا تختار أفضل واحد.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 05 (Sentiment), Phase 9 · 08 (PPO)
 **Time:** ~45 分钟
 

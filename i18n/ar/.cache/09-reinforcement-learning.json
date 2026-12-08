@@ -1,14 +1,14 @@
 {
-  "phases/09-reinforcement-learning/01-mdps-states-actions-rewards/docs/en.md": "b3c9b3fb90c83cf7e13e83be8d474d669d5522005c36b464c3482a9b934a257a",
-  "phases/09-reinforcement-learning/02-dynamic-programming/docs/en.md": "e71b054de5d7d1f7d798b799bac38d89e99225700374cad5d31f747e5d47fcdf",
-  "phases/09-reinforcement-learning/03-monte-carlo-methods/docs/en.md": "2bb8836641f33e290638af7039fb75cbdc9755ede93cf681504cc2755104d904",
-  "phases/09-reinforcement-learning/04-q-learning-sarsa/docs/en.md": "066b9b9f0b2a16690235b63330d000ce8e9817e13750c8ae2a72abed48e0a89a",
-  "phases/09-reinforcement-learning/05-dqn/docs/en.md": "16a8ac02be492d9c67b1bfaf5233413d2dbe75b21cf75ec1c3e82cbea251fbe5",
-  "phases/09-reinforcement-learning/06-policy-gradients-reinforce/docs/en.md": "269b5eecf3cc1b9cdda007bb47b3bf0f0da6a7152b9172131ee4214dbd857c12",
-  "phases/09-reinforcement-learning/07-actor-critic-a2c-a3c/docs/en.md": "08ac9f55343f1a4d3da094ff2ec8cb6546dd48424a06b49a26de3adb09827485",
-  "phases/09-reinforcement-learning/08-ppo/docs/en.md": "e178f54cb4633388378dd99deb77f368d06375b920c0214b8045dafc1224b4a0",
-  "phases/09-reinforcement-learning/09-reward-modeling-rlhf/docs/en.md": "bea6da144eaca693b268b4f3edc3df81bd2814f9467a9302b52f278b847a2147",
-  "phases/09-reinforcement-learning/10-multi-agent-rl/docs/en.md": "78438e3cf26411bf6c3b5ab6a6efcc267e027674e0a8aafad4c1c7c5a2951859",
-  "phases/09-reinforcement-learning/11-sim-to-real-transfer/docs/en.md": "231273091d4555a69d708d1c1f0fe39363c4f27d9ca0c83b3fc2ea62bea4f017",
-  "phases/09-reinforcement-learning/12-rl-for-games/docs/en.md": "cbebfc5c210d7f4263a32651b965e34c4c1e08bd48a34871830313c6bb3f051d"
+  "phases/09-reinforcement-learning/01-mdps-states-actions-rewards/docs/en.md": "5246643e4deac21769319fbc68936761a896d2b9b96d42bdd7ca0796dbe00d94",
+  "phases/09-reinforcement-learning/02-dynamic-programming/docs/en.md": "92f2258f275bdb515fff762634fd28db6b8b090364ccd0e762129e33fe66de4a",
+  "phases/09-reinforcement-learning/03-monte-carlo-methods/docs/en.md": "9dd4479224d522ffa6ffa6facd462e0e894001fa85d3b748f81c1b3d0e111f52",
+  "phases/09-reinforcement-learning/04-q-learning-sarsa/docs/en.md": "ad03a3210721347e2bde88f1193e850bd822795614eaa09c95d62d5b4c7665c6",
+  "phases/09-reinforcement-learning/05-dqn/docs/en.md": "b5fa3b0d65ff112a5aa8d1b7b59dcbf6e63dd3a7cd0a686ad911e74c78bc8a4c",
+  "phases/09-reinforcement-learning/06-policy-gradients-reinforce/docs/en.md": "dca5d296cb0a01951da05456499b0542092d1771bfab090b13f67a06d7d5d271",
+  "phases/09-reinforcement-learning/07-actor-critic-a2c-a3c/docs/en.md": "d41e8f31a023251cecab629ffaacbe90da07e96e60fa0064e67879132310b646",
+  "phases/09-reinforcement-learning/08-ppo/docs/en.md": "a8f53606871d98b71753c007bde350f10e330a33b9ba802ed88d702261efd0eb",
+  "phases/09-reinforcement-learning/09-reward-modeling-rlhf/docs/en.md": "6e3e90e5f4564949d165b02f44ad375873ef65143a8c3a42d577471a4b3a7609",
+  "phases/09-reinforcement-learning/10-multi-agent-rl/docs/en.md": "26ba86442a69e2e6e0e6f66f168dd380abaef187bcf48ece53d97f9050156d2d",
+  "phases/09-reinforcement-learning/11-sim-to-real-transfer/docs/en.md": "3b28af200e3d9be4ecd02a254789f6aba09379f058cbe7e67226bdb8b0b31dab",
+  "phases/09-reinforcement-learning/12-rl-for-games/docs/en.md": "8f45465289708664664e3370752fb248a84ec2bf7b71b319f8d3e7b52179154a"
 }

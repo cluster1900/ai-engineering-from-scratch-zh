@@ -3,7 +3,7 @@
 > عملية قرار ماركوف تتكون من خمسة أشياء: الدول، الإجراءات، الانتقالات، الجوائز، الخصمات. كل شيء في RL: Q-تعلم،PPO،DPO،GRPO، كلها على هذا الشكل تحسين.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1 · 06 (Probability & Distributions), Phase 2 · 01 (ML Taxonomy)
 **Time:** ~45 minutes
 

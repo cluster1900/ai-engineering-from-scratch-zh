@@ -3,7 +3,7 @@
 > تعزيز الصوت$\hat{V}(s)$من الناقد، من العودة في الحد من ذلك، أنت تحصل على توقعات مماثلة ولكن التباين ميزة أقل بكثير .
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 04 (TD Learning), Phase 9 · 06 (REINFORCE)
 **Time:** ~75 分钟
 

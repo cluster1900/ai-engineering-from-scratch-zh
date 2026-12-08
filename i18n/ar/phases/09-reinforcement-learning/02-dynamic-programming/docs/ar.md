@@ -3,7 +3,7 @@
 > البرمجة الديناميكية هي معركة لتحقيقات الاختلافات. أنت تعرف بالفعل وظائف الانتقال والمكافأة.$V$أو$\pi$لا يعد تغيراً. إنها طريقة تستند إلى العينات التي تحاول تقترب من المبدأ.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 01 (MDPs)
 **Time:** ~75 minutes
 

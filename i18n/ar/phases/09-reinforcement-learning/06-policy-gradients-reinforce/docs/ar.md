@@ -3,7 +3,7 @@
 > توقف تقييم القيمة. مباشرة تعريف السياسة، حساب المتوقع العائد من درجي، ثم على طول الطريق إلى تحديث.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 03 (Backpropagation), Phase 9 · 03 (Monte Carlo), Phase 9 · 04 (TD Learning)
 **Time:** ~75 分钟
 
