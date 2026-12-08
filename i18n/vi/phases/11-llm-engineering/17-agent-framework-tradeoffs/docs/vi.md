@@ -3,7 +3,7 @@
 > Mỗi khung đều đang bán cùng một bản demo (đơn vị nghiên cứu)  xây dựng báo cáo (đơn vị nghiên cứu)  cũng đều có cùng một lỗi (đơn vị tình trạng và lớp dàn xếp)  saling đụng nhau (đơn vị)  chọn một khung hợp lý với hình dạng của vấn đề của bạn; phần còn lại là bạn phải viết 2 lần mã dán glue 
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 · 09 (Function Calling), Phase 11 · 16 (LangGraph)
 **Time:** ~45 minutes
 

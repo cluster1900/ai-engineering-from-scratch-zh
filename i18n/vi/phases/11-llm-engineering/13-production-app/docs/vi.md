@@ -3,7 +3,7 @@
 > Bạn đã xây dựng các lời nhắc, nhúng, đường ống RAG, gọi chức năng, lưu trữ các lớp và ngăn chắn. Nhưng chúng đều tách biệt, tách biệt. Như thể bạn đã từng luyện tập ghi guitar, nhưng chưa bao giờ thực sự phát một bài hát.
 
 **类型：**构建(Capstone)
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Giai đoạn 11 Bài học 01-15
 **时间：**约120分钟
 **相关：**Giai đoạn 11 · 14(MCP), được sử dụng để sử dụng các quy định chia sẻ thay thế các quy trình tự xác định công cụ;Giai đoạn 11 · 15(Tầm lưu trữ nhanh), được sử dụng để giảm 50-90% thành phần trên ổn định trước.

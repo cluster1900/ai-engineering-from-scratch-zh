@@ -3,7 +3,7 @@
 > Hầu hết các công ty khởi nghiệp AI không chết vì mô hình xấu, mà chết vì mô hình kinh tế đơn vị xấu. Một lần GPT-4o chỉ mất vài phần trăm một phần trăm. 10.000 người dùng mỗi ngày chỉ cần 10 lần gọi, chỉ cần chi tiêu 250 đô la.
 
 **类型：**构建
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Giai đoạn 11 Bài học 09 (Cần gọi chức năng)
 **时间：**~ 45 phút
 **相关：**Giai đoạn 11 · 15 (Prompt Caching)  本课涵盖应用层缓存(semantic cache、exact hash cache、model routing) ――Lớp 15 涵盖供应商层 快速缓存(Anthropic cache_control、OpenAI tự động、Gemini CachedContent) ――两者结合可降低50-95% 成本。

@@ -3,7 +3,7 @@
 > Hệ thống của bạn sẽ nhanh chóng có 4.000 token. Trong bối cảnh RAG của bạn có 20.000 token. Mỗi lần bạn yêu cầu bạn sẽ cùng gửi hai token. Bạn cũng sẽ trả tiền cho hai token mỗi lần.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **前置要求:**Giai đoạn 11 · 01 (Kỹ thuật nhanh chóng), Giai đoạn 11 · 05 (Kỹ thuật ngữ), Giai đoạn 11 · 11 (Tài lưu và chi phí)
 **Time:** ~60 分钟
 

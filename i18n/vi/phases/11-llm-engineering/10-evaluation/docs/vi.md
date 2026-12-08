@@ -3,7 +3,7 @@
 > Bạn sẽ không bao giờ triển khai ứng dụng web mà không có kế hoạch quay lại. Bạn sẽ không bao giờ phát hành di chuyển cơ sở dữ liệu mà không có kế hoạch quay lại. Nhưng bây giờ, hầu hết các nhóm phát hành ứng dụng LLM là cách đọc 10 bài viết xuất phát và nói, trông không sai. Đây không phải là đánh giá. Đây không phải là một thực tế xây dựng.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 Lesson 01 (Prompt Engineering), Lesson 09 (Function Calling)
 **Time:** ~45 minutes
 **Related:**Giai đoạn 5 · 27 (LLM Evaluation  RAGAS, DeepEval, G-Eval) 覆盖框架 层面的概念(基于 NLI 的忠诚度、判断校准、RAG四) Giai đoạn 5 · 28 (Long-Context Evaluation) 覆盖用于语境长度回归的NIAH / RULER / LongBench / MRCR──本课聚焦 LLM engineering 特有内容:CI/CD 整合、成本关键 eval runs、回归仪表──

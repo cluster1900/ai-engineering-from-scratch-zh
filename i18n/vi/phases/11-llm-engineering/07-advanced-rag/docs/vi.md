@@ -3,7 +3,7 @@
 > RAG cơ bản sẽ tìm kiếm phần top-k tương tự nhất. Điều này có hiệu quả đối với một vấn đề đơn giản. Nhưng đối với lý luận đa hop, câu hỏi mờ và corpus lớn sẽ không hiệu quả.
 
 **类型：**构建
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Giai đoạn 11, Bài học 06 (RAG)
 **时间：**~ 90 phút
 **相关：**Giai đoạn 5 · 23 (Chunking Strategies for RAG) bao gồm tất cả sáu loại chunking 算法: tái phát, ngữ nghĩa, câu, tài liệu cha mẹ, chunking muộn, truy xuất ngữ cảnh,并包含 Vectara/Anthropic benchmark.

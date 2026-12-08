@@ -3,7 +3,7 @@
 > MCP vì AI Host đã cung cấp một hiệp định, sử dụng cho động thái phát hiện và điều chỉnh công cụ (Tools) 、 Resources (Resources) và gợi ý mô hình (Prompts) ⋅2026-07-28 修订版使该协议彻无化:能力声明与版本状态下文随着每一个请求独立传递,不再依赖连接绑定的握手──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 · 09 (函数调用), Phase 11 · 03 (结构化输出)
 **Time:** ~75 分钟
 
