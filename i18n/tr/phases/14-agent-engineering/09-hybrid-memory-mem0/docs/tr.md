@@ -3,7 +3,7 @@
 > Mem0 (Chhikara et al., 2025) anı üç paralel depo olarak görünecek: vektör, ifade benzerliği için, KV, hızlı gerçek arama için, graf, fiziksel ilişki düşüncesi için.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 07 (MemGPT), Phase 14 · 08 (Letta Blocks)
 **Time:** ~75 minutes
 

@@ -3,7 +3,7 @@
 > OpenAI Ajanlar SDK, yanıtlar API'si oluşturulan hafif bir düzeyde çoklu ajan çerçevesine dayanmaktadır.`transfer_to_<agent>`Bu nedenle, bu işlemler, bir sonraki işlem için kullanılabilir.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 06 (Tool Use)
 **Time:** ~75 minutes
 

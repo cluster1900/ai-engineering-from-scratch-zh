@@ -3,7 +3,7 @@
 > Voyager (Wang et al., TMLR 2024) bir kod uygulamaya uygulanabilir bir beceri olarak görecektir. Bice  adı kullanılabilir 检索可组合的特性,并通过环境反持续改进──这是Claude Agent SDK becerileri、技能套件,以及 2026 becerileri-kitüphanesi 模式的参考架构──
 
 **类型：**Yapım
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**14 · 07 aşaması (MemGPT), 14 · 08 aşaması (Letta blokları)
 **时间：**~ 75 dakika
 

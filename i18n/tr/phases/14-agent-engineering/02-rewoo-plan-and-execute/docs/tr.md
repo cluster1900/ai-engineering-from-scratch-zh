@@ -3,7 +3,7 @@
 > ReAct bir akışta bir düşünce ve eylemde bulunur. ReWOO onları ayırır: önce tam bir büyük plan oluşturur, sonra uyguluyor.
 
 **类型：**Yapım
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修要求：**Fase 14 · 01 (Ajans Çelişki)
 **时间：**~ 60 dakika
 

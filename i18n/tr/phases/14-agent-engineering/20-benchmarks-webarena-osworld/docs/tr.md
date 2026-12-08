@@ -3,7 +3,7 @@
 > WebArena, dört kendi kendine yönetilen uygulama üzerinde test web-agent 能力──OSWorld, Ubuntu、Windows、macOS üzerinde test masaüstü-agent 能力── yayınlama sırasında(20232024), her ikisi de birinci sınıf ajanla insan arasında büyük bir fark olduğunu göstermektedir── fark azalıyor; başarısızlık modları  hiç değişmedi──
 
 **类型：**Öğrenme
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修要求：**14 · 19 aşama (SWE-bench, GAIA)
 **时间：**60 dakika kadar .
 

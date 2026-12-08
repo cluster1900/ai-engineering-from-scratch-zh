@@ -3,7 +3,7 @@
 > 单条链-of-thought trajectory 没有回溯空间──ToT(Yao et al., 2023) 推理将变成一棵树,并每个节点上进行自我评估──LATS(Zhou et al., 2024) 在蒙特卡罗树搜索下统一了一了 ToT、ReAct 和 Reflection──24'ün oyunu% 4'ten% 4'e kadar yükseldi;CoT) 提升到74% T;LATS 在 HumanEval 上达到92.7% pass@1。
 
 **类型：**Yapım
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**Fase 14 · 01 (Ajans Çapı), Fase 14 · 03 (Refleksyon)
 **时间：**~ 75 dakika
 

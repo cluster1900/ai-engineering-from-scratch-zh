@@ -3,7 +3,7 @@
 > İşlev kuralı, her kuralın ajanı olarak kullanılır. İşlem sırasında kontrol edilebilir, değerlendirici sonrasında doğrulanabilir şeylerdir.
 
 **类型：**Yapım
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置要求：**Fase 14 · 32 (Minimal Çalışma Masaları)
 **时间：**Yaklaşık 50 dakika .
 

@@ -3,7 +3,7 @@
 > 十一节 İşleme masası yüzeyine ilişkin ders, eğer gerçek kod tabanı kontrolünü geçirmeseydi, değersiz olurdu.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phases 14 · 32 to 14 · 40
 **Time:** ~60 minutes
 

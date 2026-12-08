@@ -3,7 +3,7 @@
 > MASFT (Berkeley, 2025) 14 farklı Ajan Başarısızlığı Modlarını 3 个类别に归纳する. Microsoft'ın Taksonomisi mevcut AI başarısızlıklarını kaydetmiştir.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**14 · 05 aşaması (Özünüze Düzeltme ve Kritik), 14 · 24 aşaması (Körünebilirlik)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > Kontext penceresi ise sınırlıdır. Dialog、文档和工具追踪 不是──MemGPT (Packer et al., 2023) bu tür bir sistem oluşturur.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 06 (Tool Use)
 **Time:** ~75 minutes
 

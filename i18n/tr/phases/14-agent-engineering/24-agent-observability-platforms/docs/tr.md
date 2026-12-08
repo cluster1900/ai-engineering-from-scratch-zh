@@ -3,7 +3,7 @@
 > Üç kendi kendine kontrol edilebilir ajan 可观测性平台主导了 2026年──Langfuse (MIT)  Her ay 6M+ kurulum, izleme + istintap yönetimi + değerlendirmeler + oturum tekrarlaması──Arize Phoenix (Elastic 2.0)  深入的 ajan 专专用 evals、RAG 相关性、OpenInference auto-instrumentation──Comet Opik (Apache 2.0) 自动化提示 优化guardrails、LLM-judge 幻觉检测──
 
 **类型：**Öğrenme
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置要求：**14 · 23 aşama (OTel GenAI)
 **时间：**45 dakika kadar .
 

@@ -3,7 +3,7 @@
 > Ölçüm göstergesi sadece bir araç çubuğunun dekorasyonu olarak değil, hareket kararlarına hizmet etmelidir.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lessons 47 and 51
 **Time:** ~70 minutes
 

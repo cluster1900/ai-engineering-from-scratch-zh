@@ -3,7 +3,7 @@
 > Üç referans 构成 2026 yıl ajan değerlendirme 点──SWE-bench 测试代码 patching──GAIA 测试 generalist tool usage──AgentBench 测试 multi-environment reasoning──to understand their composition、contamination 叙事,以及 they do not measure anything──
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 06 (Tool Use)
 **Time:** ~60 minutes
 

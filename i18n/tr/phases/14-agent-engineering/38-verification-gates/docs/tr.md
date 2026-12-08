@@ -3,7 +3,7 @@
 > Agent, kendi işini tamamlamak için işaretleyemez. Verification gate 会读取 scope contract、feedback log、rule report 和 diff,并回答一个问题:
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 33 (Rules), Phase 14 · 36 (Scope), Phase 14 · 37 (Feedback)
 **Time:** ~55 分钟
 

@@ -3,7 +3,7 @@
 > Üretim ajanı 运行在六种运行时形 上:request-response、streaming、durable execution、queue-based background、event-driven 和 scheduled──先选择形,再选择 framework──Observability 在每种形中都是承载──
 
 **类型：**Öğrenme
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修要求：**14 · 13 aşaması (Langgraf), 14 · 22 aşaması (Sessiz)
 **时间：**~ 60 dakika
 

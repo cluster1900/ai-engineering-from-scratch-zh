@@ -3,7 +3,7 @@
 > Simbolik planlama  İşleme planı 可证明正确的场景──Evolusiyonel kod arama 处理健身功能 可由机器检查的场景──ChatHTN (2025) 和 AlphaEvolve (2025) 展示了二者与LLM 结合后分别能解锁什么能力──
 
 **类型:**Yapım
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), TypeScript
 **先修要求:**14 · 02 aşaması (ReWOO ve Planlama ve İşe İndirme)
 **时间:**~ 75 dakika
 

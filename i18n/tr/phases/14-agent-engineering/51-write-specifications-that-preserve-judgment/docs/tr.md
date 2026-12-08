@@ -3,7 +3,7 @@
 > Değerli kurallar, değişmezlik ve kanıtlarla sabitlenmeli ve tersine gerçekleşme seçeneğine açık kalmalıdır.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 50
 **Time:** ~75 minutes
 

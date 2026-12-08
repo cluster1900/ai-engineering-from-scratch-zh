@@ -3,7 +3,7 @@
 > model Bilmiyorum çalışma nerede biter. Sıkıntı sözleşmesi, çalışmaların nereden başladığını, nerede bittiğini ve bir kez nasıl geri döndürüleceğini açıklamak için bir görev dosyasıdır.
 
 **类型:**Yapım
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), TypeScript
 **先修:**Fase 14 · 32 (Minimal Çalışma Masaları), Fase 14 · 33 (Kötülükler olarak Kurallar)
 **时间:**~ 50 dakika
 

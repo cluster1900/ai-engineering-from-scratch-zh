@@ -3,7 +3,7 @@
 > Sessiyon bitmiş olmalı. İş bitmemiş. Yükleme paketi bir eserdir. Bir saatlik bir süreli bir çalışma için devreye dönüştürülmüştür.
 
 **类型:**Yapım
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), TypeScript
 **先修:**Fase 14 · 34 (Repo hafızası), Fase 14 · 38 (Tahqiqat), Fase 14 · 39 (Düşünç)
 **时间:**~ 50 dakika
 

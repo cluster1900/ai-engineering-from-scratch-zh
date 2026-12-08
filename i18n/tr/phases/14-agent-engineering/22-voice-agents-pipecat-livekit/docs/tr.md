@@ -3,7 +3,7 @@
 > Ses ajanları 2026 yılında bir sınıf bir sınıf üretim sınıfıdır. Pipecat Python çerçevesine dayalı bir boru hattı sunuyor.
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 12 (Workflow Patterns)
 **Time:** ~60 minutes
 

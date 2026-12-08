@@ -3,7 +3,7 @@
 >  Gradient'e dayalı RL   binlerce deney ve bir GPU kümesi gerektirir                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 02 (ReWOO)
 **Time:** ~60 minutes
 

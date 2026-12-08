@@ -3,7 +3,7 @@
 > Plan kesinlikle daha güzel bir bekleme listesi değildir. Bu bir bağımlılık çizgisi.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 43 课
 **Time:** ~65 分钟
 

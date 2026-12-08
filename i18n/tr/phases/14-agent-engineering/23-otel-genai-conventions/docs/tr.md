@@ -3,7 +3,7 @@
 > OpenTelemetry'nin GenAI SIG(2024 yıl 4 月 başlatıldı) ajan telemetri standart şemalarını tanımladı.
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 13 (LangGraph), Phase 14 · 24 (Observability Platforms)
 **Time:** ~60 分钟
 

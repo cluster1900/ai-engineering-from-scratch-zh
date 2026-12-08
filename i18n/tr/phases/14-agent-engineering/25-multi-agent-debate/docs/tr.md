@@ -3,7 +3,7 @@
 > Du et al. ((ICML 2024,Society of Minds) N 个模型实例运行,这些实例先独立提出答案,然后在R 轮中相互代批评,以实现收──它能提升事实性、规则遵循和推理──Sparse topology 在 Token 成本上优于全网──
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 12（Workflow Patterns），Phase 14 · 05（Self-Refine and CRITIC）
 **Time:** ~60 分钟
 

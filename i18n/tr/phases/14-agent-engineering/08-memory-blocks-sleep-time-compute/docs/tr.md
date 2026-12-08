@@ -3,7 +3,7 @@
 > MemGPT 2024 yılında Letta olarak gerçekleşecek. 2026 yılında gelişen iki fikirle birlikte: model doğrudan düzenlenebilir olan dağılmış işlevsel hafıza blokları, ve ana ajanı 空時異步統合記憶の睡眠時間エージェント.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 07 (MemGPT)
 **Time:** ~75 minutes
 

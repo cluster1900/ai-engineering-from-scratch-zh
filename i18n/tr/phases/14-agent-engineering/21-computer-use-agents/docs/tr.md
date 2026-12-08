@@ -3,7 +3,7 @@
 > 2026 yılının üç üretim sınıfı bilgisayar kullanımı  model── üçü görsel temellidir── üçü çizimleri  DOM metni ve araç çıkışı inanılmaz olarak içeriye aktarır── yalnızca doğrudan kullanıcı talimatı tarafından yetkilendirilmiştir── adım adım güvenlik hizmetleri normaldir──
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**14 · 20 aşama (WebArena, OSWorld), 14 · 27 aşama (Hızlı Enjeksiyon)
 **Time:** ~60 minutes
 

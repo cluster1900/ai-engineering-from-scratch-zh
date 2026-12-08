@@ -3,7 +3,7 @@
 > Antropik'in rehberliği:  basit bir sürprizden başlayarak, onları tam olarak değerlendirerek optimize etmelisiniz ve sadece gerekli olduğunda daha fazla adım ekleyin  ajantik  sistem  değerlendirme son adım değil.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 全部内容。
 **Time:** ~60 分钟
 

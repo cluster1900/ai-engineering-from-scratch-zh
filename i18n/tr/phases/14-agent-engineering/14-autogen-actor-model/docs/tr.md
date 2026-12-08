@@ -3,7 +3,7 @@
 > AutoGen v0.4 (Microsoft Research, 2025 yıl 1 月) oyuncu modeli 重新设计了代理配套──Async mesaj değişimi、event-driven agents、defect isolation、自然并发── bu çerçeve şimdi bakım modunda, Microsoft Agent Framework (Microsoft Agent Framework, 2025 yıl 10 月 kamu ön gösterisi) ise onun ardıcıdır.
 
 **类型：**Öğrenim + yapı
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**Fase 14 · 01 (Ajans Çapı), Fase 14 · 12 (İş akışı kalıpları)
 **时间：**75 dakika kadar .
 

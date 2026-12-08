@@ -3,7 +3,7 @@
 > Görünüşe göre gerçek komut çıkışı için Ajan sadece tahmin edebiliyor. Feedback Runner, stdout, stderr, exit kod ve zamanlama için bir yapısal kayıt olarak ele alıyor.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**Fase 14 · 32 (Minimal Çalışma Masa), Fase 14 · 35 (Init Script)
 **Time:** ~50 minutes
 

@@ -3,7 +3,7 @@
 > 2026 yılının çerçevesinde dört çeşit orkestrasyon kalıpları tekrar ortaya çıktı: denetçi-işçi, topluluk / eşeğen, hiyerarşik, tartışma, antropik yönlendirme prensibi:
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Fase 14 · 12 (Yapışım Düzenleri), Fase 14 · 25 (Büyük Ajanlar Tartışması)
 **Time:** ~60 分钟
 

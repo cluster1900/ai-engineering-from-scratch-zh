@@ -3,7 +3,7 @@
 > Greshake et al. (AISec 2023) indirek Cevap Enjeksiyonu                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
 
 **类型:**Yapım
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), TypeScript
 **前置要求:**14 · 06 aşaması (Alet kullanımı), 14 · 21 aşaması (Bilişimci kullanımı)
 **时间:**~ 75 dakika
 

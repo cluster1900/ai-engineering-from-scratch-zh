@@ -3,7 +3,7 @@
 > 产品路线图 (Route map) genellikle belirsizlikleri işlev listesi içinde gizler; hypothetical diagram (Assumption Map) ise ortaya çıkar: Bu işlevlerin inşa edilmesi gereken önlemleri önce doğrulanmalıdır.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 48
 **Time:** ~65 minutes
 

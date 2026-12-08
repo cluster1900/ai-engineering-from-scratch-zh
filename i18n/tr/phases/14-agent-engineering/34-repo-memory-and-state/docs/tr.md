@@ -3,7 +3,7 @@
 > Çat tarihi kolay kaybolur. Repot uzun süredir. İşleme desti, ajanı DATA versiyon dosyalarında saklayacak.
 
 **Type:** Build
-**Languages:** Python (stdlib + `jsonschema` optional)
+**Languages:** Python (stdlib + `jsonschema` optional), TypeScript
 **Prerequisites:** Phase 14 · 32 (Minimal Workbench)
 **Time:** ~60 minutes
 

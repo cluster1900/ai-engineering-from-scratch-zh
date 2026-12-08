@@ -3,7 +3,7 @@
 > Schluntz 和 Zhang(Anthropic,2024 年 12 月) iş akışlarını ayırt etti(预定义路径) ve ajanlar(动态工具使用) ・・・5 çeşit iş akışı kalıpları 覆盖大多数情况──从直接 API calls 开始──只有当步无法预测时,才添加代理──
 
 **类型：**Öğrenim + yapı
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修要求：**Fase 14 · 01 (Ajans Çelişki)
 **时间：**60 dakika kadar .
 

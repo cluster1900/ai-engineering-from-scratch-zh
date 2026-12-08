@@ -3,7 +3,7 @@
 > Ve akıllı bedenler sadece gerçek bir şekilde birbirinden bağımsız olarak çalışırken fiziksel zaman tasarruf edebilirler. Aksi halde, onlar sadece net bir görevi daha yüksek koordine maliyetlerine, daha hızlı başarısızlık hızına dönüştürürler.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 39 课与第 44 课
 **Time:** ~70 分钟
 

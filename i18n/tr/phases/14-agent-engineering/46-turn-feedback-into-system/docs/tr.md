@@ -3,7 +3,7 @@
 > Sadece sohbet kayıtlarında kalmak sadece mevcut çalışmayı düzeltmek için geçerlidir. Test, sınırı stratejisi, örnek veya araç kontrol mekanizması üzerinde yoğunlaşmak, her sonraki çalışmayı daha iyi hale getirebilir.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 37 至 41 课
 **Time:** ~65 分钟
 

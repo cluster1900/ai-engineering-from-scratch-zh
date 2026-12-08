@@ -3,7 +3,7 @@
 > Bu mini-track, her repo paketine yerleştirilebilir.`cp -r`Sonra ertesi sabah da bir ajanı çalıştıralım. Bu, dersimizin gerçek bir ürünü.
 
 **类型：**Yapım
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置要求：**14 · 31 · 14 · 41 aşamaları
 **时间：**~ 75 dakika
 

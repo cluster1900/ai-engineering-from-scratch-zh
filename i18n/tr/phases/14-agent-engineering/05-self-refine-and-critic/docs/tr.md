@@ -3,7 +3,7 @@
 > Kendini Temizle(Madaan et al., 2023) bir LLM'nin döngü içinde üç rol oynamasına izin verin: üretmek, geri bildirim, temizlemek. Ortalama kazanç: 7 个任务上绝对提升 +20;;CRITIC(Gou et al., 2023) 通过将验证路由到外部工具来强化反击步骤──2026年, bu model 评估者-optimizer
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 03 (Reflexion)
 **Time:** ~60 分钟
 

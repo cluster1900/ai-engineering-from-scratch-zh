@@ -3,7 +3,7 @@
 > Her soğuk başlatma seansı bir bedel ödemek zorunda. Ajan aynı dosyaları okuyor, aynı aramaları tekrar dener, aynı yolları yeniden keşfeder.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**Fase 14 · 32 (Minimal Çalışma Masa), Fase 14 · 34 (Repo Hatırlama)
 **Time:** ~45 分钟
 

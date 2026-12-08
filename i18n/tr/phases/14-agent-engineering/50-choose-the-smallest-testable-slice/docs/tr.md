@@ -3,7 +3,7 @@
 > Sadece önemli sorunun doğru olduğunu kanıtlayabildiklerinde, basitleşmenin değerleri vardır. Bir sonraki kararın küçük yapılandırmasını değiştiremez.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 49
 **Time:** ~65 minutes
 

@@ -3,7 +3,7 @@
 > Kod yayınlaması, mevcut yapı döngüsünü sona erdirir ve aynı zamanda uzun süreli öğrenme döngüsünü açar.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lessons 46 and 53
 **Time:** ~75 minutes
 

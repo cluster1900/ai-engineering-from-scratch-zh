@@ -3,7 +3,7 @@
 > 写代码的代理 不能给它打分──reviewer is a second loop, using different system prompt、 different goals, and for builder 产品 all content is only read access permissions──builder and reviewer 间隔, is the majority of reliability ∼
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 38 (Verification Gate)
 **Time:** ~55 分钟
 

@@ -3,7 +3,7 @@
 > Sadece güçlü bir model yeterli değil. Güvenilir bir ajan. Bir çalışma tabanına ihtiyaç vardır.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 26 (Failure Modes)
 **Time:** ~45 minutes
 

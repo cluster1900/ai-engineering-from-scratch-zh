@@ -3,7 +3,7 @@
 > Gerçek ihtiyaçlar asla eski gerçekler gibi oturmaz. Toplanmaya geldiğin toplantı odasında otururlar.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 47 课
 **Time:** ~70 分钟
 

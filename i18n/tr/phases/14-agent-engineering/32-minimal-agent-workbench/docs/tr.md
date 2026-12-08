@@ -3,7 +3,7 @@
 > En küçük kullanılabilir iş desti  Sadece üç dosya: bir kök talimat yönlendiricisi  bir durum dosyası, ayrıca bir görev tahtası  Diğer her şey üzerinde yerleştirilmiştir  Eğer bir repo  bu üçü taşımazsa, onu kurtarabilecek hiçbir model yoktur 
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 31（为什么强大的模型仍然失败）
 **Time:** ~45 分钟
 
