@@ -3,7 +3,7 @@
 > La optimización de la vida está en el campo de la LLM.**LMPSO**(arXiv:2504.09247) utiliza PSO, la velocidad de cada partícula es un prompt, LLM 生成下一个候选人; se produce en un proceso estructurado de producción ([[expresión matemática]], proceso) **Model Swarms**(arXiv:2410.11163) Colocar a cada experto LLM en un modelo de peso de un varioplo de partículas de PSO, y reportar en 9 conjuntos de datos comparados con 12 líneas de base.**13.3% average gain**, y por cada ronda sólo se necesitan 200 instancias.**SwarmPrompt**(ICAART 2025) se utilizará la optimización rápida en PSO + Grey Wolf 混合**AMRO-S**(arXiv:2603.12933) son especialistas en feromonas iniciados por ACO, para el enrutamiento de LLM multiagente  **4.7x speedup**、 explicable de la evidencia de enrutamiento, así como las inferencias y la actualización sincrónica de la calidad de la solución de aprendizaje ── 本课会在快速参数空间实现PSO,在代理路由上实现ACO,衡量这些经典算法为什么适合LLM时代,以及什么时候不适应──
 
 **类型：**Aprender + Construir
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), Tipo de escritura
 **先修：**Fase 16 · 09 (Redes de movimiento paralelo), Fase 16 · 14 (Consenso y BFT)
 **时间：**~ 75 minutos
 

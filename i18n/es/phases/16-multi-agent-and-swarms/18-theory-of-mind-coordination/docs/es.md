@@ -3,7 +3,7 @@
 > Li et al. (arXiv:2310.10701) 表明,合作型文本游戏中的 LLM agentes 会表现出**涌现式高阶 Theory of Mind**(ToM)                                                                                                                                                                                                                                                             **只有**Los requisitos de coordinación se producen en forma complementaria y orientada a objetivos; los LLM de baja capacidad sólo se muestran en una falsa apariencia. Es decir, la coordinación se produce en función de los requisitos y modelos de la persona.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Fase 16 · 07 (Sociedad de la mente y el debate), Fase 16 · 17 (Agentes generacionales)
 **Time:** ~75 minutes
 

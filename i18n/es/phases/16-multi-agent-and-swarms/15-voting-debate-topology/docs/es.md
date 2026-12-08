@@ -3,7 +3,7 @@
 > La agregación más conveniente: tomar N 个 independiente agentes, luego mayoría-voto──Wang et al. 2022 autoconsistencia Usar un modelo 采样 N 次来做这个事──Multi-agent 通过 **heterogeneous**Los agentes  ampliarlo, para escapar de la monocultura, diferentes modelos, diferentes prompts, diferentes temperaturas, diferentes contextos.**graph 最适合 research**, y más de 4 agentes 后会出现协调税──AgentVerse(ICLR 2024) registró dos tipos de patrones emergentes, comportamientos voluntarios y comportamientos de conformidad, mientras que la conformidad 既是一个特征,也是一风险,也是一风险,Lesson 24)──本课会绘画拓拓空间,构建每种变体,并测量协调税──
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Fase 16 · 07 (Sociedad de la mente y el debate), Fase 16 · 14 (Consenso y BFT)
 **Time:** ~75 minutes
 

@@ -3,7 +3,7 @@
 > En el año 2026 todavía afectará al sistema de agentes de LLM.**MADDPG**(Lowe et al., NeurIPS 2017, arXiv:1706.02275)  introdujo la Capacitación Centralizada, Ejecución Descentralizada (CTDE): durante el entrenamiento, cada crítico puede ver el estado y movimiento de todos los agentes; el test en el que solo se ejecuta un actor local.**QMIX**(Rashid et al., ICML 2018, arXiv:1803.11485) es la descomposición de valor de la red de mezcla monótona; cada agente de Q 会组合成 conjunto Q, por lo tanto `argmax`Se puede distribuir de forma directa a cada agente en el StarCraft Multi-Agent Challenge (SMAC).**MAPPO**(Yu et al., NeurIPS 2022, arXiv:2103.01955) es una función de valor centralizada PPO; en el mundo de partículas, SMAC, Google Research Football, Hanabi, sólo se necesita muy poco de modificación sobre  sorprendentemente eficaz── estos métodos apoyan la política de equipo de agentes de acción entrenamiento──MAPPO es**2026 年 cooperative-MARL 的默认 baseline** Esta clase se desarrollará desde un pequeño juguete de red-mundo  Construir cada método, antes de contactar con el entrenamiento de agente LLM , primero, entrenar estas tres ideas en la memoria muscular 
 
 **类型：**El aprendizaje
-**语言：**Python (stdlib,小型无 NumPy 实现)
+**语言：**Python (stdlib,小型无 NumPy 实现), TypeScript
 **先修：**Fase 09 (aprendizaje de refuerzo), Fase 16 · 09 (Redes de enjambres paralelas)
 **时间：**- 90 minutos
 

@@ -3,7 +3,7 @@
 > OpenAI's Swarm (OpenAI's Swarm) (en inglés) será un multi-agente 编排提炼为两个原语:**routines**(como instrucciones de sistema de inmediato + herramientas) y **handoffs**(retorno a otra herramienta de agente)。 sin estado de máquina, sin ramificación DSLLLM 通过调用正确的 handoff tool 来路由。OpenAI Agents SDK(2025年 3月) es su sucesor de producción.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > Un agente principal 负责规划和委派; trabajadores especializados en ejecutar并回报结果在并行背景中. Este es el patrón detrás del sistema de Investigación Antropical (Claude Opus 4 作为领导,Sonnet 4 作为子基), en las evaluaciones internas de investigación                                                                                                                                                                                                                            
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `threading`)
+**Languages:** Python (stdlib, `threading`), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~75 minutes
 

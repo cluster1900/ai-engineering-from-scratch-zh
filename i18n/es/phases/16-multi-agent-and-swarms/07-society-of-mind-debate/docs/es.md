@@ -3,7 +3,7 @@
 > Minsky en 1986 el supuesto, es decir, la inteligencia es una sociedad compuesta por especialistas, cada década se redescubrirá una vez más. En 2023, Du et al. se convertirá en un algoritmo concreto: múltiples instancias de LLM  presentar respuestas, leer respuestas mutuas, crítica, y actualización.**multiple agents**Y **multiple rounds**Ciudad independiente contribución efectos. la sociedad  ganó un monólogo de un solo agente; intercambio de varias rondas  ganó un voto de una sola vez.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~60 minutes
 

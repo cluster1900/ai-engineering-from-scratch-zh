@@ -3,7 +3,7 @@
 > Park et al. 2023 (UIST '23, arXiv:2304.03442) Utilizó tres partes de la estructura**Smallville**, una caja de arena que contiene 25 agentes:**memory stream**(自然言語日志)**reflection**(agente basado en su propio flujo de producción de más alto nivel)**plan**(日级行为,然后是子计划) ―― el resultado es el surgimiento de la fiesta del Día de San Valentín: un agente fue implantado y quiere organizar una fiesta del Día de San Valentín, sin más guión, se produjo una invitación a la difusión en grupos  समन्वय日期, y finalmente organizó una fiesta de 24 personas que comenzaron a tener poco conocimiento de este agente.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Fase 16 · 04 (modelo primitivo), Fase 16 · 13 (memoria compartida)
 **Time:** ~75 minutes
 

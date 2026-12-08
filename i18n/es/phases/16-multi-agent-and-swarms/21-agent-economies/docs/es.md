@@ -3,7 +3,7 @@
 > 长周期自主代理人 (METR de 1 小时到 8 小时工作曲线) necesita capacidad de agente económico──新兴的 **5-layer stack**Sí:**DePIN**(computación física) **Identity**(W3C DIDs + 声誉资本) **Cognition**(RAG + MCP) →**Settlement**(abstracción de cuentas) **Governance**(DEA agentes)  Producción de agentes-incentivos 网络包括 **Bittensor**(subredes de TAO  modelos específicos de tareas de recompensa)**Fetch.ai / ASI Alliance**(ASI-1 Mini LLM + FET token) y **Gonka**(basado en el PoW de transformador, se calculará la nueva distribución de las tareas de IA con valor de producción)**Shapley-value credit attribution**Para obtener un premio justo a los agentes que hayan contribuido; Google Research diseña un mecanismo para modelos de idiomas grandes  Proponido en una agregación monótona **token auctions** Construir un mercado de agentes mínimos, asignar crédito de valor Shapley 应用于多代理管道,并运行一场二价代币拍卖,让游戏理论 机制具体落地──
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Fase 16 · 16(Negociación y negociación),Fase 16 · 09(Redes de intercambio paralelo)
 **Time:** ~75 分钟
 

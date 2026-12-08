@@ -3,7 +3,7 @@
 > El sistema multiagente de 2026 tiene dos métodos:**message pool**(todos pueden ver las noticias de todos, como AutoGen GroupChat o MetaGPT) y**带 subscription 的 blackboard**(Agent 订阅相关事件, como Context-Aware MCP o Matrix framework) ⋅ ambos son la única parte en estado en el sistema de multi-agentes  Esto significa que un error interesante también está aquí ⋅ referencia fallo modelo es ⋅**memory poisoning**Un agente se imagina que hay un hecho, otro agente lo pone como un contenido verificado, la precisión disminuye gradualmente, y esta disminución es más difícil de deshacer que un colapso inmediato. Este curso utiliza un método de construcción de estas dos estructuras, inyecta un ataque de envenenamiento, y muestra tres medidas de alivio realmente eficaces en la producción.
 
 **类型：**Aprender + Construir
-**语言：**Python, y otros.`threading`(en inglés)
+**语言：**Python, y otros.`threading`), TypeScript
 **先修：**Fase 16 · 04(Modelo primitivo),Fase 16 · 09(Redes de enjambres paralelas)
 **时间：**75 minutos
 

@@ -3,7 +3,7 @@
 > Google publicó A2A en abril de 2025; hasta abril de 2026, la normativa oficial se ha desarrollado hasta 1.0.1, y obtiene el apoyo de más de 150 organizaciones, incluyendo AWS, Microsoft, Salesforce, etc. A2A es el protocolo de interconexión horizontal de MCP:MCP 聚焦纵向 (MCP  Tools), mientras que A2A 聚焦横向点对点 (MCP  Agent)  (Agent)  (Agent) ).
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `http.server`, `json`)
+**Languages:** Python (stdlib, `http.server`, `json`), TypeScript
 **Prerequisites:** Phase 16 · 04（原语模型）
 **Time:** ~75 分钟
 

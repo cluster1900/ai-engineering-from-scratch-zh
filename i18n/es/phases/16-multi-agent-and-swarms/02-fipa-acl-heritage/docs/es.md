@@ -3,7 +3,7 @@
 > Antes de MCP, antes de A2A, había FIPA-ACL, en 2000, Fundación para Agentes Físicos Inteligentes (FIPA, en 2005 se convirtió en el Comité Estándar de la Sociedad de Computación IEEE) aprobó un lenguaje de comunicación de agentes, que contiene veinte lenguajes de contenido de rendimiento, así como un conjunto de protocolos de interacción: contrato de red, suscripción/notificación, cuando se solicite. Por lo tanto, la industria se desvanece, porque la ontología se ha vuelto a vender en la web, pero los sistemas multiagentes impulsados por LLM están creciendo, y la idea de que el proyecto de ley está siendo re-implementado, simplemente sin semántica formal: contratos de rendimiento, lenguaje natural, reemplaza ontologías.
 
 **Type:** 学习
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 01（Why Multi-Agent）
 **Time:** ~60 分钟
 

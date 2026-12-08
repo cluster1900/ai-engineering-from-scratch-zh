@@ -3,7 +3,7 @@
 > Para ampliar los sistemas multi-agentes a miles de operaciones, se necesita**durable execution**◊ El tiempo de ejecución de LangGraph 会在每一个超级步骤 后写入一个由 `thread_id`标识的检查点(默认使用 Postgres); trabajador 崩会释租, otro trabajador 会接手恢复──Agentes pueden descansar indefinidamente, esperar a la entrada artificial──**MegaAgent**(arXiv:2408.09955) 运行一个按代理 划分的生产消费者队列,包含三种状态 (Idle / Processing / Response) 和两层协调 (组内聊天 + 组间管理聊天)**Fiber/async**优于线程-per-jobs:threads 99% del tiempo están en el espacio esperando tokens, mientras que las fibras 会在 I/O 上协作式让出.**FastAPI + Postgres + nothing else**, simple arquitectura que se esperaba más lejos. Este curso construirá un registro duradero de puntos de control, una cola de trabajo por agente con cambios de estado, una demostración de sincronización contra hilos, y se implementará desde simple comienzo.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `asyncio`, `sqlite3`)
+**Languages:** Python (stdlib, `asyncio`, `sqlite3`), TypeScript
 **前置要求：**Fase 16 · 09 (Redes de Encargo Paralelo), Fase 16 · 13 (Memoria Compartida)
 **Time:** ~75 minutes
 

@@ -3,7 +3,7 @@
 >  clásico sistemas distribuidos BFT encontró LLM de carácter arbitrario.**CP-WBFT**(arXiv:2511.10400)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     **DecentLLMs**(arXiv:2507.14928)  adopción de propuestas de trabajadores y de agregación geométrica-mediana;**WBFT**(arXiv:2505.05103) Se pondrá el voto ponderado con la estructura jerárquica Clustering 结结,把节点分分为核心和边缘──来自 ¿Pueden los agentes de IA estar de acuerdo? (arXiv:2603.01213) 诚实实证实结果是: incluso en el acuerdo de escala, hoy también es muy frágil, un agente engañoso en el que puede destruir la mezcla de agentes──BFT es necesario pero no suficiente──本课构建一个最小的BFT协议,注入三种特种代理攻击(拜占庭谎言、精神病的合规、相关错误单态文化),并衡量每种共识 如何应对──
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Fase 16 · 07 (Sociedad de la mente y el debate), Fase 16 · 13 (memoria compartida)
 **Time:** 约 75 分钟
 

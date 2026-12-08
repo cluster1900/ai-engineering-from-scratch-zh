@@ -3,7 +3,7 @@
 > Los cinco puntos de referencia para 2025-2026 abarcan un espacio de evaluación multiagente.**MultiAgentBench / MARBLE**(ACL 2025, arXiv:2503.01935) con KPI de hitos  evaluación de estrella/cadena/árbol/gráfico 拓;**graph 最适合 research**, la planificación cognitiva  aumentó aproximadamente el 3% de los logros de la etapa milestone **COMMA** evaluar la coordinación de información asimétrica multimodal; incluido el modelo más avanzado GPT-4o en el que es difícil superar la línea de base aleatoria―**MedAgentBoard**(arXiv:2505.12371) abarca cuatro clases de tareas médicas, y a menudo se encuentra que el multi-agente no es mejor que el LLM único.**AgentArch**(arXiv:2509.10769) referencia 结合 herramienta-uso + memoria + orquestación de arquitecturas de agentes empresariales。**SWE-bench Pro**(El artículo[arXiv:2509.16941](https://arxiv.org/abs/2509.16941)) contiene 41 repositorios de 1865 problemas, que cubren aplicaciones de negocios, servicios B2B y herramientas de desarrollo; modelos fronterizos en Pro arriba alrededor del 23%, mientras que en Verified arriba más del 70% **64.3%**,并显式使用代理团队协调(no ha publicado Antropic primary source  先视为初步结果);Verdent(agente andamio) en Verified 上 达到**76.1% pass@1**(El artículo[Verdent technical report](https://www.verdent.ai/blog/swe-bench-verified-technical-report))。**AAAI 2026 Bridge Program WMAC**(El artículohttps://multiagents.org/2026/）是2026 年社区焦点──本课基于 MARBLE 的指标,运行拓学-vs-指标扫,并固定仅通过SWE-bench Verified 不是概括证据 这条规则──
 
 **类型：**Aprende
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), Tipo de escritura
 **先修：**Fase 16 · 15 (Topología de votación y debate), Fase 16 · 23 (Modos de fracaso)
 **时间：**75 minutos
 

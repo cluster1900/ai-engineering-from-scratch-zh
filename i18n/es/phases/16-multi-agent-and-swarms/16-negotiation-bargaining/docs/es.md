@@ -3,7 +3,7 @@
 > El grupo de trabajo de los agentes ha sido muy claro en el marco de la reunión de 2026: NegociaciónArena (arXiv:2402.05863)  muestra que los LLM pueden ser manipulados por la persona  desesperación) aumentará los beneficios en un 20%; "Medición de las habilidades de negociación" (arXiv:2402.15813)  muestra que el comprador es más difícil que el vendedor, la escala no puede aportar ayuda; su**OG-Narrator**(generador de ofertas deterministas + narrador de LLM) se realizará una conversión del 26,67% 提升至88,88%;Concurso de Negociación Autónoma a Gran escala (arXiv:2503.06416)  se llevó a cabo aproximadamente 180k veces en consulta, encontró **chain-of-thought-concealing**Los agentes 通过向对手隐藏推理而获胜;Bhattacharya et al. 2025  Basado en el Proyecto de Negociación de Harvard 指标进行排名,Llama-3 最有效,Claude-3 进攻性最强,GPT-4 最公平。本课实现 Contract Net Protocol(FIPA的前身,Lesson 02),连接一个LLM 风格的买家/卖家,运行OG-Narrator 风格的分解,并衡量每种结构选择如何变化成交率──
 
 **类型：**学习 + 构建
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), Tipo de escritura
 **前置要求：**Fase 16 · 02 (FIPA-ACL Heritage), Fase 16 · 09 (Redes de enjambres paralelas)
 **时间：**75 minutos
 

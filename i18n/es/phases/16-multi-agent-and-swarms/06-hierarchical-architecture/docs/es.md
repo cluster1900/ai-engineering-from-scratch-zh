@@ -3,7 +3,7 @@
 > Los agentes gerentes se encuentran en la sub-gerentes, los sub-gerentes también en la gente de trabajo.`Process.hierarchical`Es un libro de texto.`manager_llm`动态委派任务并验证输出──LangGraph 中的等价形式是 `create_supervisor(create_supervisor(...))`Cuando la tarea en sí misma es un organograma real, es un patrón natural. También es el patrón más fácil de caer en el bucle de gestión: los agentes gerentes, repartiendo trabajo mal, malinterpretan los sub-salidos, o no pueden llegar a un consenso.
 
 **类型：**学习 + 构建
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), Tipo de escritura
 **前置要求：**Fase 16 · 05 (Método de supervisión)
 **时间：**- 60 minutos
 
