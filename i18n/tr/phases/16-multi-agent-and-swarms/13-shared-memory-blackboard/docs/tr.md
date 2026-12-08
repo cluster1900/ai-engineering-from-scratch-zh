@@ -3,7 +3,7 @@
 > 2026 yılında Multi-Agent sisteminde iki yöntem bulunmaktadır:**message pool**(Herkes, herkesin haberlerini görebilir, örneğin AutoGen GroupChat veya MetaGPT) ve**带 subscription 的 blackboard**(Agent 订阅相关事件,如 Context-Aware MCP 或 Matrix framework)                                                                                                                                                                                                                                                    **memory poisoning**Bir ajan 幻觉出一个事实,另一个代理把它当作已验证的内容,准确性逐渐衰退,而且这种衰退比立即崩更难调解――本课将用 stdlib 构建这两种结构,注入一次毒袭,并展示三种在生产中真正有效缓解措施――
 
 **类型：**Öğren + İnşa et
-**语言：**Python,`threading`)
+**语言：**Python,`threading`), TypeScript
 **先修：**16 · 04(Öncelik Modelli),16 · 09
 **时间：**75 dakika kadar .
 

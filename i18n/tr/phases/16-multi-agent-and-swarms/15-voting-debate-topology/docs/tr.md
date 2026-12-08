@@ -3,7 +3,7 @@
 > En uygun bir toplama: N 个 bağımsız ajanı, sonra çoğunluk-sayın── Wang et al. 2022'in kendi kendine tutarlılığı**heterogeneous**Ajanlar  genişletmek, monokültürden kaçmak için farklı modeller, farklı istekler, farklı sıcaklıklar, farklı bağlamlar.**graph 最适合 research**, ve yaklaşık 4 ajanın üzerinde 后会出现协调税──AgentVerse (ICLR 2024) iki tür ortaya çıkan örneği kaydetti, gönüllü davranışlar ve uyum davranışları, uyumluluk ise hem bir özellik hem de bir risk (grup düşüncesi, Ders 24) ⇒ 本课会绘画拓拓学空间,构建每种变体,并测量协调税──
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**16 · 07 aşaması (Akıl ve Tartışma Topluluğu), 16 · 14 aşaması (Konsensüs ve BFT)
 **Time:** ~75 minutes
 

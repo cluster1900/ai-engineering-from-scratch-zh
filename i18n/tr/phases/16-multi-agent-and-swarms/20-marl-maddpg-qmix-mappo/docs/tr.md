@@ -3,7 +3,7 @@
 > çoklu ajan  koordine                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        **MADDPG**(Lowe et al., NeurIPS 2017, arXiv:1706.02275)  Merkezi Eğitim, Merkezi İcra (CTDE) girişi: Eğitim sırasında, her eleştirmen tüm ajanların durumunu ve hareketini görebilir; test zaman sadece yerel aktörleri çalışır.**QMIX**(Rashid et al., ICML 2018, arXiv:1803.11485) 带有单调混合网络的价值-分解;每个代理的 Q 会组合成联合 Q,因此 `argmax`Her bir ajanın üst düzey konumunu StarCraft Multi-Agent Challenge (SMAC) 'de ele alabilmesi için düzenli olarak dağıtılabilir.**MAPPO**(Yu et al., NeurIPS 2022, arXiv:2103.01955) PPO'nun merkezi değer fonksiyonu ile;**2026 年 cooperative-MARL 的默认 baseline**❖ Bu ders küçük bir şerit dünyası oyuncağından  her yöntemi inşa ederek, LLM-ağent eğitiminden önce, önce bu üç fikri                                                                                                                                                                                                                                             
 
 **类型：**Öğrenme
-**语言：**Python (stdlib,小型无 NumPy 实现)
+**语言：**Python (stdlib,小型无 NumPy 实现), TypeScript
 **先修：**9. aşama (Yüksetme Öğrenimi), 16. aşama · 09 (Parallel Swarm Networks)
 **时间：**~ 90 dakika
 

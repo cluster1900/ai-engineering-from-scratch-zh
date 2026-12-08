@@ -3,7 +3,7 @@
 > MCP'den önce, A2A'dan önce, FIPA-ACL vardı. 2000 yılında, Akıllı Fiziksel Ajanlar Vakfı (FIPA, 2005 yılında IEEE Bilgisayar Topluluğu Standart Komisyonu oldu) 20 performanslı  iki içerikli dil ve bir dizi etkileşim protokolü içeren bir ajan iletişim dilini onayladı. Sözleşme ağı  abonelik/ bildirim  istek-ne zaman.
 
 **Type:** 学习
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 01（Why Multi-Agent）
 **Time:** ~60 分钟
 

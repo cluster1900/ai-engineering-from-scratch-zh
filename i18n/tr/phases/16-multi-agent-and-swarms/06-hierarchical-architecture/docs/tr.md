@@ -3,7 +3,7 @@
 > Yerarşik bir yönetim kurulu yöneticidir. Yönetimciler alt yöneticilerin üstündedirler. Alt yöneticiler de çalışanların üstündedirler.`Process.hierarchical`Yaptı.`manager_llm`动态委派任务并验证输出──LangGraph 中的等价形式是 `create_supervisor(create_supervisor(...))`◊ When tasks themselves are real org chart ⋅ When tasks themselves are real org chart ⋅ When tasks themselves are real org charts ⋅ When tasks themselves are real org charts ⋅ When tasks themselves are real org charts ⋅ When tasks themselves are real org charts ⋅ When tasks themselves are real org charts ⋅ When tasks themselves are real org charts ⋅ When tasks themselves are real org charts ⋅ When tasks themselves are real org charts ⋅ When tasks themselves are real org charts ⋅ When tasks themselves are real org charts ⋅ When tasks themselves are real org charts ⋅ When tasks themselves are real org charts ⋅ When tasks themselves are real ⋅ When tasks themselves are real ⋅ When tasks themselves are real ⋅ When tasks themselves are real ⋅ When tasks are real ⋅ When tasks are real ⋅ When tasks are real ⋅ When tasks are real ⋅ When tasks are real ⋅ When tasks are real ⋅ When tasks are not possible to reach consensus ⋅ When tasks are not possible to reach consensus ⋅ Sequential ⋅ Sequential ⋅ Sequential ⋅ Sequential ⋅ Sequential 往往往往往往 ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅ ⋅                                                                                                                                                                                                  
 
 **类型：**Öğrenim + yapı
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置要求：**16 · 05 aşaması (Negörler örneği)
 **时间：**~ 60 dakika
 

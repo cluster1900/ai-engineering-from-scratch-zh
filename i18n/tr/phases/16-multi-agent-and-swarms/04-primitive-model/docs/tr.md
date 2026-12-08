@@ -3,7 +3,7 @@
 > 2026 yılında yayınlanan her çoklu ajan çerçevesinde  AutoGen、LangGraph、CrewAI、OpenAI Agent SDK、Microsoft Agent Framework  hepsi dört boyutlu tasarım alanında bir noktadır.
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 (Agent Engineering), Phase 16 · 01 (Why Multi-Agent)
 **Time:** ~60 minutes
 

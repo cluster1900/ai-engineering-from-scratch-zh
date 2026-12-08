@@ -3,7 +3,7 @@
 > Çoklu ajan sistemlerini binlerce işletmeye yaymak için ihtiyaç var.**durable execution**◊ LangGraph'in çalıştırma süresi 会在每一个超级步骤后写入一个由 `thread_id`标识的检查点(默认使用 Postgres);workers 崩会释租,另一个工会接手恢复──Agentler sonsuz bir süre için休眠, waiting for artificial input──**MegaAgent**(arXiv:2408.09955) 运行一个按代理 划分的生产者消费者队列,包含三种状态 (Ideal / Processing / Response) 和两层协调 (组内聊天 +组间管理聊天)**Fiber/async**优于线程-per-jobs:threads 99% of the time都在空等待令牌,而纤维会在I/O 上协作式让出――反方观点:Ashpreet Bedi'nin "Scaling Agent Software" 主张在载证明需要之前使用**FastAPI + Postgres + nothing else**Bu ders, beklenenden daha uzun bir kontrol noktası logı oluşturur, bir ajan başına durum değişikliği iş kuyrukları oluşturur, bir asynk-vs-iç demosu oluşturur ve basit başlama kurallarından gerçekçi bir şekilde yapılır.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `asyncio`, `sqlite3`)
+**Languages:** Python (stdlib, `asyncio`, `sqlite3`), TypeScript
 **前置要求：**16 · 09 aşaması (Parallel Swarm Networks), 16 · 13 aşaması (Paylaşılan hafıza)
 **Time:** ~75 minutes
 

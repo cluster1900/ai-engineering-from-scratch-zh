@@ -3,7 +3,7 @@
 > Park et al. 2023 (UIST '23, arXiv:2304.03442) 用三部分架构填充了**Smallville**25 ajanı içeren bir kum kutusu:**memory stream**(自然言語日志)**reflection**(Agent kendi akışına dayanarak daha yüksek düzeyde bir bütün oluşturur)**plan**(日级行为,然后是子计划) ―― 标志性结果是情人节 partisinin ortaya çıkması: bir ajanı yerleştirdiler ve bir Valentine's Day partiyi atmak istiyor, daha fazla bir yazı yok, gruplar arasında yayılmaya davet edildi; koordin日期, ve sonunda parti düzenledi.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**16 · 04 aşaması (Öncelik modeli), 16 · 13 aşaması (Ortaq hafıza)
 **Time:** ~75 minutes
 

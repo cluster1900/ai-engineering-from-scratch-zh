@@ -3,7 +3,7 @@
 > Li et al. (arXiv:2310.10701) 表明,合作型文本游戏中的 LLM ajanları 会表现出**涌现式高阶 Theory of Mind**(ToM)                                                                                                                                                                                                                                                             **只有**ToM-prompt  koşulları, kişilik ile ilişkili ayrım ve hedef yönlendirme ile tamamlanır; düşük yetenekli LLM'ler sadece sahte bir ortaya çıkış ortaya çıkar.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**16 · 07 aşaması (Akıl ve Tartışma Topluluğu), 16 · 17 aşaması (Genereatif ajanlar)
 **Time:** ~75 minutes
 

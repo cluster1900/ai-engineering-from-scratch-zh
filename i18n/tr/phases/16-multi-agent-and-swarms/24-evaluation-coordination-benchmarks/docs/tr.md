@@ -3,7 +3,7 @@
 > 2025-2026 yılları için beş referans  multi-agent  değerlendirme alanı kapsamaktadır.**MultiAgentBench / MARBLE**(ACL 2025, arXiv:2503.01935) önemli nokta KPI'lerini kullanarak  评估 star/chain/tree/graph 拓;**graph 最适合 research**,kognitif planlama  yaklaşık % 3'lik bir gelişme göstergesi başarısı**COMMA**评估 Multimodal asimetrik-informasyon koordinasyonu; GPT-4o dahil olmak üzere içinde en gelişmiş model çok zor rastgele temel çizgiyi aşmak için.**MedAgentBoard**(arXiv:2505.12371) dört sınıf tıbbi görev kapsamaktadır ve sıklıkla çoklu ajanın tek bir LLM'den daha iyi olmadığını bulur.**AgentArch**(arXiv:2509.10769) referans 结合 araç kullanımı + bellek + orkestrasyon 的企业代理架构──**SWE-bench Pro**([arXiv:2509.16941](https://arxiv.org/abs/2509.16941)) içeren 41 个 repos arasında 1865 个问题, Business Apps, B2B hizmetleri ve geliştiriciler aracı; sınır modelleri Pro'da %23'e kadar, Verified'de %70'den fazla.**64.3%**,并显式使用代理-teams coordination( henüz Antropic Primary Source  先视为初步结果;Verdent(agent scaffold) 在 Verified 上达到**76.1% pass@1**([Verdent technical report](https://www.verdent.ai/blog/swe-bench-verified-technical-report))。**AAAI 2026 Bridge Program WMAC**(https://multiagents.org/2026/）是2026 yıl社区焦点──本课基于 MARBLE 的指标,运行拓学-对-指标扫描,并固定仅通过SWE-bench Verified 不是概括证证这条规则──
 
 **类型：**Öğrenin
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**16 · 15 aşaması (Savlama ve Tartışma Topolojisi), 16 · 23 aşaması (Başarısızlık Modları)
 **时间：**75 dakika kadar .
 

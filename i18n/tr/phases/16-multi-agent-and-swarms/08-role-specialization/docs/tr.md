@@ -3,7 +3,7 @@
 > 2026 yılının en yaygın çok ajan parçalanması: bir ajan 负责规划,一个执行,一个批评或验证──MetaGPT (arXiv:2308.00352) bunu kodlama olarak biçimlendirecek rol istekleri arasında SOP  Product Manager、Architect、Project Manager、Engineer、QA Engineer    遵循`Code = SOP(Team)` ChatDev (arXiv:2307.07924) 通過"chat chain" 串联 designer、programmer、reviewer、tester,并使用"communicative dehallucination"(agents 明确请求缺失细节)  Verifier 是承重角色:Cemri et al. (MAST, arXiv:2503.13657) 表明, her çoklu ajan 失败 失败 失败 失败 失败 失败 失败 失败 失败 失败 失败 失败 失败 ⋅ PwC 报告, 后, 后, 准确率提升10% 7×( → 70%) 
 
 **类型：**Öğren + İnşa et
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**16 · 04 aşaması (İlk model), 16 · 05 aşaması (Negör)
 **时间：**~ 60 dakika
 

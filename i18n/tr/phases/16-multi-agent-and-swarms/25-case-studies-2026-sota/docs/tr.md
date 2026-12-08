@@ -3,7 +3,7 @@
 > Üç değerli üretim derecesi dersleri, her biri çoklu ajan mühendisliği farklı yönlerini göstermiştir.**Anthropic's Research system**(orkestratör-işçi ,15x token                                                                                                                                                                                                                                                         **MetaGPT / ChatDev**(Façavre Software Engineering'in SOP-kodlanmış rol uzmanlığı; ChatDev'in kommunikatif halüsinasyon; MacNet    DAG                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     **OpenClaw / Moltbook**(İlk olarak Peter Steinberger'ın Clawdbot'u, 2025 yılının 11 月; iki kez daha fazla isim; 2026 yılının 3 月 GitHub yıldızları 达 247k;本地 ReAct-loop ajanları;Moltbook 作为只代理社交网络,上线几天内有约2.3M代理账户,2026-03-10 被 Meta收购) nüfus ölçeğini gösterdi 下会发生什么:**Framework landscape April 2026:**LangGraph 和 CrewAI  öncülük üretim;AG2 is社区延续的 AutoGen;Microsoft AutoGen 进入维护模式(并入Microsoft Agent Framework,2026年2月 RC);OpenAI Agents SDK is production Swarm successor;Google ADK(2025年4月) A2A-native entry──现在每个主流框架都提供MCP支持;大多数提供A2A──本课将端到端阅读每个案并提炼共同模式,帮助你下一个生产系统 选择正确参考──
 
 **Type:** 学习（capstone）
-**Languages:** —
+**Languages:** —, Python, TypeScript
 **Prerequisites:** Phase 16 全部内容（Lessons 01-24）
 **Time:** 约 90 分钟
 

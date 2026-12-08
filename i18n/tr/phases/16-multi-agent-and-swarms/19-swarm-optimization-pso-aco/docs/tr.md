@@ -3,7 +3,7 @@
 > 生物启发式优化 正在LLM 领域回归──**LMPSO**(arXiv:2504.09247) kullanan PSO, bunların her bir parçacık hız bir istek, LLM 生成下一个候选;**Model Swarms**(arXiv:2410.11163) Her LLM uzmanını bir PSO parçacığı üzerinde bir model ağırlığı manifold olarak görerek, 9 veri kümesi üzerinde 12 temel çizgi ile karşılaştırarak rapor eder.**13.3% average gain**, ve her turda sadece 200 örnek gerekir.**SwarmPrompt**(ICAART 2025) PSO + Grey Wolf 混合 olarak hızlı optimizasyon için kullanılacak.**AMRO-S**(arXiv:2603.12933) çoklu ajan LLM yönlendirme için ACO tarafından başlatılan feromon uzmanlarıdır.**4.7x speedup**、 açıklanabilir yönlendirme kanıtları, ayrıca sonuçlar ve öğrenme 解'nin kalite kapalı asinkron güncelleştirilmesi.
 
 **类型：**Öğren + İnşa et
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**16 · 09 aşaması (Parallel Swarm Networks), 16 · 14 aşaması (Konsens ve BFT)
 **时间：**~ 75 dakika
 

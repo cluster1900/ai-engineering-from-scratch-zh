@@ -3,7 +3,7 @@
 > LangGraph 明确支持面向去中心化、动态环境的"Swarm Architecture"――Matrix (arXiv:2511.21686) 将控制流和数据流 都表示为通过分布式排列传递的串流消息,以消除乐队员 瓶──权衡很明确:用确定性和可追溯性改变可扩展性──Swarm 适合包含许多独立子任务;不适合需要单连贯计划的任务──
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `threading`, `queue`)
+**Languages:** Python (stdlib, `threading`, `queue`), TypeScript
 **前置要求：**16 · 05 aşaması (Negeri Şekil), 16 · 04 aşaması (İlk model)
 **Time:** ~75 minutes
 

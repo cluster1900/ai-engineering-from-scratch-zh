@@ -3,7 +3,7 @@
 > 2026 yılı için bir referans taksonomisi**MAST**(Cemri et al., NeurIPS 2025, arXiv:2503.13657), 7 个 state-of-the-art açık kaynak MAS'ın 1642 条执行 trace,显示出**41–86.7% 的失败率**❖ üç kök sınıf:**Specification Problems**Karşılıklı olarak, bu durumun bir diğer nedeni de, görevlerin belirlenmesi ve belirlenmesi.**Coordination Failures**(36.94%) 通信中断、状態 desync;**Verification Gaps**(%21.30) 缺少验证 缺少质量检查──**Groupthink**Family(arXiv:2508.05687) tamamladı:monokultura çöküşü(shame base model → 相关失败) ‧conformity bias(agents 相互强化彼此的错误) ‧deficient theory of mind、mixed-motive dynamics、cascading reliability failures──级联示例:retry storms, among which one payment failure 触发 order retries,进而触发库存 retries,最终压库存 service,几秒内 10x load   电路打断器) ◦Hotüm zehirlenmesi: bir ajanın halüsinasyonu 进入共享记忆,下游 agents 将准其当事率下降;确渐渐,使根原因 诊断变得痛苦────**STRATUS**(NeurIPS 2025) rapor, özel tespit / teşhis / doğrulama ajanları yoluyla, hafifleme-başarı 提升 1.5x──本课把失败模式 视为一等工程目标──
 
 **Type:** 学习
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求:**16 · 13 aşaması (Bağlanan hafıza), 16 · 14 aşaması (Konsens ve BFT), 16 · 15 aşaması (Votlama ve Tartışma Topolojisi)
 **Time:** ~75 分钟
 

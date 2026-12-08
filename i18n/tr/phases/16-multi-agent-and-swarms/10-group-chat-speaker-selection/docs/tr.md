@@ -3,7 +3,7 @@
 > AutoGen GroupChat ve AG2 GroupChat arasında bir konuşma paylaşmak; bir seçmen  fonksiyonu (LLM、round-robin veya özel) seçmek; bir sonraki konuşmacı seçmek. Bu gelişen çoklu ajan konuşmalarının bir prototipi: ajanlar kendilerini statik grafikte rollerini bilmiyorlar, sadece paylaşım havuzuna tepki veriyorlar. AutoGen v0.2'nin GroupChat 语义 olarak AG2 çatalında kalmıştır; AutoGen v0.4 olay yönlendirilmiş aktör modeline yeniden yazılacak. Microsoft 2026'ın 2 ayında AutoGen 'yi sürdürme modeline koyacak, Semantic Kernel 'le birleşecek Microsoft Agent Framework'e 2026 yılının 2 ayına kadar.
 
 **类型：**Öğrenim + yapı
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置条件：**16 · 04 aşaması (İlk model)
 **时间：**~ 60 dakika
 

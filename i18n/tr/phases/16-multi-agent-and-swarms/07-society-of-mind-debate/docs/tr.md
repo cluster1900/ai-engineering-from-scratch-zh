@@ -3,7 +3,7 @@
 > Minsky, 1986'da, yani zeka uzmanlardan oluşan bir toplumsaldır, her on yılda bir kez yeniden keşfedilecek. 2023 yılında, Du et al. bunu bir algoritma haline getirecek: çok sayıda LLM örneği  cevaplar sunmak, birbirlerinin cevaplarını okumak, eleştirileri, ve güncelleştirmeleri. N 轮 boyunca, altı mantık ve gerçeklik  görevinde sıfır atışlı CoT ve düşünce üzerinde bir fikir birliğine ulaştılar.**multiple agents**和 **multiple rounds** Özgür katkı  Toplum  Tek ajan monologu  Çoklu değişim  Tek atış oylaması 
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > Google, 2025 yılının Nisan ayında A2A'yı yayınladı; 2026 yılının Nisan ayında, resmi kuralları 1.0.1'e kadar gelişmiş ve AWS, Microsoft, Salesforce ve diğer 150+ kuruluşların desteğini elde etmiştir. A2A, MCP'nin yan yönlü bir tamamlama protokolüdür: MCP 聚焦纵向 (Agent  Tools), A2A ise yan yönlü bir noktaya odaklanmıştır. A2A ise A2A'nın kullanımını geniş bir şekilde tanımlamıştır.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `http.server`, `json`)
+**Languages:** Python (stdlib, `http.server`, `json`), TypeScript
 **Prerequisites:** Phase 16 · 04（原语模型）
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > Bir lider ajanı 负责规划和委派;专门化工人在并行文脈中执行并回报结果──这是人类研究系统的背后模式──Claude Opus 4 作为领导,Sonnet 4 作为子基),内部研究评估上相比单机 Opus 4 升高 +90.2%──Anthropic的工程文章报告称,BrowseComp 上 80% 方差仅由Token usage 解释 多代理 之所以胜,大大是因为每个子基获得全新的文脈窗户──本课从原始人 构建监督模式,并覆盖生产来自部署的2026工程课程──
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `threading`)
+**Languages:** Python (stdlib, `threading`), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~75 minutes
 

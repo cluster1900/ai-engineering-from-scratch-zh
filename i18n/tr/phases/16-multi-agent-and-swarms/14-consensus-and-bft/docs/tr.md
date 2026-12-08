@@ -3,7 +3,7 @@
 > Klasik dağıtılmış sistemler BFT                                                                                                                                                                                                                                                           **CP-WBFT**(arXiv:2511.10400)                                                                                                                                                                                                                                                           **DecentLLMs**(arXiv:2507.14928) 采用无领导方式,并行工人提案与几何-中介聚合;**WBFT**(arXiv:2505.05103) ağırlıklı oylama ile Hiyerarşik Yapı Clustering 结结,把节点分分为核心和边缘── 来自 AI Ajanları Anlaşabilir mi? (arXiv:2603.01213) 诚实实实证结果是:即使是标量协议,今天也很脆弱,一个欺骗的代理就能破坏混合-of-Agent──BFT不必要但不充分──本课构建一个最小的BFT协议,注入三种代理特定攻击(拜占庭谎,精神病的合致,相关错误的单独种),并衡每种共识 如何应对──
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**16 · 07 aşaması (Akıl ve Tartışma Topluluğu), 16 · 13 aşaması (Ortaq hafıza)
 **Time:** 约 75 分钟
 

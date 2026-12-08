@@ -3,7 +3,7 @@
 > 长周期 özerk ajanlar (METR'in 1 小时到 8 小时工作曲线)**5-layer stack**Evet:**DePIN**(fiziksel hesaplama) →**Identity**(W3C DID + 声誉资本)→ **Cognition**(RAG + MCP)→**Settlement**(Hesaba çekimi) **Governance**(Agentik DAO) ―― üretim sınıfı ajan teşvikleri 网络包括 **Bittensor**(TAO alt ağları  ödüllendirme görev-sözlü modeller)**Fetch.ai / ASI Alliance**(ASI-1 Mini LLM + FET token)**Gonka**(Transformer tabanlı PoW, yeniden üretim değerli AI  görevlerine dağıtılacak)**Shapley-value credit attribution**Google Research'ın büyük dil modelleri için bir mekanizma tasarımı  monoton bir toplama içinde ikinci fiyat ödemeyi kullanarak önerilen **token auctions**△本课会构建一个最小代理市场,将Shapley-value credit attribution 应用于多代理管道,并运行第二价代币拍卖,让游戏理论 机制具体落地──
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**16 · 16(Tarih ve Tartışma),16 · 09
 **Time:** ~75 分钟
 
