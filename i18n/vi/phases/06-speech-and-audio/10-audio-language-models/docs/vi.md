@@ -3,7 +3,7 @@
 > Các mô hình tiếng nói năm 2026 có thể được xem xét đối với语音 + 环境声音 + 音乐. Qwen2.5-Omni-7B trên MMAU-Pro đạt GPT-4o Audio 水平.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 04 (ASR), Phase 12 · 03 (Vision-Language Models), Phase 7 · 10 (Audio Transformers)
 **Time:** ~45 分钟
 

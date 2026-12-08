@@ -3,7 +3,7 @@
 > Các dạng sóng là tín hiệu nguyên liệu. Các quang phổ là biểu hiện hình thức. Các tính năng của MEL là phù hợp với hình thức ML. Mỗi hệ thống ống ASR và TTS hiện đại đều đi qua tầng này, và giai đoạn đầu tiên là hiểu mẫu và Fourier.
 
 **类型：**Học tập
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Giai đoạn 1 · 06 (Vêctor & Matrices), Giai đoạn 1 · 14 (概率分布)
 **时间：**~ 45 phút
 

@@ -3,7 +3,7 @@
 > Whisper là một bộ mã hóa-chế vị biến đổi cửa sổ 30 giây, được đào tạo vào 680k 小时 của nhiều ngôn ngữ yếu giám sát âm thanh-đọc đôi. Một kiến trúc, nhiều loại nhiệm vụ,跨 99 种语言都 robust.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 04 (ASR), Phase 5 · 10 (Attention), Phase 7 · 05 (Full Transformer)
 **Time:** ~75 分钟
 

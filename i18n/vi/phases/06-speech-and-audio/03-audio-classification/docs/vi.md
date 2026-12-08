@@ -3,7 +3,7 @@
 > Từ  chó gọi với 警笛  đến  đây là loại ngôn ngữ , tất cả thuộc về âm thanh  Classification──trước tính là mels── cấu trúc mỗi thập kỷ đều thay đổi── đánh giá vẫn là AUC、F1 和按类回忆──
 
 **类型：**构建
-**语言：**Python
+**语言：**Python, TypeScript
 **先修要求：**Giai đoạn 6 · 02 (Spectograms & Mel), Giai đoạn 3 · 06 (CNN), Giai đoạn 5 · 08 (CNN & RNN for Text)
 **时间：**~ 75 phút
 

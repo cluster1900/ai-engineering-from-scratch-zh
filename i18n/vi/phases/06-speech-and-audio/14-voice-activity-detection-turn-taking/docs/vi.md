@@ -3,7 +3,7 @@
 > Thành công của mỗi đại lý giọng nói phụ thuộc vào hai phán quyết: người dùng hiện đang đang nói chuyện,以及他们是否说完了?VAD  trả lời câu hỏi thứ nhất- phát hiện lượt đi(VAD + âm thầm-bàn trùm + mô hình điểm cuối ngữ nghĩa) trả lời câu hỏi thứ hai。任一判断出错, trợ lý của bạn phải hoặc cắt đứt người dùng, hoặc phải hoặc luôn nói个不停。
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 11（Real-Time Audio），Phase 6 · 12（Voice Assistant）
 **Time:** ~45 分钟
 

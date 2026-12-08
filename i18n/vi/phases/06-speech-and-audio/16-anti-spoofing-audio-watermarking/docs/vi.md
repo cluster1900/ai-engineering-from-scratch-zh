@@ -3,7 +3,7 @@
 > Hệ thống tiếng nói cấp sản xuất năm 2026 cần hai thứ: một sẽ thực ngữ và giả ngữ phân loại kiểm tra loại tiếng nói (AASIST, RawNet2), và một có thể chịu áp suất và biên tập dấu nước (AudioSeal) ⋅ cả hai đều phải lên mạng, nếu không bạn không cần lên mạng tiếng cloning⋅
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Giai đoạn 6 · 06 (Tình nhận loa), Giai đoạn 6 · 08 (Tình clon giọng nói)
 **Time:** ~75 minutes
 

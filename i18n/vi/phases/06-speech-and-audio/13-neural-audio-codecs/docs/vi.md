@@ -3,7 +3,7 @@
 > 2026 năm của âm thanh sản xuất gần như toàn bộ là Token. EnCodec, SNAC, Mimi và DAC sẽ chuyển đổi hình dạng liên tục thành Transformer có thể dự đoán các chuỗi phân tán.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 02 (Spectrograms), Phase 10 · 11 (Quantization), Phase 5 · 19 (Subword Tokenization)
 **Time:** ~60 minutes
 

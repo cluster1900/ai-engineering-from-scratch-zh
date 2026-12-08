@@ -3,7 +3,7 @@
 > Phân phối giọng nói sẽ sử dụng giọng nói của người khác để đọc văn bản của bạn. Phân đổi giọng nói sẽ giữ lại nội dung mà bạn nói, đồng thời chuyển đổi giọng nói của bạn thành giọng nói của người khác.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 06 (Speaker Recognition), Phase 6 · 07 (TTS)
 **Time:** ~75 分钟
 

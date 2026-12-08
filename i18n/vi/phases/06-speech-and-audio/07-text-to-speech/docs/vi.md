@@ -3,7 +3,7 @@
 > ASR sẽ chuyển ngữ âm ngược sang văn bản; TTS sẽ chuyển văn bản ngược sang văn bản.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求:**Giai đoạn 6 · 02 (Spectogram & Mel), Giai đoạn 5 · 09 (Seq2Seq), Giai đoạn 7 · 05 (Tổng biến thể)
 **Time:** ~75 minutes
 

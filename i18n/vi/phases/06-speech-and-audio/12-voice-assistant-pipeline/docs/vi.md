@@ -3,7 +3,7 @@
 > Hãy kết hợp tất cả các nội dung của bài học 01-11 với nhau. Hãy xây dựng một trợ lý tiếng nói sẽ nghe, suy nghĩ, phản ứng. Năm 2026, đây đã là một vấn đề kỹ thuật trưởng thành, chứ không phải là vấn đề nghiên cứu, nhưng các chi tiết tích hợp quyết định liệu nó có thể thực sự lên đường hay không.
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求:**Giai đoạn 6 · 04, 05, 06, 07, 11; Giai đoạn 11 · 09 (Tạm dịch gọi); Giai đoạn 14 · 01 (Tạm dịch vòng lặp)
 **Time:** ~120 分钟
 

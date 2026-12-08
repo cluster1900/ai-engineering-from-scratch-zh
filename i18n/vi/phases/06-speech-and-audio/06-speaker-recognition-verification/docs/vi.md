@@ -3,7 +3,7 @@
 > ASR hỏi là họ nói gì?  Nhận thức người nói  hỏi là  là ai nói?  hình thức toán học trông giống như, tức là Nhập thêm Cosine, nhưng mỗi quyết định sản xuất đều phụ thuộc vào một số EER đơn lẻ.
 
 **类型：**Xây dựng
-**语言：**Python
+**语言：**Python, TypeScript
 **先修要求：**Giai đoạn 6 · 02 (Spectograms & Mel), Giai đoạn 5 · 22 (Các mô hình nhúng)
 **时间：**~ 45 phút
 

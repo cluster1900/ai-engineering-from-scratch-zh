@@ -3,7 +3,7 @@
 > 梅尔频谱图 (Mel spectrogram) là hình ảnh của âm thanh:横轴为时间、纵轴为频率,并且频率分盒根据梅尔刻度,分分数,以贴合人耳对高音的感知.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 01 (Audio Fundamentals)
 **Time:** ~45 分钟
 
