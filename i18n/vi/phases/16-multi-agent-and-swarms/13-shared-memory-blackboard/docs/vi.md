@@ -3,7 +3,7 @@
 > Trong hệ thống đa đại lý năm 2026 có hai phương pháp:**message pool**(Tất cả mọi người có thể xem thông tin của tất cả mọi người, chẳng hạn như AutoGen GroupChat hoặc MetaGPT) và**带 subscription 的 blackboard**(Agent 订阅相关事件, chẳng hạn như Context-Aware MCP hoặc Matrix framework) ⋅ cả hai đều là phần duy nhất có trạng thái trong hệ thống Multi-Agent **memory poisoning**Một đại lý 幻觉出一个事实,另一个 đại lý 把它当作已验证内容,准确性逐渐衰退,而且这种衰退比立即崩更难调试――本课将使用stdlib 构建这两种结构,注入一次毒袭,并展示三种在生产中真正有效缓解措施――
 
 **类型：**Học + xây dựng
-**语言：**Python,`threading`(văn)
+**语言：**Python,`threading`), TypeScript
 **先修：**Giai đoạn 16 · 04(Mô hình sơ khai),Giai đoạn 16 · 09(Tác mạng lưới lồng lồng song song)
 **时间：**约75分钟
 

@@ -3,7 +3,7 @@
 > Park et al. 2023 (UIST '23, arXiv:2304.03442) 用三部分架构填充了 **Smallville**, một hộp chứa 25 đại lý:**memory stream**(自然语言日志)**reflection**(đại diện dựa trên dòng chảy sinh sản của các tầng cao hơn)**plan**(日级行为,然后是子计划) ―― kết quả là sự xuất hiện của bữa tiệc Ngày Valentine: một đại lý bị trồng  muốn tổ chức bữa tiệc Ngày Valentine, không có kịch bản nào khác, đã tạo ra lời mời truyền bá trong nhóm, phối hợp ngày, và cuối cùng tổ chức bữa tiệc từ 24 người bắt đầu với sự không biết về đại lý này.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Giai đoạn 16 · 04 (Mô hình sơ khai), Giai đoạn 16 · 13 (Tưởng thức chia sẻ)
 **Time:** ~75 minutes
 

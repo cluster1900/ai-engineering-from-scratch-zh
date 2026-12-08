@@ -3,7 +3,7 @@
 > Sự phân hủy đa đại lý phổ biến nhất năm 2026: một đại lý chịu trách nhiệm lập kế hoạch, một thực hiện, một phê bình hoặc xác nhận.`Code = SOP(Team)` ChatDev (arXiv:2307.07924) 通过"chat chain" 串联设计师、程序员、评论员、测试员,并使用"communicative dehallucination"(agents 明确请求缺失细节)  Verifier 是承重角色:Cemri et al. (MAST, arXiv:2503.13657) 表明, mỗi đa-agent 失败 có thể bắt nguồn từ sự mất mát hoặc bị hỏng của xác minh  PwC 报告称, trong CrewAI sử dụng vòng xác thực cấu trúc 后,准确率提升10% 7×( → 70%) 
 
 **类型：**Học + xây dựng
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**Giai đoạn 16 · 04 (Tình mẫu sơ khai), Giai đoạn 16 · 05 (Nhà giám sát)
 **时间：**~ 60 phút
 

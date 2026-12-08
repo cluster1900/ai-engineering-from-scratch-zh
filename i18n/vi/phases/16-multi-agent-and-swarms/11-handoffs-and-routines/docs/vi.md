@@ -3,7 +3,7 @@
 > OpenAI của Swarm(2024 年 10 月) sẽ đa đại lý 编排提炼为两个原语:**routines**(Kể như hướng dẫn của hệ thống nhanh chóng + công cụ) và **handoffs**(trở lại một công cụ khác của Đại lý)。 không có trạng thái机, không có nhánh DSLLLM 通过调用正确的 handoff tool 来路由。OpenAI Agents SDK(2025 年 3 月) là người kế thừa cấp sản xuất của nó。 Swarm 本身仍然是最清晰的概念参考它的全部源码只有几百行。 mô hình này 传播很快,因为 API 表面大致就是agent = prompt + tools; handoff = hàm trả lại đại lý──限制:无状态,因此记忆是调用方的问题。
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~60 minutes
 

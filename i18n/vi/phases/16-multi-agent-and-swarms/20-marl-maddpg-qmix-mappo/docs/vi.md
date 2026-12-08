@@ -3,7 +3,7 @@
 > đa đại lý 协调  tăng cường học tập  truyền tải, trong năm 2026 vẫn ảnh hưởng đến LLM-agent 系统**MADDPG**(Lowe et al., NeurIPS 2017, arXiv:1706.02275)  giới thiệu Căn bộ tập trung, Thực hiện phi tập trung (CTDE): trong thời gian đào tạo, mỗi nhà phê bình đều có thể nhìn thấy tình trạng và động tác của tất cả các đại lý;测试时只运行本地 actor──适用于合作、竞争和混合场景──**QMIX**(Rashid et al., ICML 2018, arXiv:1803.11485) là带有单调混合网络的值分解; mỗi đại lý của Q 会组合成关联 Q, do đó `argmax`Có thể được phân phối trực tiếp cho các đại lý  chiếm vị trí chủ đạo trong StarCraft Multi-Agent Challenge (SMAC).**MAPPO**(Yu et al., NeurIPS 2022, arXiv:2103.01955) là một PPO có chức năng giá trị tập trung; trong thế giới hạt-SMAC、Google Research Football、Hanabi 上, chỉ cần极少调参就lực kỳ hiệu quả──这些方法支了必须分散的行动的代理团队政策──训练──MAPPO là**2026 年 cooperative-MARL 的默认 baseline** 本课会从一个小小的网球玩具 构建每种方法, 在接触LLM-agent培训之前,先把这些想法练成肌肉记忆──
 
 **类型：**Học tập
-**语言：**Python (stdlib,小型无 NumPy 实现)
+**语言：**Python (stdlib,小型无 NumPy 实现), TypeScript
 **先修：**Giai đoạn 09 (Việc học tập tăng cường), Giai đoạn 16 · 09 (Mạng lưới sôi động song song song)
 **时间：**~ 90 phút
 

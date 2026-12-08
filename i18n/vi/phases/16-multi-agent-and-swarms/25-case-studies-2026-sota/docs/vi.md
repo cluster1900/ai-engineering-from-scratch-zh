@@ -3,7 +3,7 @@
 > Ba trường hợp tham khảo cấp sản xuất đáng học từ đầu đến cuối, mỗi trường hợp cho thấy những khía cạnh khác nhau của kỹ thuật đa đại lý.**Anthropic's Research system**(Orchestrator-worker ∙ 15x token ∙相比单代理 Opus 4 +90.2% ∙ Rainbow deployments) là trường hợp giám sát điển hình ∙**MetaGPT / ChatDev**(Façãng hướng kỹ thuật phần mềm chuyên môn hóa vai trò mã hóa SOP; ChatDev của  giao tiếp dehallucination; MacNet  thông qua DAGs  mở rộng đến > 1000 đại lý,arXiv:2406.07155) là một trường hợp phân hủy vai trò điển hình.**OpenClaw / Moltbook**(Ban đầu là Clawdbot của Peter Steinberger, tháng 11 năm 2025; hai lần đổi tên; đến tháng 3 năm 2026 GitHub sao lên đến 247k; địa phương ReAct-loop đại lý;Moltbook  như một mạng xã hội chỉ cho đại lý, trên đường ngày có khoảng 2.3M tài khoản đại lý,2026-03-10 bị Meta mua lại) cho thấy quy mô dân số 下会发生什么: hoạt động kinh tế mới nổi 风险 风险 风险 州级 quy định(中国于 2026 年 3 月限制政府计算机使用OpenClaw)**Framework landscape April 2026:**LangGraph và CrewAI  dẫn đầu sản xuất;AG2 là cộng đồng tiếp tục AutoGen;Microsoft AutoGen  bước vào chế độ bảo trì(并 vào Microsoft Agent Framework,2026 年 2 月 RC);OpenAI Agents SDK là sản xuất Swarm kế nhiệm;Google ADK(2025 年 4 月) là A2A-native tham gia.
 
 **Type:** 学习（capstone）
-**Languages:** —
+**Languages:** —, Python, TypeScript
 **Prerequisites:** Phase 16 全部内容（Lessons 01-24）
 **Time:** 约 90 分钟
 

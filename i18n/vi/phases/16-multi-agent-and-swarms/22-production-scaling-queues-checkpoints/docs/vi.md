@@ -3,7 +3,7 @@
 > Các hệ thống đa đại lý sẽ mở rộng đến hàng ngàn và phát triển hoạt động, cần thiết**durable execution**◊ Thời gian chạy của LongGraph 会在每个超级步骤 后写入一个由 `thread_id`标识的检查点(默认使用 Postgres); người lao động 崩会释租, người lao động khác 会接手恢复──**MegaAgent**(arXiv:2408.09955) 运行一个按代理 划分的生产者消费者队列,包含三种状态 (Idle / Processing / Response) 和两层协调 (组内聊天 +组间管理聊天)**Fiber/async**优于线程-per-jobs:threads 99% of the time都在空等待代币, trong khi các sợi 会在 I/O 上协作式让出.**FastAPI + Postgres + nothing else**, đơn giản cấu trúc hơn dự kiến đi xa hơn. Bài học này sẽ xây dựng một nhật ký kiểm soát lâu dài, một xếp hàng làm việc mỗi đại lý chuyển đổi trạng thái, một bản demo đồng bộ với sợi, và đặt thực tế.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `asyncio`, `sqlite3`)
+**Languages:** Python (stdlib, `asyncio`, `sqlite3`), TypeScript
 **前置要求：**Giai đoạn 16 · 09 (Mạng lưới sôi đồng thời), Giai đoạn 16 · 13 (Tưởng thức chia sẻ)
 **Time:** ~75 minutes
 

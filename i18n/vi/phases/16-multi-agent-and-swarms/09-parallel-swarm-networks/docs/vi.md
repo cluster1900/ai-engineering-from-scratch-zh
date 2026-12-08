@@ -3,7 +3,7 @@
 > Đối với người giám sát: không có quyết định trung ương. Các đại lý 读取共享事件bus,异步领取工作,并写回结果. LongGraph 明确支持面向去中心化、动态环境的"Swarm Architecture"――Matrix (arXiv:2511.21686) sẽ kiểm soát dòng chảy và dòng chảy dữ liệu đều được biểu hiện để thông qua các hàng rào phân phối các tin nhắn liên tục, để loại bỏ các dòng chảy của tổ chức.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `threading`, `queue`)
+**Languages:** Python (stdlib, `threading`, `queue`), TypeScript
 **前置要求：**Giai đoạn 16 · 05 (Tình mẫu giám sát viên), Giai đoạn 16 · 04 (Tình mẫu sơ bộ)
 **Time:** ~75 minutes
 

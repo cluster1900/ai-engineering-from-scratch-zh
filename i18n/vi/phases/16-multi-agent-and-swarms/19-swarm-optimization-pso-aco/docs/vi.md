@@ -3,7 +3,7 @@
 > 生物启发式优化 正在LLM 领域回归──**LMPSO**(arXiv:2504.09247) sử dụng PSO, tốc độ của mỗi hạt là một prompt, LLM 生成下一个候选人; nó trong cấu trúc trình bày**Model Swarms**(arXiv:2410.11163) Đặt mỗi chuyên gia LLM 视为模型权重多元 上一个PSO粒子,并报告在9数据集上相比12基线有**13.3% average gain**, và mỗi vòng chỉ cần 200 trường hợp.**SwarmPrompt**(ICAART 2025) sẽ PSO + Grey Wolf 混合 được sử dụng để tối ưu hóa nhanh chóng.**AMRO-S**(arXiv:2603.12933) là các chuyên gia pheromone được ACO khởi động, được sử dụng cho nhiều đại lý LLM định tuyến**4.7x speedup**、có thể giải thích bằng chứng định tuyến, cũng như sẽ đưa ra suy luận và cập nhật không đồng bộ chất lượng của việc học giải.
 
 **类型：**Học + xây dựng
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**Giai đoạn 16 · 09 (Tương đồng mạng lưới thu thập hàng), Giai đoạn 16 · 14 (Tổng thống nhất và BFT)
 **时间：**~ 75 phút
 

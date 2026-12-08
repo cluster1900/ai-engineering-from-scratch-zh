@@ -3,7 +3,7 @@
 > Google đã phát hành A2A vào tháng 4 năm 2025; đến tháng 4 năm 2026, quy định chính thức đã được phát triển đến 1.0.1, và nhận được sự hỗ trợ của 150+ cơ quan bao gồm AWS, Microsoft, Salesforce và các khác. A2A là giao thức tiếp nối chiều dài của MCP:MCP tập trung về phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía bên phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía phía bên của phía phía bên.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `http.server`, `json`)
+**Languages:** Python (stdlib, `http.server`, `json`), TypeScript
 **Prerequisites:** Phase 16 · 04（原语模型）
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > Thuế phân tích tham khảo năm 2026 là:**MAST**(Cemri et al., NeurIPS 2025, arXiv:2503.13657), nó xuất phát từ 7 个 state-of-the-art open-source MAS 的 1642 条执行 trace,显示出 **41–86.7% 的失败率**❖ ba loại:**Specification Problems**(41.77%) 角色歧义、任务定义不清;**Coordination Failures**(36,94%) 通信中断、 trạng thái không đồng bộ;**Verification Gaps**(21.30%) 缺少验证,缺少质量检查,**Groupthink**家族(arXiv:2508.05687) bổ sung:sự sụp đổ của nền tảng đơn vị: giống nhau mô hình cơ bản → 相关失败)  thiên vị phù hợp: đại lý 相互强化彼此的错误)  lý thuyết suy nghĩ kém, động cơ hỗn hợp, sự thất bại về độ tin cậy: lớp kết hợp ví dụ: cơn bão rút tiền, trong đó một lần thất bại thanh toán 触发 đặt hàng lặp lại,进而触发库存 lặp lại, cuối cùng áp suất: dịch vụ hàng tồn kho trong vài giây  cần cắt mạch)  Bị độc trí nhớ: ảo giác của một đại lý  xâm nhập vào bộ nhớ chia sẻ, đại lý sẽ chuẩn bị tình huống xảy ra; thực tế dần dần giảm, làm cho căn nguyên 诊断 trở nên đau đớn.**STRATUS**(NeurIPS 2025) báo cáo cho biết, thông qua các đại lý phát hiện / chẩn đoán / xác nhận chuyên dụng, giảm thành công 提升 1.5x。本课把失败模式 视为一等工程目标。
 
 **Type:** 学习
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求:**Giai đoạn 16 · 13 (Tưởng thức chia sẻ), Giai đoạn 16 · 14 (Thiến thuận và BFT), Giai đoạn 16 · 15 (Tópologi bỏ phiếu và tranh luận)
 **Time:** ~75 分钟
 

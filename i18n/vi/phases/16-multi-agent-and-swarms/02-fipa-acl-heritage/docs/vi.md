@@ -3,7 +3,7 @@
 > Trước MCP, trước A2A, có FIPA-ACL. Năm 2000, Quỹ cho các đại lý vật lý thông minh (FIPA, năm 2005 trở thành Ủy ban tiêu chuẩn của IEEE Computer Society) phê duyệt một ngôn ngữ truyền thông đại lý, trong đó có hai mươi ngôn ngữ thực thi, hai ngôn ngữ nội dung, cùng một nhóm giao thức tương tác: hợp đồng mạng lưới, đăng ký/ thông báo khi nào. Vì vậy, từ giới công nghiệp, nó là bởi vì ontology đã mở ra bán hàng trên web quá nặng, nhưng các hệ thống đa đại lý được thúc đẩy bởi LLM đang phát triển, nó đã tái thực hiện cùng một ý tưởng, chỉ không có ngữ nghĩa chính thức: JSON hợp đồng thực thi, ngôn ngữ tự nhiên thay thế ontologies.
 
 **Type:** 学习
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 01（Why Multi-Agent）
 **Time:** ~60 分钟
 

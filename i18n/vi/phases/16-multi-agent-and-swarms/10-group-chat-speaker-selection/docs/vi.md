@@ -3,7 +3,7 @@
 > AutoGen GroupChat và AG2 GroupChat trong N 个代理 之间共享一个对话; một bộ chọn 函数LLM、round-robin hoặc custom) chọn người phát biểu tiếp theo. Đây là mô hình của cuộc trò chuyện đa đại lý nổi lên: đại lý không biết mình trong biểu đồ tĩnh, chúng chỉ phản ứng với bể chia sẻ. GroupChat của AutoGen v0.2 được giữ lại trong AG2 fork; AutoGen v0.4 sẽ được viết lại cho mô hình diễn viên dựa trên sự kiện.
 
 **类型：**Học tập + xây dựng
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置条件：**Giai đoạn 16 · 04 (Tình mẫu sơ khai)
 **时间：**~ 60 phút
 

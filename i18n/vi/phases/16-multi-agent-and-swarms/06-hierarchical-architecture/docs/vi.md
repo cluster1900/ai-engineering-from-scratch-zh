@@ -3,7 +3,7 @@
 > Đường bậc là quản lý của một bộ quản lý. Các đại lý quản lý nằm ở phía trên các nhân viên quản lý.`Process.hierarchical`是教科书版本: một `manager_llm`动态委派任务并验证输出──LangGraph 中的等价形式是 `create_supervisor(create_supervisor(...))` Khi nhiệm vụ tự nó là biểu đồ cơ cấu thực tế, đây là mô hình tự nhiên.
 
 **类型：**Học tập + xây dựng
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **前置要求：**Giai đoạn 16 · 05 (Tình mẫu giám sát viên)
 **时间：**~ 60 phút
 

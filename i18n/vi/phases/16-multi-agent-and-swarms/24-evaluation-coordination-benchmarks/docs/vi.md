@@ -3,7 +3,7 @@
 > Năm điểm chuẩn trong năm 2025-2026 bao gồm nhiều đại lý  đánh giá không gian.**MultiAgentBench / MARBLE**(ACL 2025, arXiv:2503.01935) sử dụng các KPI milestone  đánh giá sao/ chuỗi/ cây/ biểu đồ 拓;**graph 最适合 research**,khu hoạch định nhận thức tăng khoảng 3% thành công thành công trong thành tích milestone.**COMMA** đánh giá phối hợp thông tin không đối xứng đa phương thức; bao gồm GPT-4o trong các mô hình tiên tiến nhất rất khó vượt qua đường cơ sở ngẫu nhiên.**MedAgentBoard**(arXiv:2505.12371) bao gồm bốn loại nhiệm vụ y tế, và thường thấy nhiều đại lý không tốt hơn một LLM.**AgentArch**(arXiv:2509.10769) chuẩn 结合工具使用 + 记忆 + orchestration 的企业代理架构──**SWE-bench Pro**([arXiv:2509.16941](https://arxiv.org/abs/2509.16941)(với 41 repos trong số 1865 vấn đề, bao gồm các ứng dụng kinh doanh, dịch vụ B2B và các công cụ phát triển; mô hình biên giới trên Pro lên khoảng 23%, trong khi trên Verified lên hơn 70%  Đây là kiểm tra thực tế đối với ô nhiễm.**64.3%**,并显式使用代理团队协调( chưa xuất bản nguồn chính Anthropic  先视为初步结果);Verdent(agent scaffold) 在 Verified 上达到 **76.1% pass@1**([Verdent technical report](https://www.verdent.ai/blog/swe-bench-verified-technical-report)(■)**AAAI 2026 Bridge Program WMAC**(https://multiagents.org/2026/）是2026 年社区焦点──本课基于MARBLE的指标,运行拓学-vs-指标扫描,并固定仅通过SWE-bench 验证 不是通用化证证 这条规则──
 
 **类型：**Học hỏi
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), TypeScript
 **先修：**Giai đoạn 16 · 15 (Tópologi bỏ phiếu và tranh luận), Giai đoạn 16 · 23 (Phương thức thất bại)
 **时间：**约75分钟
 

@@ -3,7 +3,7 @@
 > Các hệ thống phân phối cổ điển BFT 遇上随机 LLM. Năm 2025-2026 xuất hiện ba hướng nghiên cứu:**CP-WBFT**(arXiv:2511.10400) thông qua cuộc thăm dò tin tưởng cho quyền bỏ phiếu mỗi lần;**DecentLLMs**(arXiv:2507.14928) 采用无领导方式,并行工人提案与几何中介聚合;**WBFT**(arXiv:2505.05103) sẽ được cân nhắc bỏ phiếu với Clustering Structure Hierarchical 结合,把节点分分为核心和边缘──来自 Can AI Agents Agree? (arXiv:2603.01213) 诚实实证实结果是: ngay cả khi thỏa thuận quy mô, ngày nay cũng rất yếu, một nhân viên lừa dối về khả năng phá hủy hỗn hợp các nhân viên──BFT cần nhưng không đầy đủ──本课构建一个最小 BFT giao thức,注入三种特异性代理攻击(Byzantine lie、psychophantic conformity、correlated-error monoculture),并衡量每种共识 如何应对──
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Giai đoạn 16 · 07 (Xã hội tâm trí và tranh luận), Giai đoạn 16 · 13 (Tưởng thức chung)
 **Time:** 约 75 分钟
 

@@ -3,7 +3,7 @@
 > 长周期 tự trị đại lý (METR) 1 小时到 8 小时工作曲线) cần năng lực đại lý kinh tế.**5-layer stack**是:**DePIN**(phí-si-c tính) →**Identity**(W3C DIDs + 声誉资本) →**Cognition**(RAG + MCP) →**Settlement**(trích trừ tài khoản) →**Governance**(DAI đại lý)  sản xuất cấp đại lý- khuyến khích 网络包括 **Bittensor**(Các mạng phụ của TAO  Giải thưởng mô hình cụ thể về nhiệm vụ)**Fetch.ai / ASI Alliance**(ASI-1 Mini LLM + FET token) và **Gonka**(Dựa trên PoW của biến thể, sẽ tính toán tái phân bổ vào AI 任务 có giá trị sản xuất)**Shapley-value credit attribution**Để được thưởng công bằng cho các đại lý đóng góp; Google Research  Thiết kế cơ chế cho các mô hình ngôn ngữ lớn   đề xuất trong sự tổng hợp đơn giản  采用 thanh toán giá thứ hai **token auctions**△本课会构建一个最小代理市场,将Shapley-值信用归因应用于多代理管道,并运行一个第二价代币拍卖,让游戏理论机制具体落地──
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Giai đoạn 16 · 16(Tân đàm và thương lượng),Giai đoạn 16 · 09(Tân mạng hàng loạt song song song)
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > Một đại lý hàng đầu 负责规划和委派; chuyên dụng các nhân viên trong các bối cảnh cùng hành trình thực hiện并回报结果──这是Anthropic Research system 背后的模式(Claude Opus 4 作为领导,Sonnet 4 作为子体), trong các đánh giá nghiên cứu nội bộ 较上单代理 Opus 4 升高 +90.2%──Anthropic的工程文章报告称,BrowseComp 上 80% 方差仅仅由Token 解释 多代理 之所以获胜, phần lớn là vì mỗi子体都获得一个全新的背景窗口──本课从原始人 构建监督模式,并覆盖生产来自部署的2026课程工程课程──
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `threading`)
+**Languages:** Python (stdlib, `threading`), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~75 minutes
 

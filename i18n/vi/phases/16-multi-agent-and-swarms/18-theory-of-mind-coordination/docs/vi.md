@@ -3,7 +3,7 @@
 > Li et al. (arXiv:2310.10701) 表明,合作型文本游戏中的 LLM đại lý 会表现出**涌现式高阶 Theory of Mind**(ToM)                                                                                                                                                                                                                                                             **只有**ToM-quan 条件 sẽ tạo ra sự phân bổ và hướng mục tiêu liên quan đến danh tính; LLM năng lực thấp chỉ biểu hiện sự xuất hiện giả mạo.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Giai đoạn 16 · 07 (Xã hội tâm trí và tranh luận), Giai đoạn 16 · 17 (Các tác nhân tạo)
 **Time:** ~75 minutes
 

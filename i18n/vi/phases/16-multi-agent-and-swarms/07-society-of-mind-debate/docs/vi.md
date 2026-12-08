@@ -3,7 +3,7 @@
 > Minsky trong giả định năm 1986, đó là trí thông minh là một xã hội được tạo thành bởi các chuyên gia, mỗi thập kỷ sẽ được phát hiện lại một lần. Năm 2023, Du et al. sẽ biến nó thành một thuật toán cụ thể: nhiều trường hợp LLM  đưa ra câu trả lời, đọc câu trả lời lẫn nhau, phê bình, và cập nhật.**multiple agents**和 **multiple rounds**Thành phố độc lập đóng góp hiệu quả. xã hội thắng hơn một đại lý đơn độc. trao đổi đa vòng thắng hơn một lần bỏ phiếu.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~60 minutes
 

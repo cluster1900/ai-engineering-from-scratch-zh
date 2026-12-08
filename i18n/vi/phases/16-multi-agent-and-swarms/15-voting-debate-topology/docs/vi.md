@@ -3,7 +3,7 @@
 > Kết hợp hợp hợp lý nhất: lấy N 个 đại lý độc lập, sau đó đa số bỏ phiếu.**heterogeneous**Các đại lý  mở rộng nó, để thoát khỏi monokultur, các mô hình khác nhau, các cúm sao khác nhau, nhiệt độ khác nhau, bối cảnh khác nhau.**graph 最适合 research**, và hơn khoảng 4 đại lý đã xuất hiện  thuế phối hợp──AgentVerse (ICLR 2024) ghi lại hai kiểu hình mẫu mới nổi, hành vi tình nguyện và hành vi tuân thủ, trong khi sự tuân thủ 既 là một đặc điểm ((đ tìm được sự đồng thuận), cũng là một风险 (风险)  nhóm suy nghĩ, Bài học 24)──本课会绘制 topology space,构建每种变体,并测量协调税──
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**Giai đoạn 16 · 07 (Xã hội tâm trí và tranh luận), Giai đoạn 16 · 14 (Tổng thống nhất và BFT)
 **Time:** ~75 minutes
 
