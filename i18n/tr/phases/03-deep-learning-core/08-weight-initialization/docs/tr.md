@@ -3,7 +3,7 @@
 > İlk başlama hatası, eğitim aslında başlamıyor. İlk başlama, 50 kat aynı şekilde 3 kat gibi düz bir eğitim yapabiliyor.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.04 (Activation Functions), Lesson 03.07 (Regularization)
 **Time:** ~90 minutes
 

@@ -3,7 +3,7 @@
 > Perceptron, sinir ağının bir atomudur. Onu açıp, ağırlıkları, bir tarafsızlığı ve bir karar görüyorsun.
 
 **类型：**Yapım
-**语言：**Python
+**语言：**Python, Rust, Julia
 **先修要求：**1. aşama: Düzsel Cevab 直觉)
 **时间：**~ 60 dakika
 

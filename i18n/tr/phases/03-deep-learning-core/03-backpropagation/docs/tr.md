@@ -3,7 +3,7 @@
 > Geri yayılma, öğrenmeyi mümkün kılan bir algoritma.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust, Julia
 **Prerequisites:** Lesson 03.02 (Multi-Layer Networks)
 **Time:** ~120 minutes
 

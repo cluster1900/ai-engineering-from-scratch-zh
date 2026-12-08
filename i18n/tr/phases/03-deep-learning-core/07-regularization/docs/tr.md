@@ -3,7 +3,7 @@
 > Modeliniz eğitim verilerinde %99'a ulaşır, ancak test verilerinde sadece %60'a ulaşır.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.06 (Optimizers)
 **Time:** ~75 minutes
 

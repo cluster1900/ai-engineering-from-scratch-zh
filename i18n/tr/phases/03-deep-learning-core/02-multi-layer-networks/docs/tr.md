@@ -3,7 +3,7 @@
 > Bir sinir bir çizgi çizer. Onları toplarsan, her şeyi çizersin.
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 01（Math Foundations），Lesson 03.01（The Perceptron）
 **Time:** 约 90 分钟
 

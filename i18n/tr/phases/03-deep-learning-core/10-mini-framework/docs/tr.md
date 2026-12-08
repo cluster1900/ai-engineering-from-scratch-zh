@@ -3,7 +3,7 @@
 > Sen nöronları, katmanları, ağları, arka planları, etkinleştirmeler, Kayıp Fonksiyonları, Optimizerler, düzenleme, başlangıç ve LR programları oluşturduğunuzu biliyorum. Bunlar dağılmış bağımsız parçalardır. Şimdi onları bir çerçeveye bağlayın.
 
 **类型:**Yapım
-**语言:**Python
+**语言:**Python, TypeScript
 **前置知识:**Eğitim 03 全部内容(Düşünmeler 01-09)
 **时间:**~ 120 dakika
 

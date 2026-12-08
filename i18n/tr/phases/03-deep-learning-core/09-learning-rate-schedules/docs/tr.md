@@ -3,7 +3,7 @@
 > Öğrenme hızı, tek en önemli hiperparametre değil mimarlık değil, veri kümesi boyutu değil, etkinleştirme fonksiyonu değil, öğrenme hızıdır.
 
 **类型：**Yapım
-**语言：**Python
+**语言：**Python, TypeScript
 **先修：**Ders 03.06 (Optimizer), Ders 03.08 (Kilo Başlatma)
 **时间：**90 dakika kadar .
 

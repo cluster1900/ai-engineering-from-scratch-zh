@@ -3,7 +3,7 @@
 > Gradient Descent  hangi yönde hareket etmeniz gerektiğini söyler. Ne çok uzakta ne de hızlı bir şekilde hareket etmeniz gerektiğini belirtmez.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.05 (Loss Functions)
 **Time:** ~75 minutes
 
