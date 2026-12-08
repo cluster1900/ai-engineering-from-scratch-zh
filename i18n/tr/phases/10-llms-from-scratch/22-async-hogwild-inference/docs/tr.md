@@ -3,7 +3,7 @@
 > Spekülatör çözme (Fase 10) 15 tek bir dizi içinde gerçekleşecek. Inference(Rodionov et al., arXiv:2504.06261) başka bir şey de yapıyor:并行运行同一个LLM的 N 个实例,并让它们共享一个关键价值缓存──每个工人都可以立即看到其他工人生成的代币──现代推理模型QwQ、DeepSeek-R1无需任何细节调整,就能通过这个共享缓存自我协调── bu yöntem hala deneysel aşamada, ancak dedans paralelisminin tam yeni bir boyutunu açar, ayrıca, 精准解码和交交叉──本课使用 stdlib Python 实现一个双工人Hogwild! Simülatör,并解释为什么共存缓存合作 会从现有模型的推理能力 中涌现出来──
 
 **类型：**Yapım
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), Rust
 **先修：**10 · 12 aşama (inferans optimizasyonu), 10 · 15 aşama (spekülatör çözme)
 **时间：**~ 60 dakika
 

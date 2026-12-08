@@ -3,7 +3,7 @@
 > Model bir ayna. Sana verdiğin herhangi bir veriyi yansıtır.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **Prerequisites:** Phase 10, Lessons 01-02 (Tokenizers, Building a Tokenizer)
 **Time:** ~90 minutes
 

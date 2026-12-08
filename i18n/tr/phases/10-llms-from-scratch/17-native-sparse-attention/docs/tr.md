@@ -3,7 +3,7 @@
 > 64k Token'de, dikkat 70 ila 80%'i çözecek 延迟。 her açık model 实验室'da özelleştirme projeleri vardır。DeepSeek'in NSA(ACL 2025 best paper) gerçekten sabit bir projeler: üç paralel dikkat bölümü, yani sıkıştırılmış sertleşme tokeni、 seçkinlik korumalı inceleşme tokeni, yanı sıra yerel bağlamda kullanılacak kaydırma penceresi, öğrenilen kapı 组合ı üzerinden birlikte birlikte kullanılır。 bu, donanımlı olarak uyumlu ♡ çekirdek dostu ♡ doğuştan eğitimlenebilir ♡ aynı zamanda ön eğitim için kullanılabilir, sonuçlama zamanında değil) ve 64k kod üzerinde, FlashAttention daha hızlı, dikkatle dolu kaliteye ulaşmak veya aşmak için daha hızlıdır。 本, bu üç bölümü oluşturmak için terminal bağlantılı olacaktır.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 7 · 12 (KV cache, flash-attention), Phase 7 · 15 (attention variants), Phase 10 · 16 (differential attention)
 **Time:** ~60 minutes
 

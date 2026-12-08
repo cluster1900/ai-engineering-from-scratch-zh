@@ -3,7 +3,7 @@
 > Softmax Dikkat Toplama, her eşleşmeyen Token üzerinde dağıtılan az miktar muhtemellik. 100k 个 Token üzerinde, bu sesler toplanır ve sular sinyaller. Farklı Transformer(Ye et al., ICLR 2025) tarafından Dikkat  hesaplama iki softmax 差来 olarak bu sorunu çözmek, böylece paylaşılan gürültü sınırını azaltmak için.
 
 **类型:**Yapım
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), Rust
 **前置要求:**7 · 02 aşaması (kendine dikkat), 7 · 15 aşaması ( dikkat çeşitleri), 10 · 14 aşaması (architektür yürüyüşü)
 **时间:**~ 60 dakika
 

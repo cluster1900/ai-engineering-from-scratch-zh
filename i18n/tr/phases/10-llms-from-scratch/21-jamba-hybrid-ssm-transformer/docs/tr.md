@@ -3,7 +3,7 @@
 > Devlet uzay modeli (SSM) 和 Transformer 想要的东西不同──Transformer 通过 Attention 换取质量,但代价是二次复杂性──SSM 通过递递推换取线性时间推理和常量内存,但质量落后──AI21'in Jamba(2024 yılının 3 ayı) ve Jamba 1.5 2024 yılının 8 ayı) onları aynı modele yerleştirdi: her 7 Mamba katmanı 1 变体 katmanı, her blokta MoE kullanıyor, ve 256k penceresi ile birlikte 80GB GPU üzerinde çalışır.──Mamba-3 ICLR 2026) sayısal kontajı ve MIMO projeksiyonları SSM tarafından güçlendirilmiştir.
 
 **Type:** Learn
-**Languages:** Python (stdlib, layer-mix calculator)
+**Languages:** Python (stdlib, layer-mix calculator), Rust
 **前置要求:**10 · 14 aşaması (açık model mimarileri), 10 · 17 aşaması (özel ilgi)
 **Time:** ~60 minutes
 

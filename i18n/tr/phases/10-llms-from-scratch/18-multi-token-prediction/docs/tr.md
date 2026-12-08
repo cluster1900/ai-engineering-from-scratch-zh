@@ -3,7 +3,7 @@
 > GPT-2'den Llama 3'e kadar her kendi kendine geri dönüş LLM'nin her pozisyonu bir kaybın üzerine kuruluyor. Her pozisyonda bir kaybın önüne geçiyor. DeepSeek-V3'ün her pozisyonunda ikinci kaybın artışı var.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 10 · 04（预训练 mini GPT）、Phase 10 · 15（speculative decoding）
 **Time:** ~60 分钟
 

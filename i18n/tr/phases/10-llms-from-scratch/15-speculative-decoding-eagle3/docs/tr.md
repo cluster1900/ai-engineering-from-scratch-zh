@@ -3,7 +3,7 @@
 > 7. aşama · Ders 16  Matematik:Leviathan  reddetme kuralları verifiyatörün dağılmasını emin edecek. Bu ders 2026 yılında üretim seviyesindeki spekülasyonsal çözme noktasından baskı olacaktır. EAGLE-3 tasarlanmış modelin ucuz yaklaşımından özel olarak tasarlanmış bir mikro ağ haline gelmesi, verifiyatörün kendi gizli durumlarına dayanarak eğitim süreci test döngüsüne katılması, eğitim dağıtımını ve tahmin dağıtımını sağlamaktadır. Sonuç: uçtan sona kadar hız 3×'ye 6.5×'ye kadar artar, sohbet sahnesinde her token kabul oranı 0.9'dan fazla olur ve dağıtım aşamasında hiçbir çekim yapılmayacak. 2026 yılında her üretim önerisi bunu kabul eder.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 7 · 16（speculative decoding math），Phase 10 · 12（inference optimization）
 **Time:** ~75 minutes
 

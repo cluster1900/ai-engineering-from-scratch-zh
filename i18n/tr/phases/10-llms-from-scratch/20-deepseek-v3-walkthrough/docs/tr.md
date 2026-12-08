@@ -3,7 +3,7 @@
 > 10 · Ders 14'e her açık modelin düzenleneceği altı yapılandırma rotası adı verildi. DeepSeek-V3 (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3) (DepSeek-V3))) (Depseek-V3) (Depseek-V3) (Depseek-V3) (Depseek-V3) (Depseek-V3) (Depseek-V3) (Depseek-V3) (Depseek-V3) (Depseek-V3) (Depseek-V3) (Depseek-V3) (Depseek-V3) (Depseek-V3) (Depseek-V3) (Depseek-V3) (Depseek-V3) (Depseek-V3) (Depseek-V3) (Depseed-D) (Depseed) (Depseed) (Depseed) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (D) (
 
 **类型：**Öğrenme
-**语言：**Python(stdlib,参数计算器)
+**语言：**Python(stdlib,参数计算器), Rust
 **先修要求：**10 · 14(open model讲解) 、10 · 17(NSA) 、10 · 18(MTP) 、10 · 19(DualPipe)
 **时间：**75 dakika kadar .
 

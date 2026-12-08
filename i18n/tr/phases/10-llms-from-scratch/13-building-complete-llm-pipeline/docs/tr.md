@@ -3,7 +3,7 @@
 > Ders 01-12'nin tüm içeriği aynı boru hattının bir aşamasıdır. Bu aşamaları bir sonundan birine dönüştürmek için bir basamak: tokenize, pre-train, ölçek, SFT, align, evaluate, quantize, serve.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** All Phase 10 lessons 01-12
 **Time:** ~120 minutes
 

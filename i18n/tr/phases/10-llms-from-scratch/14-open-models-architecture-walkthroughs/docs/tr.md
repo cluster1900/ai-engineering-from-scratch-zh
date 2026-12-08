@@ -3,7 +3,7 @@
 > 4. Sınıfdan sıfırdan bir GPT-2 Küçük.2026 yılının ön kenar açık modellerini oluşturmak. Aynı aileye ait, sadece beş altı spesifik değişim var. RMSNorm ile LayerNorm değiştirmek. SwiGLU ile GELU değiştirmek. RoPE ile öğrenilen pozisyonları değiştirmek. GQA veya MLA ile tam MHA değiştirmek. Büyük çapta MHA kullanmak. Uzmanlar karışımı.
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 10, Lessons 04, 05, 12 (Pre-training, Scaling, Inference)
 **Time:** ~45 minutes
 
