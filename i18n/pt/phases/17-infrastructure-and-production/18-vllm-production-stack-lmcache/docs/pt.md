@@ -3,7 +3,7 @@
 > O LMCache é uma camada de descarga de KV, que extrai KV cache da memória da GPU e usa-o entre consultas e motores. Primeiro, o CPU DRAM, depois o disco/Ceph. LMC 0.11.0 KV Descarga de Conector. Em 1 de janeiro de 2026, através do Connector API v0.9.0+, o CPU pode ser desligado para ser desligado. O LMCache não é compartilhado diretamente com os usuários. Mesmo sem prefixos, o LMCache também tem um preço muito alto: quando usamos o KV, são previamente recomendados para recuperar, não podem ser re-computados. Baseado em 4 CPUs de alta velocidade, o CPU de 16GBVG-4G é muito baixo.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy KV-spill simulator)
+**Languages:** Python (stdlib, toy KV-spill simulator), TypeScript
 **前置要求：**Fase 17 · 04 (VLLM Serving Internals), Fase 17 · 06 (SGLang/RadixAttention)
 **Time:** ~60 minutes
 

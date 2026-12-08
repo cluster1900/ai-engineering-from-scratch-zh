@@ -3,7 +3,7 @@
 > O mercado de 2026 não é mais apenas GPU 时间租── divide-se em sílicon personalizado(Groq、Cerebras、SambaNova)、 plataformas GPUs(Baseten、Together、Fireworks、Modal) e mercados API-primeiros(Replicate、DeepInfra)──Fireworks em 2026 5 月 1 日 irá aumentar o preço de cada bloco de GPU$1/hr，而 $4B  估值和每日 10T+ tokens 的处理量说明了量驱动的模型是可行的──Baseten 于 2026 年 1 月 以$5B 估值完成了 $300M Série E。 competência 定位规则很简单:Fireworks 优化延迟,Together 优化目录宽度,Baseten 优化企业抛光,Modal 优化Python-native DX,Replicate 优化多模范围,Anyscale 优化分布式Python。本课会给你一个可以直接交给创始人的矩阵──
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy per-call economics comparator)
+**Languages:** Python (stdlib, toy per-call economics comparator), TypeScript
 **前置要求:**Fase 17 · 01 (Plataformas de Mestrado em Direito Executivo), Fase 17 · 04 (VLLM Servings Internals)
 **Time:** ~60 minutes
 

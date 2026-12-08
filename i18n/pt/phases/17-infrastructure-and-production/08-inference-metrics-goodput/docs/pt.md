@@ -3,7 +3,7 @@
 > 五个指标决定一次推断部署 是否正常工作──TTFT 是预填 加队加网络──TPOT(soumente relatado para ITL, mas cada ferramenta é ou não contada para o primeiro Token 看法不一) é o decodificador de memória-vinculado de cada token 成本──端到端延迟 是 TTFT加上 TPOT 乘以输出长度──Throughput 是整个机队 聚合后每秒 Token 数──但对产品真正重要的是好put:同时满足每个 SLO请求的比例下下面──在好put的高put中意味着正在处理时时无法达到用户的 Token──2026年 TRT-LLM 上 Llama-3.1B-Instruct 的参考数字: mean TTFT 162T,me TPO 7.33M, E2E 报告 TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTFT  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF  TTF
 
 **Type:** 学习
-**Languages:** Python（stdlib，玩具版 percentile calculator 和 goodput reporter）
+**Languages:** Python（stdlib，玩具版 percentile calculator 和 goodput reporter）, TypeScript
 **Prerequisites:** Phase 17 · 04（vLLM Serving Internals）
 **Time:** 约 60 分钟
 

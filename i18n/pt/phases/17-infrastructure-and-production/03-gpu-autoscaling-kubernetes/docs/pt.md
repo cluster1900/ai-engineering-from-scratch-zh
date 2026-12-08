@@ -3,7 +3,7 @@
 > É três níveis, não é uma camada. Carpenter 动态供给节点(不到一分钟,比 Cluster Autoscaler 快 40%) ∙KAI Scheduler 处理帮安排、拓感知和分层队列  它能避免 7-of-8 的部分分配陷:七节点因为缺缺一个GPU而等并烧钱──应用层自动式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式`DCGM_FI_DEV_GPU_UTIL`É a medida do ciclo de trabalho: 100%, talvez 10 requisições, também 100 个.`WhenEmptyOrUnderutilized`策略, porque vai acabar com o trabalho de GPU em execução no processo de elaboração.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy queue-depth autoscaler simulator)
+**Languages:** Python (stdlib, toy queue-depth autoscaler simulator), TypeScript
 **前置要求：**Fase 17 · 02 (Economia da plataforma de inferência), Fase 17 · 04 (vLLM Servings Internals)
 **Time:** ~75 minutes
 

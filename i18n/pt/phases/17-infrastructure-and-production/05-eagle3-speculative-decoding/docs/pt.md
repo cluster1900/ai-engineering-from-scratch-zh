@@ -3,7 +3,7 @@
 > A descodificação especulativa vai ser um modelo de projeto rápido com o modelo-alvo 配对──advertência  proposta K 个 Token;alvo em uma vez em frente 中验证; Token aceito é gratuito── até 2026, EAGLE-3 é uma variante de nível de produção, ele está em estados ocultos do modelo-alvo  ਸਿਖar o projeto cabeça, em vez de treinar no token original, para que na conversa geral a taxa de aceitação alfa 推至 0.6-0.8 区间──a verdadeira questão não é advertência  多快, mas  o meu fluxo alfa  é o que? Se for inferior a cerca de 0.55, em alta并发下, a descodificação especulativa se transformará em lucro líquido negativo, porque cada consumo de projeto rejeitado da segunda vez passará △                                                                                                                                                           
 
 **类型：**- aprendizagem
-**语言：**Python(stdlib, simulador de taxa de aceitação de brinquedos)
+**语言：**Python(stdlib, simulador de taxa de aceitação de jogos), TypeScript
 **先修要求：**Fase 17 · 04(vLLM Servings Internals),Fase 10 · 18(Predicção Multi-Token)
 **时间：**Cerca de 60 minutos
 

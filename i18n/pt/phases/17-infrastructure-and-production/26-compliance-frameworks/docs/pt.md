@@ -3,7 +3,7 @@
 > Para os acordos empresariais de 2026, a cobertura de vários quadros é fundamental.**EU AI Act**A maioria dos requisitos de alto risco são aplicáveis a partir de 2026.**Colorado AI Act**:2026  6 月 30 日生效(((por SB25B-004 de 2026  2 月延期)  para sistemas de alto risco   realizar avaliações de impacto,并赋予申诉AI decisões.**SOC 2 Type II**A AI B2B 要求 (facto B2B 要求) 金融科技 需要类型II,而不是类型I) ⋅**GDPR**A maior multa específica de IA já registrada é a DPA holandesa em setembro de 2024 contra a Clearview AI em € 30,5 milhões; a Garante italiana em dezembro de 2024 contra a OpenAI em € 15 milhões; mais tarde, em março de 2026, a recusa foi rebatida.**HIPAA**Não há BAA, não pode enviar PHI para serviços externos de IA.**PCI-DSS**A interação de IA-camada 覆盖需要配置 + 合同协议, não será satisfeita automaticamente.**ISO 42001**O perfil de referência:OpenAI  mantenha SOC 2 Tipo 2 ISO/IEC 27001:2022 ISO/IEC 27701:2019 GDPR/CCPA/HIPAA (BAA) /FERPA, bem como PCI-DSS-Mapping de componentes de pagamento ChatGPT  Mapeamento transframeado de componentes de pagamento de ChatGPT  Mapeamento transframeado de fatigue de auditoria: controles de acesso  Mapeado para ISO 27001 A.5.15-5.18  GDPR Art. 32  HIPAA §164.312a) 
 
 **类型：**- aprendizagem
-**语言：**(Python 可选  conformidade é política + processo, não código)
+**语言：**(Python 可选  conformidade é política + processo, não é código), TypeScript
 **前置要求：**Fase 17 · 25 ((Segurança),Fase 17 · 13 ((Observabilidade)
 **时间：**Cerca de 60 minutos
 

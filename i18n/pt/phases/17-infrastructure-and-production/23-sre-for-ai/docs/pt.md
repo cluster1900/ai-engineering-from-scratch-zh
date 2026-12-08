@@ -3,7 +3,7 @@
 > AI SRE  através do RAG  Utilizando dados de infraestrutura DATA 日志、runbooks、サービス拓) de LLM, vem de análise de atividades 文档记录和协调阶段。 2026 ano modelo de estrutura é multi-agente orquestração  专门代理人 日志、指标、runbooks) pelo supervisor 协调;AI 提出假设和询问,人类批准需要判断的决策。 Dog Bits AI 和 Azure SRE Agent 将其作为托管产品提供──Runbooks 正在发展:NeuBird Hawkeye 使用对抗评估◆ 2 modelos analisam o mesmo incidente;一致 = 信,不一致 = 不确定; 运行会在团队测试后持续保留──Auto-remediation 提提提提提提提提提提提提提提提提提提提提提提提提提提提: 建议, 批准人类企业预备全行动范围 非常紧️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy multi-agent incident triage simulator)
+**Languages:** Python (stdlib, toy multi-agent incident triage simulator), TypeScript
 **Prerequisites:** Phase 17 · 13 (Observability), Phase 17 · 24 (Chaos Engineering)
 **Time:** ~60 minutes
 

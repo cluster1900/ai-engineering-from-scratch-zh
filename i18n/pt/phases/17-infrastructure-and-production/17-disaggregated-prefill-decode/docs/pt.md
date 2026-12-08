@@ -3,7 +3,7 @@
 > Prefill é computacional; decode é memória-ligado. Em um mesmo bloco de GPU, o Planner Switch + SLA Planner irá operar automaticamente em uma das duas partes, em que o processo de desagregação irá dividir-as em recursos independentes, e passar pelo NIXL. RDMA/InfiniBand ou TCP fallback) entre elas, transmitindo KV cache. Nvidia Dynamo. GTC 2025  GTC 1.0  GA) localizado em vLLM/SGLang/TRT-LLM, seu Planner Switch + SLA Planner irá gastar um dos recursos.$2M 级别推理支出上节省 30–40%（即 $600-800K/ano); esse específico $2M→$600-800K números é interno composto, não é um único caso publicado estudo, deve ser considerado como um nível numérico de pontos, em vez de referência.
 
 **Type:** 学习
-**Languages:** Python（stdlib，玩具级 disaggregated-vs-colocated simulator）
+**Languages:** Python（stdlib，玩具级 disaggregated-vs-colocated simulator）, TypeScript
 **Prerequisites:** Phase 17 · 04（vLLM Serving Internals），Phase 17 · 08（Inference Metrics）
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > O formato de quantização não é uma escolha geral, mas sim uma função do hardware、serving engine 和 workload──GGUF Q4_K_M ou Q5_K_M 通過 llama.cpp 和 Ollama 交付,占占用 CPU 和 edge 场景──GPTQ na vLLM 内部胜出,适合你需要在同一基地上运行多洛拉的情况──带 Marlin-AWQ kernels的 AWQ 带在7B级模型上可达约741 tok/s,并在INT4 下有最佳Pass@1, 2026年数据中心生产默认选择──FP8在Adaper、库存和黑well的中间带保持,类似无损且支持广泛──NVFP4 和 MXFP4Black激化团) 需要逐批验证──VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV
 
 **Type:** 学习
-**Languages:** Python（stdlib，用于跨格式的 toy memory 和 throughput 比较）
+**Languages:** Python（stdlib，用于跨格式的 toy memory 和 throughput 比较）, TypeScript
 **Prerequisites:** Phase 10 · 13（Quantization 基础），Phase 17 · 04（vLLM Serving Internals）
 **Time:** 约 75 分钟
 

@@ -3,7 +3,7 @@
 > O limite central 约束是存储带宽,而不是计算──Mobile DRAM 位于 50-90 GB/s;datacenter HBM3 超过 2-3 TB/s差距为 30-50x──Decode 受记载限制,因此这个差距是决定性的──到2026年,格局分成四类──Apple M4/A18 Neural Engine 在统一存储中((无CPUNPU版) 下峰值为38 TOPS──Qualcomm Snapdragon X Elite / 8 Gen 4 Hexagon 达到45 TOPS──WebGPU + WebM 在 M3 Max 运行 Llama 3.1 8BLL 运行 Llama 41 tok/s 运行 8B4) 的大约是7080%;6k17.OpenAI-AGG 运行 AG-75% 通过GPS──NVIDO NVO NVO NVO NVO NVO NVO NVO NVO NVO NVO NVO NVO NVO NVO NVO NVO NVO NVO NVO NVO NVO NVO NVO NVO NVO NVO NVO  NVO N N  N  N  N    N                                                                        
 
 **类型：**Aprenda
-**语言：**Python(stdlib, brinquedo de banda larga-limitado decodificação 模拟器)
+**语言：**Python(stdlib, brinquedo de banda larga-limitado decodificação 模拟器), TypeScript
 **前置要求：**Fase 17 · 04(vLLM Serviços Internos)
 **时间：**- 60 minutos.
 

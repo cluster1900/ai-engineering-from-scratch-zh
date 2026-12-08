@@ -3,7 +3,7 @@
 > TensorRT-LLM  apenas para NVIDIA, mas é em Blackwell  上胜出──                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       $0.012，而 H100 + vLLM 为 $Esta pilha ▌superpõe dois tipos de flows de formato com duas formas de serviço 技术:FP8 para cache KV e núcleos de atenção 仍然关键,因为它具备它们所需的动态范围;NVFP4(4-bit microscaling) processamento de peso e valor de ativação;MTP (multi-token prediction) e prefill/decode desagregado. Também sobre isso aumenta 2-3x.
 
 **Type:** 学习
-**Languages:** Python (stdlib，玩具级 FP8/NVFP4 内存与成本计算器)
+**Languages:** Python (stdlib，玩具级 FP8/NVFP4 内存与成本计算器), TypeScript
 **前置要求：**Fase 17 · 04 (vLLM Servings Internals), Fase 10 · 13 (Quantização)
 **Time:** ~75 分钟
 

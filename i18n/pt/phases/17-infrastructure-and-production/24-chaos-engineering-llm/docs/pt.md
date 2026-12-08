@@ -3,7 +3,7 @@
 > Até 2026, a direção para os LLMs 已成为一门独立实践. 已成为一门独立实践. 已成为一门独立实践. 已定义的SLI/SLO的运行实验前置条件:已定义的SLI/SLO的运行条件:已定义的SLI/SLO的运行条件:已定义的SLI/SLO的运行条件:已定义的SLI/SLO的运行条件:已定义的SLI/SLO的运行条件:已定义的SLI/SLO的运行条件:已定义的SLI/SLO的运行条件:已定义的SLI/SLO的运行条件:已定义的SLI/SLO的运行条件:已定义的SLI/SLO的运行条件:已定义的SLI/SLO的运行条件:已定义的SLO的运行条件:已定义的SLI/SLO的运行条件:已定义的SLI/SLO的运行条件:已定义的SLI/SLO的运行条件:已定义的SLI/SLO的运行条件:已定义的SLO的运行条件:已定义的SLO的运行条件:已定义的SLO的SLO的运行条件:已定义的SLO的运行条件:已定义的SLO的运行条件:已定义的SLO的运行条件:已定义的SLO的运行条件:已定义的SLO的运行条件:已定义的SLO的运行条件:已定义的SLO的运行条件:已定义的SLO的标准标准标准标准标准的标准的标准标准标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准是标准的标准的标准的标准,标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准是标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准的标准,标准的标准的标准的标准的标准的标准的
 
 **类型：**- aprendizagem
-**语言：**Python, jogador de experimento de caos)
+**语言：**Python, Stdlib, jogador de experimento de caos), TypeScript
 **前置条件：**Fase 17 · 23(SRE para IA),Fase 17 · 13(Observabilidade)
 **时间：**Cerca de 60 minutos
 

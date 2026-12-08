@@ -3,7 +3,7 @@
 > 通過集中式 vault(HashiCorp Vault、AWS Secrets Manager、Azure Key Vault) eliminar Secrets 蔓延──绝不要把凭证存放在配置文件、VCS 中的env files、spreadsheets 里──优先使用IAM 角色,而不是静态密钥;CI/CD 使用OIDC──AI-gateway 模式是2026年关系的解决方案:apps → gateway → model provider,gateway 在行行时从 vault 拉取证──在库中轮换后,所有应用程序会在几分钟内获取更新,也不需要部署,也不需要在 Slack里里有新承诺──使用转换政策 ≤90天;每次都都都都都都都都都都都都都都都都特鲁夫特鲁夫特鲁格 /GBAGBA /PCP 扫描VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV`api.openai.com`- Não.`api.anthropic.com`Para impedir todas as outras saídas. Factos de 2026: Ataque de cadeia de suprimentos de Versace, através de credenciais de CI / CD que foram invadidas, divulgou milhares de implantações de clientes.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy PII-scrubber + audit-log writer)
+**Languages:** Python (stdlib, toy PII-scrubber + audit-log writer), TypeScript
 **Prerequisites:** Phase 17 · 19 (AI Gateways), Phase 17 · 13 (Observability)
 **Time:** ~60 minutes
 

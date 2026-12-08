@@ -3,7 +3,7 @@
 > 傳統 A/B Testing não é para não-construção de LLM                                                                                                                                                                                                                                                      **Statsig**(Opt-A-I-B) - O teste sequencial ∞ CUPED ∞ integração∞**GrowthBook** código aberto ∼ armazenamento nativo ∼ Bayesian + Frequentist + Sequential  engine ∼CUPED、SRM check ∼Benjamini-Hochberg + Bonferroni 校正── sua escolha depende de se preferir o armazenamento-SQL, bem como  foi adquirido por OpenAI 收购 para a sua organização ∼
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy sequential test simulator)
+**Languages:** Python (stdlib, toy sequential test simulator), TypeScript
 **Prerequisites:** Phase 17 · 13 (Observability), Phase 17 · 20 (Progressive Deployment)
 **Time:** ~60 minutes
 

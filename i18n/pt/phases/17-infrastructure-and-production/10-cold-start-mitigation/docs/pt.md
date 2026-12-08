@@ -3,7 +3,7 @@
 > Em um mundo sem servidor real, não é aquecimento, mas desligamento. Mitigações 作用在五层:pre-seeded node images(AWS 上的Bottlerocket、双体积弧)、模型流出(NVIDIA Run:ai Model Streamer,vLL、Memory生支持)`min_workers=1`)、Layered loading(ServerlessLLM's NVMe→DRAM→HBM pipeline,latencia redução  10-200x),外加一个额外的第六种模式:传输输输输入 Token(KB) em vez de KV cache(GB) 模型 发布的 2-4s cold starts 是下限;Baseten 默认 5-10s,配合预加热可达子秒──本课教你五测量预算、并叠加这个层──
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy cold-start path simulator)
+**Languages:** Python (stdlib, toy cold-start path simulator), TypeScript
 **前置要求：**Fase 17 · 02 (Economia da plataforma de inferência), Fase 17 · 03 (GPU Autoscaling)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > Os testadores de carga tradicionais não são para respostas de streaming, comprimentos de saída variáveis, métricas de nível de token ou GPUs e são projetados. A maioria das equipes será presa em duas armadilhas.`--mean-input-tokens`+ `--stddev-input-tokens`修复这一点──2026 年工具映射:LLM 专用工具(GenAI-Perf、LLMPerf、LLM-Locust、guidellm) para utilização em Token 级准确性;**k6 v2026.1.0**+ **k6 Operator 1.0 GA（2025 年 9 月）** streaming-aware、Kubernetes-native, através de TestRun/PrivateLoadZone CRDs fazer distribuído 测试, mais adequado para CI/CD gates; Vegeta utilizado para saturar a taxa constante de Go; Localização 2.43.3 只有配合 LLM-Locust extension 才适用于 streaming──负载模式:steady-state、ramp、spike(autoscaling test)、soak(memory leaks)。
 
 **Type:** Build
-**Languages:** Python (stdlib, toy realistic-prompt generator + latency collector)
+**Languages:** Python (stdlib, toy realistic-prompt generator + latency collector), TypeScript
 **前置要求：**Fase 17 · 08 (Métricas de inferência), Fase 17 · 03 (GPU Autoscaling)
 **Time:** ~75 minutes
 

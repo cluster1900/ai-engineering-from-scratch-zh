@@ -3,7 +3,7 @@
 > 传统 FinOps 在 LLM 支出上会失效──成本是Token 交易,而不是资源在线时长──标签无法映射, uma chamada API é uma transação, não é um activo──工程决策(prompto 设计、文本窗、输出长度)就是财务决策──2026 playbook 要求从第一天起就埋点三个归因维度:per-user:`user_id`) para a fixação dos preços dos assentos, e a expansão, por tarefa`task_id`+ `route`) para o custo e a prioridade dos produtos, por inquilino`tenant_id`O valor da transferência de dados para o usuário é de aproximadamente 2 milhões de euros. O valor da transferência de dados para o usuário é de aproximadamente 2 milhões de euros. O valor da transferência de dados para o usuário é de aproximadamente 2 milhões de euros.
 
 **类型：**Aprenda
-**语言：**Python(stdlib,带 kill switch of brinquedos simulador de atribuição de custos)
+**语言：**Python(stdlib,带 kill switch 的玩具成本归属模拟器), TypeScript
 **先修：**Fase 17 · 13(Observabilidade),Fase 17 · 14 ((Cachagem)
 **时间：**Cerca de 60 minutos
 

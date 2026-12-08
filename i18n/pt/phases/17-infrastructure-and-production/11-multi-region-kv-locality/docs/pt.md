@@ -3,7 +3,7 @@
 > Para a conclusão de cache LLM, o equilíbrio de carga de round-robin é prejudicial. Uma solicitação se não for alcançada no ponto de posse de seu prefixo, deve pagar preenchimento completo.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy prefix-cache-aware router simulator)
+**Languages:** Python (stdlib, toy prefix-cache-aware router simulator), TypeScript
 **Prerequisites:** Phase 17 · 04 (vLLM Serving), Phase 17 · 06 (SGLang RadixAttention)
 **Time:** ~60 minutes
 
