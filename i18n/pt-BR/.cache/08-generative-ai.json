@@ -1,0 +1,17 @@
+{
+  "phases/08-generative-ai/01-generative-models-taxonomy-history/docs/en.md": "8186c392430290893093381b9f09e8c816b38c654ebe1de48cb9debbddbd2493",
+  "phases/08-generative-ai/02-autoencoders-vae/docs/en.md": "66bc416c839dc1534308ef292e96e5174e8fe555ba3ee96169bb3c443b940bc3",
+  "phases/08-generative-ai/03-gans-generator-discriminator/docs/en.md": "51e15dce01631e87712ee88c5fb7ea5f8db836ae24d295d67aa9020d30748559",
+  "phases/08-generative-ai/04-conditional-gans-pix2pix/docs/en.md": "8d78072e96540f1981c067fddcc20ec3e82b0b51c0658b625e4766e57516c816",
+  "phases/08-generative-ai/05-stylegan/docs/en.md": "ffeb6d002a2ffa8721c096bc949505985de00cf0b0b64181d0014cb4d242ceb4",
+  "phases/08-generative-ai/06-diffusion-ddpm-from-scratch/docs/en.md": "c6701455b28ab4da557ddef4619d43b3d61709ed2e6bd9986161a39d620adeb0",
+  "phases/08-generative-ai/07-latent-diffusion-stable-diffusion/docs/en.md": "4c8660f8089a9ced60740dfcd9191a459a53dee419cfc6899c73c9dbbf1d25f2",
+  "phases/08-generative-ai/08-controlnet-lora-conditioning/docs/en.md": "0efad199b6f510e4a8b19198c5f4e2880deb73299c0974f4309ade480c736e7c",
+  "phases/08-generative-ai/09-inpainting-outpainting-editing/docs/en.md": "748682345319f6edb1c9d6067a60ef4012afddaa760ad39c496e5fc344e0d541",
+  "phases/08-generative-ai/10-video-generation/docs/en.md": "59b7d0779c645d3b8c4e761805969a8fd92aadef87f1b159906ab0f73f20d6b5",
+  "phases/08-generative-ai/11-audio-generation/docs/en.md": "e7a3bf36f50ce0c4c861aec5b64700e794ad1faaa1b5ac54e9b0bb60c4ef167b",
+  "phases/08-generative-ai/12-3d-generation/docs/en.md": "0f0fb31ec4f9864a1ba6fddd6de00f4e02a0115a688851aa822b7ae0dbc21265",
+  "phases/08-generative-ai/13-flow-matching-rectified-flows/docs/en.md": "0b76ec44759152cf7818fe7498b56962d8d97af67f94793ccafc63d80846bea9",
+  "phases/08-generative-ai/14-evaluation-fid-clip-score/docs/en.md": "78cbd71d4b744fec8a727c7226a781fc1d3fb29bfacc27bf142a7229aa600413",
+  "phases/08-generative-ai/19-visual-autoregressive-var/docs/en.md": "e9011e55ccd27410b184e5f0992afc421d2800b4acefcb454f322d435b6bbe96"
+}
