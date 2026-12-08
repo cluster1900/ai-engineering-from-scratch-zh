@@ -3,7 +3,7 @@
 > L'arbre de décision n'est qu'un schéma de processus. Mais la forêt composée de nombreux arbres est l'un des outils les plus puissants de l'AM.
 
 **类型：**Construire
-**语言：**Python
+**语言：**Python, type script
 **先修要求：**Phase 1 ((Léctions 09 Théorie de l'information, 06 Probabilité)
 **时间：**À environ 90 minutes.
 

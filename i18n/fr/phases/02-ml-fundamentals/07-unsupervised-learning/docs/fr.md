@@ -3,7 +3,7 @@
 > Il n'y a pas de marque, pas de professeur.
 
 **类型:**Construction
-**语言:**Python
+**语言:**Python, type script
 **前置条件:**Phase 1 ((normes et distances, probabilité et répartition)
 **时间:**- 90 minutes
 

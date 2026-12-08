@@ -3,7 +3,7 @@
 > La régression logistique se transforme en une courbe S, avec la probabilité de répondre à la question "ou non".
 
 **类型：**Construire
-**语言：**Python
+**语言：**Python, Rust, Julia
 **先修要求：**Phase 2 Leçon 1-2 (Qu'est-ce que le ML, régression linéaire)
 **时间：**À environ 90 minutes.
 

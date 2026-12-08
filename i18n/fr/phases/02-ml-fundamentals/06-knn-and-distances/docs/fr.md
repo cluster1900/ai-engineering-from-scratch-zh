@@ -3,7 +3,7 @@
 > 储存一切――通过查看你的邻居来预测―― c'est le plus simple et le plus efficace des algorithmes――
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **前置要求：**Phase 1 (Létion 14 Normes et distances)
 **Time:** ~90 分钟
 

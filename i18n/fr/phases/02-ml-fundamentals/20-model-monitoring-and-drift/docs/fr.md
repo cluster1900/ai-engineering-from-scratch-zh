@@ -3,7 +3,7 @@
 > Le modèle déployé peut être défaillant en cas d'erreur de déclaration. En réalité, le modèle s'écarte progressivement des données de formation, mais il continue de revenir en nombre, seul le contrôle peut révéler cette différence.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 阶段 2，第 09 课（模型评估）、第 16 课（异常检测）和第 19 课（ML 系统设计）
 **Time:** 约 110 分钟
 
