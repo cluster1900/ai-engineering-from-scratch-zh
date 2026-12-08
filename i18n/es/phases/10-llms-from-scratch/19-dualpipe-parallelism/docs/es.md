@@ -3,7 +3,7 @@
 > DeepSeek-V3 utiliza 2.048 张 H800 GPUs  entrenamiento,MoE expertos distribuidos en varios nodos.  Experto de comunicación universal cada 1 hora de GPUs  Calculación de comunicación universal cada 1 hora de GPUs  GPUs tienen la mitad del tiempo en el espacio.  DualPipe  DeepSeek,2024 12 de enero) es una tubería bidireccional, que se superponerá hacia adelante y hacia atrás  Calculación con todo el  comunicación que los desencadena  Bubbles  Reducción, aumento de la tracción, y conserva dos copias de parámetros de modelo   Dual Fuente  En el experto paralelo  El experto ya ha distribuido a los expertos en cada rango de la clase en condiciones de costo muy bajo                                                                                                                                                               
 
 **Type:** Learn
-**Languages:** Python (stdlib, schedule simulator)
+**Languages:** Python (stdlib, schedule simulator), Rust
 **Prerequisites:** Phase 10 · 05（distributed training、FSDP、DeepSpeed），Phase 10 · 14（open-model architectures 和 MoE）
 **Time:** ~60 minutes
 

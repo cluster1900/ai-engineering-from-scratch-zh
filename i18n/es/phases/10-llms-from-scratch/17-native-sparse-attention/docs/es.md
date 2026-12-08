@@ -3,7 +3,7 @@
 > En 64k Token, Atención se absorbe en el 70-80% de la decodificación 延迟. Cada modelo abierto 实验室 tiene su programa de modificación. En DeepSeek's NSA (ACL 2025) el mejor documento es el programa de verdadera estabilidad: tres paralelos Atención, es decir, un token de grueso grado de concentración, un token de retención selectiva, así como una ventana de deslizamiento para el contexto local, a través de una puerta de acceso.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 7 · 12 (KV cache, flash-attention), Phase 7 · 15 (attention variants), Phase 10 · 16 (differential attention)
 **Time:** ~60 minutes
 

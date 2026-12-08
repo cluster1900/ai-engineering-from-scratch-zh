@@ -3,7 +3,7 @@
 > Fase 10 · Lección 14  Nombró cada modelo abierto seis arquiteturas que se regularán  DeepSeek-V3  12 de enero de 2024,                                                                                                                                                                                                                                           
 
 **类型：**El aprendizaje
-**语言：**Python(stdlib,参数计算器)
+**语言：**Python(stdlib,参数计算器), Rust
 **先修要求：**Fase 10 · 14(Open Modelo讲解) 、Fase 10 · 17(NSA) 、Fase 10 · 18(MTP) 、Fase 10 · 19(DualPipe)
 **时间：**75 minutos
 

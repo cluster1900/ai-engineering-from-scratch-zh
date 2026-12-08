@@ -3,7 +3,7 @@
 > El modelo espacial de estado (SSM) y el transformador 想要的东西不同──Transformer 通过 Attention 换取质量,但代价是二次复杂度──SSM 通过递递推换取线性时间推理和常量内存,但质量落后──AI21 de Jamba((2024年3月) y Jamba 1.5(2024年8月) los colocan en el mismo modelo: cada 7 Mamba 层配 1 层 Transformer, cada bloque utiliza MoE,并提供可在单张80GB GPU 上运行的 256k window context. Mamba-3(ICLR 2026) a través de los conjuntos de estado y MIMO proyecciones 强化 SSM 侧──本端值到端阅读这两年类架构,并解释为什么M-M Pure 和 Transformer 长文中未持续尝试,并保留在中延伸的混合文中.
 
 **Type:** Learn
-**Languages:** Python (stdlib, layer-mix calculator)
+**Languages:** Python (stdlib, layer-mix calculator), Rust
 **前置要求:**Fase 10 · 14 (arquitecturas de modelo abierto), Fase 10 · 17 (atención nativa escasa)
 **Time:** ~60 minutes
 

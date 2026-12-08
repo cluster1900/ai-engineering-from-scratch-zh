@@ -3,7 +3,7 @@
 > Fase 7 · Lección 16  demostró matemáticas: Leviathan  rechazar las reglas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 7 · 16（speculative decoding math），Phase 10 · 12（inference optimization）
 **Time:** ~75 minutes
 

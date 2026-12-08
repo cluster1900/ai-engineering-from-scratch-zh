@@ -3,7 +3,7 @@
 > La descifrado especulativo (Fase 10 · 15) se desarrollará en una sola secuencia de tokens de distribución. Inferencia(Rodionov et al., arXiv:2504.06261) hace otra cosa:并行运行同一个LLM的 N 个实例,并让它们共享一个关键值缓存──每个工人都能立即看到其他工人生成的代币──现代推理模型QwQ、DeepSeek-R1无需任何细节调整,就能通过这个共享缓存自我协调── este método todavía está en fase de experimento, pero abre una nueva dimensión del paralelismo de inferencias, y también se abre con el especificación de decodificación 正交──本课使用 stdlib Python 实现一个两个工人Hogwild! El simulador,并解释为什么共存存合作 会从现有模型的推理能力 中涌现出来──
 
 **类型：**Construir
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), Rust
 **先修：**Fase 10 · 12(optimización de la inferencia),Fase 10 · 15(descodificación especulativa)
 **时间：**- 60 minutos
 

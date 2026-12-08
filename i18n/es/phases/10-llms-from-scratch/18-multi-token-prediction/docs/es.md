@@ -3,7 +3,7 @@
 > Desde GPT-2 hasta Llama 3, cada auto-regreso LLM en cada posición se basa en una pérdida  entrenamiento: predicción siguiente Token。DeepSeek-V3 en cada posición aumenta una segunda pérdida: predicción de nuevo detrás de ese Token。 Parámetros adicionales 14B  en el modelo 671B ) a través del flujo Gradiente 被蒸回主模型, mientras que los cabezas de MTP bien entrenados en la teoría se reutilizan en los diseñadores de decodificación especulativa, la tasa de aceptación supera el 80%―1.8× de producción de la capacidad de desagregación casi es gratuita obtida―. Este curso se basará en la tecnología de DeepSeek 报告 construir módulo MTP secuencial compartido, calcular pérdida y la cabeza  参数布局,并解释为什么 MTP guardó la cadena causal, mientras que Gloeckle et al. inicialmente paralelos MTP destruyó .
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 10 · 04（预训练 mini GPT）、Phase 10 · 15（speculative decoding）
 **Time:** ~60 分钟
 

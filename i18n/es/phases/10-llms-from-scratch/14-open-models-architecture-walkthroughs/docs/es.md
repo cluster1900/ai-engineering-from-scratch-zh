@@ -3,7 +3,7 @@
 > Usted en la cuarta clase   desde cero construido un GPT-2 Small──2026 años de vanguardia de modelos abiertos  pertenecen a la misma familia, sólo hay cinco o seis cambios específicos──utilizar RMSNorm 取代LayerNorm──utilizar SwiGLU 取代GELU──utilizar RoPE 取代学 position──utilizar GQA o MLA 取代完整MHA──utilizar una amplia gama de MHA──utilizar Mixture-of-Experts──ya tienes dominio de las matemáticas que cubren el 95% de ellas──本会并排阅读Llama 3、DeepSeek-V3、Mixtral、Qwen 和 Gemma,并指出每一个结构发生分歧的确切位置──
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 10, Lessons 04, 05, 12 (Pre-training, Scaling, Inference)
 **Time:** ~45 minutes
 

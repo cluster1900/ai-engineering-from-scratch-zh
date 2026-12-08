@@ -3,7 +3,7 @@
 > Las lecciones 01 a 12 contienen todo, son una fase de la misma línea de conducción. La principal es transformar estas fases en un guión de ejecución de un extremo a otro:tokenize, pre-train, escala, SFT, align, evaluar, cuantizar, servir.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** All Phase 10 lessons 01-12
 **Time:** ~120 minutes
 
