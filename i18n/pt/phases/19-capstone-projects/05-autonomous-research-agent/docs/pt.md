@@ -3,7 +3,7 @@
 > A IA-Scientist-v2 de Sakana publicou um artigo completo. O Laboratório de Agentes realizou uma experiência. Allen AI compartilhou um rastro. A forma de 2026 foi realizar uma pesquisa de árvore em um experimento, com um orçamento de custo, uma execução de código, um revisor de estilo de NeurIPS automatizado. Esta pedra fundamental foi construir um sistema como este, em cada artigo, a partir de US $ 30 para o funcionamento de um terminal, e através da Sakana, a equipe vermelha de escape de areia foi registrada.
 
 **Type:** Capstone
-**Languages:** Python（agent + sandbox）、LaTeX（output）
+**Languages:** Python（agent + sandbox）、LaTeX（output）, TypeScript
 **Prerequisites:** Phase 2（ML）、Phase 3（Deep Learning）、Phase 7（transformers）、Phase 10（LLMs from scratch）、Phase 14（agents）、Phase 15（autonomous）、Phase 16（multi-agent）、Phase 18（safety）
 **Phases exercised:**P0 · P2 · P3 · P7 · P10 · P14 · P15 · P16 · P18
 **Time:** 40 小时

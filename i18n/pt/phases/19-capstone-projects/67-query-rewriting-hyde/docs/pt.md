@@ -3,7 +3,7 @@
 > A consulta de usuário não é a que o seu pesquisador quer. Reescrever compensa a diferença anterior à pesquisa, de modo que o conteúdo que o índice vê é mais próximo da resposta.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第 11 阶段课程 04（嵌入）、06（RAG）；第 19 阶段 Track B 基础（第 20-29 课）；第 19 阶段第 64 和 65 课
 **Time:** ~90 分钟
 

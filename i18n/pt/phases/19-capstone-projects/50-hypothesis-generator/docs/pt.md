@@ -3,7 +3,7 @@
 > Se um agente de pesquisa perguntar duas vezes a mesma questão, é um desperdício. O que é importante é forçar cada projeto a chegar a uma nova posição.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 Track A lessons 20-29
 **Time:** ~90 分钟
 

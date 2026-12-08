@@ -3,7 +3,7 @@
 > A primeira vez que retornar um crítico que "parece bom" é ruim. Sempre retornará um crítico que "necessita de trabalho". Também é ruim.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 50-53
 **Time:** ~90 minutes
 

@@ -3,7 +3,7 @@
 > 评估安全带的好坏取决于其任务执行的合同―― Antes de escrever uma única função de avaliação, por favor, junte-se a JSONL 形和量词汇――
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 19期B轨地基
 **Time:** ~90 分钟
 

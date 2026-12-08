@@ -3,7 +3,7 @@
 > O esqueleto LaTeX é um contrato entre pesquisador e tipógrafo. Se o contrato for destruído, o documento não poderá ser compilado e o fracasso será evidente.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 50-53
 **Time:** ~90 minutes
 

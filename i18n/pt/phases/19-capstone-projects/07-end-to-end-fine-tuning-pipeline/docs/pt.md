@@ -3,7 +3,7 @@
 > Um modelo de nível 8B baseado em seu próprio treinamento de dados, baseado em suas próprias preferências para completar DPO para齐, completar quantização ̊ descodificação especulativa,并以可衡量的 $/1M tokens 成本提供服务. Em 2026 ano, a pilha aberta é Axolotl v0.8、TRL 0.15、 para usar na geração anterior Unsloth、 para quantização GPTQ/AWQ/GGUF, bem como para servir vLLM 0.7 + EAGLE-3.
 
 **Type:** Capstone
-**Languages:** Python (pipeline), YAML (configs), Bash (scripts)
+**Languages:** Python (pipeline), YAML (configs), Bash (scripts), TypeScript
 **先修要求：**Fase 2 (ML), Fase 3 (DL), Fase 7 (Transformador), Fase 10 (LLM a partir do zero), Fase 11 (engenharia LLM), Fase 17 (infraestrutura), Fase 18 (segurança)
 **Phases exercised:**P2 · P3 · P7 · P10 · P11 · P17 · P18
 **Time:** 35 小时

@@ -3,7 +3,7 @@
 > O gate de verificação decide uma chamada de ferramenta se deve ser executado. O sandbox decide o que acontecerá quando ele for executado. Este curso fornece um subprocesso executável, que rejeitará executáveis perigosos, rejeitará formas de argv perigosas, irá limitar cada caminho de arquivo na raiz do projeto, cortar a saída de massa e, no tempo limite do relógio de parede, matar processos fugitivos.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 25（verification gates and observation budget），Phase 14 · 33（instructions as constraints），Phase 14 · 38（verification gates）
 **Time:** ~90 minutes
 

@@ -3,7 +3,7 @@
 > EAGLE-3 em vLLM 0.7 em tráfego real trouxe 2,5-3x 吞吐量──P-EAGLE (AWS 2026)  mais avançou especulação paralela──SGLang's SpecForge fez um treinamento em larga escala para o projeto de cabeça──Red Hat's Speculators hub                                                                                                                                                                                                                                                                                                                                                                                                                                                 
 
 **Type:** Capstone
-**Languages:** Python (serving), C++ / CUDA (kernel inspection), YAML (configs)
+**Languages:** Python (serving), C++ / CUDA (kernel inspection), YAML (configs), TypeScript
 **Prerequisites:** Phase 3 (Deep Learning), Phase 7 (Transformers), Phase 10 (LLMs from scratch), Phase 17 (infrastructure)
 **Phases exercised:**P3 · P7 · P10 · P17
 **Time:** 30 小时

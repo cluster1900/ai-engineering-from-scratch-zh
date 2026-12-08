@@ -3,7 +3,7 @@
 > 语言模型评测框架 (Harm of Evaluation) é um programa dirigido a um conjunto de modelos de execução de tarefas fixas e que produz resultados comparáveis: ele define tarefas, avalia indicadores, executores e classificações em uma estrutura única e rápida e substituível. Nesta aula, você vai construir uma estrutura a partir de zero com o arsenal de avaliação de eleutherAI.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 42 to 45
 **Time:** ~90 minutes
 

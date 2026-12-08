@@ -3,7 +3,7 @@
 > O bloco decide o que o pesquisador pode ver. Quando a fronteira está errada, não há modelos embutidos.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第 11 阶段课程 04（嵌入）、06（RAG）、07（高级 RAG）；第 19 阶段 B 轨基础（第 20-29 课）
 **Time:** ~90 分钟
 

@@ -3,7 +3,7 @@
 > Uma hipótese é muito barata. Saber se alguém já provou isso é uma parte cara. Construir uma camada de recuperação, antes de um corredor iniciar uma caixa de areia, responder a essa pergunta.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 Track A lessons 20-29
 **Time:** ~90 分钟
 

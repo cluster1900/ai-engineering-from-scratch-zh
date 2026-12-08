@@ -3,7 +3,7 @@
 > Os classificadores constitucionais Antropic ✓ Meta ✓ Llama Guard 4 ✓ Google ✓ ShieldGemma-2 ✓ NVIDIA ✓ Nemotron 3 Content Safety, bem como para uso em X-Guard ✓ Multilingual ✓ Coverage, definiram em conjunto o ano 2026 ✓ Stack de classificação de segurança ✓ Garak ✓ Pirit ✓ NVIDIA Aegis 和 promptfoo ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓
 
 **类型：**Capstone
-**语言：**Python(pipeline de segurança、equipa vermelha)、YAML(configurações de políticas)
+**语言：**Python(pipeline de segurança、equipa vermelha)、YAML(configurações de políticas), TypeScript
 **先修要求：**Fase 10 ((desde zero construção de LLM) Fase 11 ((engenharia de LLM) Fase 13 ((ferramentas) Fase 14 ((agentes) Fase 18 ((ética]], segurança, alinhamento)
 **涉及阶段：**P10 · P11 · P13 · P14 · P18
 **时间：**25 小时

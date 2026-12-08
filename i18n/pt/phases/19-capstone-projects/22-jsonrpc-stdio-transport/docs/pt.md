@@ -3,7 +3,7 @@
 > O transporte entre o modelo cliente e o servidor de ferramentas é baseado em JSON-RPC de estúdio.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 lessons 01-07, Phase 14 lesson 01
 **Time:** ~90 minutes
 
