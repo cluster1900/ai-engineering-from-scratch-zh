@@ -3,7 +3,7 @@
 > نموذج، 100 + 种语言، معظم اللغات لا تمرين للبيانات.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**المرحلة 5 · 04 (GloVe، FastText، Subword) ، المرحلة 5 · 11 (ترجمة الآلة)
 **Time:** ~45 分钟
 

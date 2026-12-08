@@ -3,7 +3,7 @@
 > إلى LLM طلب JSON。 أغلب الوقت سوف تحصل على JSON。 في بيئة الإنتاج،غالبية就是 المشكلة所在──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 17 (Chatbots), Phase 5 · 19 (Subword Tokenization)
 **Time:** ~60 minutes
 

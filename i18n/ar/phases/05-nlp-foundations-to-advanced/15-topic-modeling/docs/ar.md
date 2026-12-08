@@ -3,7 +3,7 @@
 > LDA:وثائق هي مزيج من المواضيع، والمواضيع هي الكلمات 上的分布──BERمواضيع:وثائق في الفضاء المضمن 中聚类,集群就是 المواضيع── هدف واحد, طريقة مختلفة للتفصيل──
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 02 (BoW + TF-IDF), Phase 5 · 03 (Word2Vec)
 **Time:** ~45 分钟
 

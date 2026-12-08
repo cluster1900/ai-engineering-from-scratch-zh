@@ -3,7 +3,7 @@
 > نير 找到了 "باريس"── الكيان الذي يربط يجب أن يقرر: باريس، فرنسا؟ باريس هيلتون؟ باريس، تكساس؟ باريس ((ملك طروادة)) إذا لم يكن هناك ربط، فإن الرسم البياني المعروف الخاص بك  مازال غامض
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 06 (NER), Phase 5 · 24 (Coreference Resolution)
 **Time:** ~60 分钟
 

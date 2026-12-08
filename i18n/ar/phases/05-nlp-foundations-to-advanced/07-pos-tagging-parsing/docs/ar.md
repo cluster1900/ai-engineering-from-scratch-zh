@@ -3,7 +3,7 @@
 > اللغة لم تكن منتشرة جدا. بعد ذلك كل خط أنابيب ماجستير في العلوم الطبية تحتاج إلى تأكيد الهيكلية.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**المرحلة 5 · 01 (文本处理) ، المرحلة 2 · 14 (Naive Bayes)
 **Time:** ~45 minutes
 

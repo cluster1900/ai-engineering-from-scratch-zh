@@ -3,7 +3,7 @@
 > إذا كان كلمة مفاجئة، فإن النموذج لا يُحسن. تعجّب. تحويل مدى الفجوة إلى رقم.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**المرحلة 5 · 01 (文本处理) ، المرحلة 2 · 14 (Naive Bayes)
 **Time:** ~45 分钟
 
