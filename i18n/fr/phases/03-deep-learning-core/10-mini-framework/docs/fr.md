@@ -3,7 +3,7 @@
 > Vous avez déjà construit des neurones, des couches, des réseaux, des backprops, des activations, des Perte de fonction, des optimisateurs, de régulation, d'initialisation et de calendriers LR.
 
 **类型:**Construction
-**语言:**Python
+**语言:**Python, type script
 **前置知识:**Phase 03 Tous les contenus
 **时间:**- 120 minutes
 

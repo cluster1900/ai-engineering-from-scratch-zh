@@ -3,7 +3,7 @@
 > La répartition est un algorithme qui permet d'apprendre. Sans elle, le réseau neural n'est qu'un générateur de nombres aléatoires coûteux.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust, Julia
 **Prerequisites:** Lesson 03.02 (Multi-Layer Networks)
 **Time:** ~120 minutes
 

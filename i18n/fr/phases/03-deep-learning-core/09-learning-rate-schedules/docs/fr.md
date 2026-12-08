@@ -3,7 +3,7 @@
 > Le taux d'apprentissage est le seul hyperparamètre le plus important. Pas l'architecture. Pas la taille du jeu de données.
 
 **类型：**Construction
-**语言：**Python
+**语言：**Python, type script
 **先修：**Leçon 03.06 (optimisateurs), leçon 03.08 (initialisation du poids)
 **时间：**À environ 90 minutes.
 

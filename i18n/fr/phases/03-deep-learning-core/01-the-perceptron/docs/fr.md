@@ -3,7 +3,7 @@
 > Le Perceptron est l'atome du réseau neuronal. Quand on le décompose, on voit des poids, un biais, une décision.
 
 **类型：**Construction
-**语言：**Python
+**语言：**Python, Rust, Julia
 **先修要求：**Phase 1 ((Algebra linéaire 直觉)
 **时间：**- 60 minutes
 

@@ -3,7 +3,7 @@
 > Votre modèle atteint 99% sur les données d'entraînement, mais seulement 60% sur les données de test. Il se souvient des données, et non des règles.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.06 (Optimizers)
 **Time:** ~75 minutes
 

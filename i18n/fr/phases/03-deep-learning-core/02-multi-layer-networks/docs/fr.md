@@ -3,7 +3,7 @@
 > Un neurone dessine une ligne... et les pose, tu peux dessiner n'importe quoi...
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 01（Math Foundations），Lesson 03.01（The Perceptron）
 **Time:** 约 90 分钟
 

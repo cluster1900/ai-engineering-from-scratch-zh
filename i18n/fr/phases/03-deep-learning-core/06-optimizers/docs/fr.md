@@ -3,7 +3,7 @@
 > La descente graduelle vous indique dans quelle direction vous devez vous déplacer. Elle ne précise pas combien de distance vous devez parcourir, ni combien de temps vous devez parcourir.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.05 (Loss Functions)
 **Time:** ~75 minutes
 
