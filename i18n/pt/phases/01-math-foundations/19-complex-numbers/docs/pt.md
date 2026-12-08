@@ -3,7 +3,7 @@
 > A raiz quadrada de -1 não é falsa. É a chave para a rotação, frequência e meio campo de processamento de sinais.
 
 **Type:** Learn
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04（linear algebra, calculus）
 **Time:** ~60 分钟
 

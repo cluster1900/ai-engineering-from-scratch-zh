@@ -3,7 +3,7 @@
 > Sua função de distância define o que se chama de semelhança.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **前置要求：**Fase 1, Lições 01 (Intuição de álgebra linear),02 (Vectores, Matrizes e Operações)
 **Time:** ~90 分钟
 

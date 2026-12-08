@@ -3,7 +3,7 @@
 > Teoria da informação  mede surpresa―perda de funções  estabelecer sobre ele―
 
 **Type:** Learn
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lesson 06 (Probability)
 **Time:** ~60 分钟
 

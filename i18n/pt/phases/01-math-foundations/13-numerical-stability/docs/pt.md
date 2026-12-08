@@ -3,7 +3,7 @@
 > O ponto flutuante é um extrato de fuga. Ele vai morder-te durante o treino, e não perceberás.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04
 **Time:** ~120 分钟
 

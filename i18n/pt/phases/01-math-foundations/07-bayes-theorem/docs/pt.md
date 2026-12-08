@@ -3,7 +3,7 @@
 > Probabilidade  preocupação é o que você espera que aconteça―Teorema de Bayes  preocupação é o que você aprendeu―
 
 **类型：**Construir
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Fase 1, Lição 06 ((Fundamentos da probabilidade)
 **时间：**- 75 minutos.
 

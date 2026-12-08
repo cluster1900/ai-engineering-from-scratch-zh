@@ -3,7 +3,7 @@
 > Tensores são a linguagem comum entre dados e Deep Learning. Cada imagem, cada frase, cada gradiente é movido por eles.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **前置要求：**Fase 1, Lições 01 (Intuição de álgebra linear),02 (Vectores, Matrizes e Operações)
 **Time:** ~90 分钟
 

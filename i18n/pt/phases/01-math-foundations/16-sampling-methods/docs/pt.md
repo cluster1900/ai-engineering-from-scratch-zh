@@ -3,7 +3,7 @@
 > A amostragem é uma forma de explorar a possibilidade de AI.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 06-07 (Probability, Bayes' Theorem)
 **Time:** ~120 minutes
 

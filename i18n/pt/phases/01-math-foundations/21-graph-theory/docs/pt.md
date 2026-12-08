@@ -3,7 +3,7 @@
 > O gráfico é uma estrutura de dados de relacionamento. Se os seus dados contêm ligações, você precisa de teoria de gráficos.
 
 **Type:** Build
-**Language:**Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-03（linear algebra, matrices）
 **Time:** ~90 分钟
 
