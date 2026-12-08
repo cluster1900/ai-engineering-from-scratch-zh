@@ -3,7 +3,7 @@
 > 音频是16-48 kHz'in 1-D sinyali。一个五秒片段有80-240k 个样本。没有任何变压器会直接参加这个序列。2026年每个生产音频模型的解决方案都一样:神经编码器(Encodec、SoundStream、DAC) 音频压缩到50-75 Hz的离散代币,然后由变压器或扩散模型 生成代币。
 
 **类型：**Yapım
-**语言：**Python
+**语言：**Python, TypeScript
 **先修要求：**6. aşama · 02(Audio Özellikleri)
 **时间：**45 dakika kadar .
 

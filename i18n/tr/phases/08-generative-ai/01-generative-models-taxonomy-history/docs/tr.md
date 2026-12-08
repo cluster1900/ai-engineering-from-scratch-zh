@@ -3,7 +3,7 @@
 > Her bir resim modeli, metin modeli, video modeli ve 3D modeli beş sınıfın birindedir. Seçim sınıfı, matematikle karşılaştırıldığında birkaç hafta geçer.
 
 **类型:**Öğrenme
-**语言:**Python
+**语言:**Python, TypeScript
 **先修要求:**2. aşama (ML Temellikleri), 3. aşama (Depth Learning Core), 7. aşama · 14. aşama (Transformers)
 **时间:**~ 45 dakika
 

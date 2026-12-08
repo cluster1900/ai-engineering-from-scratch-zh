@@ -3,7 +3,7 @@
 > Her üretilen model sıralaması FID ‒ CLIP puanlarını ve insan tercihleri yarış alanından gelen kazanım oranlarını alıntılar. Her sayı, araştırmacıların kullanması gereken bir başarısızlık modeli vardır. Bu başarısızlık modelleri anlamıyorsanız, gerçek gelişmeleri ve başarısızlıkları ayırt edemezsiniz.
 
 **类型:**Yapım
-**语言:**Python
+**语言:**Python, TypeScript
 **先修:**8 · 01 aşaması (Taksonomya), 2 · 04 aşaması (Önemlendirme Metrikleri)
 **时间:**- 45 dakika.
 

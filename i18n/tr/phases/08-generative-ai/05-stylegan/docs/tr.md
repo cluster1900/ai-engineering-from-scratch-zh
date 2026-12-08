@@ -3,7 +3,7 @@
 > Çoğu jeneratör bunu yapar.$z$Aynı zamanda her katına girerken StyleGAN'ı çıkarıp açarken:$z$映射到中间表示 $w$Sonra AdaIN'den her çözünürlük seviyesine* enjekte* yap.$w$Bu değişim gizli alanı açtı ve fotoğrafların gerçek yüzüyle ilgili sorunların çözülmesine neden oldu.
 
 **类型：**Yapım
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**8 · 03 aşaması (GAN), 4 · 08 aşaması (Normalizasyon), 3 · 07 aşaması (CNN)
 **时间：**~ 45 dakika
 

@@ -3,7 +3,7 @@
 > Rombach et al. (2022) Not, bir resim oluşturmak tüm 786k boyut gerektirmez, senedi yapısının boyutlarını yakalamak için yeterli gerekir, yanı sıra kalan kısmını işlemek için tek bir dekodör.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 02 (VAE), Phase 8 · 06 (DDPM), Phase 7 · 09 (ViT)
 **Time:** ~75 minutes
 

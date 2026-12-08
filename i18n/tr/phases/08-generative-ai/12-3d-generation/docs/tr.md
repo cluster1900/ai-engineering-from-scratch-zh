@@ -3,7 +3,7 @@
 > 3D, 2D-den 3D'ye en güçlü modalitedir. 2023 yılının ilk gelişimi 3D Gaussian Splating'dir. 2024-2026 yıllarının üretim biçimi ilerliyor.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求:**4. aşama (görünüş), 8. aşama · 07 (Latent Diffusion)
 **Time:** ~45 minutes
 

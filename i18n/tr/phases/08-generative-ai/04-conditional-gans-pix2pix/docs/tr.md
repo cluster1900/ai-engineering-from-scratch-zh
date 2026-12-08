@@ -3,7 +3,7 @@
 > 2014-2017 yılının ilk büyük başarısı, GAN'ı kontrol etmekti. Bir etiket, bir resim veya bir cümle ekledi. Pix2Pix, bir resim sürümü yapıyordu.
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 03 (GANs), Phase 4 · 06 (U-Net), Phase 3 · 07 (CNNs)
 **Time:** ~75 分钟
 

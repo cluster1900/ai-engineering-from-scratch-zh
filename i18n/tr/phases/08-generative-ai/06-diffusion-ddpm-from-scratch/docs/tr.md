@@ -3,7 +3,7 @@
 > Ho、Jain、Abbeel(2020) bu alanda terk edilemez bir yöntem sağladı──buğuşla ızgarayı yok etmek için 1000 adım atıldı── bir sinir ağını eğitmek, ızgarayı tahmin etmek için Bu süreçte geri dönüş yaparak──bu gün, her ana görüntü, video、3D ve müzik modeli bu döngü üzerinde çalışıyor, belki de üzerinde bir akış eşleşmesi veya tutarlılık teknikleri vardır──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 8 · 02 (VAE)
 **Time:** ~75 分钟
 

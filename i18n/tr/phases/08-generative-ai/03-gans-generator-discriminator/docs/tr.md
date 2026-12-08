@@ -3,7 +3,7 @@
 > Goodfellow 2014'te teknikler tamamen yoğunluğu atladı. İki ağ. Birinde sahtelik yapıldı. Birinde onları yakaladı. Sahtelik ile gerçek örnekleri ayırt edemeyecek kadar birbirlerine karşı karşı koydular.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 3 · 08 (Optimizers), Phase 8 · 02 (VAE)
 **Time:** ~75 minutes
 

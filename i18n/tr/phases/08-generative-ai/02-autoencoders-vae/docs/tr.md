@@ -3,7 +3,7 @@
 > Normal Autoencoder önceden basınç yeniden yapılandırılması. O zaman hatırlayacaktır.$z = \mu + \sigma \cdot \epsilon$2026 yılında kullanılacak her gizli yayılma ve akış eşleşen görüntü modeli için giriş ucunda bir VAE vardır.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 3 · 02 (Backprop), Phase 3 · 07 (CNNs), Phase 8 · 01 (Taxonomy)
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > Yayınlama modelleri 20-50 个采样步骤 gerektirir, çünkü bunlar gürültüden veriye 曲路径走走走走──Flow eşleşmesi (Lipman et al., 2023) ve düzeltilmiş akış (Liu et al., 2022) ile birlikte çalışır.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 8 · 06 (DDPM), Phase 1 · Calculus
 **Time:** ~45 minutes
 
