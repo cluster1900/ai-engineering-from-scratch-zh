@@ -3,7 +3,7 @@
 > Du et al. ((ICML 2024,Society of Minds) ने N 个模型实例, इन उदाहरणों को पहले स्वतंत्र रूप से उत्तर प्रस्तुत किया, फिर R 轮中相互代批判, प्राप्ति को प्राप्त करने के लिए प्राप्त── यह वास्तविकता को उन्नत कर सकता है、 नियम-अनुपालन और तर्कवितर्क──Sparse topology 在 टोकन 成本上优于全网──
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 12（Workflow Patterns），Phase 14 · 05（Self-Refine and CRITIC）
 **Time:** ~60 分钟
 

@@ -3,7 +3,7 @@
 > 十一节 कार्य डेस्क सतह के बारे में पाठ्यक्रम, यदि वास्तविक कोडबेस परीक्षण का सामना नहीं कर पाता है, तो यह मूल्यहीन है।
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phases 14 · 32 to 14 · 40
 **Time:** ~60 minutes
 

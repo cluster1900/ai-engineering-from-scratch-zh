@@ -3,7 +3,7 @@
 >  केवल सक्षम मजबूत मॉडल पर्याप्त नहीं हैं  विश्वसनीय एजेंट  एक कार्यक्षेत्र की आवश्यकता हैः निर्देश, स्थिति, दायरा, प्रतिक्रिया, सत्यापन, समीक्षा और वितरण  इन सभी को हटा दें, यहां तक कि सीमा मॉडल भी जारी करने के लिए अपर्याप्त काम उत्पन्न होगा
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 26 (Failure Modes)
 **Time:** ~45 minutes
 

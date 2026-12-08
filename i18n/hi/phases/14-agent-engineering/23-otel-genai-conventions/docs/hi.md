@@ -3,7 +3,7 @@
 > OpenTelemetry के GenAI SIG(2024 साल 4 月启动) ने एजेंट टेलीमेट्री के मानक योजना को परिभाषित किया है।
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 13 (LangGraph), Phase 14 · 24 (Observability Platforms)
 **Time:** ~60 分钟
 

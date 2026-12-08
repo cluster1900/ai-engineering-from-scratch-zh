@@ -3,7 +3,7 @@
 > कोड प्रकाशन ने वर्तमान निर्माण चक्र को समाप्त कर दिया, साथ ही एक दीर्घकालिक सीखने चक्र को शुरू किया।
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lessons 46 and 53
 **Time:** ~75 minutes
 

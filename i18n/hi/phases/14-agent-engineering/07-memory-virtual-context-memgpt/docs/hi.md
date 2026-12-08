@@ -3,7 +3,7 @@
 > संदर्भ विंडो है सीमित। वार्ता, दस्तावेज और उपकरण का पता लगाने।
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 06 (Tool Use)
 **Time:** ~75 minutes
 

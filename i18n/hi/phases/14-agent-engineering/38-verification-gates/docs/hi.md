@@ -3,7 +3,7 @@
 > एजेंट अपने काम को पूरा करने के लिए चिह्नित नहीं कर सकता है। सत्यापन गेट 会读取 scope contract、feedback log、rule report 和 diff,并回答一个问题: क्या यह काम वास्तव में पूरा हुआ है?
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 33 (Rules), Phase 14 · 36 (Scope), Phase 14 · 37 (Feedback)
 **Time:** ~55 分钟
 

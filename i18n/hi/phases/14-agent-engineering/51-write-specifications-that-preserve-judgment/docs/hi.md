@@ -3,7 +3,7 @@
 > मूल्यवान मानदंडों को स्थिरता और प्रमाण के साथ-साथ उल्टा कार्यान्वयन के विकल्प के लिए खुला रहना चाहिए। यह निर्णय की सीमा संधि है, न कि कार्य के आधार पर।
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 50
 **Time:** ~75 minutes
 

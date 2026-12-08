@@ -3,7 +3,7 @@
 > उत्पादन एजेंट 运行在六种运行时形上:request-response、streaming、durable execution、queue-based background、event-driven 和 scheduled──先选择形,再选择 framework──Observability 在每种形中都是负载的──
 
 **类型：**学习
-**语言：**पायथन (stdlib)
+**语言：**पायथन (stdlib), टाइपस्क्रिप्ट
 **先修要求：**चरण 14 · 13 (लंगग्राफ), चरण 14 · 22 (आवाज)
 **时间：**~ 60 मिनट
 

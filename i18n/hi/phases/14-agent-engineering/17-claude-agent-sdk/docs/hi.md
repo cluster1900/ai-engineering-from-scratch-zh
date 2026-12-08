@@ -3,7 +3,7 @@
 > क्लाउड एजेंट एसडीके क्लाउड कोड उपयोग का भंडारण है।
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 10 (Skill Libraries)
 **Time:** ~75 分钟
 

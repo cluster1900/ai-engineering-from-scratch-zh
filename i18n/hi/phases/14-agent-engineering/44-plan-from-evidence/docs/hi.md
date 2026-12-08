@@ -3,7 +3,7 @@
 >  योजना निश्चित रूप से एक बेहतर प्रतीक्षा सूची नहीं है (To-do list)  यह एक निर्भरता है: इनमें से प्रत्येक परिवर्तन में कोई कारण नहीं है, प्रत्येक टर्मिनल बिंदु में स्पष्ट प्रमाण है
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 43 课
 **Time:** ~65 分钟
 

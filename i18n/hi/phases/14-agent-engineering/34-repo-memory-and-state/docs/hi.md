@@ -3,7 +3,7 @@
 > चैट इतिहास है आसान है। रिपो है स्थायी है। कार्यक्षेत्र एजेंट को एक साथ संस्करण फ़ाइल में संग्रहीत करेगा। इस तरह अगला सत्र, अगला एजेंट, अगला समीक्षक सभी एक ही स्रोत से सत्य प्राप्त कर सकते हैं।
 
 **Type:** Build
-**Languages:** Python (stdlib + `jsonschema` optional)
+**Languages:** Python (stdlib + `jsonschema` optional), TypeScript
 **Prerequisites:** Phase 14 · 32 (Minimal Workbench)
 **Time:** ~60 minutes
 

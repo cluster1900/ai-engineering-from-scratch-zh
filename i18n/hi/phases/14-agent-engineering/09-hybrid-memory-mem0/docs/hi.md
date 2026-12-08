@@ -3,7 +3,7 @@
 > Mem0 (Chhikara et al., 2025) स्मृति को तीन समवर्ती भंडारण के रूप में प्रस्तुत करेगाः वेक्टर भाषाई समानता के लिए उपयोग किया जाता है, केवी तेजी से तथ्य खोज के लिए उपयोग किया जाता है, ग्राफ भौतिक संबंध के लिए उपयोग किया जाता है।
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 07 (MemGPT), Phase 14 · 08 (Letta Blocks)
 **Time:** ~75 minutes
 

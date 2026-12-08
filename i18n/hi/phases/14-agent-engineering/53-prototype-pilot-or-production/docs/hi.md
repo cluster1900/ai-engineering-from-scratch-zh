@@ -3,7 +3,7 @@
 >  वे स्पष्ट रूप से भिन्न संज्ञानात्मक वातावरण का प्रतिनिधित्व करते हैं, न कि शुद्ध सटीकता अंतर ।
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lessons 50 to 52
 **Time:** ~70 minutes
 

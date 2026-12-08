@@ -3,7 +3,7 @@
 > तीन बेंचमार्क 构成 2026 साल एजेंट मूल्यांकन के 点──SWE-बेंच 测试代码 patching──GAIA 测试 सामान्यवादी उपकरण उपयोग──AgentBench 测试 बहु-पर्यावरण तर्क──वे उनकी संरचना को समझने के लिए 污染 叙事,以及它们不衡量什么──
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 06 (Tool Use)
 **Time:** ~60 minutes
 

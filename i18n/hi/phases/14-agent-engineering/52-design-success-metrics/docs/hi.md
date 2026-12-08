@@ -3,7 +3,7 @@
 > मापने के संकेतकों को केवल उपकरण के रूप में सजावट के रूप में नहीं बल्कि कार्रवाई निर्णयों में सेवा करनी चाहिए।
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lessons 47 and 51
 **Time:** ~70 minutes
 

@@ -3,7 +3,7 @@
 > वॉयस एजेंट्स 2026 में एक वर्ग के हैं। पीईपीकेटी पाइपलाइन प्रदान करता है।
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 12 (Workflow Patterns)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > 产品路线图 (Roadmap) अक्सर कार्यसूची में अनिश्चितता को छिपाकर रखती है; जबकि परिकल्पना चार्ट (Assumption Map) यह प्रकट करता हैः इन कार्यों के निर्माण के लिए पहले, यह सुनिश्चित करना आवश्यक है कि कौन से पूर्व शर्तें हैं।
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 48
 **Time:** ~65 minutes
 

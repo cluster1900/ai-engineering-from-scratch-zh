@@ -3,7 +3,7 @@
 > OpenAI एजेंट्स SDK उत्तर एपीआई पर आधारित है  निर्माण के हल्के स्तर के मल्टी-एजेंट फ्रेमवर्क  पाँच आदिम:एजेंट  हैंडऑफ  गार्डरेल  सत्र  ट्रैकिंग  हैंडऑफ  है`transfer_to_<agent>`                                                                                                                                                                                                                                                              
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 06 (Tool Use)
 **Time:** ~75 minutes
 

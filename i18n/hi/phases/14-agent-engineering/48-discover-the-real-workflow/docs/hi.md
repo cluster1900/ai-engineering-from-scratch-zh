@@ -3,7 +3,7 @@
 > वास्तविक आवश्यकताएं कभी पुरानी नहीं होतीं, वास्तव में बैठक कक्ष में बैठती हैं जैसे आप आते हैं  एकत्रित                                                                                                                                                                                                                                                  
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 47 课
 **Time:** ~70 分钟
 

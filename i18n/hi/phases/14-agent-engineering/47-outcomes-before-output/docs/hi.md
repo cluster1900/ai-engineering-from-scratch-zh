@@ -3,7 +3,7 @@
 > 飞速 के कोड को प्राप्त करने की क्षमता ने इसके विपरीत चयन त्रुटि के मुद्दे पर खर्च की लागत को बढ़ा दिया है।
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** None
 **Time:** ~60 分钟
 
