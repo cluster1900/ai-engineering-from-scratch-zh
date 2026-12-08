@@ -1,0 +1,19 @@
+{
+  "phases/11-llm-engineering/01-prompt-engineering/docs/en.md": "09053d37ca69779622544be46fc3afb032de7208b84282d13f2cfcd7ad1cafad",
+  "phases/11-llm-engineering/02-few-shot-cot/docs/en.md": "3d8cadada1f4b8ac0dfac03f5f59098390297d9e2036c70b793f77bb9bc96198",
+  "phases/11-llm-engineering/03-structured-outputs/docs/en.md": "3dbeba269724382485c9784fcfaef207bae33975e43af69d137e6c779fc9f30e",
+  "phases/11-llm-engineering/04-embeddings/docs/en.md": "544f558a5ed08e0b0c1724cb1c16ce584c16b33d8ea320f45ceb3a062dd57314",
+  "phases/11-llm-engineering/05-context-engineering/docs/en.md": "1b40f5d64e93262b1e494b469ed907b072ecb446c06f2957ca36044929c4fbce",
+  "phases/11-llm-engineering/06-rag/docs/en.md": "604a32a511ac6c15148ae071430bd76b8ff4f4672bc36b487b2455bb635631c7",
+  "phases/11-llm-engineering/07-advanced-rag/docs/en.md": "d2c658ff52ca9202ad6ecd06ccc77ad8b03f6b6607df5f08ac93d8fe79cce7e0",
+  "phases/11-llm-engineering/08-fine-tuning-lora/docs/en.md": "a26f892f57adda6226f95a7e90dc62897ea72bf0d1936ee0e61b032bedfed2d3",
+  "phases/11-llm-engineering/09-function-calling/docs/en.md": "32810c8a1e584c22e66b67b615261f7e3cb0fbbd73ec8992399ccf309855a590",
+  "phases/11-llm-engineering/10-evaluation/docs/en.md": "ff4cd15d2cba31da5db18a2476f0c97eea3026b5886804cea4243ada9c2fa166",
+  "phases/11-llm-engineering/11-caching-cost/docs/en.md": "02b35211d38658617097cb6ab825ef00d2f8bae044d0b4115b994a0500125837",
+  "phases/11-llm-engineering/12-guardrails/docs/en.md": "f26e17e89d405b494c314deeeb1cf31ccfdf0fc6845ed42ed027b257f6660d34",
+  "phases/11-llm-engineering/13-production-app/docs/en.md": "595e8b9b33279c345fb2897ba8a8d9e26abe2cf57eb72c7234ecb313fe2b0d7c",
+  "phases/11-llm-engineering/14-model-context-protocol/docs/en.md": "c01934ee551f7e7e2c019f4540e9b616f89084c75c799154376f3d11b67973fc",
+  "phases/11-llm-engineering/15-prompt-caching/docs/en.md": "fb0d834869d075700d11962f559dac080c92fea8e0cd09170868a3947febddcb",
+  "phases/11-llm-engineering/16-langgraph-state-machines/docs/en.md": "dce003e81101db9843cf08832d48c29634f1af8acc7b2901d0651c72bb00f284",
+  "phases/11-llm-engineering/17-agent-framework-tradeoffs/docs/en.md": "86e4e76e8e8003cd73aa00cd65a02b39c9dd7be1ce4d3729c6c0628b3030c1a4"
+}
