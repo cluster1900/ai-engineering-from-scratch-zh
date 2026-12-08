@@ -3,7 +3,7 @@
 > Burns et al.(OpenAI Superalignment,Weak-to-Strong Generalization,2023) đề xuất một nhiệm vụ đại diện của vấn đề siêu-lập: sử dụng các nhãn được tạo ra bởi mô hình yếu hơn để điều chỉnh một mô hình mạnh hơn. Nếu mô hình mạnh có thể được phổ biến chính xác trong giám sát yếu kém không hoàn hảo, thì phương pháp sắp xếp của quy mô con người hiện tại có thể mở rộng sang hệ thống siêu nhân.
 
 **类型：**Học tập
-**语言：**Python(stdlib,W2SG mô phỏng khoảng cách)
+**语言：**Python(stdlib,W2SG Gap Simulator), TypeScript
 **先修：**Giai đoạn 18 · 01(để theo hướng dẫn)
 **时间：**约60分钟
 

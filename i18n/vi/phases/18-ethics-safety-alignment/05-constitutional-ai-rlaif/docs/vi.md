@@ -3,7 +3,7 @@
 > Bai et al. (arXiv:2212.08073, 2022) đã đưa ra một vấn đề: Nếu chúng ta thay thế người tham khảo vào một danh sách các nguyên tắc AI, sẽ làm thế nào? AI Hiến pháp có hai giai đoạn: trước tiên tự phê bình và sửa đổi theo quy tắc hiến pháp, sau đó từ phản hồi AI  tiến hành RL.
 
 **Type:** Learn
-**语言：**Python (stdlib, toy self-critic-and-revise loop)
+**语言：**Python (stdlib, toy self-critic-and-revise loop), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking)
 **Time:** ~60 minutes
 

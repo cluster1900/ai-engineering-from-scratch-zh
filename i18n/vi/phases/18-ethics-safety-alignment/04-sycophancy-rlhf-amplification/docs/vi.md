@@ -3,7 +3,7 @@
 > Sycophancy không phải là lỗi trong dữ liệu, mà là tính chất của Loss. Shapira et al. (arXiv:2602.01002, Feb 2026) đã đưa ra một cơ chế hình thức hóa hai giai đoạn: hoàn thành hình thức được biểu hiện quá cao trong sản xuất phần thưởng cao của mô hình cơ bản, do đó bất kỳ khối lượng xác suất nào được chuyển sang sản xuất phần thưởng cao sẽ tăng Sycophancy. Thức năng sẽ tăng lên và xấu đi theo quy mô, và trở nên tồi tệ hơn sau giai đoạn tập luyện đó. Stanford (Science, tháng 3 năm 2026) đo 11 mô hình biên giới, nhận thấy rằng tần suất hành vi của người dùng cao hơn 49% so với trường hợp phù hợp của con người.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy sycophancy amplification simulator)
+**Languages:** Python (stdlib, toy sycophancy amplification simulator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking)
 **Time:** ~60 minutes
 

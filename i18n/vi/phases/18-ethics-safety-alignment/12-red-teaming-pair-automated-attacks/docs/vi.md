@@ -3,7 +3,7 @@
 > Chao, Robey, Dobriban, Hassani, Pappas, Wong (NeurIPS 2023, arXiv:2310.08419)  PAIR  Lần trôi tự động lặp lại  是经典的自动化黑盒 jailbreak。带有红团系统提示的攻击者 LLM 会为目标 LLM 代提出 jailbreak,并在自己的聊天历史中累积尝试和响应,作为在语境反──PAIR thường在20次查询内成功,比 G(CGZou et al. n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n n nn n n n nnn n nn nnn nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn
 
 **类型：**Xây dựng
-**语言：**Python (stdlib, giả vờ vòng PAIR chống lại mục tiêu đồ chơi)
+**语言：**Python (stdlib, giả vờ PAIR vòng lặp chống lại mục tiêu đồ chơi), TypeScript
 **前置要求：**Giai đoạn 18 · 01 (để theo dõi hướng dẫn), Giai đoạn 14 (kỹ thuật đại lý)
 **时间：**~ 75 phút
 

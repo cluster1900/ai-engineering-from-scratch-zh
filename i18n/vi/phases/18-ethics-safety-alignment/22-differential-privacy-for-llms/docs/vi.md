@@ -3,7 +3,7 @@
 > DP-SGD vẫn là một thực hành tiêu chuẩn: Đánh vào tiếng ồn 更新提供形式化的 (epsilon, delta) 保证──计算、内存和效用方面的开销都很大;参数高效 DP-fine-tuning (LoRA + DP-SGD) là phổ biến trong cấu hình 2025 (ACM 2025)  Có hai loại bằng chứng: dựa trên kết luận thành viên của Canary (Duan et al., 2024)  Báo cáo về thành công của mô hình ngôn ngữ; đào tạo-khiết dữ liệu (Carlon et al., 2021; Nasr et al., 2025)  Khôi phục bộ nhớ từng chữ (arX: 2503.808, tháng 3 năm 2025):06 khoảng cách trong các quy mô đối tượng phân biệt:  dễ dàng nhất để lấy được        Ứng dụng thiết kế dữ liệu cá nhân dựa trên các mô hình cá nhân         Ứng dụng các mô hình cá nhân dựa trên các mô hình cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân cá nhân (MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS
 
 **Type:** Build
-**Languages:** Python (stdlib, DP-SGD 噪声注入和 ε-δ accountant 演示)
+**Languages:** Python (stdlib, DP-SGD 噪声注入和 ε-δ accountant 演示), TypeScript
 **Prerequisites:** Phase 01 · 09（信息论），Phase 10 · 01（大模型训练）
 **Time:** ~60 分钟
 

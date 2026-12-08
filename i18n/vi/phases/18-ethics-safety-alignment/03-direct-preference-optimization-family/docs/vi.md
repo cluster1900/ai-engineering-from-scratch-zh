@@ -3,7 +3,7 @@
 > Rafailov et al. (2023) chứng minh, các giải pháp tối ưu nhất của RLHF có thể được sử dụng dữ liệu ưu tiên 写成闭式形式, do đó bạn có thể nhảy qua mô hình phần thưởng rõ ràng, chính sách tối ưu hóa trực tiếp.
 
 **Type:** Learn
-**Languages:** Python (stdlib, 六种 preference-loss comparator)
+**Languages:** Python (stdlib, 六种 preference-loss comparator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking), Phase 10 · 08 (DPO basics)
 **Time:** ~75 分钟
 

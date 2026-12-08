@@ -3,7 +3,7 @@
 > Anthropic,Exploring Model Welfare((4月 năm 2025)。 Dự án nghiên cứu model AI chính thức được thực hiện bởi một phòng thí nghiệm lớn.  thuê Kyle Fish  làm nhà nghiên cứu model-welfare chuyên nghiệp đầu tiên.  Hợp tác với các cơ quan bên ngoài, bao gồm David Chalmers  et al. về nhận thức AI gần đây và tình trạng luân lý.
 
 **类型：**Học hỏi
-**语言：**无
+**语言：**无, Python, TypeScript
 **先修：**Giai đoạn 18 · 05 (AI Hiến pháp), Giai đoạn 18 · 18 (quadro an toàn)
 **时间：**~ 45 phút
 

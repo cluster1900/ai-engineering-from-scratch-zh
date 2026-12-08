@@ -3,7 +3,7 @@
 > Greenblatt, Shlegeris, Sachan, Roger (Redwood Research, arXiv:2312.06942, ICML 2024): Control 重新定义 an ninh vấn đề: cho một mô hình không tin cậy mạnh U, nó có thể được tối ưu hóa theo cách đối kháng đối với bạn, những thỏa thuận nào có thể cho phép bạn cùng lúc có được kết quả không chấp nhận được hạn chế? Các nguồn lực có sẵn bao gồm một mô hình không tin cậy yếu T, một ngân sách lao động con người đáng tin cậy H, cũng như khả năng xuất bản U. Trong khuôn khổ này, trong nhiệm vụ mã-cửa ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ở ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ ơ    ơ ơ                                                                                                      
 
 **Type:** 学习
-**Languages:** Python (stdlib，code-backdoor 任务上的 safety-vs-usefulness frontier)
+**Languages:** Python (stdlib，code-backdoor 任务上的 safety-vs-usefulness frontier), TypeScript
 **前置要求：**Giai đoạn 18 · 07 (những chất gây ngủ), Giai đoạn 18 · 08 (làm kế hoạch), Giai đoạn 18 · 09 (sử lý giả lập sự đồng nhất)
 **Time:** ~75 分钟
 

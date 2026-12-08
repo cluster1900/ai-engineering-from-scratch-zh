@@ -3,7 +3,7 @@
 > 三个生产级工具构成 2026年红队堆的框架──Llama Guard (Meta)  一个Llama-3.1-8B 分类器,基于14个MLCommons 危害类进行调整;2025年的Llama Guard 4 là một 12B 原生多模分类器, từLlama 4 Scout 剪剪而来来──Garak (NVIDIA)  开源LLM漏洞扫描器, cung cấp tĩnh、动态 和适应探测器,用于幻觉, jail data rò rỉ, 毒性 和破裂.
 
 **类型：**Xây dựng
-**语言：**Python (stdlib, mô phỏng công cụ kiến trúc và giả mạo phân loại kiểu Llama Guard)
+**语言：**Python (stdlib, mô phỏng công cụ kiến trúc và giả mạo phân loại kiểu Llama Guard), TypeScript
 **先修要求：**Giai đoạn 18 · 12-15 (các lần bỏ tù và IPI)
 **时间：**~ 75 phút
 

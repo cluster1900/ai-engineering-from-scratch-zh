@@ -3,7 +3,7 @@
 > Sau đó, mỗi người chỉ trích RLHF đều phản đối dòng này. Trong khi nghiên cứu áp lực tối ưu hóa làm thế nào để biến dạng một proxy, bạn phải xem trước khi giải quyết dòng này. InstructGPT(Ouyang et al., 2022) đã xác định kiến trúc tham chiếu: trên các cặp lệnh phản ứng trên làm điều chỉnh tinh tế giám sát; trên các bảng xếp hạng ưu tiên trên mô hình thưởng đào tạo; sau đó sử dụng PPO với hình phạt KL đối với mô hình thưởng  tối ưu hóa,并 ràng buộc với chính sách SFT. Một 1.3B InstructGPT được ưa chuộng hơn 175B GPT-3 năm.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy three-stage pipeline)
+**Languages:** Python (stdlib, toy three-stage pipeline), TypeScript
 **Prerequisites:** Phase 10 · 06 (SFT), Phase 10 · 07 (RLHF), Phase 10 · 08 (DPO)
 **Time:** ~45 分钟
 

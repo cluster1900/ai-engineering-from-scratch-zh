@@ -3,7 +3,7 @@
 > CVE-2025-32711 "EchoLeak" (CVSS 9.3) là sản xuất LLM 系统 (Microsoft 365 Copilot) đầu tiên trong các bản ghi chép công khai của cú sút cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi cúi
 
 **类型：**Học tập
-**语言：**Python (stdlib, tái tạo các dấu vết vi phạm)
+**语言：**Python (stdlib, tái tạo các dấu vết vi phạm), TypeScript
 **先修要求：**Giai đoạn 18 · 15 (tiêm trực tiếp ngay lập tức)
 **时间：**45 phút
 

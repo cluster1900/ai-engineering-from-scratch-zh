@@ -3,7 +3,7 @@
 > 三项技术构成 2026 năm AI 生产内容来源追踪的基础.SynthID (Google DeepMind)  hình ảnh watermarking 于 2023 8月推出,text+video 于 2024 5月推出(Gemini + Veo),text 于 2024 10月通过负责任 GenAI Toolkit 开源,统一的多媒体探测器 于 2025 11月推出 Gemini 3 Pro 一同发布.Tờ watermarking sẽ khó nhận thức để điều chỉnh khả năng lấy mẫu tiếp theo;photos / video watermark có thể chịu áp suất;cropping;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;photos;
 
 **Type:** Build
-**Languages:** Python (stdlib, token-watermark embed + detect)
+**Languages:** Python (stdlib, token-watermark embed + detect), TypeScript
 **Prerequisites:** Phase 10 · 04 (sampling), Phase 01 · 09 (information theory)
 **Time:** ~75 分钟
 

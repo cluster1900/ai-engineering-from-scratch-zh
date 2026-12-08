@@ -3,7 +3,7 @@
 > Li et al., "The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning" (ICML 2024, arXiv:2403.03218)。 bao gồm 4,157 Pathpoint Choice trên Biosegurity (1,520)、Cybersecurity (2,225) và Chemistry (412) ─ vấn đề nằm trong "vùng vàng"                                                                                                                                                                                                                   
 
 **类型：**Học tập
-**语言：**Python (stdlib, vòng đánh giá nâng hình WMDP)
+**语言：**Python (stdlib, vòng đánh giá nâng hình WMDP), TypeScript
 **先修要求：**Giai đoạn 18 · 16 (các công cụ của đội đỏ), Giai đoạn 14 (kỹ thuật đại lý)
 **时间：**~ 60 phút
 

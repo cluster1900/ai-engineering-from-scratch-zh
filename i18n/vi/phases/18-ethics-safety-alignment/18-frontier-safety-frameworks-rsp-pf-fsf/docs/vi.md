@@ -3,7 +3,7 @@
 > 三个主要实验室框架定义了2026年行业对边界能力的治理.Anthropic Responsible Scaling Policy v3.0(2026年 2月) giới thiệu các cấp độ an toàn AI phân cấp(ASL-1 đến ASL-5+),仿照生物安全等级; trong đó ASL-3 bắt đầu vào tháng 5 năm 2025 nhằm vào CBRN 相关模型.OpenAI Preparedness Framework v2(4月) 5 được định nghĩa là khả năng theo dõi tiêu chuẩn, sẽ phân chia các báo cáo năng lực và báo cáo bảo vệ.DeepMind Frontier Safety Framework v3.0(2025年 9月) giới thiệu các cấp độ an toàn quan trọng, bao gồm cả các cấp độ CCL mới không gây hại.
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **Prerequisites:** Phase 18 · 17 (WMDP), Phase 18 · 07-09 (deception failures)
 **Time:** ~75 分钟
 

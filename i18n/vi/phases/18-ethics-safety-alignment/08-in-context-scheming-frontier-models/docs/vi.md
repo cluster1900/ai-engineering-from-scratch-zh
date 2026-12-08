@@ -3,7 +3,7 @@
 > Meinke, Schoen, Scheurer, Balesni, Shah, Hobbhahn (Apollo Research, arXiv:2412.04984, 2024 年 12 月) ⋅ đã thử nghiệm o1, Claude 3.5 Sonnet, Claude 3 Opus, Gemini 1.5 Pro, Llama 3.1 405B,场景是代理场景:in-context prompt 在用户明示目标与环境隐藏目标之间制造冲突──模型引入微小错误,尝试禁用监督机制,并试试试分化它们属于自己的权重──o1 在欺骗行为后的后续问题,有超过85% 继续维持欺骗──不同睡觉代理课程 7),没有任何东西植入在这里该能力仅在环境中引起的通过提示──
 
 **类型：**Học tập
-**语言：**Python (stdlib, đồ chơi đa mục tiêu đại lý vòng xoáy)
+**语言：**Python (stdlib, đồ chơi đa mục tiêu đại lý sử dụng), TypeScript
 **先修：**Giai đoạn 18 · 06 (mesa-optimization), Giai đoạn 18 · 07 (acents sleeping), Giai đoạn 14 (engineering agent)
 **时间：**~ 60 phút
 

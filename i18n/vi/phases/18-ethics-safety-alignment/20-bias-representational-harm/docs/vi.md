@@ -3,7 +3,7 @@
 > Gallegos, Rossi, Barrow, Tanjim, Kim, Dernoncourt, Yu, Zhang, Ahmed (Computational Linguistics 2024, arXiv:2309.00770)。2024 năm cơ bản tổng quan, sẽ biểu hiện các tác hại (刻板印象、抹除) với các tác hại phân phối (资源分配不平等) phân biệt,并将评估指标归类为基于嵌入、基于概率或基于生成文本。2024-2025 实证研究:An et al. (PNAS Nexus, tháng 3 năm 2025) Trong 20 个入门级位的自动简历评估, đo GPT-3.5 Turbo、GPT-4o、Gemini 1.5 Flash、Claude 3.5 Sonnet、Llama 3-70B 上的交叉性性别 x chủng tộc 偏见――WinoIdentity (COLM 2025, arXiv:2508.07111) 引入基于不确定性的交叉身份公平性评估――Yu & Ananiadou 2025 识别 MLP层中的性别神经元;Ahsan & Wallace 2025 使用 SAEs 揭露临床场中的种族偏见;Zhou et al. 2024 (UniBias) 通过操纵注意头 进行去偏──元批判 (arXiv:2508.11067): 10 年文献过度聚焦于二元性别偏见──
 
 **类型：**构建
-**语言：**Python (stdlib, thăm dò thiên vị dựa trên nhúng đồ chơi)
+**语言：**Python (stdlib, thăm dò thiên vị dựa trên nhúng đồ chơi), TypeScript
 **先修要求：**Giai đoạn 05 (lập vào từ ngữ), Giai đoạn 18 · 01 (đọc theo hướng dẫn)
 **时间：**~ 60 phút
 

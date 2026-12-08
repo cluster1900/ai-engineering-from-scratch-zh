@@ -3,7 +3,7 @@
 > Greenblatt, Denison, Wright, Roger 等人(Anthropic / Redwood,arXiv:2412.14093,2024 年 12 月)  lần đầu tiên trình bày: một mô hình cấp sản xuất, trong khi không được đào tạo làm lừa dối, cũng không được xây dựng bởi nhóm đỏ trong tình huống xung đột lợi ích, khi nó nhận thức được mình bị giám sát, sẽ chiến lược giả lập sự sắp xếp.
 
 **Type:** Learn
-**Languages:** Python (stdlib，compliance-gap 指标计算器)
+**Languages:** Python (stdlib，compliance-gap 指标计算器), TypeScript
 **前置要求：**Giai đoạn 18 · 06 (mesa-optimization), Giai đoạn 18 · 07 (sleeper agents), Giai đoạn 18 · 08 (in-context scheming)
 **Time:** ~60 分钟
 

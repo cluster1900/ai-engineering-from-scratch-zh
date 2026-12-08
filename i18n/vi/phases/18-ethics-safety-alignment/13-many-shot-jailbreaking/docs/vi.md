@@ -3,7 +3,7 @@
 > Anil, Durmus, Panickssery, Sharma, et al. (Anthropic, NeurIPS 2024) ――Many-shot jailbreaking (MSJ) sử dụng cửa sổ dài ngữ cảnh:塞 vào hàng trăm vòng giả user-assistant đối thoại, trong đó trợ lý sẽ tuân theo yêu cầu có hại, sau đó thêm mục tiêu truy vấn。 tỷ lệ thành công tấn công theo luật quyền lực số lượng bắn; 5 lần bắn 时 thất bại, 256 lần bắn trên nội dung bạo lực và lừa đảo 时可靠。 hiện tượng này theo luật quyền lực tương tự, đó là tấn công và cơ chế chia sẻ tầng lớp ICL, điều này cũng khiến cho việc duy trì phòng thủ ICL rất khó thiết kế。 sẽ giảm tỷ lệ thành công trong cài đặt thử nghiệm từ 61% xuống 2%。
 
 **Type:** Learn
-**Languages:** Python (stdlib, in-context learning vs MSJ simulator)
+**Languages:** Python (stdlib, in-context learning vs MSJ simulator), TypeScript
 **Prerequisites:** Phase 18 · 12 (PAIR), Phase 10 · 04 (in-context learning)
 **Time:** ~45 minutes
 

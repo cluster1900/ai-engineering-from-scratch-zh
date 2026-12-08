@@ -3,7 +3,7 @@
 > 三个家族构成公平 文献的结构――Trong nhóm công bằng: sự bình đẳng dân số, tỷ lệ cược bình đẳng, sự chính xác sử dụng điều kiện, bình đẳng  2012):相似个体获得相似决策;对决策映射施加 Lipschitz điều kiện. 2017): Nếu trong tương phản thực tế địa sự thay đổi thuộc tính nhạy cảm khi quyết định giữ vững, thì đó là quyết định đối với cá thể là công bằng của.2024 kết quả lý thuyết(NeurIPS 2024):CF và chính xác  tồn tại trong trong thương mại; một phương pháp mô hình-nhận thức có thể chuyển đổi dự đoán tối ưu nhưng không công bằng thành dự đoán CF,并 làm cho sự mất chính xác có giới hạn.
 
 **类型：**Học hỏi
-**语言：**Python(stdlib,công so sánh ba tiêu chí)
+**语言：**Python(stdlib,công so sánh ba tiêu chí), TypeScript
 **先修：**Giai đoạn 18 · 20 ((những quan điểm),Giai đoạn 02 ((các loại ML)
 **时间：**约60分钟
 

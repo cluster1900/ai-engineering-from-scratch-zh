@@ -3,7 +3,7 @@
 > Các hệ thống quản lý chính bốn định nghĩa AI 治理格局 2026 năm 欧盟 AI Act;;2024 năm 8 月 1 日生效)  cấm thực hành với AI 素养 từ 2 月 2 日起适用;GPAI 义务 từ 2 月 2 日起适用; GPAI 义务 từ 2025 năm 8 月 2 日起适用; toàn diện áp dụng với Điều 50 透明度要求 từ 2 月 2 日起适用;既有 GPAI 与Embedding式高风险系统 từ 8 月 2 日起适用; 罚款最高可达 1500 年或全球业务额下 3%;;GPAI Code of Practice from 2 月 2 日起适用;GPAI 义务从 2025年 8 月 2 日起适用;全面适用与第 50 透明度要求从 2026 年 8 月 2 日起适用; 执用从 2026 年 8 月开始; AISI Security Institute (英国) AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • AISI • A
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **Prerequisites:** Phase 18 · 18（frontier frameworks），Phase 18 · 27（data governance）
 **Time:** ~75 分钟
 

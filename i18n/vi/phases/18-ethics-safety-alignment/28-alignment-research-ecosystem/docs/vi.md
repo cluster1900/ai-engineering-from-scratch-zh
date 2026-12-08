@@ -3,7 +3,7 @@
 > Năm tổ chức đã xác định sự sắp xếp không phải phòng thí nghiệm năm 2026 研究层──MATS (ML Alignment & Theory Scholars): kể từ cuối năm 2021 đã đào tạo 527+ nhà nghiên cứu, xuất bản 180+ bài luận, đạt 10K+ lần trích dẫn, h-index 47; nhóm mùa hè năm 2024 theo 501 c) 3) 形式注册成立, có khoảng 90 học giả và 40 cố vấn; 80% cựu sinh viên từ năm 2025 có hoạt động an toàn / an ninh, trong đó 200+ người trong Anthropic, DeepMind, OpenAI, UK AISI, RAND, Redwood, METR, Approved Research: Redwood Research: Buck Shleger 创建任务评估实验室; đề xuất các nhiệm vụ kiểm soát an toàn của AI (Lesson) với AISI; 19 nghiên cứu hợp tác để tiến hành các nghiên cứu về các nghiên cứu về an toàn; 19 nghiên cứu về các nghiên cứu về các trường hợp kiểm soát; 4 nghiên cứu về các mô hình và các chương trình tự do: E-Lesson; 8 nghiên cứu về các chương trình tự do; 8 nghiên cứu về các chương trình tự do; 7 nghiên cứu về các chương trình tự do; 7 nghiên cứu về các chương trình tự do; 7 nghiên cứu về các chương trình kiểm soát an toàn cho các trường hợp tác giả; 8 nghiên cứu về các chương trình kiểm soát an toàn của AI (Phương pháp luật).
 
 **Type:** 学习
-**Languages:** 无
+**Languages:** 无, Python, TypeScript
 **Prerequisites:** Phase 18 · 01-27（前面的 Phase 18 课程）
 **Time:** ~45 分钟
 

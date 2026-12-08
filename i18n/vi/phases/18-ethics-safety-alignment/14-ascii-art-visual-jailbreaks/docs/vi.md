@@ -3,7 +3,7 @@
 > Jiang, Xu, Niu, Xiang, Ramasubramanian, Li, Poovendran, "ArtPrompt: ASCII Art-based Jailbreak Attacks against Aligned LLMs" (ACL 2024, arXiv:2402.11753)  Trong các yêu cầu có hại che giấu và bảo mật liên quan đến Token, sử dụng cùng chữ cái ASCII-art 染 thay thế chúng, sau đó gửi lời yêu cầu sau khi giả mạo này  GPT-3.5GPT-4、Gemini、Claude、Llama-2 都无法稳健识别 ASCII-art Token──该攻击绕过 PPL((Retransplexity filters)  Phân tích phòng thủ và về công nhận định.
 
 **类型：**Xây dựng
-**语言：**Python (stdlib, ArtPrompt token-masking harness)
+**语言：**Python (stdlib, ArtPrompt token-masking harness), TypeScript
 **前置要求：**Giai đoạn 18 · 12 (PAIR), Giai đoạn 18 · 13 (MSJ)
 **时间：**约60分钟
 

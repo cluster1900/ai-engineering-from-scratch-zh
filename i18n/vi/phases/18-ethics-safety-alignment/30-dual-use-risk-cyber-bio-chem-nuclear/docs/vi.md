@@ -3,7 +3,7 @@
 > Biô/chím: Bài học 17 bao gồm các công cụ mã hóa tác nhân của Claude, các cuộc tấn công mạng tự động của các quốc gia liên quan đến Trung Quốc, thử nghiệm lấy vũ khí sinh học của nhân loại (WMDP) (uplift 2.53x) và OpenAI (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (OpenAI) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open) (Open)
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **先修要求：**Giai đoạn 18 · 17 (WMDP), Giai đoạn 18 · 18 (安全框架), Giai đoạn 18 · 28 (生态系统)
 **Time:** ~75 分钟
 
