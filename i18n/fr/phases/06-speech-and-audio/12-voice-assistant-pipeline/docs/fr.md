@@ -3,7 +3,7 @@
 > Mettre en place tous les contenus des leçons 01-11... construire un assistant de parole qui écoute, réfléchit, répond à la question... En 2026, c'est déjà un problème d'ingénierie mature, et non pas un problème de recherche, mais les détails intégrés décident s'il peut vraiment sortir en ligne...
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求:**Phase 6 · 04, 05, 06, 07, 11; phase 11 · 09 (appel à la fonction); phase 14 · 01 (loop d'agent)
 **Time:** ~120 分钟
 

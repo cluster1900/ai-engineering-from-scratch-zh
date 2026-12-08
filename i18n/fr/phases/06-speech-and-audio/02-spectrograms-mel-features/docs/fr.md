@@ -3,7 +3,7 @@
 > Le schéma de fréquences de Mél est le schéma fixe le plus utilisé du modèle de voix et de son. Il existe également une partie du modèle directement à partir de l'apprentissage de la première ondée, de sorte que le front doit être adapté au modèle de la sous-dimension.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 01 (Audio Fundamentals)
 **Time:** ~45 分钟
 

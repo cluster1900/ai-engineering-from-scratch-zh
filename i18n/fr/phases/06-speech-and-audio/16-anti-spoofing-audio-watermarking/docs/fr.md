@@ -3,7 +3,7 @@
 > Le système de production de voix de 2026 a besoin de deux choses: un testeur qui comprendra le vrai langage et un faux langage, AASIST, RawNet2), ainsi qu'un marque-eau capable de compresser et d'éditer, AudioSeal.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Phase 6 · 06 (Récognition des haut-parleurs), phase 6 · 08 (Clonage de la voix)
 **Time:** ~75 minutes
 

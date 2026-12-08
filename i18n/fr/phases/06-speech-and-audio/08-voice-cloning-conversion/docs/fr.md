@@ -3,7 +3,7 @@
 > Le clonage de la voix utilisera la voix d'autrui pour lire votre texte. La conversion de la voix se fera en conservant ce que vous dites, tout en transformant votre voix en la voix d'autrui.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 06 (Speaker Recognition), Phase 6 · 07 (TTS)
 **Time:** ~75 分钟
 

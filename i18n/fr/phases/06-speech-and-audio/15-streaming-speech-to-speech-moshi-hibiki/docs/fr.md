@@ -3,7 +3,7 @@
 > En 2024, le projet de loi de la société de communication (MOSHI) a été publié en 2026, et il a été publié en 2024, en 2024, en 2026, en 2024, en 2024, en 2026, en 2024, en 2024, en 2024, en 2026, en 2024, en 2024, en 2026, en 2024, en 2024, en 2024, en 2024, en 2024, en 2026, en 2024, en 2024, en 2024, en 2024, en 2024, en 2024, en 2026, en 2024, en 2024, en 2024, en 2024, en 2026, en 2024, en 2024, en 2024, en 2024, en 2024, en 2026, en 2024, en 2024, en 2024, en 2024, en 2024, en 2024, en 2024, en 2024, en 2024, en 2024, en 2024, en 2024, en 2024, en 2024, en 2024, en 2024, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2025, en 2023, en 2025, en 2023, en 2023, en 2023, en 2023, en 2023, en 2023, en 2023, en 2023, en 2023,
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 13 (Neural Audio Codecs), Phase 6 · 11 (Real-Time Audio), Phase 7 · 05 (Full Transformer)
 **Time:** ~75 分钟
 

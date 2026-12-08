@@ -3,7 +3,7 @@
 > L'ASR  demande  dit quoi?  reconnaissance des intervenants  demande  est qui dit?  forme mathématique ressemble à, c'est-à-dire Embedding plus cosine, mais chaque décision de production dépend d'un seul EER numéros
 
 **类型：**Construire
-**语言：**Python
+**语言：**Python, type script
 **先修要求：**Phase 6 · 02 (spectrogrammes et mécanismes), phase 5 · 22 (modèles d'intégration)
 **时间：**- 45 minutes
 

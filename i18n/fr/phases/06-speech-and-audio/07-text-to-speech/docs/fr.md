@@ -3,7 +3,7 @@
 > ASR va transformer le langage en texte; TTS va transformer le langage en texte.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求:**Phase 6 · 02 (spectrogrammes et mécanismes), phase 5 · 09 (seq2seq), phase 7 · 05 (transformateur complet)
 **Time:** ~75 minutes
 

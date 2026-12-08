@@ -3,7 +3,7 @@
 > Les modèles audio-linguistiques de 2026 peuvent être analysés pour le langage vocable + 环境声音 + 音乐. Qwen2.5-Omni-7B atteint le GPT-4o Audio 水平.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 04 (ASR), Phase 12 · 03 (Vision-Language Models), Phase 7 · 10 (Audio Transformers)
 **Time:** ~45 分钟
 

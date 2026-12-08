@@ -3,7 +3,7 @@
 > Les formes d'onde sont le signal brut, les spectrogrammes sont la forme de représentation, les caractéristiques de la méle sont adaptées à la forme de la mémoire.
 
 **类型：**Apprendre à apprendre
-**语言：**Python
+**语言：**Python, type script
 **前置要求：**Phase 1 · 06 (vecteurs et matrices), phase 1 · 14 (概率分布)
 **时间：**- 45 minutes
 

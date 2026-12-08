@@ -3,7 +3,7 @@
 > Le succès de chaque agent de voix dépend de deux jugements: le utilisateur est-il actuellement en conversation, ainsi que s'ils sont-ils déjà terminés?
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 11（Real-Time Audio），Phase 6 · 12（Voice Assistant）
 **Time:** ~45 分钟
 
