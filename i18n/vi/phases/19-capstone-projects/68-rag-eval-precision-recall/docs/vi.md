@@ -3,7 +3,7 @@
 > Nếu bạn không thể đánh giá cùng một lúc các truy vấn và câu trả lời, thì không thể vận chuyển hệ thống.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第11期第06课（RAG）、10（评估）；第 19 阶段 Track B 基础（第 20-29 课）；第 19 阶段课程 64, 65, 66, 67
 **Time:** ~90 分钟
 

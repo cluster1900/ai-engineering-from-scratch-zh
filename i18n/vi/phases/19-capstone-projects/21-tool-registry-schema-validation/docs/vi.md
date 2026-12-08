@@ -3,7 +3,7 @@
 > công cụ không thể xác minh của đại lý,就是 đại lý không thể sử dụng công cụ.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 lessons 01-07, Phase 14 lesson 01
 **Time:** ~90 minutes
 

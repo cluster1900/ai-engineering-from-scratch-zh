@@ -3,7 +3,7 @@
 > Các truy vấn nhập của người dùng không phải là truy vấn mà trình duyệt của bạn muốn. Việc viết lại đã bù đắp khoảng cách trước khi truy vấn, do đó nội dung được chỉ mục nhìn thấy gần hơn với câu trả lời.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第 11 阶段课程 04（嵌入）、06（RAG）；第 19 阶段 Track B 基础（第 20-29 课）；第 19 阶段第 64 和 65 课
 **Time:** ~90 分钟
 

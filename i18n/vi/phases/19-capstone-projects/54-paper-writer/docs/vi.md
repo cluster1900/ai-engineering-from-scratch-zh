@@ -3,7 +3,7 @@
 > Hàm xương LaTeX là hợp đồng giữa nhà nghiên cứu và người tạo kiểu. Nếu hợp đồng bị phá hủy, tài liệu sẽ không thể biên soạn, và thất bại sẽ rất rõ ràng.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 50-53
 **Time:** ~90 minutes
 

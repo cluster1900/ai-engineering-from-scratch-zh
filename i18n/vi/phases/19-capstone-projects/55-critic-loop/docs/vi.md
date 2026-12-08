@@ -3,7 +3,7 @@
 > Lần đầu tiên về trả lời "nên tốt" là một nhà phê bình xấu.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 50-53
 **Time:** ~90 minutes
 

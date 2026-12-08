@@ -3,7 +3,7 @@
 > EAGLE-3 trong vLLM 0.7 trong thực lượng mang lại 2.5-3x 吞吐量. P-EAGLE (AWS 2026) tiếp tục thúc đẩy đầu cơ song song song. SpecForge của SGLang đã đào tạo lớn về dự thảo đầu tiên. Red Hat's Speculators hub 为常见开放模型发布一致的草案. TensorRT-LLM 让投机解码成为NVIDIA上一流的能力.
 
 **Type:** Capstone
-**Languages:** Python (serving), C++ / CUDA (kernel inspection), YAML (configs)
+**Languages:** Python (serving), C++ / CUDA (kernel inspection), YAML (configs), TypeScript
 **Prerequisites:** Phase 3 (Deep Learning), Phase 7 (Transformers), Phase 10 (LLMs from scratch), Phase 17 (infrastructure)
 **Phases exercised:**P3 · P7 · P10 · P17
 **Time:** 30 小时

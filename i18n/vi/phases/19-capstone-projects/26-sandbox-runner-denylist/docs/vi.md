@@ -3,7 +3,7 @@
 > Cổng xác minh quyết định một lần gọi công cụ có nên chạy không. Sandbox quyết định sẽ xảy ra gì khi nó chạy.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 25（verification gates and observation budget），Phase 14 · 33（instructions as constraints），Phase 14 · 38（verification gates）
 **Time:** ~90 minutes
 

@@ -3,7 +3,7 @@
 > Track A's kết quả──本课程把门链、沙盒、eval harness 和 OTel spans 串接成一个可工作的编码代理,用来修复一个多文件Python项目中真实的(小型固定规模)bug──这个代理是确定性政策,不是LLM;这个替换让课程可复现,并说明 harness 才始终是最关键部分──合同 完全相同:真实模型可以插入政策──
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 25 (verification gates), Phase 19 · 26 (sandbox), Phase 19 · 27 (eval harness), Phase 19 · 28 (observability), Phase 14 · 38 (verification gates), Phase 14 · 41 (workbench for real repos), Phase 14 · 42 (agent workbench capstone)
 **Time:** ~90 minutes
 

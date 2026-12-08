@@ -3,7 +3,7 @@
 > 评估安全带的好坏取决于其任务执行的合同. Trước khi viết một hàm đánh giá đơn lẻ, xin kết nối JSONL 形状和量词汇.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 19期B轨地基
 **Time:** ~90 分钟
 

@@ -3,7 +3,7 @@
 > Một giả thuyết  rất rẻ  biết liệu có ai đã chứng minh nó, chỉ là một phần đắt tiền  xây dựng lớp lấy lại, trước khi chạy  khởi động hộp cát  trả lời câu hỏi này 
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 Track A lessons 20-29
 **Time:** ~90 分钟
 

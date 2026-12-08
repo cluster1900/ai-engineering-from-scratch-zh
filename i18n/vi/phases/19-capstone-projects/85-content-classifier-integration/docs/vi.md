@@ -3,7 +3,7 @@
 > Các câu hỏi của các phân loại đầu ra khác với các quy tắc đầu ra.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第18期安全课程，第19期轨道A课程25-29
 **Time:** ~90 分钟
 

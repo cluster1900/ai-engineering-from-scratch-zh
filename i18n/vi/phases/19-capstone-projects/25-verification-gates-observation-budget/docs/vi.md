@@ -3,7 +3,7 @@
 > Không kiểm tra lớp sử dụng đại lý, chỉ đơn giản là theo ý muốn của trang phục. 本课会构建确定性门链, được sử dụng để quyết định liệu có cho phép một cuộc gọi công cụ 触发、 đại lý có thể xem bao nhiêu đầu ra, cũng như khi đại lý đã đọc quá nhiều nội dung khi vòng lặp 何时必须停止── chuỗi này được tạo ra bởi các cổng nhỏ, có tên, cộng với sổ cái quan sát 组成; sổ cái sẽ theo dõi đã hiển thị cho mỗi token của mô hình.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 20-24（Track A1：agent loop、tool registry、message store、prompt builder、model router），Phase 14 · 33（instructions as constraints），Phase 14 · 36（scope contracts），Phase 14 · 38（verification gates）
 **Time:** ~90 minutes
 

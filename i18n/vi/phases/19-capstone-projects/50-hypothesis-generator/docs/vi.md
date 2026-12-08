@@ -3,7 +3,7 @@
 > Một đại lý nghiên cứu nếu hỏi cùng một vấn đề hai lần, đó là một dấu hiệu lãng phí.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 Track A lessons 20-29
 **Time:** ~90 分钟
 

@@ -3,7 +3,7 @@
 > Một mô hình cấp 8B dựa trên đào tạo dữ liệu của riêng bạn, dựa trên sở thích của bạn hoàn thành DPO đối với nhau, hoàn thành định lượng, giải mã định lượng, và có thể đo lường $ / 1M token 成本提供服务.
 
 **Type:** Capstone
-**Languages:** Python (pipeline), YAML (configs), Bash (scripts)
+**Languages:** Python (pipeline), YAML (configs), Bash (scripts), TypeScript
 **先修要求：**Giai đoạn 2 (ML), Giai đoạn 3 (DL), Giai đoạn 7 (Tranformator), Giai đoạn 10 (LLM từ đầu), Giai đoạn 11 (LLM kỹ thuật), Giai đoạn 17 (tế hạ tầng), Giai đoạn 18 (tự an toàn)
 **Phases exercised:**P2 · P3 · P7 · P10 · P11 · P17 · P18
 **Time:** 35 小时

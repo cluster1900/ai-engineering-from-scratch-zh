@@ -3,7 +3,7 @@
 > Các phân loại hiến pháp của Anthropic, Llama Guard 4 của Meta, Google ShieldGemma-2 của NVIDIA, và các sản phẩm của Nemotron 3 Content Safety, cũng như X-Guard được sử dụng trong nhiều ngôn ngữ, đã đồng thời xác định được một loạt các phân loại an toàn năm 2026: garak, pyrit, NVIDIA Aegis và promptfoo trở thành một công cụ đánh giá đối lập tiêu chuẩn. NeMo Guardrails v0.12 sẽ kết nối chúng vào đường ống sản xuất.
 
 **类型：**Capstone
-**语言：**Python(các đường ống an toàn  đội đỏ YAML  quy định chính sách)
+**语言：**Python(chuồng đường dây an ninh、đội đỏ)、YAML(chương cấu hình chính sách), TypeScript
 **先修要求：**Giai đoạn 10 (để xây dựng LLM từ零) Giai đoạn 11 (đại học) Giai đoạn 13 (công cụ) Giai đoạn 14 (các đại lý) Giai đoạn 18 (xét lý, an toàn, sự phù hợp)
 **涉及阶段：**P10 · P11 · P13 · P14 · P18
 **时间：**25 小时

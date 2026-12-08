@@ -3,7 +3,7 @@
 > 语言模型评测框架 (语言模型评测框架) là một chương trình dành cho một nhóm các mô hình vận hành nhiệm vụ cố định và sản xuất thành tích có thể so sánh: nó đưa nhiệm vụ định nghĩa, đánh giá chỉ số, trình thực và xếp hạng vào một cấu trúc thống nhất ngắn gọn và có thể thay thế. Trong bài học này, bạn sẽ xây dựng một cấu trúc từ không với lm-evaluation-harness của EleutherAI.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 42 to 45
 **Time:** ~90 minutes
 

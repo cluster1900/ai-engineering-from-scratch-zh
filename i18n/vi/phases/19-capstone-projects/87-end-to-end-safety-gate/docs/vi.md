@@ -3,7 +3,7 @@
 > Trước đây, giữa thế hệ, sau thế hệ, mỗi yêu cầu có ba điểm kiểm tra, một phán quyết, một cuộc kiểm tra.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第18期安全课程，第19期轨道A课程25-29
 **Time:** ~90 分钟
 
