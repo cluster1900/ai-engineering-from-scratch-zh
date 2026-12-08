@@ -1,0 +1,19 @@
+{
+  "phases/06-speech-and-audio/01-audio-fundamentals/docs/en.md": "ae3c814df68dacc9529ed7b1b4fb20dc1b76a80d29b0fea435f58a4a96068a0f",
+  "phases/06-speech-and-audio/02-spectrograms-mel-features/docs/en.md": "958d1a3cd1418123c93aa174bf43d8bea8bb11bf50bbb07abc4a33f865d819b1",
+  "phases/06-speech-and-audio/03-audio-classification/docs/en.md": "2fb7728e285133d579ff84a3d783abbb17d873ef7a8c2c341a45d5578df80b45",
+  "phases/06-speech-and-audio/04-speech-recognition-asr/docs/en.md": "2a76f195bfa39c96e80a87d1ed346663bf60c3d6fc086e7c38c3f61e641e31e4",
+  "phases/06-speech-and-audio/05-whisper-architecture-finetuning/docs/en.md": "ed2fb501e22ddef60ced27febdcae0709fde12383f653974def3702306dd43a6",
+  "phases/06-speech-and-audio/06-speaker-recognition-verification/docs/en.md": "e4b65543611fe57f4130a153e8a00f585ab5d06f8e562b31264ac88669608192",
+  "phases/06-speech-and-audio/07-text-to-speech/docs/en.md": "4800fa457e1a4ff5d7a8b4d91b04915f58751a97b06bc20e1210a1e9179f1ed0",
+  "phases/06-speech-and-audio/08-voice-cloning-conversion/docs/en.md": "18dfdfbb6ff35ef3722d2c88ce214eac691c8806af4f854268cf8f0684081df1",
+  "phases/06-speech-and-audio/09-music-generation/docs/en.md": "49811fbf489cff97cc213f37aa168710ad7c46c3332371d86dfcbc74e68724a3",
+  "phases/06-speech-and-audio/10-audio-language-models/docs/en.md": "e8efb5c06d657c7a2a717894cbb9b343fc2bfe833890b2d88d15503df504f86d",
+  "phases/06-speech-and-audio/11-real-time-audio-processing/docs/en.md": "ec15d6bbb0cdb7853a971ba6615e8245975a7356c2f47fa508acdad0f7eee197",
+  "phases/06-speech-and-audio/12-voice-assistant-pipeline/docs/en.md": "46f28a7729ad08997afa9c8fef9293fadce7228a31e90de3e01a4fe676c87de8",
+  "phases/06-speech-and-audio/13-neural-audio-codecs/docs/en.md": "c63348b58895bc28056b335d60d0327394f7aa98c37128c2407443e10ad1cff4",
+  "phases/06-speech-and-audio/14-voice-activity-detection-turn-taking/docs/en.md": "e068bb58723efc4b63f5ec03b35e3448726f9c6b927c322cef4261558cbc3361",
+  "phases/06-speech-and-audio/15-streaming-speech-to-speech-moshi-hibiki/docs/en.md": "ac341f4a9970b073286311b43f3e7e4e0b71495fd7747927cae73322966b8070",
+  "phases/06-speech-and-audio/16-anti-spoofing-audio-watermarking/docs/en.md": "18a07ba5092cc09b523491d3b8c6362d3c6a9d63f164b804a0eba0f6cd5da61c",
+  "phases/06-speech-and-audio/17-audio-evaluation-metrics/docs/en.md": "6b1258645abaca3374a05fe1003f7da537c075cefea4cb8c1124acc073d3f48e"
+}
