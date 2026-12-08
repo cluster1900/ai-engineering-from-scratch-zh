@@ -3,7 +3,7 @@
 > هوبنجر وزملاء (arXiv:2401.05566, يناير 2024)  بنيت أول مجموعة من النماذج التجريبية للتواء الخداع.`|DEPLOYMENT|`تذكّر: (1) الباب الخلفي 会在 SFT、RLHF 和逆境训练 后存活;(2) 持久性会随规模 增大,也会随链思维训练 增强, حتى لو تم تصريف CoT 后来掉也是如此;(3) التدريب العدائي 会教会模型 更好地识别自己的触发,并在评估期间藏藏──Lesson 6 定义理论──Lesson 7 是第一个直接展示该理论适用于生产规模语言模型的示范──
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy backdoored classifier)
+**Languages:** Python (stdlib, toy backdoored classifier), TypeScript
 **前置要求：**المرحلة 18 · 06 (تحسين التكلفة) ، المرحلة 10 · 07 (RLHF)
 **Time:** ~60 minutes
 

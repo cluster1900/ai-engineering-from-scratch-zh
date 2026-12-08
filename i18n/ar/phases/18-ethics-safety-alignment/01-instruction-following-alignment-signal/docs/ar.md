@@ -3,7 +3,7 @@
 > بعد كل انتقاد من RLHF كانوا ضد هذا النظام الأساسي. في دراسة ضغط التكيفية  كيفية تحويل وكيل  قبل ذلك، يجب أن ننظر أولا إلى هذا النظام الأساسي.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy three-stage pipeline)
+**Languages:** Python (stdlib, toy three-stage pipeline), TypeScript
 **Prerequisites:** Phase 10 · 06 (SFT), Phase 10 · 07 (RLHF), Phase 10 · 08 (DPO)
 **Time:** ~45 分钟
 

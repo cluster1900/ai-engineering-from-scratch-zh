@@ -3,7 +3,7 @@
 > يظل DP-SGD يمثل الممارسة القياسية: إدخال ضجيج 更新提供形式化的 (epsilon, delta) 保证──计算、内存和效用方面的开销都很大; العنصر عالية فعالية DP- fine-tuning (LoRA + DP-SGD) هي الشائعة في 2025 配置 (ACM 2025)  اثنين من الأدلة موجودة: على أساس استنتاج عضوية القناري (Duan et al., 2024)  تقرير على نجاح نموذج اللغة محدودة ؛ استخراج البيانات التدريبية (Carlon et al., 2021; Nasr et al., 2025)  استعادة الكلمات من خلال الذاكرة. • طريقة كبيرة (arX: 2503.808 ، مارس 2025):06 الاختلاف في قياسات الجهاز المختلفة: إدخال المشترك  أسهل الحصول على بيانات  تقديم بيانات جديدة  تقديم بيانات جديدة على مدى التدريبات المستندة إلى المعلومات المختلفة:  تقديم بيانات جديدة من خلال التدريبات الخصوصية: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS: MPS
 
 **Type:** Build
-**Languages:** Python (stdlib, DP-SGD 噪声注入和 ε-δ accountant 演示)
+**Languages:** Python (stdlib, DP-SGD 噪声注入和 ε-δ accountant 演示), TypeScript
 **Prerequisites:** Phase 01 · 09（信息论），Phase 10 · 01（大模型训练）
 **Time:** ~60 分钟
 

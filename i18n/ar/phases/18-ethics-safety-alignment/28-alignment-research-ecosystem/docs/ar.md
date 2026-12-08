@@ -3,7 +3,7 @@
 > 五个组织定义了2026年非实验室排列研究层──MATS (ML Alignment & Theory Scholars): منذ نهاية عام 2021 ، تمت تربية 527+ باحثًا ، نشرت 180+ مقالًا ، حصلت على 10K+ مرجع ، h-index 47; 2024 في فصل الصيف على 501 c) 3) 形式注册成立 ، هناك حوالي 90 باحثًا و 40 مرشدًا ؛ في عام 2025 ، 80% من الخريجين من قطاع السلامة / الأمن ، منهم 200+ شخص في Anthropic、DeepMind、OpenAI、UK AISI、RAND、Redwood、METR、Approvision Research: Redwood Research: Buck Shlegeris 创立任务评估实验室; طرح 10 مختبرات للسلامة في المملكة المتحدة ؛ AISI تعاون في إجراء دراسات تقييمات تقييمات وقواعد التقييمات التجارية ؛ EISE                                                                                                                                                 
 
 **Type:** 学习
-**Languages:** 无
+**Languages:** 无, Python, TypeScript
 **Prerequisites:** Phase 18 · 01-27（前面的 Phase 18 课程）
 **Time:** ~45 分钟
 

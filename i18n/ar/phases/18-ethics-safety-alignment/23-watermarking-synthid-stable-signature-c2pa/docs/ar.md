@@ -3,7 +3,7 @@
 > ثلاثة تقنيات تشكل أساسًا لتتبع مصدر المحتوى الذي تم إنشاؤه في عام 2026. سيتم تعديل احتمالات أخذ العينات التالية من خلال SynthID (Google DeepMind)  علامة مائية الصورة في أغسطس 2023 ، والنص+فيديو في مايو 2024 . تم إطلاقها في أكتوبر 2024 من خلال مجموعة أدوات GenAI المسؤولة.
 
 **Type:** Build
-**Languages:** Python (stdlib, token-watermark embed + detect)
+**Languages:** Python (stdlib, token-watermark embed + detect), TypeScript
 **Prerequisites:** Phase 10 · 04 (sampling), Phase 01 · 09 (information theory)
 **Time:** ~75 分钟
 

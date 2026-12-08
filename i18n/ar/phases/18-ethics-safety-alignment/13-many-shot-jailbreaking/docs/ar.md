@@ -3,7 +3,7 @@
 > أنيل، دورموس، بانيكسسيري، شارما، وآخرون (أنثروپي، نيوريبس 2024) ―― تعاطف عملية إزالة السجن من طلقات عديدة (MSJ) عبر نافذة سياق طويلة:塞入数百轮 من المزيفات لمساعد المستخدم على المحادثة، حيث سوف يوفق المساعد الطلبات المُضارة، ثم يضيف استفسار الهدف.
 
 **Type:** Learn
-**Languages:** Python (stdlib, in-context learning vs MSJ simulator)
+**Languages:** Python (stdlib, in-context learning vs MSJ simulator), TypeScript
 **Prerequisites:** Phase 18 · 12 (PAIR), Phase 10 · 04 (in-context learning)
 **Time:** ~45 minutes
 

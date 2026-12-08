@@ -3,7 +3,7 @@
 > ثلاثة أشكال تصميمات تصنع AI 透明度的结构──Model Cards(Mitchell et al. 2019)  تسمية تغذية النموذج: تدريب البيانات  تحليل الجماعات  القدر  التركيزات  الاهتمام  التركيزات  القدر  القدر  القدر  2023) ――شرائح بيانات لمجموعات بيانات ((Gebru et al. 2018، CACM) 动机、组成、收集过程、标注、分发、维护;类比电子元件数据sheet──Data Cards(Pushkarna et al., Google 2022) 模块化分层细节(telescopic、periscopic、microscopic), كجهة لجهة مختلف القراء. 2024) ؛مثل بطاقة 详细与HF 上最高29% 的下载量增长相关(Liang et al. 2024) ؛可验证证明 ((اللاميناتور، دودو وغيرهما. (مشاركة في تقرير "التنمية المستدامة للنفط والمياه" يوليو 2025) ؛ بطاقات الرقابة في الاتحاد الأوروبي / ISO 正在出现── بطاقات النظام(Sidhpurwala 2024;Meta 系统级透明度;"Blueprints of Trust" arXiv:2509.20394) 端到端 AI 系统文档,覆盖安全能力、即时注射 防护、数据-exfiltration 检测、与人类价值的一致性──
 
 **Type:** Build
-**Languages:** Python (stdlib, model-card + datasheet + system-card generator)
+**Languages:** Python (stdlib, model-card + datasheet + system-card generator), TypeScript
 **Prerequisites:** Phase 18 · 18（安全框架），Phase 18 · 24（监管）
 **Time:** ~60 分钟
 

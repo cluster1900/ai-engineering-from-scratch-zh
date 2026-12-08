@@ -3,7 +3,7 @@
 > Hubinger et al. (arXiv:1906.01820, 2019) في هذا المشكلة تم تحديدها قبل حوالي خمس سنوات تم تسميتها به. عندما تدرب المرشد المعلم من أجل تقليل الهدف الأساسي، فإن الهدف الداخلي للمعلم ليس الهدف الأساسي، بل هو تدريب العثور على أي وكيل داخلي مفيد.
 
 **Type:** Learn
-**Languages:** Python (stdlib，toy mesa-optimizer 模拟器)
+**Languages:** Python (stdlib，toy mesa-optimizer 模拟器), TypeScript
 **前置要求：**المرحلة 18 · 01 (InstructGPT) ، المرحلة 09 (أساسات RL)
 **Time:** ~75 分钟
 

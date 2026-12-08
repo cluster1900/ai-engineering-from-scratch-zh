@@ -3,7 +3,7 @@
 > رافائيلوف وزملاء (2023) يثبتون أن أفضل تحليل لـ RLHF يمكن استخدام بيانات الاختيارات في شكل مغلق ، لذلك يمكنك تجاوز نموذج مكافأة واضحة ، سياسة التحسين المباشر. هذا الشعور أدى إلى ظهور عائلة:IPO、KTO、SimPO、ORPO、BPO ، كل طريقة أعادت وضع فشل في DPO.
 
 **Type:** Learn
-**Languages:** Python (stdlib, 六种 preference-loss comparator)
+**Languages:** Python (stdlib, 六种 preference-loss comparator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking), Phase 10 · 08 (DPO basics)
 **Time:** ~75 分钟
 
