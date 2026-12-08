@@ -3,7 +3,7 @@
 > Antropic, 2026'da 22 Ocak'ta yayımlanan Claude Anayasası 共 79 sayfa, CC0'dan yetkili olarak yayımlandı. Kurallara dayalı bir uyumlulıktan mantığa dayalı bir uyumlulıktan ayrılıp dört öncelikli seviye oluşturdu: 1) Güvenlik ve insan denetimi destekleme, 2) Etik, 3) Antropik Rehberlik, 4) Faydalılık. Davranışlar sert kodlanmış yasaklara ayrılmıştır: Biyo-Silah Gücü Yükseltme, CSAM) ve yumuşak kodlanmış özürlü: Öncüleri işletim yöntemleri ve kullanıcılar kapsamayabilir, sonrakiler işletim yöntemleri sınırları düzenleyebilir.
 
 **Type:** Learn
-**Languages:** Python (stdlib, four-tier priority resolver)
+**Languages:** Python (stdlib, four-tier priority resolver), TypeScript
 **前置要求：**15 · 06 aşaması (Özelleştirme ayarlama çalışmaları), 15 · 10 aşaması (权限模式)
 **Time:** ~60 minutes
 

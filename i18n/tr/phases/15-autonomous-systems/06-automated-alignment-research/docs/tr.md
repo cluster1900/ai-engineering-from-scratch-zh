@@ -3,7 +3,7 @@
 > Antropic in Independent Sandbox in并行运行多个Claude Opus 4.6 Autonomous Alignment Researchers 团队,并通过一个共享论坛 协调;该论坛的日志位于任何沙盒之外的︎;因此代理无法删除自己的记录︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; ︎; 
 
 **Type:** Learn
-**Languages:** Python (stdlib, parallel-research-forum simulator)
+**Languages:** Python (stdlib, parallel-research-forum simulator), TypeScript
 **前置要求：**15 · 05 aşaması (AI Scientist v2), 15 · 04 aşaması (DGM)
 **Time:** ~60 minutes
 

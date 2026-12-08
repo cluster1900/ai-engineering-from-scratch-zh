@@ -3,7 +3,7 @@
 > Araştırmalar, dört temel öz geliştirme döngüsünü elde etmiştir. Formal invariantlar, her bir editörün önüne geçerek oluşturulmalıdır. Düzüntülük demirleri, değiştirilmez. Çoklu objektif kısıtlamalar, her boyut, güvenlik, adalet ve dayanıklılık gerektirir. Sadece performans değil, gerileme algısı oluşturulmalıdır. Tarih ölçümlerinde, kapasitelerin kaybını gösterir.
 
 **Type:** Learn
-**语言：**Python (stdlib, değişmez kontrol ile sınırlı döngü)
+**语言：**Python (stdlib, değişmez kontrol ile sınırlı döngü), TypeScript
 **Prerequisites:** Phase 15 · 07 (RSI), Phase 15 · 04 (DGM)
 **Time:** ~60 minutes
 

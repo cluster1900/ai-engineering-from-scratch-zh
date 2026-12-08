@@ -3,7 +3,7 @@
 > 2023 yılında,chatbot bir tur sohbetinde bir soruya cevap verir. 2026 yılına kadar, sınır modeli genellikle tek bir görev üzerinde çalışır. Minutlardan birkaç saatlere kadar. METR'in Time Horizon 1.1 referansı.
 
 **Type:** Learn
-**Languages:** Python (stdlib, horizon-curve simulator)
+**Languages:** Python (stdlib, horizon-curve simulator), TypeScript
 **Prerequisites:** Phase 14 · 01 (The Agent Loop)
 **Time:** ~45 minutes
 

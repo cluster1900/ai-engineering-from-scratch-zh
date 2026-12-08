@@ -3,7 +3,7 @@
 > RSP v3.0 2026'da yürürlüğe girdi. 2023 politikasını değiştirdi. İki katlı yumuşaklık önlemleri: Antropik Konferans'ın tek tarafında ne yapılacak ve hangi içerikleri endüstri kapsamı önerileri olarak ifade edilecek. RAND SL-4 güvenlik standartları dahil olmak üzere. Yeni gelişmiş Sınır Güvenliği Yol Haritaları ve Risk Raporları, bir kez teslim edilmekten ziyade, düzenli bir belge olarak. 2023 yılının durdurulması sözleşmesini kaldırdı.
 
 **类型：**Öğrenme
-**语言：**Python(stdlib,RSP  değer kararlama motorları)
+**语言：**Python(stdlib,RSP 值决策引擎), TypeScript
 **先修：**15 · 06(AAR),15 · 07(RSI)
 **时间：**~ 45 dakika
 

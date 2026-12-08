@@ -3,7 +3,7 @@
 > SWE-bench Verified, üç yıl içinde %4'ten %80.9'a yükseldi. Aynı Claude Sonnet 4.5'in SWE-agent v1'de %43.2'e ulaştığı, Cline otonomunda %59.8'e ulaştığı  Bugün modelin etrafındaki asfaltlama ve modelin kendisi kadar önemli olan OpenHands (Ölken adı OpenDevin) MIT lisanslı en aktif platformu, CodeAct döngüsü, JSON çağrıları yerine doğrudan Python'da işlemler yerine getirir.
 
 **类型：**Öğrenme
-**语言：**Python(stdlib,CodeAct vs JSON araç çağrısı karşılığı)
+**语言：**Python(stdlib,CodeAct vs JSON araç çağrısı karşılaştırması), TypeScript
 **先修要求：**Fase 14 · 07(Yalın kullanımı),Fase 15 · 01(Uzun ufuk ajanları)
 **时间：**45 dakika kadar .
 

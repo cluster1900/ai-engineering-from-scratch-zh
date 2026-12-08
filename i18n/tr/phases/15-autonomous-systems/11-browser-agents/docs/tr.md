@@ -3,7 +3,7 @@
 > ChatGPT ajanı(7月 2025 yıl) Operatör ve derin araştırma 合并 olarak bir tarayıcı/terminal ajan olarak, BrowseComp'de %68.9 创下 SOTA。OpenAI 始始 SOTA。OpenAI 始 SOTA─OpenAI 始 SOTA─OpenAI 始 SOTA─OpenAI 始 SOTA─OpenAI 始 SOTA─BROWERCIP 始 SOTA─BROWERCIP 始 SOTA─BROWERCIP 始 SOTA─BROWERCIP 始 SOTA─BROWERCIP 始 SOTA─BROWERCIP 始 SOTA─BROWERCIP 始 SOTA─BROWERCIP 始 SOTA─BROWERCIP 始 SOTA─BROWERCIP 始 SOTA─BROWERCIP 始 SOTA─BROWERCIP 始 SOTA─BROWERCIP 始 SOTA─BROWERCIP 始─BROWERCIP 始─BROWERCIP 始─BROWERCIP 始─BROWERCIP 始─BROWERCIP 始─BROWERCIP 始─BROWERCIP 始─BROWERCIP 始─BLOWERCIP 始─BLOWERCIP 始─BLOWERCUP 始─BLOWERCUP 始─BLOWER 始­P 始­15%72.5% Web─Web─Arena-VERICLINE-VED Arena-VERVED SERVED S ServiceNow, ICLR 2026) Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modification Modi
 
 **Type:** Learn
-**Languages:** Python (stdlib, indirect prompt-injection attack surface model)
+**Languages:** Python (stdlib, indirect prompt-injection attack surface model), TypeScript
 **先修要求：**15 · 10 aşaması (İzinleme modları), 15 · 01 aşaması (Uzun Uçraklı Ajanlar)
 **Time:** ~45 minutes
 

@@ -3,7 +3,7 @@
 > Bir sınır kodlama modeli oluşturmak ve evrim döngüsü ve makine kontrolü değerlendiricisi ile birlikte 配对──让循环运行足够久── bu da bir 4x4 复数矩阵乘法 sürecini bulur, sadece 48 kez ölçüm oranı kullanır, bu 56 yıldır ilk kez Strassen'i aşırır. Ayrıca bir Google 范围内的 Borg 调度 heuristikini bulur, üretim ortamında yaklaşık %0,7'lik bir grup hesaplama kaynağını geri kazanır. Bu yapı tasarlanmıştır sade tutmak için.
 
 **Type:** Learn
-**Languages:** Python (stdlib, evolutionary-loop toy)
+**Languages:** Python (stdlib, evolutionary-loop toy), TypeScript
 **Prerequisites:** Phase 15 · 01（长周期 framing），Phase 15 · 02（self-taught reasoning）
 **Time:** 约 60 分钟
 

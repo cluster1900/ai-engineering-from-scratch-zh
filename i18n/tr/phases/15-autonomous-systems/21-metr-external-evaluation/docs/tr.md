@@ -3,7 +3,7 @@
 > METR(前身 ARC Evals) 2023 yılının 12 月 ayından bağımsız bir 501 ((c) 3) 組織── Time Horizon 1.1 referandumu ️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️
 
 **类型：**Öğrenin
-**语言：**Python (stdlib, lojistik uygun ufuk tahmincisi)
+**语言：**Python (stdlib, lojistik uyumlu ufuk tahmincisi), TypeScript
 **先修：**15 · 01 aşaması (Uzun Uçraklık ajanları), 15 · 19 aşaması (RSP)
 **时间：**~ 60 dakika
 

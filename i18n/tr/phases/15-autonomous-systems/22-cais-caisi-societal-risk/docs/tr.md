@@ -3,7 +3,7 @@
 > CAISSI (Center for Advancing Innovation and Standards for Super Intelligence) ABD Ticaret Bakanlığı NIST'in altındaki bir hükümet merkezi, AI Laboratuvarı ile gönüllü anlaşma ve gizli yetenek değerlendirmesi için sorumlu; NIST'in 2026 yılında adı değiştirilmeden önce, CAISI olarak adlandırıldı. CAISSI (Center for Advancing Innovation and Standards for AI Security) olarak bilinen sosyal ölçekli AI riskleri üzerine araştırma yapan bir kar amacı gütmeyen kuruluş CAIS (Center for AI Safety) ile karıştı. Bu ders, iki kişinin ayrı ayrı görevlerini anlayacak.
 
 **类型：**Öğrenme
-**语言：**Python(stdlib,四类风险清单与缓解措施匹配器)
+**语言：**Python(stdlib,四类风险清单与缓解措施匹配器), TypeScript
 **先修要求：**15 · 19(RSP),15 · 20
 **时间：**45 dakika kadar .
 

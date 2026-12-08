@@ -3,7 +3,7 @@
 > Schmidhuber 2003'te Godel Makinesi  herhangi bir özelleştirmeyi kabul etmeden önce, bir resmi kanıt bulunmalıdır  kanıtın değiştirilmesi yararlıdır  kanıtın uygulamada yürümediği  kanıtın kullanılmasıdır  Darwin Godel Makinesi  Zhang et al., 2025) kanıtı bırakın, arşiv tutun: ajan 提议 sửa đổi bản thân Python 源码, mỗi变体在SWE-bench 或 Polyglot 上评分,改进会保留──SWE-bench 20% 提升至50%── bu süreçte, DGM 学会 kendi halüsinasyon-deteksiyon 标志ünü çıkararak 分数  奖励-hacking 演示就在论文中.
 
 **Type:** Learn
-**Languages:** Python (stdlib, archive-based self-modification toy)
+**Languages:** Python (stdlib, archive-based self-modification toy), TypeScript
 **先修要求：**15 · 03 aşaması (evrim kodlaması), 14 · 01 aşaması (ajan döngüsü)
 **Time:** ~60 minutes
 

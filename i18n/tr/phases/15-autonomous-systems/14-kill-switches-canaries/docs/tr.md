@@ -3,7 +3,7 @@
 > Kill switch, bir kalıcı ajanı düzenlemenin dışında bir Boolean  Redis anahtarı、 özellik bayrağı、 imzalanmış yapılandırma  Tamamen kapatma ajanı kullanılır。 Çember kesicisi 粒度 daha det: belirli bir şekilde tetiklenecektir.
 
 **Type:** Learn
-**Languages:** Python (stdlib, three-detector simulator: kill switch, circuit breaker, canary)
+**Languages:** Python (stdlib, three-detector simulator: kill switch, circuit breaker, canary), TypeScript
 **先修要求：**15 · 13 aşaması (Kost yöneticileri), 15 · 10 aşaması (İzin modları)
 **Time:** ~60 minutes
 

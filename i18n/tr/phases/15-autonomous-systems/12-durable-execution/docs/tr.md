@@ -3,7 +3,7 @@
 > Üretim Sınıfı Uzun Çeviri Ajanlar İşlemde Olmaz`while True`Ortalama ve her zaman LLM 调用都将成为带有检查点、retry 和重播的活动──Temporal的OpenAI Agents SDK 集成已于2026年 3 月 GA。Claude Code Routines (Anthropic) 调用,持续的本地进程──Session 会在等待人工输入时暂停,能在部署后继续存在,并从以`thread_id`Yeni kolaylık arkasında, eski bir modeldir                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
 
 **Type:** Learn
-**Languages:** Python (stdlib, minimal durable-execution state machine)
+**Languages:** Python (stdlib, minimal durable-execution state machine), TypeScript
 **先修要求：**15 · 10 aşaması (İzinleme modları), 15 · 01 aşaması (Uzun Uçraklı Ajanlar)
 **Time:** ~60 minutes
 

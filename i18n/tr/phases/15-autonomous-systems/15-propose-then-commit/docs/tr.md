@@ -3,7 +3,7 @@
 > 2026 yıl HITL hakkında bir fikir birliği bulunmaktadır. Bu agent 发问, user点击 Approve──它是提案-then-commit:拟议行动会连同无权关 持久化到可久存储; 意图、数据系、许可触及、爆射和滚back plan 呈现给评论员; 只有在明确肯定确认后才 commit; 执行后再验证,确认副作用 确实发生── LangGraph 的`interrupt()`PostgreSQL kontrol noktası  Microsoft Agent Framework `RequestInfoEvent`, ve Cloudflare ' ın `waitForApproval()`                                                                                                                                                                                                                                                              
 
 **Type:** 学习
-**Languages:** Python (stdlib，带 idempotency 的 propose-then-commit state machine)
+**Languages:** Python (stdlib，带 idempotency 的 propose-then-commit state machine), TypeScript
 **前置要求：**15 · 12 aşaması (Gönüllü yürütme), 15 · 14 aşaması (Tripwires)
 **Time:** ~60 分钟
 

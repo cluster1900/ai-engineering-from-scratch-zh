@@ -3,7 +3,7 @@
 > En küçük kendi kendini geliştirme döngüsü mantıklılık içindedir.  Model bir düşünce zinciri oluşturur, doğru cevap veren sonuçları korur ve bu sonuçlara ince ayarlar.  İşte STaR──V-STaR  Verifier'a katılır, sonucu-zaman seçimini yaptırır.
 
 **Type:** 学习
-**Languages:** Python (stdlib, bootstrap-loop 模拟器)
+**Languages:** Python (stdlib, bootstrap-loop 模拟器), TypeScript
 **Prerequisites:** Phase 13 · 01-03 (Reasoning and CoT), Phase 15 · 01 (long-horizon 框架)
 **Time:** ~60 分钟
 

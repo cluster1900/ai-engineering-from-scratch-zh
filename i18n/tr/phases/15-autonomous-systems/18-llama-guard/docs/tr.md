@@ -3,7 +3,7 @@
 > Llama Guard 3(Meta,Llama-3.1-8B tabanı, içeriği güvenliği için ince ayarlanmış) MLCommons 13-tehlik taksonomisine göre, 8 种语言中的 LLM 输入和输出进行分类──1B-INT4 miktarlı bir varyansı mobil CPU'larda 30 jeton/sec hızından fazla sürede çalışabilir──Llama Guard 4 çok modaldir(image + text), S1S14 kategorisi setiye genişlemiştir(S14 Code Interpreter Abuse dahil), ayrıca Llama Guard 3 8B/11B'nin düşüşünü değiştirir──NVIDIA NeMo Guardrails v0.20.0Ocak 2026) giriş ve bağlantı raylarında Colang dialog akışı rayları ⇒ açıkça şöyle diyor:"Eğitme ve hapishane algılama sistemlerinde hapishane algılama sistemi ile HQMG sistemleri" olarak tanımlanmıştır.
 
 **Type:** Learn
-**Languages:** Python (stdlib, category-tagged classifier simulator)
+**Languages:** Python (stdlib, category-tagged classifier simulator), TypeScript
 **前置要求：**15 · 10 aşama (权限模式), 15 · 17 aşama (Anayasa)
 **Time:** ~45 minutes
 

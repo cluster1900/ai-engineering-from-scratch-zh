@@ -3,7 +3,7 @@
 > Tekrarlı kendi kendini geliştirme (RSI) artık tahmin edilmez. RSI 2026 Workshopı (((23-27 Nisan) bunu belirli bir araçla bir mühendislik sorunu olarak tanımlayacak.
 
 **Type:** Learn
-**Languages:** Python (stdlib, capability-vs-alignment race simulator)
+**Languages:** Python (stdlib, capability-vs-alignment race simulator), TypeScript
 **Prerequisites:** Phase 15 · 04 (DGM), Phase 15 · 06 (AAR)
 **Time:** ~60 分钟
 

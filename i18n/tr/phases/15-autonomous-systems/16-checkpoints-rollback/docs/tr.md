@@ -3,7 +3,7 @@
 > Her bir grafik durumu  dönüşüm sürecek   çöktüğünde kiralama süreci sona erer, başka bir işçi en son kontrol noktasından  geçecek    Bağışlama  Cloudflare Durable Objects  geçici bir süre veya birkaç hafta sürecek  Kaydetme durumu   Önerilen-sonra-devretim  Ders 15) Her hareket için rollback tanımlamak  planı    Hareket sonrası testin kapalı olması bu döngü  AB AI Kanunu Madde 14  Yüksek riskli sistemlerin geçerli insan denetimi olması gerekir, pratikte bu kontrol noktası  sorgulaması gerekir  rollback  denetimi geçirmek  denetimi geçirmek  denetimi geçmek  devam etmesi gerekir                                                                                                                                                                                                                                                                                                                                                     
 
 **Type:** 学习
-**Languages:** Python（stdlib，checkpoint 与 rollback state machine）
+**Languages:** Python（stdlib，checkpoint 与 rollback state machine）, TypeScript
 **Prerequisites:** Phase 15 · 12（Durable execution），Phase 15 · 15（Propose-then-commit）
 **Time:** ~60 分钟
 

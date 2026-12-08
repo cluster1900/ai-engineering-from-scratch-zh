@@ -3,7 +3,7 @@
 > 某中型電子商務代理的月度 LLM 成本,在团队启动" sipariş izleme" becerisi 后,从 $1,200 跳到了 $4.800── bu fiyat hata değil── bu bir ajan yeni bir döngü buldu, döngü içinde devam ediyor── Microsoft'un Agent Yönetim Araç Kütlevi(2026 yılının 4 月 2 日) bu tür sorunlara karşı bir güvenlik standardı oluşturdu:`max_tokens`、 her görev için Token 和美元预算、 günlük/aylık sınırlar、 iterasyon limitleri、 bölük kat model yönlendirme、 hemen önbelleğe geçirme、 bağlam pencereleri、 pahalı işletim HITL kontrol noktaları、 bütçe ihlalinde öldürme anahtarları。 Antropik'in Claude Code Agent SDK farklı isimlerle aynı temel kapasiteyi sağlar。 finansal hız sınırları, örneğin 10 dakikada 50 dolardan fazla $'dan fazla kesin giriş, oranlama sınırları daha hızlı bir şekilde tutun döngü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü­ü
 
 **Type:** Learn
-**Languages:** Python (stdlib, layered cost-governor simulator)
+**Languages:** Python (stdlib, layered cost-governor simulator), TypeScript
 **先修要求：**15 · 10 aşaması (İzin modları), 15 · 12 aşaması (Gönüllü yürütme)
 **Time:** ~60 minutes
 

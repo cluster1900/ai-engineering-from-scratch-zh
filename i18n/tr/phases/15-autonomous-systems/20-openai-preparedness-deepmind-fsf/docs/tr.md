@@ -3,7 +3,7 @@
 > OpenAI Hazırlık Çerçevi v2(2025 yıl 4 月) Araştırma Kategorilerini: Uzun mesafeli özerklik、Sandbagging、Autonom Replikasyon ve Adaptasyon、Kendirme Korumaları, izlenmiş Kategorilerden farklıdır. İzlenmiş Kategoriler Capabilities Raporlarını ve Koruma Raporlarını başlatacak.
 
 **Type:** Learn
-**Languages:** Python (stdlib, three-framework decision-table diff tool)
+**Languages:** Python (stdlib, three-framework decision-table diff tool), TypeScript
 **Prerequisites:** Phase 15 · 19 (Anthropic RSP)
 **Time:** ~45 minutes
 
