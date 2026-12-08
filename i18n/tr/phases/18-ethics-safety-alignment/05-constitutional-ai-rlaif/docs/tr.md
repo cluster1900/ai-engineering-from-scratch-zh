@@ -3,7 +3,7 @@
 > Bai et al. (arXiv:2212.08073, 2022) bir soru ortaya koydu: Eğer insan işaretleyicisini bir toplantı okuyucu ilkeler listesi AI'ye değiştirirsek, ne olacak?Yasal AI'nin iki aşaması vardır: önce anayasa ırkında kendini eleştirmek ve düzeltmek, sonra da AI Yorumundan  RL'yi yapmak. Bu teknoloji RLAIF bu terminü yarattı ve Claude 1'nin eğitim sonrası borusunu kullanmaya başladı.
 
 **Type:** Learn
-**语言：**Python (stdlib, oyuncak kendini eleştirme ve inceleme döngüsü)
+**语言：**Python (stdlib, oyuncak kendi kendini eleştirme ve inceleme döngüsü), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking)
 **Time:** ~60 minutes
 

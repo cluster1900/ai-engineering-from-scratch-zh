@@ -3,7 +3,7 @@
 > Üç ana laboratuvar çerçevesinde 2026 yılında endüstri sınır kapasitesinin yönetimi tanımlandı. Antropik Sorumlu Ölçekleme Politikası v3.0(2026 yılının 2 月) AI Güvenlik Denizi'nin ayrı katmanlı bir aşamasını başlattı.
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **Prerequisites:** Phase 18 · 17 (WMDP), Phase 18 · 07-09 (deception failures)
 **Time:** ~75 分钟
 

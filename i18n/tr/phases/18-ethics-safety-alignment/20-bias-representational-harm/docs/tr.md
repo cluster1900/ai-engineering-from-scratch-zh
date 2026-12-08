@@ -3,7 +3,7 @@
 > Gallegos, Rossi, Barrow, Tanjim, Kim, Dernoncourt, Yu, Zhang, Ahmed (Computational Linguistics 2024, arXiv:2309.00770)。2024 yılının temel genel tarifi, 刻板印象、抹除) ve dağılımcı 傷害(資源 dağılım eşitsizliği) ayrılığı, 并将评估指标归类为基于嵌入、基于概率或基于生成文本──2024-2025 实证研究:An et al. (PNAS Nexus, Mart 2025) 20 个入门级位的自动简历评估中,衡量 GPT-3.5 Turbo、GPT-4o、Gemini 1.5 Flash、Claude 3.5 Sonnet、Llama 3-70B 上的交叉性性别 x 偏见──WinoIdentity (COLM 2025, arXiv:2508.07111) 不确定性基础上的交叉身份公平性评估──Yu & Ananiadou 2025 识别 MLP 层中的性别神经元;Ahsan & Wallace 2025 使用SAEs 揭露临床场中的种族偏见;Zhou et al. 2024 (UniBias) 通过操纵注意头进行去偏──元批判 (arXiv:2508.11067): 10年文献过度聚焦于二元性别偏见──
 
 **类型：**Yapım
-**语言：**Python (stdlib, oyuncak yerleştirme tabanlı önyargı sorgulaması)
+**语言：**Python (stdlib, oyuncak yerleştirme tabanlı önyargı sorgu), TypeScript
 **先修要求：**EY 05 (sözler yerleştirme), EY 18 · 01 (geleneksel talimat)
 **时间：**~ 60 dakika
 

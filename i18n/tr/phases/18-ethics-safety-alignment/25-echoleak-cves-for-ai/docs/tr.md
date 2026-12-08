@@ -3,7 +3,7 @@
 > CVE-2025-32711 "EchoLeak" (CVSS 9.3) ise Microsoft 365 Copilot'un ilk açık kayıtlarındaki sıfır tıklama tesisi enjeksiyonudur. Aim Labs (Aim Security) tarafından bulunmuş ve MSRC'ye açıklanmıştır. 2025 yılının Haziran ayında sunucu tarafındaki güncelleme yoluyla 修复── saldırı yöntemleri: saldırgan herhangi bir çalışanına aklına gelen bir e-posta gönderir. Korbanın kopilotu RAG bağlamı ile yapılan bir aramaya devam ederek bu e-posta'ya giriş yapar. Gizlilik talimatı uygulanır. Kopilota CSP onaylı bir Microsoft alan dışı sızdırıcı organizasyon tarafından XPIA-injeksiyonu ve kopyotaj-işiyorlama mekanizmaları ile bağlantıları aşırılır. "MAS Scope Violation"  Çekiltileri: "Copilota'nın en büyük güvenlik tehditleri olan bir uygulama olarak adlandırılan Kopilota, 2025 yılındaki en kısa sürede, "Copilota-Copyright" uygulamasından yararlanarak, "Copilota-Copyright" (Coplota-Copyright) uygulamasıyla bağlantısı olarak kullanılmaktadır.
 
 **类型：**Öğrenme
-**语言：**Python (stdlib, kapsam ihlal izleri yeniden yapılandırması)
+**语言：**Python (stdlib, kapsam ihlal izleri yeniden yapılandırması), TypeScript
 **先修要求：**18 · 15 aşama (direk bir enjeksiyon)
 **时间：**45 dakika kadar .
 

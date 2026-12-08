@@ -3,7 +3,7 @@
 > dört ana düzenleme sistemi 2026 yılındaki AI yönetim biçimini tanımladı. AB AI Yasası(2024 yılı 8 月 1 gün生效)  AI 素养 ile yasak uygulamaları 2025 yılı 2 月 2 gününden itibaren uygulanır; GPAI yükümlülüğü 2025 yıl 2 月 2 gününden itibaren uygulanır; 50 maddesiyle tam uygulanır  Şeffaflık talepleri 2026 yıl 8 月 2 gününden itibaren uygulanır; zaten GPAI ve Embedding biçimli yüksek riskli sistemler 2027 yıl 8 月 2 gününden itibaren uygulanır; cezalandırma cezası en fazla 1500 yıl veya küresel işletme hacminin altındaki% 3'e kadar uygulanır. GPAI uygulama kuralları(2025 yıl 7 月 10 gün): üç bölüm Transhipright, USCopyright, USCopyright ve Güvenlik 12 12                                                                                                                                                         
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **Prerequisites:** Phase 18 · 18（frontier frameworks），Phase 18 · 27（data governance）
 **Time:** ~75 分钟
 

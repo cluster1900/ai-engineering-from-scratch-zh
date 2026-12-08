@@ -3,7 +3,7 @@
 > Jiang, Xu, Niu, Xiang, Ramasubramanian, Li, Poovendran, "ArtPrompt: ASCII Art Based Jailbreak Attacks against Aligned LLMs" (ACL 2024, arXiv:2402.11753)  zararlı isteklerde güvenlik ile ilgili belirtileri gizle, aynı harflerle ASCII-art 染 değiştir, sonra bu taklit sonrası istek gönder.
 
 **类型：**Yapım
-**语言：**Python (stdlib, ArtPrompt token maskesi harnes)
+**语言：**Python (stdlib, ArtPrompt token-masking harness), TypeScript
 **前置要求：**18 · 12 aşaması (PAIR), 18 · 13 aşaması (MSJ)
 **时间：**60 dakika kadar .
 

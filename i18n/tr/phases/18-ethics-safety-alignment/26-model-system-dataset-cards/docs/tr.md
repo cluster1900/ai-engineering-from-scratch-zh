@@ -3,7 +3,7 @@
 > Üç çeşit dosya biçimi oluşturur AI 透明性的结构──Model Cards(Mitchell et al. 2019),  modellerin beslenme etiketleri: eğitim verileri, ölçümsel grup analizleri, etik değerleri, dikkatleri; Sadece %0,3'ü Hugging Face model kartları etik değerleri kaydetti. 2023) ・Data Satıları Verim Sayfaları 2018 yılında, CACM) 动机、组成、收集过程、标注、分发、维护;类比电子元件数据表──Data Cards(Pushkarna et al., Google 2022) 模块化分层细节(teleskopik、periskopik、mikroskopik), farklı okuyucuların sınırları karşısında bir nesne olarak──2024-2025 yıllarındaki gelişme: LLM'ler üzerinden otomatik üretim(CardGen, Liu et al. 2024), model kartı 细节 HF 上最高 29% 下载量增长相关(Liang et al. 2024),可验证证明 (Laminator, Duddu et al. Karbon/su'nun sürdürülebilirliği raporu tamamlanmaktadır. Temmuz 2025);EU/ISO 監管卡 正在出現──System Cards(Sidhpurwala 2024;Meta 系统级透明度;"Bluprints of Trust" arXiv:2509.20394) 端到端 AI 系统文档,覆盖安全能力、即时注射、防护、数据-exfiltration 检测、与人类价值一致性──
 
 **Type:** Build
-**Languages:** Python (stdlib, model-card + datasheet + system-card generator)
+**Languages:** Python (stdlib, model-card + datasheet + system-card generator), TypeScript
 **Prerequisites:** Phase 18 · 18（安全框架），Phase 18 · 24（监管）
 **Time:** ~60 分钟
 

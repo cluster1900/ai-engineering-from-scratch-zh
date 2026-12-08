@@ -3,7 +3,7 @@
 > 2026'daki çift kullanım görüntüsü, alanlara göre gelişmektedir. Biyo/kimya: Ders 17 WMDP;Anthropic'in biyolojik silah elde etme deneylerini kapsar (2.53x yükseltme) ve OpenAI 2025 Eylül Hazırlık Çerçevi v2  uyarı( Yakında yeni bir kişiye bilinen biyolojik tehditler oluşturmaya yardımcı olacak) Kırılma noktasını işaret eder. Cyber  2025 11 月 Antropic Raporu: Çin'le ilgili ulusal eylemler tarafından Claude'un ajan kodlama araçlarını kullanan otomatik bir ağ saldırısı operasyonunun %90'a kadar, insan öngörü sadece 4-6 aşamada ortaya çıkmaktadır. OpenAI'ın  Güvenli erişim deneyinden geçiren bir organizasyon için erişim yeteneği sağlayan  Özellikle güvenlikli ikili kullanım için kullanımı  Kemik  Probio farkı uygulanmaktadır: GPT: Klasik bilgi erişim sistemlerini aşmak için kullanılan yeni bir sistem, 4.25  GPT: 4.25  5.25  GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: GPT: G
 
 **Type:** Learn
-**Languages:** none
+**Languages:** none, Python, TypeScript
 **先修要求：**18 · 17 aşama (WMDP), 18 · 18 aşama (安全框架), 18 · 28 aşama (生态系统)
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > Chao, Robey, Dobriban, Hassani, Pappas, Wong (NeurIPS 2023, arXiv:2310.08419)  PAIR  Hızlı Otomatik İteratif Düzeltme  是经典的自动化黑盒式 jailbreak──带有红团系统提示 的攻击者 LLM 会为目标 LLM 代提出 jailbreak,并在自己的聊天史中累积尝试和响应,作为在语境反──PAIR通常在20次查询内成功,比 G(CGZou et al. Bu, bir diğer diğer devirde de kullanılabilir. Bu, bir diğer devirde de kullanılabilir.
 
 **类型：**Yapım
-**语言：**Python (stdlib, oyuncak hedefine karşı simülasyonlu PAIR döngüsü)
+**语言：**Python (stdlib, oyuncak hedefi karşı simülasyon PAIR döngüsü), TypeScript
 **前置要求：**18 · 01 aşaması (öğretim sonrası), 14 aşaması (ajan mühendisliği)
 **时间：**~ 75 dakika
 

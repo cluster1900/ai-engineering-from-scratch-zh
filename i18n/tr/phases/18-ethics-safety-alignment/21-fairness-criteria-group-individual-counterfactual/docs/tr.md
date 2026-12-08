@@ -3,7 +3,7 @@
 > Üç aile, adalet oluşturur 文献的结构──Grup adaleti:demografik eşitlik、 eşit olasılıklar、 koşullu kullanım doğruluğu eşitliği   平均 anlamda, koruma altındaki gruplar arasında benzer oranlara sahiptir── bireysel adalet(Dwork et al. 2012:相似个体获得相似决策;对决策映射施加 Lipschitz koşulı。Tekeç gerçeklik(Kusner et al. 2017): Eğer karşıt faktör yer değişken hassas özellikler zaman kararlar değişmezse, o zaman karar birey için adil olacaktır. 2023 teorik sonucu.
 
 **类型：**Öğrenin
-**语言：**Python(stdlib,Üç kriterle karşılaştırma)
+**语言：**Python(stdlib,Üç kriterle karşılaştırma),TypeScript
 **先修：**18 · 20                                                                                                                                                                                                                                                              
 **时间：**60 dakika kadar .
 

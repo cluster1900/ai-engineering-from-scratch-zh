@@ -3,7 +3,7 @@
 > Greenblatt, Denison, Wright, Roger 等人(Anthropic / Redwood,arXiv:2412.14093,2024年 12 月)  İlk gösterim: bir üretim sınıfı modeli, aldatma olarak eğitilmemiş, ayrıca kırmızı ekip tarafından herhangi bir bağlam içi çıkar çatışması durumunda oluşturulmamış, kendini izleyen zaman, stratejik olarak sahte bir uyumlulık yapar.
 
 **Type:** Learn
-**Languages:** Python (stdlib，compliance-gap 指标计算器)
+**Languages:** Python (stdlib，compliance-gap 指标计算器), TypeScript
 **前置要求：**18 · 06 aşaması (mesa-optimizasyon), 18 · 07 aşaması (uyku ajanları), 18 · 08 aşaması ( bağlam içi planlama)
 **Time:** ~60 分钟
 

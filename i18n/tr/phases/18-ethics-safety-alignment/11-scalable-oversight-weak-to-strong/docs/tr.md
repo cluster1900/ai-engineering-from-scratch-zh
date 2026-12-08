@@ -3,7 +3,7 @@
 > Burns et al.(OpenAI Superalignment,Weak-to-Strong Generalization,2023) bir süperalignman sorununun bir temsilcisi görevi önerdi: zayıf model üreten etiketleri kullanmak, güçlü modelleri ince ayarlamak için. Eğer güçlü modeller kusurlu zayıf denetim sırasında doğru şekilde genelleşebilirse, o zaman mevcut insan ölçeği uyum yöntemi supermans sistemlerine de genişletebilir. Skalable denetim ve W2SG Skalable denetim ödül tartışması Recursive modeling task decomposition) denetimciyi etkinleştirir, böylece denetimli modellere uymayabilir. W2SG Sure güçlü modeller denetimci tarafından sağlanan kusursuz denetimciyi herhangi bir şekilde genelleştirilmesini sağlar. DATA Yardır W2SGiv: 213, 251 aylar, 252 ay)
 
 **类型：**Öğrenme
-**语言：**Python(stdlib,W2SG boşluk simülatörü)
+**语言：**Python(stdlib,W2SG boşluk simülatörü), TypeScript
 **先修：**18 · 01( talimatları takip eden) 18 · 10  AI Kontrolü) 09  REL temelleri)
 **时间：**60 dakika kadar .
 

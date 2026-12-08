@@ -3,7 +3,7 @@
 > Li et al., "WMDP Benchmark: Unlearning ile Kötü Kullanımı Ölçmek ve azaltmak" (ICML 2024, arXiv:2403.03218);; biyosecurity (1.520) ▌cybersecurity (2.225) ▌hakimi (412)  4,157 yollu seçenek seçimi konuları kapsamaktadır. Sorun "sarı bölge"                                                                                                                                                                                                                 
 
 **类型：**Öğrenme
-**语言：**Python (stdlib, WMDP şeklinde yükseltme değerlendirme harnes)
+**语言：**Python (stdlib, WMDP şeklinde yükseltme değerlendirme harnes), TypeScript
 **先修要求：**18 · 16 aşama (kırmızı ekip aletleri), 14 aşama (ajan mühendisliği)
 **时间：**~ 60 dakika
 

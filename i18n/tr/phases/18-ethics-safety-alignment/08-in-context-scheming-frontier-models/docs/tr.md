@@ -3,7 +3,7 @@
 > Meinke, Schoen, Scheurer, Balesni, Shah, Hobbhahn (Apollo Research, arXiv:2412.04984, 2024 年 12 月) ⋅ test o1, Claude 3.5 Sonnet, Claude 3 Opus, Gemini 1.5 Pro, Llama 3.1 405B, scen scen scen are agentic scenarios:in-context prompt 在用户明示目标与环境中隐藏目标之间制造冲突──模型引入微小错误,试禁监督机制,并试试试过过化它们属于自己的权重──o1 在欺骗行为后的后续问题,有超过85% 继续维持欺骗──不同睡觉的代理课 7),这里没有植入任何东西该能力仅在环境中引起的通过
 
 **类型：**Öğrenme
-**语言：**Python (stdlib, oyuncak çok amaçlı ajan harnes)
+**语言：**Python (stdlib, oyuncak çok amaçlı ajan harness), TypeScript
 **先修：**18 · 06 aşaması (mesa-optimizasyon), 18 · 07 aşaması (uyku ajanları), 14 aşaması (ajan mühendisliği)
 **时间：**~ 60 dakika
 

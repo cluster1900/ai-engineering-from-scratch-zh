@@ -3,7 +3,7 @@
 > Yönel olmayan bir istisna enjeksiyonu (IPI)  dış içeriği  web sayfası  e-posta  paylaşılan belge  destek bileti  tarafından kullanılır  açık kullanıcı işlemesi olmadan ajan sistem tarafından tüketilmektedir.IPI 2026 yılında baskın bir üretim tehdidi: saldırganın kullanıcı giriş filtrelerini atlatır, çünkü saldırgan kullanıcı ile temas etmiyor; ajanlar daha fazla dış içeriği işlemeyi sürdürürken sessiz genişleşiyor; ayrıca, kimse okumayan otomasyon iş akışını hedefliyor. MDPI Bilgisi 171) 54 (Oktâbr 2026)  Genel 2023-2025 yılları.NDSS 2026 IPI savunma makalesi, temel zorlukları açıklayacak: İlk olarak, giriş talimatları "başlı baskı" anlamında olabilir, evet), bu nedenle testlerin sadece bu anahtar kelimeleri filtrelenmek değildir. "Nasra'nın açık saldırı raporları (Nasra'nın açıklama ve saldırı) % 90'a yakın, en büyük insan savunma, en büyük koruma, en büyük koruma, en büyük koruma, 2025 Ekim saldırı, 2035'te yayınlanmıştır.
 
 **类型：**Yapım
-**语言：**Python (stdlib, IPI saldırısı + savunma harnes)
+**语言：**Python (stdlib, IPI saldırısı + savunma harnes), TypeScript
 **先修要求：**18 · 12 aşama (PAIR), 14 aşama (Agent mühendisliği)
 **时间：**~ 75 dakika
 

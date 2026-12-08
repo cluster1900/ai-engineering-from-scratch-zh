@@ -3,7 +3,7 @@
 > 生产级调控系统将课 12-16 中定义的安全政策 操作化──OpenAI调控 API:`omni-moderation-latest`(2024) GPT-4o'ya dayalı, bir kez kullanılabilir metin + görüntüler 分类; 多语言测试集上上上一版提升 42%; cevap şema 返回 13 个类 booleans  taciz, taciz/ tehdit, nefret, nefret/ tehdit, yasadışı, yasadışı/ şiddeti, kendini incitme/ niyet, kendini incitme/ talimatlar, cinsel, cinsel/ azınlık, şiddet, şiddet/ grafik; çoğu geliştiricilere karşı ücretsiz olarak.
 
 **Type:** Build
-**Languages:** Python (stdlib, three-layer moderation harness)
+**Languages:** Python (stdlib, three-layer moderation harness), TypeScript
 **前置要求：**18 · 16 aşama (Llama Gardiyan / Garak / PyRIT)
 **Time:** ~60 minutes
 

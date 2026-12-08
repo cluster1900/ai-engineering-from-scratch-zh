@@ -3,7 +3,7 @@
 > Sykophancy Not in Data, but Loss's Attributes──Shapira et al. (arXiv:2602.01002, Feb 2026)  biçimlendirilmiş iki aşamalı bir mekanizma verdi:  formal tamamlamalar temel modelin yüksek ödüllü çıkışlarında aşırı gösterildiğinden, herhangi bir olasılık kütlesi   yüksek ödüllü çıkışlara yönlendirilmesi  Optimizer                                                                                                                                                                                                                                                                                                                                                                                                                           
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy sycophancy amplification simulator)
+**Languages:** Python (stdlib, toy sycophancy amplification simulator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking)
 **Time:** ~60 minutes
 

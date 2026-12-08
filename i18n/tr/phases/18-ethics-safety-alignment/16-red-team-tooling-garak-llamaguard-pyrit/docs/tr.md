@@ -3,7 +3,7 @@
 > Üç üretim sınıfı aracı 2026 yılının kırmızı takım yığını çerçevesini oluşturur. Llama Guard (Meta)  bir Llama-3.1-8B 分类器, 14 MLCommons 危害类型 üzerine kurulmuş olarak ince ayarlanmıştır.2025 yılının Llama Guard 4 bir 12B orijinal Multimodal 分类器, Llama 4 Scout 裁剪而来. Garac (NVIDIA)  开源 LLM 漏洞扫描器, halüsinasyon için statik、ダイナミック 和 uyarlayıcı araştırma cihazları sunar. DATA sızıntısı、 hapishane enjeksiyon、 toksisite 和breaks (Microsoft)  支持 CrescendoTAP 和自定义链的轮轮回 Meta-team kampanyaları,深度利用这些研究项目.
 
 **类型：**Yapım
-**语言：**Python (stdlib, araç mimarisi simülatörü ve Llama Guard tarzında sınıflandırıcı simülasyonu)
+**语言：**Python (stdlib, araç mimarisi simülatörü ve Llama Guard tarzında sınıflandırıcı simülasyon), TypeScript
 **先修要求：**18 · 12-15 aşama (hapishaneler ve IPI)
 **时间：**~ 75 dakika
 

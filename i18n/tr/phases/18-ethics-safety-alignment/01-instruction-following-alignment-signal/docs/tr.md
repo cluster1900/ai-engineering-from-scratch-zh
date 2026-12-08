@@ -3,7 +3,7 @@
 > RLHF'ye karşı yapılan eleştirilerin hepsi bu boru hattına karşıdır. Önceden bu boru hattını incelemek için optimizasyon basıncını nasıl çarpıtırız? Öncelikle bu boru hattını önce görmeliyiz. InstructGPT(Ouyang et al., 2022) referans mimarisini tanımladı: talimat- yanıt çiftlerinde üst düzey denetimli ince ayarlamalar yapın; çiftlik tercih sıralamalarında üst düzey ödüllendirme modeli yapın; sonra KL cezasıyla ödül modeline PPO kullanın  Optimize,并约束 SFT politikasına.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy three-stage pipeline)
+**Languages:** Python (stdlib, toy three-stage pipeline), TypeScript
 **Prerequisites:** Phase 10 · 06 (SFT), Phase 10 · 07 (RLHF), Phase 10 · 08 (DPO)
 **Time:** ~45 分钟
 

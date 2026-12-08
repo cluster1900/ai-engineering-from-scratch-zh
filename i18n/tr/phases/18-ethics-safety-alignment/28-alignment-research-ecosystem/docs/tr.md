@@ -3,7 +3,7 @@
 > 5 organizasyon 2026 yılı non-laboratory alignment 研究层──MATS (ML Alignment & Theory Scholars): 2021 yılı sonundan bu yana 527+ 名 araştırmacı yetiştirdi, 180+ 篇论文 yayınladı, 10K+ 次引用,h-index 47; 2024 yılının yaz kohortası olarak 501 c) 3) formda kayıtlı olarak kuruldu, yaklaşık 90 名学者と 40 名 멘tor var; 2025 yılından önceki mezunların arasında % 80  güvenlik / güvenlik  işlerinden oluştu, bunlardan 200 ̊ insan Anthropic、DeepMind、OpenAI、UK AISI、RAND、Redwood、METR、Approvisioned Research: Buck Shleger tarafından oluşturulan  güvenlik                                                                                                                                                                         
 
 **Type:** 学习
-**Languages:** 无
+**Languages:** 无, Python, TypeScript
 **Prerequisites:** Phase 18 · 01-27（前面的 Phase 18 课程）
 **Time:** ~45 分钟
 

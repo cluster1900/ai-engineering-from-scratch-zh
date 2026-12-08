@@ -3,7 +3,7 @@
 > Üç teknik oluşturur 2026 yılında AI üretilen içerik kaynakları takip temelini oluşturur.SynthID (Google DeepMind)  görüntü su işaretleme 2023 Ağustos ayında başlatıldı, metin + video 2024 Mayıs ayında başlatıldı.Gemini + Veo), metin 2024 Oktâbr ayında Responsible GenAI Toolkit tarafından açıldı, 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体探知器 统一的多媒体传媒 统一的多媒体传媒 统一传媒 统一的多媒体传媒 统一传媒 统一的多媒体传媒 统一传媒 统一的多媒体传媒 统一传媒 统一的多媒体 统一传媒 统一的多媒体 统一传媒 统一传媒 统一的多媒体 统一 统一 统一 统一 统一 统一 统一 统一 统一 统一的传 统计 统计 统计 统计 统计 统计 统计 统计 统计 统计 统计 统计 统计 统计 统计 统计 统计 
 
 **Type:** Build
-**Languages:** Python (stdlib, token-watermark embed + detect)
+**Languages:** Python (stdlib, token-watermark embed + detect), TypeScript
 **Prerequisites:** Phase 10 · 04 (sampling), Phase 01 · 09 (information theory)
 **Time:** ~75 分钟
 

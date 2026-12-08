@@ -3,7 +3,7 @@
 > Greenblatt, Shlegeris, Sachan, Roger (Redwood Research, arXiv:2312.06942, ICML 2024) ――Control 重新定義安全問題:给定一个不可信强模型 U, it might be optimized in a way to counter you, which protocols can allow you to extract useful work simultaneously in a limited unacceptable outcome probability?
 
 **Type:** 学习
-**Languages:** Python (stdlib，code-backdoor 任务上的 safety-vs-usefulness frontier)
+**Languages:** Python (stdlib，code-backdoor 任务上的 safety-vs-usefulness frontier), TypeScript
 **前置要求：**18 · 07 aşaması (uyku ajanları), 18 · 08 aşaması (yapma), 18 · 09 aşaması (ağırlaştırma sahteliği)
 **Time:** ~75 分钟
 

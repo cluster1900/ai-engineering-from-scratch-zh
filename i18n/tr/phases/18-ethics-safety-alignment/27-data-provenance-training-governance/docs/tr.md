@@ -3,7 +3,7 @@
 > AB AI Yasası 2025 yılının Ağustos ayında GPAI için bir makine okuyabilir seçme standartı oluşturmak için gerekli kıldı  AB AB 2013 yılının imzası) California AB 2024 yılının imzası) Generative AI training data transparency requirements developer publish containing 12 mandatory segment data set summary  2025 yılının DPA  DPA on legitim interest trends: Irish DPC  21 Mayıs 2025 yılının  EDPB  opiniyonundan sonra Meta on the assurance measures on the premise of using first-party open EU/EEA content LLM  training  Cologne Higher Regional Court  25 Mayıs 23 日) reject ban order  Hambourg DPA  Not abandon emergency program  ICO2025 yılının 23 Mayıs  23 Mayıs   LinkedIn  Data   DATA   DATA                                                                                                                                                        
 
 **类型：**Öğrenme
-**语言：**Python(stdlib,12 字段 California AB 2013 脚手架生成器)
+**语言：**Python(stdlib,12 字段 California AB 2013 脚手架生成器), TypeScript
 **先修要求：**18 · 24(监管),18 · 26(kartlar)
 **时间：**~ 60 dakika
 

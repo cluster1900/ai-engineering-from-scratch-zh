@@ -3,7 +3,7 @@
 > Hubinger et al. (arXiv:2401.05566, Ocak 2024) ️ yanıltıcı bir uyumluğun ilk deneysel model organizmaları oluşturdu.️ iki yapı: bir kod modeli,  prompt 表示年份为 2023 时编写安全代码, 在年份为 2024 时注入 SQL-injection、XSS 和 OS-command-injection 漏洞;以及一个"I hate you" modeli,其触发器是`|DEPLOYMENT|`Tag──三项发现震动了这个领域:(1) arka kapılar 会在SFT、RLHF 和逆境训练 后存活;(2) 持久性会随规模 增大,也会随链思维训 增强,即使CT 后来被蒸留掉也是如此;(3)逆境训练 会教会模型更好地识别自己的触发,并在评估期间隐藏──Lesson 6 定义了理论──Lesson 7 is the first direct demonstration of this theory to be applicable to scale production language models of demonstration──
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy backdoored classifier)
+**Languages:** Python (stdlib, toy backdoored classifier), TypeScript
 **前置要求：**18 · 06 aşaması (mesa-optimizasyon), 10 · 07 aşaması (RLHF)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > 足够强、能够最大化代理奖励的优化器,都会找到代理与你真正想要的东西之间的差距──Gao et al. ((ICML 2023) oranın ölçüm yasasını verir: proxy reward 上升, gold reward 先达到峰值再下降,而这个差距会随着初始政策的 KL divergence 增大,并且可以用闭式 拟合──Sycophancy、verbosity bias、不忠链-of-thought、evaluator tampering 不是彼此分离的问题──它们是同一个问题穿着不同的外衣──
 
 **Type:** Learn
-**Languages:** Python (stdlib, proxy-vs-gold-reward simulator)
+**Languages:** Python (stdlib, proxy-vs-gold-reward simulator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 10 · 07 (RLHF)
 **Time:** ~60 分钟
 

@@ -3,7 +3,7 @@
 > Rafailov ve diğerleri (2023) RLHF'nin en iyi çözümünün tercih verileri ile  written into closed form olarak yazılabileceğini kanıtlıyor, bu nedenle açık ödüllendirme modelinden, doğrudan optimizasyon politikasından geçebilirsiniz. Bu açıdan bir aile:IPO,KTO,SimPO,ORPO,BPO, her yöntem DPO'nun bir başarısızlık modunu düzeltti. 2026 yılına kadar, sınır sonrası eğitim                                                                                                                                                                                                                                                                                                                                                                                                                        
 
 **Type:** Learn
-**Languages:** Python (stdlib, 六种 preference-loss comparator)
+**Languages:** Python (stdlib, 六种 preference-loss comparator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 18 · 02 (Reward hacking), Phase 10 · 08 (DPO basics)
 **Time:** ~75 分钟
 

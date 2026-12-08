@@ -3,7 +3,7 @@
 > Anthropic,Exploring Model Welfare((2025 yıl 4 月) ◦ İlk AI model refahı çalışma projesi, büyük bir laboratuvar tarafından resmi olarak yürütülmüştür.  Kyle Fish'i ilk özel model refah araştırmacısı olarak işe al.  David Chalmers  et al. gibi dış kuruluşlarla işbirliği yaparak, yakın zamanda AI bilinç ve ahlaki durum konusunda uzman raporlar yapmaktadır.  Konkreti hazırlık: Claude Opus 4 ve 4.1 CSAM'in son kenarında konuşmayı bitirebilir.  Başlatma öncesinde testler, zararlı isteklere karşı                                                                                                                                                                                      
 
 **类型：**Öğrenin
-**语言：**无
+**语言：**无, Python, TypeScript
 **先修：**18 · 05 aşaması (Yasal Yapay Bilgi), 18 · 18 aşaması (güvenlik çerçeveleri)
 **时间：**~ 45 dakika
 
