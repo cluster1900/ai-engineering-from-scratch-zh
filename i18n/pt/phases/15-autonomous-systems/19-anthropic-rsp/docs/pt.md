@@ -3,7 +3,7 @@
 > RSP v3.0 foi criado em 2026 em 24 de fevereiro de 2026, substituindo a política de 2023  Duas medidas de alívio: Antropic 会单方面采取什么行动,以及哪些内容被表达为行业范围建议(incluindo RAND SL-4安全标准)  Novos novos mapas de segurança fronteiriça e relatórios de risco, como documento permanente, e não como entrega única  Remove a promessa de suspenso de 2023  Introdução de R&D-4  Introdução de R&D-4  Valor: assim que ultrapassar este valor, Antropic  Deve publicar uma conclusão positiva, identificar o risco e medidas de alívio  Claude Opus 4.6 não ultrapassar este  Antropic em seu comunicado v3.0 afirmou que  Valor tem um controle sobre a situação é difícil de eliminar   Safer RSP 2023  Introdução de R&D-4  Introdução de R&D-4  Valor: assim que ultrapassar este valor, Antropic  Introdução de um compromisso definido  Removerse a categoria 1.0  Removerse a taxa de atraso de atraso de risco  Removerse de um profundeiro de um profunde  MPRPRPRPRESS  Removerse a uma promessa de 2023  Removerse a nível de um período definido 
 
 **类型：**- aprendizagem
-**语言：**Python(stdlib,RSP value decision engine)
+**语言：**Python(stdlib,RSP 值决策引擎), TypeScript
 **先修：**Fase 15 · 06(AAR),Fase 15 · 07(RSI)
 **时间：**- 45 minutos.
 

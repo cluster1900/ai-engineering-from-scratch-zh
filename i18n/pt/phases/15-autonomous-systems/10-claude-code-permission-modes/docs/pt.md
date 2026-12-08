@@ -3,7 +3,7 @@
 > 权限阶梯从动作逐步审查到批准一切的分级自主程度是利用 管控自主代理 无需询问就能做的方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能执行方式. 无需询问的模式. 无需询问的模式.`auto` O modelo de poder  utiliza um modelo de classificador independente  substituir por um movimento de aprovação: ele reúne o movimento em cada movimento, e impede qualquer aumento que exceda o alcance da solicitação `max_turns`和 `max_budget_usd`强制执行――`auto`Se a utilização é ou não dependente do plano, da organização ou não, do modelo e do fornecedor, antropico, já foi definido, o classificador, o uso individual não é suficiente.
 
 **类型：**- aprendizagem
-**语言：**Python(stdlib, dois estágios de classificador simulador)
+**语言：**Python(stdlib, dois estágios de classificação simulador), TypeScript
 **先修要求：**Fase 15 · 01(Agentes de longo horizonte),Fase 15 · 09(Agente de codificação)
 **时间：**Cerca de 45 minutos
 

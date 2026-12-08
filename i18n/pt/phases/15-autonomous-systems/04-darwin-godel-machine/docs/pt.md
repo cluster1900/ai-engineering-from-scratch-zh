@@ -3,7 +3,7 @@
 > Schmidhuber 2003 Godel Machine  requer em aceitar qualquer auto-modificação, antes de ter uma prova formal  provar que a modificação é útil. Essa prova é impossível de executar na prática.
 
 **Type:** Learn
-**Languages:** Python (stdlib, archive-based self-modification toy)
+**Languages:** Python (stdlib, archive-based self-modification toy), TypeScript
 **先修要求：**Fase 15 · 03 (código evolutivo), Fase 14 · 01 (localização do agente)
 **Time:** ~60 minutes
 

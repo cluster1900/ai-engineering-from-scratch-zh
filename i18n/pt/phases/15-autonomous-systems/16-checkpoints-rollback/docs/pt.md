@@ -3,7 +3,7 @@
 > Cada vez que o gráfico-estado  transformação  cidade será perdurada;. Quando o trabalhador  colapsar, sua locação  expira, outro trabalhador irá de seu último ponto de controle  contactos    Cloudflare Durable Objects                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
 
 **Type:** 学习
-**Languages:** Python（stdlib，checkpoint 与 rollback state machine）
+**Languages:** Python（stdlib，checkpoint 与 rollback state machine）, TypeScript
 **Prerequisites:** Phase 15 · 12（Durable execution），Phase 15 · 15（Propose-then-commit）
 **Time:** ~60 分钟
 

@@ -3,7 +3,7 @@
 > SWE-bench Verified em não menos de três anos de 4%  elevação para 80,9%。 o mesmo Claude Sonnet 4.5 em SWE-agent v1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
 
 **类型：**- aprendizagem
-**语言：**Python(stdlib,CodeAct vs JSON ferramenta-chamada (para comparar)
+**语言：**Python(stdlib,CodeAct vs JSON ferramenta-chamada 对比), TypeScript
 **先修要求：**Fase 14 · 07(uso de ferramentas),Fase 15 · 01(agentes de longo horizonte)
 **时间：**Cerca de 45 minutos
 

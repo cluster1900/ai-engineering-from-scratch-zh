@@ -3,7 +3,7 @@
 > Antropic  Publicado em 22 de janeiro de 2026 em Claude Constitution 共 79 páginas, adotando CC0  autorização. Ele passou de um controle baseado em regras para um controle baseado em raciocínio, e estabeleceu quatro níveis prioritários: 1) segurança e apoio ao controle humano, 2) ética, 3) diretriz antropológica, 4) utilidade. A conduta é dividida em proibição codificada (Bio-armas capacitação de aumento, CSAM) e padrão de código macio: os primeiros operadores e usuários não podem ser cobertos, os últimos operadores podem definir as fronteiras de regulação dentro da versão original de 2022  Bai et al.  Bai e outros                                                                                                                                                                               
 
 **Type:** Learn
-**Languages:** Python (stdlib, four-tier priority resolver)
+**Languages:** Python (stdlib, four-tier priority resolver), TypeScript
 **前置要求：**Fase 15 · 06 (Automatização de Alinhamento de Estudos), Fase 15 · 10 (权限模式)
 **Time:** ~60 minutes
 

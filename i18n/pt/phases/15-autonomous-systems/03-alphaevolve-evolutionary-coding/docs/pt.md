@@ -3,7 +3,7 @@
 > Para criar um modelo de codificação de fronteira com o avaliador de evolução e controle de máquinas 配对──让循环运行足够久──, ele encontrará um processo de matriz multiplicadora 4x4 复数 乘法, usando apenas 48 vezes o volume乘法, que é a primeira vez em 56 anos que ultrapassa Strassen──, ele também encontrou uma heurística de regulação Borg no âmbito do Google, recuperando cerca de 0,7% do recurso de cálculo em conjunto no ambiente de produção──, esta estrutura está tentando manter-se simples──, e recebe os benefícios da rigorosa avaliação do avaliador──.
 
 **Type:** Learn
-**Languages:** Python (stdlib, evolutionary-loop toy)
+**Languages:** Python (stdlib, evolutionary-loop toy), TypeScript
 **Prerequisites:** Phase 15 · 01（长周期 framing），Phase 15 · 02（self-taught reasoning）
 **Time:** 约 60 分钟
 

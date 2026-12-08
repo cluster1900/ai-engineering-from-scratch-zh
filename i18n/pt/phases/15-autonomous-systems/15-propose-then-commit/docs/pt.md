@@ -3,7 +3,7 @@
 > 2026 Year About HITL 共识是具体的. Não é agent 发问, user点击 Approve── é proposta-then-commit: proposta de ação 会连同无权关 持久化到可久存储; 意图、数据系、permissões tocadas、blast radius 和 rollback plan 呈现给评论员; 只有在明确肯定确认后才 commit; 执行后再验证,确认副作用 确实发生── 长图的`interrupt()`Adi PostgreSQL checkpointing ✓ Microsoft Agent Framework ✓`RequestInfoEvent`, e o Cloudflare `waitForApproval()`O modo de falha típico é a aprovação de selo de borracha: Approva?  Não passou por revisão 就被点击──文档化缓解 是带明确的挑战-and-response.
 
 **Type:** 学习
-**Languages:** Python (stdlib，带 idempotency 的 propose-then-commit state machine)
+**Languages:** Python (stdlib，带 idempotency 的 propose-then-commit state machine), TypeScript
 **前置要求：**Fase 15 · 12 (Execução duradoura), Fase 15 · 14 (Tripwires)
 **Time:** ~60 分钟
 

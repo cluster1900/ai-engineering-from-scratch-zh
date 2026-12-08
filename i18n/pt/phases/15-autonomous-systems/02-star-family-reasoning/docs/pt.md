@@ -3,7 +3,7 @@
 > O último ciclo de auto-melhora está localizado no interior da raciocínio. O modelo gera uma cadeia de pensamentos, mantém os resultados obtidos com a resposta correta e ajusta os resultados. É o STaR.
 
 **Type:** 学习
-**Languages:** Python (stdlib, bootstrap-loop 模拟器)
+**Languages:** Python (stdlib, bootstrap-loop 模拟器), TypeScript
 **Prerequisites:** Phase 13 · 01-03 (Reasoning and CoT), Phase 15 · 01 (long-horizon 框架)
 **Time:** ~60 分钟
 

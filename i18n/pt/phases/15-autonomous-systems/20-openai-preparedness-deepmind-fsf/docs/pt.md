@@ -3,7 +3,7 @@
 > O OpenAI Preparedness Framework v2(4月) introduziu Categorias de Pesquisa:Autonomia de longo alcance, Sandbagging, Replicação Autônoma e Adaptação, Submining Safeguards, que são diferentes das Categorias rastreadas. Categorias rastreadas vão provocar Relatórios de Capacidades e Relatórios de Safeguards, e foram examinadas pelo FSF do DeepMind em Setembro de 2025.
 
 **Type:** Learn
-**Languages:** Python (stdlib, three-framework decision-table diff tool)
+**Languages:** Python (stdlib, three-framework decision-table diff tool), TypeScript
 **Prerequisites:** Phase 15 · 19 (Anthropic RSP)
 **Time:** ~45 minutes
 

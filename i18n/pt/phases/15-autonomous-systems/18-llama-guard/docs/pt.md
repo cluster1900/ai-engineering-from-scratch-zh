@@ -3,7 +3,7 @@
 > Llama Guard 3(Meta,Llama-3.1-8B base, voltada para segurança de conteúdo perfeitamente sintonizada) será baseada na taxonomia de MLCommons 13-perigos, para LLM 输入和输出进行分类. Em 8 种语言中的 LLM 输入和输出进行分类. Uma variante quantizada 1B-INT4 pode funcionar em CPUs móveis com mais de 30 tokens/sec de velocidade. Llama Guard 4 é Multimodal.
 
 **Type:** Learn
-**Languages:** Python (stdlib, category-tagged classifier simulator)
+**Languages:** Python (stdlib, category-tagged classifier simulator), TypeScript
 **前置要求：**Fase 15 · 10 (权限模式), Fase 15 · 17 (Constituição)
 **Time:** ~45 minutes
 

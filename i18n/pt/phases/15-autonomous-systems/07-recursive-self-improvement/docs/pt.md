@@ -3,7 +3,7 @@
 > A auto-melhoria recursiva (RSI) já não é mais uma conjectura. O ICLR 2026 RSI Workshop (((23 de abril de 27 de janeiro) definirá a sua definição como um problema de engenharia com ferramentas específicas.
 
 **Type:** Learn
-**Languages:** Python (stdlib, capability-vs-alignment race simulator)
+**Languages:** Python (stdlib, capability-vs-alignment race simulator), TypeScript
 **Prerequisites:** Phase 15 · 04 (DGM), Phase 15 · 06 (AAR)
 **Time:** ~60 分钟
 

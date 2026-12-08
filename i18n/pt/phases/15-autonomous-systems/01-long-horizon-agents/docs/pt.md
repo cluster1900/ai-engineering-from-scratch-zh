@@ -3,7 +3,7 @@
 > Em 2023, o chatbot responde a uma pergunta em uma rodada de diálogo. Até 2026, o modelo de fronteira normalmente será executado em uma única missão de minutos a horas. O Time Horizon 1.1 do METR é um benchmark.
 
 **Type:** Learn
-**Languages:** Python (stdlib, horizon-curve simulator)
+**Languages:** Python (stdlib, horizon-curve simulator), TypeScript
 **Prerequisites:** Phase 14 · 01 (The Agent Loop)
 **Time:** ~45 minutes
 

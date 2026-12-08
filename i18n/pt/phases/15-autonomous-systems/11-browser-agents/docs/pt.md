@@ -3,7 +3,7 @@
 > O operador ChatGPT  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (em inglês: ChatGPT agent)  (emês: ChatGPT agent)  (em 2025  (emês: ChatGem: ChatGPT agent)  (em:  (em: )  (em:  (em: )  (em: )  (em:  (em: )  (em:  ()  ( ()  ( ()  ( ()  ()  ( ()  ( ()  ( ()  ( ()  ()  ( ()  ()  ()  ( ()  ( ()  ( ()  ()  ()  ( ()  ( ()  () 
 
 **Type:** Learn
-**Languages:** Python (stdlib, indirect prompt-injection attack surface model)
+**Languages:** Python (stdlib, indirect prompt-injection attack surface model), TypeScript
 **先修要求：**Fase 15 · 10 (modos de autorização), Fase 15 · 01 (agentes de longo horizonte)
 **Time:** ~45 minutes
 

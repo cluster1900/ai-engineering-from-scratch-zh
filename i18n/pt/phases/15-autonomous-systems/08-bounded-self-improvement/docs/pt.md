@@ -3,7 +3,7 @@
 > Os estudos já receberam quatro primitivas de um ciclo de auto-melhoria de restrições. Invariantes formais devem ser criadas em cada edição. Ancores de alinhamento não podem ser alterados. Constraensões multi-objetivas exigem cada dimensão.
 
 **Type:** Learn
-**语言：**Python (stdlib, circuito limitado com verificação invariante)
+**语言：**Python (stdlib, loop limitado com verificação invariante), TypeScript
 **Prerequisites:** Phase 15 · 07 (RSI), Phase 15 · 04 (DGM)
 **Time:** ~60 minutes
 

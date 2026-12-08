@@ -3,7 +3,7 @@
 > 某中型电子商务代理的月度 LLM 成本,在团队启动"orden-tracking"habilidade 后,从 $1,200 跳到了 $4.800── isto não é um bug de preços── isto é um agente descobriu um novo ciclo, e continua no ciclo de gastos.`max_tokens`、 Token de cada tarefa 和美元预算、日月度上限、Iteration caps、分层模型路由、快速缓存、文本窗口、昂贵操作上的HITL checkpoints、预算违约时的杀开关──Anthropic's Claude Code Agent SDK utilizou diferentes nomes para oferecer a mesma capacidade básica──o limite de velocidade financeira, por exemplo, em 10 minutos, superior a $50 para cortar a visita, comparação entre o limite de um ciclo de captura mais rápido──
 
 **Type:** Learn
-**Languages:** Python (stdlib, layered cost-governor simulator)
+**Languages:** Python (stdlib, layered cost-governor simulator), TypeScript
 **先修要求：**Fase 15 · 10 (modos de autorização), Fase 15 · 12 (execução duradoura)
 **Time:** ~60 minutes
 

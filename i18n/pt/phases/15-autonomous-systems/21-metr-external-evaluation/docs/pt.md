@@ -3,7 +3,7 @@
 > METR(preventes para ARC Evals) a partir de 12 de janeiro de 2023 tornar-se independente 501 ((c) 3) Organização  seu Time Horizon 1.1 benchmark  1 de janeiro de 2026  vai ser a probabilidade de sucesso da missão e log  Especialistas humanos completar tempo)  se adaptar a uma curva logística;  em 50%                                                                                                                                                                                                                 
 
 **类型：**Aprenda
-**语言：**Python (stdlib, estimador de horizonte logístico)
+**语言：**Python (stdlib, estimador de horizonte logístico), TypeScript
 **先修：**Fase 15 · 01 (agentes de longo horizonte), Fase 15 · 19 (RSP)
 **时间：**- 60 minutos.
 
