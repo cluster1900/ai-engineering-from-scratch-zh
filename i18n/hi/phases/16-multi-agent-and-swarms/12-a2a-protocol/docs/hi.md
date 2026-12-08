@@ -3,7 +3,7 @@
 > गूगल ने अप्रैल 2025 में A2A जारी किया; अप्रैल 2026 तक, आधिकारिक विनियम 1.0.1 तक विकसित हो गए, और AWS, Microsoft, Salesforce आदि सहित 150+ संगठनों का समर्थन प्राप्त किया। A2A एमसीपी का एक पारदर्शी पूरक प्रोटोकॉल हैः MCP 聚焦纵向 (एजेन्ट  उपकरण), जबकि A2A 聚焦横向点对点 (एजेन्ट  एजेंट)  यह एजेंट कार्ड को परिभाषित करता है। यह उत्पाद के लिए उपयोग किया जाता है।
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `http.server`, `json`)
+**Languages:** Python (stdlib, `http.server`, `json`), TypeScript
 **Prerequisites:** Phase 16 · 04（原语模型）
 **Time:** ~75 分钟
 

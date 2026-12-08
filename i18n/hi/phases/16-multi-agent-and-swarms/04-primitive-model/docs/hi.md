@@ -3,7 +3,7 @@
 > 2026 में प्रकाशित प्रत्येक मल्टी-एजेंट फ्रेमवर्क  ऑटोजेन、लंगग्राफ、 क्रूएआई、ओपनएआई एजेंट्स SDK、 माइक्रोसॉफ्ट एजेंट फ्रेमवर्क  都是四维设计空间中的一个点──四个原始,仅此而已:एजेंट、赞助、共享状态、乐团主管──本课从零构建它们,在四者上运行一个玩具系统,然后将每个主流框架 映射到同一组坐标轴上,让你能用一段话读懂任何新发布版本──
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 (Agent Engineering), Phase 16 · 01 (Why Multi-Agent)
 **Time:** ~60 minutes
 

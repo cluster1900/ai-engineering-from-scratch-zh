@@ -3,7 +3,7 @@
 > OpenAI का Swarm (OpenAI का Swarm) (२०२४ साल 10 月) बहु-एजेंट 编排提炼为两个原语:**routines**(क्योंकि सिस्टम शीघ्र का निर्देश + उपकरण) और **handoffs**(返回另一个代理的工具) 没有状态机,没有分支的 DSLLLM 通过调用正确的手机工具 来路由──OpenAI Agents SDK(2025年3月) इसका उत्पादन श्रेणी के बाद वाला उत्तराधिकारी है──Swarm 本身仍然是最清的概念参考它的全部源码只有几百行── यह पैटर्न 传播很快,因为API 表面大致就是agent = शीघ्र + उपकरण; handoff = फ़ंक्शन रिटर्निंग एजेंट──限制:无状态,因此记忆是调用方的问题──
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~60 minutes
 

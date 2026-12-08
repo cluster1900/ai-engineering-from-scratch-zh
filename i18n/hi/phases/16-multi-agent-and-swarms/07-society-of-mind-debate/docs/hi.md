@@ -3,7 +3,7 @@
 > मिन्स्की ने 1986 में इस परिकल्पना की थी कि बुद्धि एक विशेषज्ञों से बना समाज है, जिसे हर दशक में एक बार फिर से खोजा जाएगा। 2023 में, Du et al. इसे एक विशिष्ट एल्गोरिथ्म में बदल देंगेः कई LLM उदाहरणों ने एक दूसरे के जवाब का प्रस्ताव दिया, आलोचना की, और अपडेट किया गया। N राउंड के बाद, वे एक सहमति प्राप्त करते हैं, छह तर्क और तथ्य पर  शून्य शॉट CoT और प्रतिबिंबित करने से अधिक                                                                                                                                                                                                                                                                                                                                                                                                                 **multiple agents**和 **multiple rounds**                                                                                                                                                                                                                                                              
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > Li et al. (arXiv:2310.10701) 表明,合作型文本游戏中的 LLM एजेंट 会表现出**涌现式高阶 Theory of Mind**(ToM)                                                                                                                                                                                                                                                             **只有**ToM-prompt 条件 उत्पन्न होती है पहचान से जुड़े विभाजन और लक्ष्य-निर्देशित की परस्परता; कम क्षमता वाले LLM केवल दिखा दिखाए झूठे उछाल।
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**चरण 16 · 07 (मन और बहस का समाज), चरण 16 · 17 (जनरेटिव एजेंट)
 **Time:** ~75 minutes
 

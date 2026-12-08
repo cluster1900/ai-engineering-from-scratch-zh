@@ -3,7 +3,7 @@
 > 长周期 स्वायत्त एजेंटों (METR के 1 小时到 8 小时工作曲线) को आर्थिक एजेंट क्षमता की आवश्यकता है──新兴的 **5-layer stack**है:**DePIN**(भौतिक गणना) →**Identity**(W3C DIDs + 声誉资本)→ **Cognition**(RAG + MCP) →**Settlement**(खातिर विवरण) →**Governance**(एजेन्सी डीएओ) ◊ उत्पादन श्रेणी एजेंट-उत्तेजक 网络包括 **Bittensor**(TAO उप-नेट  पुरस्कार कार्य-विशिष्ट मॉडल)**Fetch.ai / ASI Alliance**(ASI-1 मिनी LLM + FET टोकन) और **Gonka**(ट्रांसफॉर्मर के आधार पर PoW, पुनः उत्पादन मूल्य वाले AI 任务 में पुनः वितरित किया जाएगा)**Shapley-value credit attribution** Google Research के  बड़ी भाषा मॉडल के लिए तंत्र डिजाइन                                                                                                                                                                                                                                                        **token auctions**△本课会构建一个最小代理市场,将Shapley-value credit attribution 应用于多代理管道,并运行一个第二价代币拍卖,让游戏理论 机制具体落地──
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **前置要求：**चरण 16 · 16(विवाद और बातचीत),चरण 16 · 09(समान स्वार्म नेटवर्क)
 **Time:** ~75 分钟
 

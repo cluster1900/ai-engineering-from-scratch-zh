@@ -3,7 +3,7 @@
 > एक प्रमुख एजेंट 负责规划和委派;专门化工人在并行背景中执行并回报结果──这是人类研究系统 背后的模式(Claude Opus 4 作为领导,Sonnet 4 作为子基), आंतरिक अनुसंधान मूल्यांकन上相比单机研究 Opus 4 升级 +90.2%──Anthropic 的工程文章报告称,BrowseComp 上 80% 方差仅仅由代币使用 解释 多基 之所以获胜,大大是因为每个子基都获得了一个全新的背景窗口──本课从原始人 构建监督模式,并覆盖生产来自部署的2026 इंजीनियरिंग课程的2026 语文课程.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib, `threading`)
+**Languages:** Python (stdlib, `threading`), TypeScript
 **Prerequisites:** Phase 16 · 04 (Primitive Model)
 **Time:** ~75 minutes
 
