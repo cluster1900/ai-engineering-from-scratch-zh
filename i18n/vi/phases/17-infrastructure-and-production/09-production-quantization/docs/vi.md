@@ -3,7 +3,7 @@
 > Phương thức định lượng không phải là một lựa chọn chung, mà là hàm của bộ máy cứng, động cơ phục vụ và tải công việc. GGUF Q4_K_M hoặc Q5_K_M  thông qua llama.cpp 和 Ollama 交付, chiếm CPU và cạnh 场景. GPTQ trong vLLM 内部胜出, phù hợp với bạn cần phải chạy trên cùng một cơ sở trên nhiều LoRA.带 Marlin-AWQ hạt nhân AWQ trên mô hình cấp 7B có thể đạt được khoảng 741 tok/s, và trong INT4 có tốt nhất Pass@1, 2026 năm trung tâm dữ liệu sản xuất mặc định.
 
 **Type:** 学习
-**Languages:** Python（stdlib，用于跨格式的 toy memory 和 throughput 比较）
+**Languages:** Python（stdlib，用于跨格式的 toy memory 和 throughput 比较）, TypeScript
 **Prerequisites:** Phase 10 · 13（Quantization 基础），Phase 17 · 04（vLLM Serving Internals）
 **Time:** 约 75 分钟
 

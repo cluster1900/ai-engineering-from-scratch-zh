@@ -3,7 +3,7 @@
 > 核心边缘 约束是内存带宽,而不是计算. 移动DRAM 位于 50-90 GB/s;数据中心 HBM3 超过 2-3 TB/s差距为 30-50x;. 解码受记忆绑定限制,因此这个差距是决定性的. 到2026年,格局分成四类. 果 M4/A18 Neural Engine 在统存内存(无CPUNPU拷贝) 下峰值为 38 TOPS;; Qualcomm Snapdragon X Elite / 8 Gen 4 Hexagon 达到 45 TOPS;; WebGPU + WebM 在 M3 Max 运行 Llama 3.1 8BLL 运行 Llama 3.1 8B4) 约为7080%; 6k17. OpenAI-AGG G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G G GG GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
 
 **类型：**Học hỏi
-**语言：**Python(stdlib, đồ chơi decode băng thông giới hạn 模拟器)
+**语言：**Python(stdlib, đồ chơi decode băng thông giới hạn 模拟器), TypeScript
 **前置要求：**Giai đoạn 17 · 04(vLLM Serving Internals)
 **时间：**~ 60 phút
 

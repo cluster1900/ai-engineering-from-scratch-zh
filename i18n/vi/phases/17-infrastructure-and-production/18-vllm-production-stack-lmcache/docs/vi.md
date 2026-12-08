@@ -3,7 +3,7 @@
 > vLLM's production-stack is reference Kubernetes 部署,把路由器、引擎和可观性 连接在一起──LMCache là KV-offloading layer, nó lấy KV cache ra khỏi bộ nhớ GPU, và lấy ra từ các truy vấn và giữa các động cơ.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy KV-spill simulator)
+**Languages:** Python (stdlib, toy KV-spill simulator), TypeScript
 **前置要求：**Giai đoạn 17 · 04 (vLLM Serving Internals), Giai đoạn 17 · 06 (SGLang/RadixAttention)
 **Time:** ~60 minutes
 

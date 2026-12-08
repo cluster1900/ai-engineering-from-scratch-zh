@@ -3,7 +3,7 @@
 > 三个超级级,三种不同的策略――AWS Bedrock 是模型市场  Claude, Llama, Titan, Stability, Cohere 位于同一API 之后――Azure OpenAI là OpenAI 合作关系 độc đáo, cộng với các đơn vị thông qua được cung cấp với dung lượng chuyên dụng (PTUs) ――Vertex AI 以 Gemini 为先,拥有最佳长上下文和多模拟叙述――2026年,Artificial Analysis 在 Llama 3.1 405B 等效率场测试Azure OpenAI median 约50 ms,Bedrock 约75 ms  PTU 解释了这一差距,因为专用共享在需求上的规则不是决定哪个最快,而是哪个模型和哪个目录 配合产品的需求,让你再选择我的课程,让你写下一个看看看,让我写下一个看来.
 
 **Type:** Learn
-**语言：**Python (stdlib, so sánh chi phí và độ trễ đồ chơi)
+**语言：**Python (stdlib, so sánh chi phí và độ trễ đồ chơi), TypeScript
 **前置要求：**Giai đoạn 11 (Kỹ thuật LLM), Giai đoạn 13 (Các công cụ và giao thức)
 **Time:** ~60 minutes
 

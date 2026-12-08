@@ -3,7 +3,7 @@
 > 传统A/B Testing không phải là một LLM không chắc chắn 构建的. 关键区别:evals 回答模型能完成这项工作吗?A/B tests 回答用户意意吗?两者都必不可少; dựa trên vibe checks 发布已结束.**Statsig**(Năm 2025, tháng 9 được OpenAI lấy $1.1B 收购)  thử nghiệm theo dõi CUPED、一体化**GrowthBook** mã nguồn mở √ kho-độc địa √ Bayesian + Frequentist + Sequential 引擎、CUPED、SRM 检查、Benjamini-Hochberg + Bonferroni 校正──
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy sequential test simulator)
+**Languages:** Python (stdlib, toy sequential test simulator), TypeScript
 **Prerequisites:** Phase 17 · 13 (Observability), Phase 17 · 20 (Progressive Deployment)
 **Time:** ~60 minutes
 

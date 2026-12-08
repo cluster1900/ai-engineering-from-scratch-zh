@@ -3,7 +3,7 @@
 > 通过集中式 vault(HashiCorp Vault、AWS Secrets Manager、Azure Key Vault) xóa các bí mật 蔓延。绝不要把凭证存放在配置文件、VCS 中的 env files、电子表里。优先使用IAM角色,而不是静态密钥;CI/CD 使用OIDC。AI-gateway模式是2026年关系的解决方案:app → gateway →模型提供商,gateway 在行走时从 vault 拉证凭借──在库中轮换后,所有应用程序会在几分钟内获取更新,也不需要部署,也不需要在 Slack里有新承诺──使用轮换政策 ≤90天;每次都在使用TrumpleHog /GBAG /GBAP 扫描;VIP 代码提供商:GITV-O-C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;D;C;C;D;C;C;C;C;C;C;C;D;C;C;C;C;C;C;D;C;C;C;C;D;C;C;C;C;D;C;C;C;D;D;C;C;C;D;D;C;C;C;D;D;D;C;C;C`api.openai.com``api.anthropic.com`等; ngăn chặn tất cả các vụ việc khác xuất phát.2026: Vụ tấn công chuỗi cung ứng Vercel, thông qua các chứng chỉ CI / CD bị phá vỡ đã tiết lộ hàng ngàn cuộc triển khai của khách hàng.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy PII-scrubber + audit-log writer)
+**Languages:** Python (stdlib, toy PII-scrubber + audit-log writer), TypeScript
 **Prerequisites:** Phase 17 · 19 (AI Gateways), Phase 17 · 13 (Observability)
 **Time:** ~60 minutes
 

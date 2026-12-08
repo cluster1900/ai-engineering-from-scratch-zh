@@ -3,7 +3,7 @@
 > Xuất hiện của thị trường năm 2026 không còn chỉ là GPU  thời gian thuê  Nó phân chia thành silicon tùy chỉnh (Groq, Cerebras, SambaNova)  Các nền tảng GPU (Baseten, Together, Fireworks, Modal) và thị trường đầu tiên của API (Replicate, DeepInfra)  Fireworks sẽ tăng giá mỗi khối GPU vào tháng 5 năm 2026.$1/hr，而 $4B 估值和每天10T+ token 的处理量说明 khối lượng-driven 模型是可行的──Baseten 于 2026 年 1 月以$5B 估值完成了 $300M Series E。竞争定位规则很简单:Fireworks 优化延迟,Together 优化目录宽度,Baseten 优化企业抛光,Modal 优化Python-native DX,Replicate 优化多模范围,Anyscale 优化分布式Python。本课会给你一个可以直接交给创始人的矩阵──
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy per-call economics comparator)
+**Languages:** Python (stdlib, toy per-call economics comparator), TypeScript
 **前置要求:**Giai đoạn 17 · 01 (Chương trình quản lý LLM), Giai đoạn 17 · 04 (vLLM Serving Internals)
 **Time:** ~60 minutes
 

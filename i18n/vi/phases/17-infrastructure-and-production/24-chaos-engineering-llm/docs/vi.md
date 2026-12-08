@@ -3,7 +3,7 @@
 > Đến năm 2026, hướng tới LLM của Chaos Engineering đã trở thành một thực tế độc lập. Trong sản xuất, vận hành thực nghiệm trước tiên đặt điều kiện: đã được xác định SLI/SLO, track+metric+log observability, tự động rollback, runbooks, trên cuộc gọi.
 
 **类型：**Học tập
-**语言：**Python, đồ chơi hỗn loạn thí nghiệm chạy)
+**语言：**Python, game chaos, TypeScript,
 **前置条件：**Giai đoạn 17 · 23(SRE cho AI),Giai đoạn 17 · 13(Vì nhìn thấy)
 **时间：**约60分钟
 

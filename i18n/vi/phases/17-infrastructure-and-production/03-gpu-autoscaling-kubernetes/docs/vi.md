@@ -3,7 +3,7 @@
 > Đây là một tầng, không phải là một tầng. Khép trạm 动态供应节点(不到一分钟,比 Cluster Autoscaler 快 40%)  KAI Scheduler 处理帮排序、拓感知和分层队列  它能避免7个8部分分配陷:七个节点因为缺缺一个GPU而等并烧钱.`DCGM_FI_DEV_GPU_UTIL`Đó là nhiệm vụ chu kỳ đo: 100% có thể là 10 yêu cầu, cũng có thể là 100 个.`WhenEmptyOrUnderutilized`Chiến lược, vì nó sẽ chấm dứt công việc GPU đang chạy trong quá trình suy luận.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy queue-depth autoscaler simulator)
+**Languages:** Python (stdlib, toy queue-depth autoscaler simulator), TypeScript
 **前置要求：**Giai đoạn 17 · 02 (Thiết học nền tảng thông tin), Giai đoạn 17 · 04 (vLLM Serving Internals)
 **Time:** ~75 minutes
 

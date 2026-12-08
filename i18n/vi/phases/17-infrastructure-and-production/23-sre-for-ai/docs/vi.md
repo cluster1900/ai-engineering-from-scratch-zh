@@ -3,7 +3,7 @@
 > AI SRE thông qua RAG sử dụng dữ liệu cơ sở hạ tầng dựa trên các chương trình quản lý AI và Azure SRE sẽ cung cấp các chương trình quản lý như một sản phẩm quản lý. NewBird Hawkeye đang phát triển: sử dụng đánh giá đối lập. Hai mô hình phân tích cùng một sự cố; phù hợp = không phù hợp = không chắc chắn; hoạt động của nhóm sẽ được phân tích sau khi thay đổi.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy multi-agent incident triage simulator)
+**Languages:** Python (stdlib, toy multi-agent incident triage simulator), TypeScript
 **Prerequisites:** Phase 17 · 13 (Observability), Phase 17 · 24 (Chaos Engineering)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > Để xem KV cache  như là lưu trữ trong cây gốc ¦ một loại ¦ có thể sử dụng được tài nguyên, cách điều chỉnh cũng sẽ thay đổi theo: khác với vLLM 默认的FCFS(lần đầu tiên đến, lần đầu tiên phục vụ) chiến lược, cache-awareness scheduler 会优先处理有更长共享预fix请求本质上是深度第一射线穿越,让热分支保持留在HBM中。SGLang là xung quanh ý tưởng này xây dựng引擎推理,不过它厂出默认的调度策略同样是`fcfs`, kích hoạt                                                                                                                                                                                                                                                              `--schedule-policy lpm`(According to SGLang v1.0.0 验证,2026 年 12 月) ⋅ bài luận của mình trên các nhiệm vụ基准 khác nhau so với năm 2023 hệ thống基线 đạt được tăng trưởng dung lượng cao nhất 6,4x, tỷ lệ hit cache từ 50% đến 99% ⋅ theo tài liệu chính thức của SGLang, hoạt động của nó trên hơn 400,000 khối GPU trên.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy radix-tree cache + cache-aware scheduler)
+**Languages:** Python (stdlib, toy radix-tree cache + cache-aware scheduler), TypeScript
 **前置要求：**Giai đoạn 17 · 04 (vLLM Serving Internals), Giai đoạn 14 (Agentic RAG)
 **Time:** ~75 minutes
 

@@ -3,7 +3,7 @@
 > 引擎选择取决于硬件、规模与生态系统,而不是榜单排名──2026 年, bốn động cơ chủ đạo tự quản lý suy luận: llama.cpp、Ollama、vLLM、SGLang, trong khi TGI 则处于维护模式──**llama.cpp**Trong CPU 上最快  mô hình 支持最广, đối với định lượng và threading 拥有完全控制──**Ollama**là một lệnh cài đặt trên sổ tay phát triển; trước khi tải vào lớp sản xuất, xin trước tiên kiểm tra nó trên phần cứng của riêng bạn so với biểu hiện của llama.cpp、vLLM.**TGI 于 2025 年 12 月 11 日进入维护模式** Chỉ sửa lỗi, dung lượng thô so với vLLM  chậm khoảng 10%, nhưng trong quá khứ về khả năng quan sát và HF hệ thống sinh thái tích hợp thường là cấp độ cao nhất.**vLLM**Đây là phiên bản của RTX Blackwell (SM120) sửa chữa, sau đó phát hành v0.34.0 vào tháng 11 năm 2026.**SGLang**Đây là một trong những công cụ của công nghệ điện tử, trong đó có các hệ thống điện tử có thể sử dụng các hệ thống điện tử khác nhau như: xAI, LinkedIn, Cursor, Oracle, GCP, Azure, AWS.
 
 **Type:** Learn
-**Languages:** Python (stdlib, engine-decision tree walker)
+**Languages:** Python (stdlib, engine-decision tree walker), TypeScript
 **Prerequisites:** 覆盖 engines 的所有 Phase 17 课程（04、06、07、09、18）
 **Time:** ~45 分钟
 

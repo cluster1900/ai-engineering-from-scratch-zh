@@ -3,7 +3,7 @@
 > vLLM trong năm 2026 chiếm ưu thế phụ thuộc vào ba thiết lập mặc định chồng lên nhau, chứ không phải một kỹ thuật đơn lẻ. PagedAttention 始终开启.`code/main.py`Một trong những đồ chơi liên tục batcher kết thúc, nó sẽ giống như vLLM một cách điều chỉnh prefill và decode.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy continuous batching scheduler)
+**Languages:** Python (stdlib, toy continuous batching scheduler), TypeScript
 **前置要求：**Giai đoạn 17 · 01 (Mô hình phục vụ), Giai đoạn 11 (Kỹ thuật LLM)
 **Time:** ~75 minutes
 

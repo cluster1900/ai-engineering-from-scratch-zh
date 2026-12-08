@@ -3,7 +3,7 @@
 > Các trình kiểm tra tải trọng truyền thống không dành cho các phản ứng phát trực tuyến ∞ dài sản xuất thay đổi ∞ Token ∞ Metrics hoặc GPU  和 được thiết kế. Hầu hết các nhóm sẽ bị mắc kẹt trong hai rẫy. GIL ∞:Locust của Địa chỉ ∞ đo lường trong Python GIL 下运行 token hóa, trong cao并发时会见请求生成 竞争; token hóa backlog ∞ sẽ nâng cao báo cáo về độ trễ giữa các token ∞ 瓶 trên khách hàng của bạn, chứ không phải trên máy chủ. ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞ ∞`--mean-input-tokens`+ `--stddev-input-tokens`修复这一点──2026 年工具映射:LLM 专用工具(GenAI-Perf、LLMPerf、LLM-Locust、guidellm) được sử dụng cho Token 级准确性;**k6 v2026.1.0**+ **k6 Operator 1.0 GA（2025 年 9 月）** streaming-aware、Kubernetes-native, thông qua TestRun/PrivateLoadZone CRDs làm phân phối 测试, nhất phù hợp với CI/CD gate;Vegeta dùng cho Go saturation rate;Locust 2.43.3  chỉ có hợp tác với LLM-Locust extension 才适用于 streaming── tải trọng模式:steady-state、ramp、spike(autoscaling test)、soak(memory leaks)。
 
 **Type:** Build
-**Languages:** Python (stdlib, toy realistic-prompt generator + latency collector)
+**Languages:** Python (stdlib, toy realistic-prompt generator + latency collector), TypeScript
 **前置要求：**Giai đoạn 17 · 08 (Tầm định đo), Giai đoạn 17 · 03 (GPU tự động quy mô)
 **Time:** ~75 minutes
 

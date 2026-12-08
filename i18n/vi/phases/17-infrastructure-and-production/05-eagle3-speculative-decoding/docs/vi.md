@@ -3,7 +3,7 @@
 > Việc giải mã dự đoán sẽ đưa ra một mô hình dự thảo nhanh chóng với mô hình mục tiêu 配对. Dự thảo  đề xuất K 个 token; mục tiêu trong một lần tiến hành trong thử nghiệm; được chấp nhận Token là miễn phí. Đến năm 2026, EAGLE-3 là biến thể cấp sản xuất, nó tập trung vào các trạng thái ẩn của mô hình mục tiêu trên đầu dự thảo, thay vì tập trung vào các token ban đầu, do đó trong cuộc trò chuyện chung đưa tỷ lệ chấp nhận alpha  đưa đến khoảng 0.6-0.8 间. Vấn đề chính xác không phải là  dự thảo có nhiều 快, mà là  Alpha của dòng chảy của tôi là bao nhiêu? Nếu thấp hơn khoảng 0.55, trong các dự thảo phát triển, giải mã dự đoán sẽ trở thành lợi nhuận tiêu cực, bởi vì mỗi dự thảo bị từ chối tiêu thụ lần thứ hai sẽ vượt qua các mục tiêu.
 
 **类型：**Học tập
-**语言：**Python(stdlib, chơi game mô phỏng tỷ lệ chấp nhận)
+**语言：**Python(stdlib,玩具 chấp nhận tỷ lệ mô phỏng), TypeScript
 **先修要求：**Giai đoạn 17 · 04(vLLM Serving Internals),Giai đoạn 10 · 18(Tín giả đa mã)
 **时间：**约60分钟
 

@@ -3,7 +3,7 @@
 > Trong một thế giới không có máy chủ thực sự, đây không phải là sự nóng lên, mà là sự tắt điện thoại. Mích ứng ảnh tác động ở 5 tầng: hình ảnh nút trước khi được gieo lên.`min_workers=1`(Bản phẩm này được phát hành bởi các nhà máy tính và các nhà máy tính khác nhau, và có thể được sử dụng để tạo ra các hệ thống điện thoại thông minh.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy cold-start path simulator)
+**Languages:** Python (stdlib, toy cold-start path simulator), TypeScript
 **前置要求：**Giai đoạn 17 · 02 (Thiết lý nền tảng thông tin), Giai đoạn 17 · 03 (GPU Autoscaling)
 **Time:** ~60 minutes
 
