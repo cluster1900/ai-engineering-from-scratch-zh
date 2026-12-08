@@ -3,7 +3,7 @@
 > يعتمد الهيمنة في vLLM في عام 2026 على ثلاثة إعدادات افتراضية متداخلة ، وليس على بعض الممارسات الفردية.`code/main.py`في منتصف اللعبة مستمرة البطشة  انتهى، فإنه سيكون مثل vLLM
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy continuous batching scheduler)
+**Languages:** Python (stdlib, toy continuous batching scheduler), TypeScript
 **前置要求：**المرحلة 17 · 01 (خدمة النموذج) ، المرحلة 11 (هندسة الجامعة)
 **Time:** ~75 minutes
 

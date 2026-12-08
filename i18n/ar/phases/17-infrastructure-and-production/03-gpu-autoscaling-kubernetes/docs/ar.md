@@ -3,7 +3,7 @@
 > هو ثلاثة مستويات ، وليس طبقة واحدة. كاربنتر 动态供应节点(不到一分钟,比 Cluster Autoscaler 快 40%)  KAI Scheduler 处理帮安排、拓感知和分层队列  它能避免 7-of-8 部分分配陷:七节点因为缺缺 GPU而等并烧钱.`DCGM_FI_DEV_GPU_UTIL`و هو قياس دورة العمل: 100٪ ربما يكون 10 个请求, وربما يكون 100 个.`WhenEmptyOrUnderutilized`استراتيجية، لأنه سوف ينتهي في عملية التفكير العمل الجيوبي يجري.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy queue-depth autoscaler simulator)
+**Languages:** Python (stdlib, toy queue-depth autoscaler simulator), TypeScript
 **前置要求：**المرحلة 17 · 02 (اقتصاد منصة الإستعراض) ، المرحلة 17 · 04 (vLLM خدمة داخلية)
 **Time:** ~75 minutes
 

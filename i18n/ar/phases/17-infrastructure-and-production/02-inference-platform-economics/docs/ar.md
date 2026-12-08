@@ -3,7 +3,7 @@
 > استنتاج عام 2026 السوق لم تعد مجرد GPU  الوقت للإيجار  تمتزق إلى سليكون مخصصة Groq、Cerebras、SambaNova)  منصات GPU Baseten、Together、Fireworks、Modal) والأسواق الأولى للبرامج API Replicate、DeepInfra) Fireworks في عام 2026$1/hr，而 $4B  التقييم و معالجة 10T + كل يوم الوهم يوضح حجم القيادة 模型是可行的──Baseten 于 2026 年 1 月以$5B 估值完成了 $300M سلسلة E。竞争定位规则很简单:Fireworks 优化延迟,Together 优化目录宽度,Baseten 优化企业抛光,Modal 优化Python-native DX,Replicate 优化多模范围,Anyscale 优化分布式Python。本课会给你一个可以直接交给创始人的矩阵──
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy per-call economics comparator)
+**Languages:** Python (stdlib, toy per-call economics comparator), TypeScript
 **前置要求:**المرحلة 17 · 01 (منصات إدارة الـ LLM) ، المرحلة 17 · 04 (vLLM Serving Internals)
 **Time:** ~60 minutes
 

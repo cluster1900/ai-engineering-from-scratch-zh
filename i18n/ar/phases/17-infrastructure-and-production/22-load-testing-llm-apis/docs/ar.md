@@ -3,7 +3,7 @@
 > لا يتم تصميم اختبارات الحمل التقليدي لردود التدفق  طول الخروج المتغير  متريات درجة الـ Token أو GPU  و 而而设计的── معظم الفريقين سيتم إلقاء القبض على اثنين من الفخاخ                                                                                                                                                                                                                              `--mean-input-tokens`+ `--stddev-input-tokens`修复这一点──2026 年工具映射:LLM 专用工具(GenAI-Perf、LLMPerf、LLM-Locust、guidellm) للاستخدام في الجهازات الجهازية**k6 v2026.1.0**+ **k6 Operator 1.0 GA（2025 年 9 月）** التدفق على الهواء الطلق 、Kubernetes-أصل، من خلال TestRun/PrivateLoadZone CRDs القيام بتوزيع 测试,最适合 CI/CD gate;Vegeta 用于 Go ثابت-rate saturation;Locust 2.43.3 只有配合 LLM-Locust extension 才适用于 streaming──负载模式:steady-state、ramp、spike(autoscaling test)、soak(memory leaks) ‬
 
 **Type:** Build
-**Languages:** Python (stdlib, toy realistic-prompt generator + latency collector)
+**Languages:** Python (stdlib, toy realistic-prompt generator + latency collector), TypeScript
 **前置要求：**المرحلة 17 · 08 (مقاييس الإستدلال) ، المرحلة 17 · 03 (توسيع الذاتية للبرنامج)
 **Time:** ~75 minutes
 

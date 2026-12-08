@@ -3,7 +3,7 @@
 > 引擎选择取决于硬件、规模与生态系统,而不是榜单排名──2026 年,四引擎主导自托管推论:llama.cpp、Ollama、vLLM、SGLang,而TGI 则处于维护模式──**llama.cpp**في CPU 上最快  النموذج 支持最广, على الكميات والخيوط 拥有完全控制──**Ollama**هو أمر على كتاب تطوير ووضع المخططات؛ قبل إدخال تحميل الإنتاج، يرجى أولاً مقارنة تجربته على أجهزةك مع أداء llama.cpp、vLLM.**TGI 于 2025 年 12 月 11 日进入维护模式** فقط إصلاحات الحذاء، وتسريع الناتج الخام مقارنة بـ 10٪ من vLLM، ولكن في الماضي في مجال الملاحظة و HF إيكولوجيات التكامل عادة ما تكون على مستوى الأعلى.**vLLM**هو عامة الإنتاج المخصصة للاختيار  版本代频繁:v0.15.1(2026 年 2 月) هو يحتوي على RTX بلاكويل(SM120) إصدار إصلاحي إصلاحي، ثم أصدرت في 11 月 2026 v0.34.0。**SGLang**هو عامل 多轮 / مقدمة ثقيلة 专家  生产中有 400,000+ GPUs(xAI、LinkedIn、Cursor、Oracle、GCP、Azure、AWS)。硬件约束: فقط CPU → llama.cpp。AMD / غير NVIDIA → vLLM 是支持最强的路径(TRT-LLM 被 NVIDIA 锁定)。2026 خط الأنابيب 模式:dev = Ollama,staging = llama.cpp,prod = vLLM أو SGLang。 مختلف المحركات باستخدام مختلف صيغة الوقود
 
 **Type:** Learn
-**Languages:** Python (stdlib, engine-decision tree walker)
+**Languages:** Python (stdlib, engine-decision tree walker), TypeScript
 **Prerequisites:** 覆盖 engines 的所有 Phase 17 课程（04、06、07、09、18）
 **Time:** ~45 分钟
 

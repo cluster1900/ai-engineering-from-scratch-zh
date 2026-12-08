@@ -3,7 +3,7 @@
 > التميز هو محاسبة مقيدة؛ التميز هو ذاكرة مقيدة. في نفس الكتلة من GPU على نفس الوقت، سوف تعمل على تغيير المخططات SLA المخطط سوف تستهلك واحدة من الموارد. التميز سوف تفصلها إلى مجموعة الموارد المستقلة، وتمر من خلال NIXL. RDMA / InfiniBand أو TCP fallback) بينها نقل KV cache.NVIDIA Dynamo.GTC 2025 الإصدار، 1.0 GA) تقع على vLLM / SGLang / TRT-LLM ، لذلك في الوقت نفسه، يصل إلى خططها المتجدد + SLA المخطط سوف تتضرب نفسها حسب معدل التميز التميز. التميز: التميز على سبيل المثال لتلبية SLO.$2M 级别推理支出上节省 30–40%（即 $600-800K/سنة) ؛ هذا محدد$2M→$600-800K عدد هو مركب داخلي، وليس مجرد حالة من الدراسة المنشورة، ينبغي أن تعتبرها كمركز كمية، بدلا من المرجح المرجح.
 
 **Type:** 学习
-**Languages:** Python（stdlib，玩具级 disaggregated-vs-colocated simulator）
+**Languages:** Python（stdlib，玩具级 disaggregated-vs-colocated simulator）, TypeScript
 **Prerequisites:** Phase 17 · 04（vLLM Serving Internals），Phase 17 · 08（Inference Metrics）
 **Time:** ~75 分钟
 

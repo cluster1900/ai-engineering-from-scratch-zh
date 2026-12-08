@@ -3,7 +3,7 @@
 > من أجل استنتاجات الـ LLM المحتفظة ، فإن توازن الحمل الجماعي هو مؤذٍ. طلب إذا لم يقع على عاتق من قبلة ، يجب أن يدفع كامل التمثال.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy prefix-cache-aware router simulator)
+**Languages:** Python (stdlib, toy prefix-cache-aware router simulator), TypeScript
 **Prerequisites:** Phase 17 · 04 (vLLM Serving), Phase 17 · 06 (SGLang RadixAttention)
 **Time:** ~60 minutes
 

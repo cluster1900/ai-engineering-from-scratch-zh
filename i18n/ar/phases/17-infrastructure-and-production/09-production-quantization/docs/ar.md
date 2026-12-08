@@ -3,7 +3,7 @@
 > إن شكل الكمية ليس خيارًا عامًا ، بل وظيفة محرك الخدمة والحملة والعمل. GGUF Q4_K_M أو Q5_K_M 通過 llama.cpp 和 Ollama 交付 ، احتلال CPU و 场景 الجهاز. GPTQ في vLLM 内部胜出 ، تناسبك تحتاج إلى العمل في نفس القاعدة فوق حالات متعددة LoRA.
 
 **Type:** 学习
-**Languages:** Python（stdlib，用于跨格式的 toy memory 和 throughput 比较）
+**Languages:** Python（stdlib，用于跨格式的 toy memory 和 throughput 比较）, TypeScript
 **Prerequisites:** Phase 10 · 13（Quantization 基础），Phase 17 · 04（vLLM Serving Internals）
 **Time:** 约 75 分钟
 

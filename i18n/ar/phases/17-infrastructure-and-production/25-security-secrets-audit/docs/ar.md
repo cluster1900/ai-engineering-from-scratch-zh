@@ -3,7 +3,7 @@
 > 通過集中式 vault(HashiCorp Vault、AWS Secrets Manager、Azure Key Vault) eliminate Secrets 蔓延──绝不要把凭证存放在配置文件、VCS 中的 env files、spreadsheets 里──优先使用IAM 角色,而不是静态密钥;CI/CD 使用OIDC──AI-gateway 模式是 2026 年的关系解决方案:app → gateway → 模型提供商,gateway 在行程中从 Vault 拉取证凭凭──在库中轮换后,所有应用程序会在几分钟内获取更新,也不需要部署,需要保证有新的承诺.`api.openai.com`.`api.anthropic.com`等؛ منع جميع الخروج الآخر. في عام 2026، حدث ما دفع الهجوم على سلسلة التوريد، من خلال إختراق إثباتات CI / CD ، تمت بفضح آلاف عمليات نشر العملاء.
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy PII-scrubber + audit-log writer)
+**Languages:** Python (stdlib, toy PII-scrubber + audit-log writer), TypeScript
 **Prerequisites:** Phase 17 · 19 (AI Gateways), Phase 17 · 13 (Observability)
 **Time:** ~60 minutes
 
