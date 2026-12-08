@@ -3,7 +3,7 @@
 > 之后每一个对RLHF的批评都反对这一条管道――你研究优化压力 如何扭曲一个代理 之前,必须先看清这个代理――InstructGPT(Ouyang et al., 2022) ने संदर्भ वास्तुकला परिभाषित कीः निर्देश-उत्तर जोड़े में ऊपर देखरेख योग्य ठीक-ठीक समायोजन; जोड़ी-प्रीफरेंस रैंकिंग में ऊपर प्रशिक्षण पुरस्कार मॉडल; फिर उपयोग के साथ KL दंड के साथ पुरस्कार मॉडल के लिए पीपीओ 优化,并约束到SFT नीति―― एक 1.3B InstructGPT को 175B GPT-3 से अधिक पसंद किया गया है―― इस एकल परिणाम के रूप में, 2026 प्रत्येक सीमा प्रयोगशाला 仍然交付 RLHF के आकार के पोस्ट-प्रशिक्षण पाइपलाइन का कारण है।
 
 **Type:** Learn
-**Languages:** Python (stdlib, toy three-stage pipeline)
+**Languages:** Python (stdlib, toy three-stage pipeline), TypeScript
 **Prerequisites:** Phase 10 · 06 (SFT), Phase 10 · 07 (RLHF), Phase 10 · 08 (DPO)
 **Time:** ~45 分钟
 

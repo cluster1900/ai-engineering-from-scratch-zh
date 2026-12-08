@@ -3,7 +3,7 @@
 > Jiang, Xu, Niu, Xiang, Ramasubramanian, Li, Poovendran, "ArtPrompt: ASCII Art-based Jailbreak Attacks against Aligned LLMs" (ACL 2024, arXiv:2402.11753) 👇. खतरनाक अनुरोधों में सुरक्षा से संबंधित टोकन को छिपाएं, उसी अक्षर के ASCII-art 染 को बदल दें, फिर यह नकली के बाद का संकेत भेजें.
 
 **类型：**निर्माण
-**语言：**पायथन (stdlib, ArtPrompt टोकन-मास्किंग हर्नस)
+**语言：**पायथन (stdlib, ArtPrompt टोकन-मास्किंग हर्न), टाइपस्क्रिप्ट
 **前置要求：**चरण 18 · 12 (PAIR), चरण 18 · 13 (MSJ)
 **时间：**≈ 60 मिनट
 

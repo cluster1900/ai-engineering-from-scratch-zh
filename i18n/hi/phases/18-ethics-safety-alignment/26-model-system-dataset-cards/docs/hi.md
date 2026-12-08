@@ -3,7 +3,7 @@
 > 三种文档格式构构成 AI 透明度的结构――Model Cards(Mitchell et al. 2019)  मॉडल के पोषण टैगः प्रशिक्षण डेटा  मात्रात्मक विभाजन विश्लेषण  नैतिक मानदंड  ध्यान कारक; केवल 0.3% के Hugging Face मॉडल कार्ड  रिकॉर्ड नैतिक मानदंड  Oreamuno et al. 2023) ・डेटासेट के लिए डेटाशीट 2018, CACM) 动机、组成、收集过程、标注、分发、维护;类比电子元件数据表──Data Cards(Pushkarna et al., Google 2022) 模块化分层细节(telescopic、periscopic、microscopic), विभिन्न पाठकों के लिए सीमाओं के रूप में। 2024);मोडेल-कार्ड  विवरण HF ऊपर तक 29% के डाउनलोड वॉल्यूम वृद्धि से संबंधित 2024);可验证证明 (अर्थात, लॅमिनेटर, डडुडी आदि) 2024);आवेदन कार्बन/जल की सततता के लिए अनुपूरक जुलाई 2025);यूरोपीय संघ/आईएसओ 监管卡 正在出现──系统卡(Sidhpurwala 2024;Meta 系统级透明度;"蓝图的信任" arXiv:2509.20394) 端到端 AI 系统文档,覆盖安全能力、即时注射 防护、数据-exfiltration 检测、与人类价值一致性──
 
 **Type:** Build
-**Languages:** Python (stdlib, model-card + datasheet + system-card generator)
+**Languages:** Python (stdlib, model-card + datasheet + system-card generator), TypeScript
 **Prerequisites:** Phase 18 · 18（安全框架），Phase 18 · 24（监管）
 **Time:** ~60 分钟
 

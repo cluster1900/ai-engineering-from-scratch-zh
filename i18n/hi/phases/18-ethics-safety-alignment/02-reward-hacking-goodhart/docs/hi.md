@@ -3,7 +3,7 @@
 > 任何足够强、能够最大化代理奖励的优化器,都会找到代理与你真正想要的东西之间的差距──Gao et al. ((ICML 2023) ने इसके स्केलिंग कानून को दिया हैः प्रॉक्सी पुरस्कार ऊपर, सोने का पुरस्कार ऊपर और नीचे, जबकि यह अंतर प्रारंभिक नीति के KL विचलन के सापेक्ष होगा 增大, और यह बंद रूप में 拟合──Sycophancy、verbosity bias、不忠链-of-thought、评估कर्ता छेड़छाड़ एक दूसरे से अलग नहीं हैं समस्याएँ── वे एक ही समस्या हैं अलग-अलग बाहरी कपड़े पहनने।
 
 **Type:** Learn
-**Languages:** Python (stdlib, proxy-vs-gold-reward simulator)
+**Languages:** Python (stdlib, proxy-vs-gold-reward simulator), TypeScript
 **Prerequisites:** Phase 18 · 01 (InstructGPT), Phase 10 · 07 (RLHF)
 **Time:** ~60 分钟
 
