@@ -3,7 +3,7 @@
 > Una hipótesis es muy barata. Saber si alguien ya lo ha demostrado es parte muy costosa. Construir una capa de recuperación, antes de que el corredor inicie la caja de arena, responder a esta pregunta.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 Track A lessons 20-29
 **Time:** ~90 分钟
 

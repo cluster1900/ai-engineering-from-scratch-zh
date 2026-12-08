@@ -3,7 +3,7 @@
 > La puerta de verificación decide una llamada de herramienta si debería funcionar. La caja de arena decide qué ocurrirá cuando se ejecute. Este curso proporciona un subprocesador, que rechazará ejecutables peligrosos, rechazará formas de argv peligrosas, limitará cada ruta de archivo a la raíz del proyecto, cortará las grandes salidas y matará los procesos fugitivos en el tiempo límite de tiempo del reloj de la pared.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 25（verification gates and observation budget），Phase 14 · 33（instructions as constraints），Phase 14 · 38（verification gates）
 **Time:** ~90 minutes
 

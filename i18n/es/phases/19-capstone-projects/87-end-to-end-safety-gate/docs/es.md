@@ -3,7 +3,7 @@
 > Antes de la generación, después de la generación, cada solicitud tiene tres puntos de control, una sentencia, un seguimiento de auditoría.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第18期安全课程，第19期轨道A课程25-29
 **Time:** ~90 分钟
 

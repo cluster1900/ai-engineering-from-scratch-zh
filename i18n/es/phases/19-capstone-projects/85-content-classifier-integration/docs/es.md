@@ -3,7 +3,7 @@
 > La respuesta de los equipos de salida es diferente a la de los equipos de entrada.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第18期安全课程，第19期轨道A课程25-29
 **Time:** ~90 分钟
 

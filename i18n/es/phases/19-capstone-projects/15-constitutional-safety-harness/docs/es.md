@@ -3,7 +3,7 @@
 > Los clasificadores constitucionales de Anthropic ̊ Meta ̊ Llama Guard 4̊ Google ̊ ShieldGemma-2̊ NVIDIA ̊ Nemotron 3 Content Safety, así como para uso en X-Guard ̊ Multilingue ̊ cover, definieron conjuntamente la pila de clasificadores de seguridad ̊ garak ̊ PyRIT ̊ NVIDIA Aegis 和 promptfoo ̊ convertirse en la evaluación adversarial estándar  tool¬ NeMo Guardrails v0.12 ̊ los conectará a la tubería de producción ̊ esta piedra angular ̊ conectará todo el contenido: alrededor de la aplicación objetivo ̊ construir un arnés de seguridad en capas ̊, operar ̊ cover ̊ 6+ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ ̊ 
 
 **类型：**Capstone
-**语言：**Python(pipelina de seguridad、equipo rojo)
+**语言：**Python(pipeline de seguridad、equipo rojo)、YAML(configuraciones de políticas), TypeScript
 **先修要求：**Fase 10 (desde la creación de LLM) Fase 11 (ingeniería de LLM) Fase 13 (herramientas) Fase 14 (agentes) Fase 18 (ética, seguridad, alineamiento)
 **涉及阶段：**P10 · P11 · P13 · P14 · P18
 **时间：**25 小时

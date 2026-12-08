@@ -3,7 +3,7 @@
 > El transporte entre el cliente modelo y el servidor de herramientas es basado en JSON-RPC de estudio. Escribirlo una vez, te permitirá entender cada capa de enmarcado que está pagando el costo.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 lessons 01-07, Phase 14 lesson 01
 **Time:** ~90 minutes
 

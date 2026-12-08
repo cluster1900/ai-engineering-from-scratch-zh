@@ -3,7 +3,7 @@
 > Las consultas de usuario no son las que el buscador desea. La reescritura compensa la brecha anterior a la búsqueda, por lo que el contenido de la indicación se acerca más a la respuesta.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第 11 阶段课程 04（嵌入）、06（RAG）；第 19 阶段 Track B 基础（第 20-29 课）；第 19 阶段第 64 和 65 课
 **Time:** ~90 分钟
 

@@ -3,7 +3,7 @@
 > EAGLE-3 en vLLM 0.7 en el tráfico real trajo 2.5-3x 吞吐量. P-EAGLE (AWS 2026)  Preocupación paralela  SGLang's SpecForge extendió el entrenamiento de la cabeza de proyecto  Red Hat's Speculators hub  Aspect Open Model  Publicó un proyecto alineado  TensorRT-LLM  Lleve el descodage especulativo en NVIDIA  capacidades                                                                                                                                                                                                                                                                                                                                                                                                                    
 
 **Type:** Capstone
-**Languages:** Python (serving), C++ / CUDA (kernel inspection), YAML (configs)
+**Languages:** Python (serving), C++ / CUDA (kernel inspection), YAML (configs), TypeScript
 **Prerequisites:** Phase 3 (Deep Learning), Phase 7 (Transformers), Phase 10 (LLMs from scratch), Phase 17 (infrastructure)
 **Phases exercised:**P3 · P7 · P10 · P17
 **Time:** 30 小时

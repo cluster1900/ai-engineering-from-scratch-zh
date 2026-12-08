@@ -3,7 +3,7 @@
 > Un modelo de nivel 8B basado en su propio entrenamiento de datos, basado en sus propias preferencias para completar DPO en conjunto, completar la cuantificación ‒descodación especulativa, y con tokens de $/1M medibles 成本提供服务. La pila abierta del año 2026 es Axolotl v0.8 ‒ TRL 0.15 ‒ para la generación de Unsloth ‒ para la cuantificación ‒ GPTQ/AWQ/GGUF, así como para el servicio de vLLM 0.7 + EAGLE-3 ‒. El objetivo de esta piedra angular es la ejecución completa de la pipeline de la entrada y salida de servicios, y el lanzamiento de la tarjeta modelo del marco de apertura del modelo 2026 ‒ 下 ‒
 
 **Type:** Capstone
-**Languages:** Python (pipeline), YAML (configs), Bash (scripts)
+**Languages:** Python (pipeline), YAML (configs), Bash (scripts), TypeScript
 **先修要求：**Fase 2 (ML), Fase 3 (DL), Fase 7 (Transformador), Fase 10 (LLM desde cero), Fase 11 (ingeniería de LLM), Fase 17 (infraestructura), Fase 18 (seguridad)
 **Phases exercised:**P2 · P3 · P7 · P10 · P11 · P17 · P18
 **Time:** 35 小时
