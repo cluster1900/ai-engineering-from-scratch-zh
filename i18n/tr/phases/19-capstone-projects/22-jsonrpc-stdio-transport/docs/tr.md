@@ -3,7 +3,7 @@
 > Modelle kliyenle araç sunucusu arasındaki nakliye stüdyodan JSON-RPC'ye dayalıdır. Bir kere yazın, her katman çerçevesini anlamanıza yardımcı olur.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 lessons 01-07, Phase 14 lesson 01
 **Time:** ~90 minutes
 

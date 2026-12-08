@@ -3,7 +3,7 @@
 > LaTeX iskelet, araştırmacı ile tipetişör arasındaki bir sözleşmedir. Eğer sözleşme bozulursa belge toplanamaz ve başarısızlık çok açık olacaktır.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 50-53
 **Time:** ~90 minutes
 

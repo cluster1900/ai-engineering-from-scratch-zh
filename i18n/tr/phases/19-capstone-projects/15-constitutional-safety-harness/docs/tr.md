@@ -3,7 +3,7 @@
 > Anthropic'in Antropic'in Anayasa sınıflandırıcıları, Meta'nın Llama Guard 4、Google'ın ShieldGemma-2、NVIDIA'nın Nemotron 3 İçerik Güvenliği, yanı sıra çok dilli  kapsamlı X-Guard, 2026 yılına yönelik güvenlik sınıflandırıcıları yığınını  garak、PyRIT、NVIDIA Aegis 和 promptfoo  standart bir karşı karşı karşı değerlendirme  araç olarak  NeMo Guardrails v0.12 onları üretim borusuna bağlayacak. Bu baş taşı tüm içeriği bir araya getirecek: hedef uygulamayı çevreleyerek katmanlı güvenlik kemeri inşa etmek, 6+                                                                                                                                                                                                                                                                                                                                                                        
 
 **类型：**Kap taşı
-**语言：**Python(güven hattı、kırmızı ekip)、YAML(politik yapılandırmaları)
+**语言：**Python(güven borusu、kırmızı ekip)、YAML(politik yapılandırmaları), TypeScript
 **先修要求：**10 aşama (sıradan inşaat LLM)  11 aşama (LLM mühendisliği)  13 aşama (örnekler)  14 aşama (ajanlar)  18 aşama (etik, güvenlik, uyum)
 **涉及阶段：**P10 · P11 · P13 · P14 · P18
 **时间：**25 saat

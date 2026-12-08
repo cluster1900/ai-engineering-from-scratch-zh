@@ -3,7 +3,7 @@
 > Verifikasyon kapısı bir kere araç çağrısı yapmayı karar verir. Sandbox, çalışmasında ne olacağını belirler. Bu ders, tehlikeli çalıştırılabilir işlemleri reddedecek, tehlikeli argv şekilleri reddedecek, her dosya yolunu projenin köküne sınırlayacaktır, aşırı çıkışları keser ve duvar saatinin zamanlaması sırasında kaçak süreçleri öldürür.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 25（verification gates and observation budget），Phase 14 · 33（instructions as constraints），Phase 14 · 38（verification gates）
 **Time:** ~90 minutes
 

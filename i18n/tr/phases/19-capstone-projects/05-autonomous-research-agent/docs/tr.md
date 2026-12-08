@@ -3,7 +3,7 @@
 > Sakana'nın AI-Bilimci-v2'si tam bir makale yayınladı.Agent Laboratuarı deney yaptı. Allen AI'nin izlerini paylaşıldı. 2026 yılının şekli, deney üzerinde plan-öğretim-gözden geçirme, maliyetli bütçe ile 沙箱化代码 uygulaması, vizyon-feedback LaTeX yazarı ve otomatik NeurIPS  стиle reviewer ensambli ile birlikte. Bu temel taş, her makalede 30 dolarlık bir sistem inşa etmek ve Sakana'nın kaydedilen kum kaçış kırmızı ekibinden geçmektir.
 
 **Type:** Capstone
-**Languages:** Python（agent + sandbox）、LaTeX（output）
+**Languages:** Python（agent + sandbox）、LaTeX（output）, TypeScript
 **Prerequisites:** Phase 2（ML）、Phase 3（Deep Learning）、Phase 7（transformers）、Phase 10（LLMs from scratch）、Phase 14（agents）、Phase 15（autonomous）、Phase 16（multi-agent）、Phase 18（safety）
 **Phases exercised:**P0 · P2 · P3 · P7 · P10 · P14 · P15 · P16 · P18
 **Time:** 40 小时

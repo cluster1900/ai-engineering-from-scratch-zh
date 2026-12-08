@@ -3,7 +3,7 @@
 > vLLM 0.7 içindeki EAGLE-3 gerçek akımda 2.5-3x 吞吐量 getirmiştir. P-EAGLE (AWS 2026) paralel spekülasyonu daha da ileri sürdü. SGLang'ın SpecForge büyük çapta proje başını eğitmiştir. Red Hat'ın Spekülatörler merkezi düzenli açık model olarak düzeltilmiş bir taslak yayınladı.
 
 **Type:** Capstone
-**Languages:** Python (serving), C++ / CUDA (kernel inspection), YAML (configs)
+**Languages:** Python (serving), C++ / CUDA (kernel inspection), YAML (configs), TypeScript
 **Prerequisites:** Phase 3 (Deep Learning), Phase 7 (Transformers), Phase 10 (LLMs from scratch), Phase 17 (infrastructure)
 **Phases exercised:**P3 · P7 · P10 · P17
 **Time:** 30 小时

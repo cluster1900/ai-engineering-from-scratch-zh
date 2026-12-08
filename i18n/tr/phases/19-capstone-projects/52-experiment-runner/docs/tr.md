@@ -3,7 +3,7 @@
 > Loop'un dürüstlüğü ölçümlerine bağlıdır. Yapımcıyı oluştur: bir spesifikasyon alır, sandboxed alt işlemde bir değerlendirici gönderir.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 Track A lessons 20-29
 **Time:** ~90 分钟
 

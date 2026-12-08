@@ -3,7 +3,7 @@
 > Önceki nesiller, orta nesiller, sonraki nesiller, her bir istek üç kontrol noktası, bir karar, bir denetim takip etmektedir.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第18期安全课程，第19期轨道A课程25-29
 **Time:** ~90 分钟
 

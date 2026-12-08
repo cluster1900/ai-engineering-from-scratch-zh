@@ -3,7 +3,7 @@
 > 语言模型评测框架 (HEL) sabit görev işletim modeli ve kıyaslanabilir sonuçlar üreten bir grup için tasarlanmış bir programdır: görev tanımını, değerlendirme göstergesini, uygulayıcını ve sıralamayı, kısa bir üniforma yapı içine yerleştiriyor. Bu dersde, EleutherAI'nin lm değerlendirme harnesine benzer bir yapı oluşturursunuz.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 42 to 45
 **Time:** ~90 minutes
 

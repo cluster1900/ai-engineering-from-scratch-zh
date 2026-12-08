@@ -3,7 +3,7 @@
 > Bölüm kontrol cihazının ne göreceğini belirler. Sınır bir kez hatalı olduğunda, model yerleştirilmez.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第 11 阶段课程 04（嵌入）、06（RAG）、07（高级 RAG）；第 19 阶段 B 轨基础（第 20-29 课）
 **Time:** ~90 分钟
 

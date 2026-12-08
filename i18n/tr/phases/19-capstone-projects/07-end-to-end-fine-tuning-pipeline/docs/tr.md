@@ -3,7 +3,7 @@
 > Kendi verilerini eğitmek için 8B seviyesinde bir model, DPO'yu tamamlamak, kuantitasyonu tamamlamak, spekülasyonu çözmek, ölçülebilir $/1M tokenleri kullanmak ve hizmet sunmak için bir proje oluşturmak. 2026 yılının açık yığınında Axolotl v0.8、TRL 0.15、 kullanılacak olan Unsloth'ın nesilden bir kısmı olarak kullanılacak.
 
 **Type:** Capstone
-**Languages:** Python (pipeline), YAML (configs), Bash (scripts)
+**Languages:** Python (pipeline), YAML (configs), Bash (scripts), TypeScript
 **先修要求：**2. aşama (ML), 3. aşama (DL), 7. aşama (Transformer), 10. aşama (Çoktan LLM), 11. aşama (LLM mühendisliği), 17. aşama (İnfrastruktur), 18. aşama (güvenlik)
 **Phases exercised:**P2 · P3 · P7 · P10 · P11 · P17 · P18
 **Time:** 35 小时

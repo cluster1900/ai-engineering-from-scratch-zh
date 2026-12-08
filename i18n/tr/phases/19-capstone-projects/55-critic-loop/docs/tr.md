@@ -3,7 +3,7 @@
 > İlk kez "iyi görünüyor" eleştirmeni kötüye döner. "İş ihtiyacı" eleştirmeni de kötüye döner.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 50-53
 **Time:** ~90 minutes
 
