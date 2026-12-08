@@ -3,7 +3,7 @@
 > التنشر الخلفي هو جعل التعلم أصبح ممكنة الخوارزمية.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust, Julia
 **Prerequisites:** Lesson 03.02 (Multi-Layer Networks)
 **Time:** ~120 minutes
 

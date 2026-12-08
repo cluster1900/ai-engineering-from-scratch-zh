@@ -3,7 +3,7 @@
 > التراجع التدريجي يخبرك بأي اتجاه يجب أن تتحرك. لا يوضح كيفية السير بعيداً، ولا يوضح كيفية السير بسرعة.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.05 (Loss Functions)
 **Time:** ~75 minutes
 

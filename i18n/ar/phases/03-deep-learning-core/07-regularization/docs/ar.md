@@ -3,7 +3,7 @@
 > نموذجك يصل إلى 99٪ في بيانات التدريب، ولكن فقط 60٪ في بيانات الاختبار.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Lesson 03.06 (Optimizers)
 **Time:** ~75 minutes
 
