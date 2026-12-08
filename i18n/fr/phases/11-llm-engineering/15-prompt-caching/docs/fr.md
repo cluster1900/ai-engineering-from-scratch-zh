@@ -3,7 +3,7 @@
 > Votre système de mise en cache rapide a 4000 Tokens. Votre contexte RAG a 20.000 Tokens. Chaque fois que vous le faites, vous enverrez deux en même temps. Vous en paierez également deux à chaque fois.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **前置要求:**Phase 11 · 01 (ingénierie rapide), phase 11 · 05 (ingénierie contextuelle), phase 11 · 11 (caching et coût)
 **Time:** ~60 分钟
 

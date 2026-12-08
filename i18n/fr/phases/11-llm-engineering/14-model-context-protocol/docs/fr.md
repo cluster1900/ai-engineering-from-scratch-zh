@@ -3,7 +3,7 @@
 > MCP pour l'IA Host a fourni un protocole unifié, utilisé pour la découverte et la mise en œuvre de l'outil de communication.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 · 09 (函数调用), Phase 11 · 03 (结构化输出)
 **Time:** ~75 分钟
 

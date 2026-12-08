@@ -3,7 +3,7 @@
 > Le RAG de base est le plus similaire à la partie top-k. Ceci est valable pour un simple problème. Mais face au raisonnement multi-hop, la requête est inefficace.
 
 **类型：**Construction
-**语言：**Python
+**语言：**Python, type script
 **前置要求：**Phase 11, leçon 06 (RAG)
 **时间：**- 90 minutes
 **相关：**La phase 5 · 23 (Strategie de déchiquetage pour RAG) couvre les six types d'algorithmes de déchiquetage: récursif, sémantique, phrase, document parent, déchiquetage tardif, récupération contextuelle, et contient des critères de référence vectara/anthropique.

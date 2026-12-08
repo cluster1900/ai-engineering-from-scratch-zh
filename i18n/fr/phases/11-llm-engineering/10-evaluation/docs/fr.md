@@ -3,7 +3,7 @@
 > Vous ne déploierez jamais une application Web sans un test. Vous ne publierez jamais une migration de base de données sans un plan de retour. Mais maintenant, la plupart des équipes publient des applications LLM, de la façon de lire 10 articles de sortie puis de dire, cela ne semble pas mal. Ce n'est pas une évaluation.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 Lesson 01 (Prompt Engineering), Lesson 09 (Function Calling)
 **Time:** ~45 minutes
 **Related:**La phase 5 · 27 (Évaluation de la LLM  RAGAS, DeepEval, G-Eval) 覆盖框架 层面的概念(basée sur la fidélité de la LLI, la calibration du juge, la RAG quatre)  La phase 5 · 28 (Évaluation du contexte long) 覆盖用于语境-length regression de la NIAH / RULER / LongBench / MRCR──本课聚焦 LLM engineering 特有内容:CI/CD integration、成本-gated eval runs、regression dashboards──

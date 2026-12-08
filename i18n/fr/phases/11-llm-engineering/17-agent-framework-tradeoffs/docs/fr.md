@@ -3,7 +3,7 @@
 > Chaque cadre est en vente avec un même démo, un même agent de recherche, un même bug, un même schéma d'état et une couche d'orchestration, un même schéma de lutte entre eux.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 11 · 09 (Function Calling), Phase 11 · 16 (LangGraph)
 **Time:** ~45 minutes
 

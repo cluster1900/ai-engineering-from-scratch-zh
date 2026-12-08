@@ -3,7 +3,7 @@
 > La plupart des entreprises de première génération d'IA ne sont pas mortes de mauvais modèles, mais de mauvais modèles économiques. Une fois, GPT-4o 调用只花几分之一美分── 10.000 utilisateurs chaque jour, chaque fois qu'il est utilisé 10 fois, seulement les jetons d'entrée coûtent 250 $ -- ceci n'a pas encore commencé à recevoir un dollar── une entreprise qui peut survivre, considérera chaque API 调用都 comme une transaction financière, plutôt que d'utiliser une fonction 调用──
 
 **类型：**Construction
-**语言：**Python
+**语言：**Python, type script
 **前置要求：**Phase 11 Leçon 09 (appel à fonction)
 **时间：**- 45 minutes
 **相关：**La phase 11 · 15 (Cachage rapide)  本课涵盖应用层缓存(sémantique cache、exact hash cache、model routing)。L'enseignement 15 涵盖供应商层 快速缓存(Anthropic cache_control、OpenAI automatic、Gemini CachedContent)。两者结合可降低50-95% 成本。

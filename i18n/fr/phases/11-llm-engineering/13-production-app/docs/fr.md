@@ -3,7 +3,7 @@
 > Vous avez déjà construit des commandes, des emplacements, des pipelines RAG, des fonctions appelant, des couches de caching et des barreaux de garde. Mais elles sont toutes séparées, isolées. Comme si vous aviez toujours pratiqué le guitarisme, vous n'avez jamais vraiment joué de chanson.
 
 **类型：**构建(Capstone)
-**语言：**Python
+**语言：**Python, type script
 **前置要求：**Les leçons de la phase 11 01-15
 **时间：**À environ 120 minutes
 **相关：**Phase 11 · 14 ((MCP), utilisé pour remplacer les schèmes d'outils de mise en cache par le protocole de partage;Phase 11 · 15 ((Prompt Caching), utilisé pour réduire de 50% à 90% le chiffre d'affaires en 2026 pour chaque niveau de production technique.
