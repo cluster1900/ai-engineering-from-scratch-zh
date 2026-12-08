@@ -3,7 +3,7 @@
 > نظرية المعلومات قياس المفاجأة.
 
 **Type:** Learn
-**Language:**بايثون
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lesson 06 (Probability)
 **Time:** ~60 分钟
 

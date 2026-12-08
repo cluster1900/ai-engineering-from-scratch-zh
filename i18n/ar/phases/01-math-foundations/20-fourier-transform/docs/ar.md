@@ -3,7 +3,7 @@
 > كل إشارة هي تعليقات موجات الصناعي.
 
 **Type:** Build
-**Language:**بايثون
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04, 19 (complex numbers)
 **Time:** ~90 分钟
 

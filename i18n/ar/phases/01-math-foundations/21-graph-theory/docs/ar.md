@@ -3,7 +3,7 @@
 > الرسم البياني هو بنية البيانات العلاقة. إذا كانت البيانات الخاصة بك تحتوي على اتصال، فأنت بحاجة إلى نظرية الرسم البياني.
 
 **Type:** Build
-**Language:**بايثون
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-03（linear algebra, matrices）
 **Time:** ~90 分钟
 

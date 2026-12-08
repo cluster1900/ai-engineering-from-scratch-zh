@@ -3,7 +3,7 @@
 > نقطة العبور هي مجرد إختراق. سوف تلمسك أثناء التدريب.
 
 **Type:** Build
-**Language:**بايثون
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04
 **Time:** ~120 分钟
 

@@ -3,7 +3,7 @@
 > الجذر التربيعي للـ -1 ليس كلياً. إنه مفتاح في مجال التدوير والتكثيف والنصف من مجال معالجة الإشارات.
 
 **Type:** Learn
-**Language:**بايثون
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1, Lessons 01-04（linear algebra, calculus）
 **Time:** ~60 分钟
 
