@@ -3,7 +3,7 @@
 > A programação dinâmica  necessita de um modelo. Além dos episódios 什么都不需要── operação política, observação retornos,取平均── é a ideia mais simples da RL, também é a ideia de resolver o que está acontecendo.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 01 (MDPs), Phase 9 · 02 (Dynamic Programming)
 **Time:** ~75 minutes
 

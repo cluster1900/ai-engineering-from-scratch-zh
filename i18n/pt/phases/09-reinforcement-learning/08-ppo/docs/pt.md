@@ -3,7 +3,7 @@
 > A2C em uma atualização em seguida, é abandonado cada lançamento. O PPO usa o índice de importância reduzida para incluir o gradiente de política, de modo que você pode fazer mais de 10 épocas no mesmo volume de dados, sem deixar a política explodir. Schulman et al. (2017);; até 2026, continua a ser um algoritmo de graduação de política padrão.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 06 (REINFORCE), Phase 9 · 07 (Actor-Critic)
 **Time:** ~75 分钟
 

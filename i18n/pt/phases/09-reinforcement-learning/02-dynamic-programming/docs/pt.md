@@ -3,7 +3,7 @@
 > A programação dinâmica é a RL. Você já sabe as funções de transição e recompensa; você só precisa de repetir a equação Bellman, até que você saiba.$V$Ou $\pi$Não se altera mais. É um método baseado em amostras que todos tentam aproximar-se da base.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 01 (MDPs)
 **Time:** ~75 minutes
 

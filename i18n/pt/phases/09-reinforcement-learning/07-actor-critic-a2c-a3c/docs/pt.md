@@ -3,7 +3,7 @@
 > Reforça muito barulho.$\hat{V}(s)$O crítico, de retorno, em redução, você obtém uma expectativa semelhante, mas variância muito menor vantagem.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 04 (TD Learning), Phase 9 · 06 (REINFORCE)
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > Uma política de treinamento no simulador, mas que falhou no hardware, é essencialmente lembrar do simulador.
 
 **Type:** 学习
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 9 · 08 (PPO), Phase 2 · 10 (Bias/Variance)
 **Time:** ~45 分钟
 

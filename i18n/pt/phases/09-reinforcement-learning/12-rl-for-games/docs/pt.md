@@ -3,7 +3,7 @@
 > 1992: TD-Gammon usando pura TD em backgammon 中击败人类冠军──2016: AlphaGo 击败 Lee Sedol──2017: AlphaZero 从零开始统治棋牌、shogi 和 Go──2025:DeepSeek-R1 证明了同一套配方在推理上也有效,只是使用GRPO 替代PPO──游戏是推动本阶段每一次突破的基准──
 
 **类型：**Construir
-**语言：**Python
+**语言：**Python, TypeScript
 **先修要求：**Fase 9 · 05 (DQN) Fase 9 · 08 (PPO) Fase 9 · 09 (RLHF) Fase 9 · 10 (MARL)
 **时间：**Cerca de 120 minutos
 

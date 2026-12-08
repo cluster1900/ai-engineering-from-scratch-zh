@@ -3,7 +3,7 @@
 > 2013: Mnih em pixels primitivos 上 trained a Q-learning network, em sete Atari games derrotou todos os agentes RL clássicos. 2015: expandido para 49 games, publicado em Nature 上,点燃了深度RL时代.
 
 **类型：**Construir
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Fase 3 · 03 (Repropagação), Fase 9 · 04 (Q-learning, SARSA)
 **时间：**- 75 minutos.
 

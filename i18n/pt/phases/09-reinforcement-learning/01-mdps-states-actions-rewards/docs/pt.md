@@ -3,7 +3,7 @@
 > O processo de decisão Markov é composto por cinco coisas: estados, ações, transições, recompensas, descontos.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 1 · 06 (Probability & Distributions), Phase 2 · 01 (ML Taxonomy)
 **Time:** ~45 minutes
 
