@@ -3,7 +3,7 @@
 > La porte de vérification décide une fois que l'appel à l'outil devrait être exécuté. Sandbox décide de ce qui se passera à son exécution.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 25（verification gates and observation budget），Phase 14 · 33（instructions as constraints），Phase 14 · 38（verification gates）
 **Time:** ~90 minutes
 

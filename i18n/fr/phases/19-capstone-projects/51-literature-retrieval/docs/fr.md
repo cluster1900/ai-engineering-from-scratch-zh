@@ -3,7 +3,7 @@
 > Une hypothèse  très bon marché  savoir si quelqu'un l'a déjà prouvée, c'est la partie la plus chère  construire une couche de récupération, avant que le coureur  lance la boîte à sable  répondre à cette question 
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 Track A lessons 20-29
 **Time:** ~90 分钟
 

@@ -3,7 +3,7 @@
 > Le schéma LaTeX est le contrat entre le chercheur et le type-setter. Si le contrat est détruit, le document ne peut pas être compilé, et l'échec sera évident.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 50-53
 **Time:** ~90 minutes
 

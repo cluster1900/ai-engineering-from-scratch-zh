@@ -3,7 +3,7 @@
 > L'AI-Scientist-v2 de Sakana a publié un article complet. L'Agent Laboratory a réalisé une expérience. Allen AI a partagé des traces. La forme de l'année 2026 consiste à effectuer une recherche d'arbre sur l'expérience, avec un budget coûteux, une mise en œuvre de code, un rédacteur de vision, ainsi qu'un ensemble d'experts de style NeurIPS automatisé. Cette pierre angulaire est la construction d'un système comme celui-ci, à 30 $ par article, en fonctionnement de bout en bout, et à travers Sakana.
 
 **Type:** Capstone
-**Languages:** Python（agent + sandbox）、LaTeX（output）
+**Languages:** Python（agent + sandbox）、LaTeX（output）, TypeScript
 **Prerequisites:** Phase 2（ML）、Phase 3（Deep Learning）、Phase 7（transformers）、Phase 10（LLMs from scratch）、Phase 14（agents）、Phase 15（autonomous）、Phase 16（multi-agent）、Phase 18（safety）
 **Phases exercised:**P0 · P2 · P3 · P7 · P10 · P14 · P15 · P16 · P18
 **Time:** 40 小时

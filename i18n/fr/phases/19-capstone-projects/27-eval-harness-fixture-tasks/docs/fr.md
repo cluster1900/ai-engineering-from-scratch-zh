@@ -3,7 +3,7 @@
 > Le niveau d'un agent de codage dépend du fait que vous l'utilisez pour mesurer son ensemble de tâches. Le cours construit un harnais d'évaluation: il reçoit une tâche fixe.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 25 (verification gates), Phase 19 · 26 (sandbox runner), Phase 14 · 30 (eval-driven agent development), Phase 14 · 19 (SWE-bench and GAIA benchmarks)
 **Time:** ~90 minutes
 

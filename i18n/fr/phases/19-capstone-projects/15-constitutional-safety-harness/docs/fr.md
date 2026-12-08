@@ -3,7 +3,7 @@
 > Les classifiateurs constitutionnels de l'Anthropic ∼Meta ∼ Llama Guard 4 ∼ Google ∼ ShieldGemma-2 ∼ NVIDIA ∼ Nemotron 3 Content Safety, ainsi que X-Guard utilisé dans la couverture multilingue, ont co-défini la stack de classifiants de sécurité de 2026 ∼ garak、PyRIT、 NVIDIA Aegis 和 promptfoo                                                                                                                                                                                                                                                                                                                                                                                                                            
 
 **类型：**Capstone
-**语言：**Python(pipeline de sécurité、équipe rouge)
+**语言：**Python(pipeline de sécurité、équipe rouge)、YAML(configurations de politique), TypeScript
 **先修要求：**La phase 10 (de la création de programmes de formation professionnelle) La phase 11 (ingénierie de programmes de formation professionnelle) La phase 13 (outils) La phase 14 (agents) La phase 18 (éthique, sécurité, alignement)
 **涉及阶段：**P10 · P11 · P13 · P14 · P18
 **时间：**25 heures

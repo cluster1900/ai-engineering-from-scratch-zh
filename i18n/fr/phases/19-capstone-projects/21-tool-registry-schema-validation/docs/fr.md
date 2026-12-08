@@ -3,7 +3,7 @@
 > agent 无法验证的工具,就是 agent 无法调用的工具――先构建注册和方案检查器,再构建工具――
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 lessons 01-07, Phase 14 lesson 01
 **Time:** ~90 minutes
 

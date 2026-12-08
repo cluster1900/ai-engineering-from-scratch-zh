@@ -3,7 +3,7 @@
 > Un modèle de niveau 8B basé sur votre propre entraînement de données, basé sur vos propres préférences pour terminer DPO pour la mise en conformité, terminer la quantification ‒ décoding spéculatif, et avec des jetons de 1 M $ mesurables 成本提供服务.
 
 **Type:** Capstone
-**Languages:** Python (pipeline), YAML (configs), Bash (scripts)
+**Languages:** Python (pipeline), YAML (configs), Bash (scripts), TypeScript
 **先修要求：**La phase 2 (ML), la phase 3 (DL), la phase 7 (transformateur), la phase 10 (LLM à partir de zéro), la phase 11 (ingénierie LLM), la phase 17 (infrastructure), la phase 18 (sécurité)
 **Phases exercised:**P2 · P3 · P7 · P10 · P11 · P17 · P18
 **Time:** 35 小时

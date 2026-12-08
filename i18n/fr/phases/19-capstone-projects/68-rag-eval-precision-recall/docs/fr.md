@@ -3,7 +3,7 @@
 > Si vous ne pouvez pas évaluer simultanément la requête et la réponse, vous ne pouvez pas transporter le système.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第11期第06课（RAG）、10（评估）；第 19 阶段 Track B 基础（第 20-29 课）；第 19 阶段课程 64, 65, 66, 67
 **Time:** ~90 分钟
 

@@ -3,7 +3,7 @@
 > Les requêtes des utilisateurs n'ont pas été introduites par votre référencement. La réécriture a comblé le fossé précédent de la requête, de sorte que le contenu de l'index est plus proche de la réponse.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** 第 11 阶段课程 04（嵌入）、06（RAG）；第 19 阶段 Track B 基础（第 20-29 课）；第 19 阶段第 64 和 65 课
 **Time:** ~90 分钟
 

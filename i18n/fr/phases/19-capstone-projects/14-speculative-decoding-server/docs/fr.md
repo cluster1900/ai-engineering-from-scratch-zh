@@ -3,7 +3,7 @@
 > EAGLE-3 de vLLM 0.7 a apporté 2,5 à 3 fois la capacité de débit en vrac. P-EAGLE (AWS 2026) a poursuivi la spéculation parallèle. SpecForge de SGLang a fait une formation à grande échelle sur le projet de tête. Red Hat's Speculators hub a publié un projet d'ouverture. TensorRT-LLM a permis au décodage spéculatif de devenir une capacité de première classe sur NVIDIA.
 
 **Type:** Capstone
-**Languages:** Python (serving), C++ / CUDA (kernel inspection), YAML (configs)
+**Languages:** Python (serving), C++ / CUDA (kernel inspection), YAML (configs), TypeScript
 **Prerequisites:** Phase 3 (Deep Learning), Phase 7 (Transformers), Phase 10 (LLMs from scratch), Phase 17 (infrastructure)
 **Phases exercised:**P3 · P7 · P10 · P17
 **Time:** 30 小时

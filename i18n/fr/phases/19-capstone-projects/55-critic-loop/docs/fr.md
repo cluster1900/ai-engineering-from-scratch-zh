@@ -3,7 +3,7 @@
 > La première fois que je reviens sur le critique qui "a l'air bon" est un mauvais. Je reviens toujours sur le critique qui "a besoin de travail".
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 50-53
 **Time:** ~90 minutes
 
