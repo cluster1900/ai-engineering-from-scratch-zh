@@ -3,7 +3,7 @@
 > Word2Vec 为每个词训练一个嵌入──GloVe对共现矩阵做因果化──FastText Embedding 词的组成片段──BPE 连接到了变体──
 
 **类型:**Yapım
-**语言:**Python
+**语言:**Python, TypeScript
 **先修要求:**5 · 03 aşaması (Söz2Vec sıfırdan)
 **时间:**~ 45 dakika
 

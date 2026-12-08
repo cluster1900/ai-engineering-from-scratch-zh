@@ -3,7 +3,7 @@
 > Eğer bir kelime şaşırtıcı ise model çok kötü olacaktır.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**5 · 01 aşama (文本处理), 2 · 14 aşama (Naive Bayes)
 **Time:** ~45 分钟
 

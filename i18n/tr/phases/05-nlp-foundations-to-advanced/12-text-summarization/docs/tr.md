@@ -3,7 +3,7 @@
 > Ekstraktif 系统告诉你文档说了什么――Abstraktatif 系统告诉你作者想表达什么――任务不同,陷也不同――
 
 **类型：**Yapım
-**语言：**Python
+**语言：**Python, TypeScript
 **先修：**5 · 02 aşaması (BoW + TF-IDF), 5 · 11 aşaması (Makine çevirisi)
 **时间：**~ 75 dakika
 

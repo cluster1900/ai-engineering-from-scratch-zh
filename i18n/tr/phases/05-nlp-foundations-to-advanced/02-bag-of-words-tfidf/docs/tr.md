@@ -3,7 +3,7 @@
 > Önceden hesaplayın, yeniden düşünün. 2026 yılına kadar, TF-IDF, açık bir görevde embedings'i yenmeye devam ediyor.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**5 · 01 aşama (文本处理), 2 · 02 aşama (Sıfırdan Dönüş)
 **Time:** ~75 分钟
 

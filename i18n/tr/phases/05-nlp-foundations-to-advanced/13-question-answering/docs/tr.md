@@ -3,7 +3,7 @@
 > Üç sınıf sistem modern QA'yı şekillendirdi. Ekstraktif ı bulmak kapsamları. Geri alınma artışı, bunları belgelere yerleştirmek. İçinde.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**5 · 11 aşama (makine çevirisi), 5 · 10 aşama (açıklama)
 **Time:** ~75 minutes
 

@@ -3,7 +3,7 @@
 > NER 找到了 "Paris"──Bütün bağlantı kuruluşu, karar vermek zorunda: Paris, Fransa?Paris Hilton?Paris, Texas?Paris(Trojan prens)?
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 06 (NER), Phase 5 · 24 (Coreference Resolution)
 **Time:** ~60 分钟
 

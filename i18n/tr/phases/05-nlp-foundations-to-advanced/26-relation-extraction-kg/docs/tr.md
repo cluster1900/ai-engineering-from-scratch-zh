@@ -3,7 +3,7 @@
 > NER 找到了实体──实体连接──它们定定了──关系提取──它们之间的边找到──知识图是节点、边和其来源的总和──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 06 (NER), Phase 5 · 25 (Entity Linking)
 **Time:** ~60 分钟
 

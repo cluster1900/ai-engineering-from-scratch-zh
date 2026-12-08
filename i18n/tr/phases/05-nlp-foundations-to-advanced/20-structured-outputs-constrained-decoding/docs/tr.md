@@ -3,7 +3,7 @@
 > LLM'ye YSON'u isteyin. Çoğu zaman JSON elde edilir.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 17 (Chatbots), Phase 5 · 19 (Subword Tokenization)
 **Time:** ~60 minutes
 

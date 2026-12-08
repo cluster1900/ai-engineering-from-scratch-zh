@@ -3,7 +3,7 @@
 > Dekoder bir baskı özetini ayırt etme gücüyle değil, tüm kaynağı incelemeye başlar.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**5 . aşama · 09 .
 **Time:** ~45 分钟
 

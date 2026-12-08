@@ -3,7 +3,7 @@
 > I want a house on the northern side of the city. I want a house on the northern side of the city. I want a house on the northern side of the city. I want a house on the northern side of the city. I want a house on the northern side of the city. I want a house on the northern side of the city. I want a house on the northern side of the city. I want a house on the northern side of the city. I want a house on the northern side of the city. I want a house on the northern side of the city. I want a house on the northern side of the city. I want a house on the northern side of the city. I want a house on the northern side of the city.  I want to keep the city.  I want to keep the order so that the order is true.
 
 **类型：**Yapım
-**语言：**Python
+**语言：**Python, TypeScript
 **先修要求：**5 · 17 aşaması (Chatbots), 5 · 20 aşaması (Strukturlandırılmış çıkışlar)
 **时间：**75 dakika kadar .
 

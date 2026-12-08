@@ -3,7 +3,7 @@
 > "t içerir h" anlamı, t 后会得出 h 为真论――NLI ise öngörüleme içerir / çelişki / tarafsız görev── yüzeysel olarak kurum, ancak üretim sırasında önemli bir rol oynar──
 
 **类型：**Öğrenme
-**语言：**Python
+**语言：**Python, TypeScript
 **先修：**5 · 05 aşaması (duygu analizi), 5 · 13 aşaması (sorulara cevap vermek)
 **时间：**~ 60 dakika
 

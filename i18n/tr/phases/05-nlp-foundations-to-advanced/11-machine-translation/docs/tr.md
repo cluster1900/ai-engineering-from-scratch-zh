@@ -3,7 +3,7 @@
 > Tercüme, NLP Araştırmaları için 30 yıllık bir görevdir ve şimdi de devam ediyor.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**5 · 10 aşaması (Dikkat), 5 · 04 aşaması (GloVe, FastText, Subword)
 **Time:** ~75 minutes
 

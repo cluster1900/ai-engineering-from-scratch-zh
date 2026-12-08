@@ -3,7 +3,7 @@
 > F1'de yapılan tesadüfenin en iyi sonuçları ise, bu sayıyı güvence altına almak için yeterli bir kalibrin olmasıdır.
 
 **类型：**Yapım
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**5 · 13 aşaması (Soru yanıtlama), 5 · 14 aşaması (Mağlumat alımı)
 **时间：**~ 75 dakika
 

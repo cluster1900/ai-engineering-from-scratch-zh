@@ -3,7 +3,7 @@
 > BM25 精确但脆弱──Dense 覆面广,但会漏掉关键词──混合是2026年的默认选择──其他都是调──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 02 (BoW + TF-IDF), Phase 5 · 04 (GloVe, FastText, Subword)
 **Time:** ~75 分钟
 

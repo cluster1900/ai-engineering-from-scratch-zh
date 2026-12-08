@@ -3,7 +3,7 @@
 > Bir model, 100+ 种语言, bunların çoğu hiçbir eğitim verisi yok.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**5 · 04 aşaması (GloVe, FastText, Subword), 5 · 11 aşaması (Makine çevirisi)
 **Time:** ~45 分钟
 

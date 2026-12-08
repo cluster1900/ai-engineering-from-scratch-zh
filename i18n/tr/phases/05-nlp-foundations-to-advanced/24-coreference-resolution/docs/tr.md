@@ -3,7 +3,7 @@
 >  ona telefon eder. O, hiç cevap vermez. Doktor öğle yemeğinde.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 06 (NER), Phase 5 · 07 (POS & Parsing)
 **Time:** ~60 分钟
 

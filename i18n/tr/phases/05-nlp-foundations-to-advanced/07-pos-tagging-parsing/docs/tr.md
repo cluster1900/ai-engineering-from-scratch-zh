@@ -3,7 +3,7 @@
 > Bir kez çok popüler değildi. Sonra her LLM borulaması, yapılandırılmış bir şekilde test edilmesi gerekti.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**5 · 01 aşama (文本处理), 2 · 14 aşama (Naive Bayes)
 **Time:** ~45 minutes
 

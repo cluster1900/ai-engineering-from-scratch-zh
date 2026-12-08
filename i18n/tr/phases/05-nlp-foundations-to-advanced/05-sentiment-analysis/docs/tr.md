@@ -3,7 +3,7 @@
 > Klasik NLP görevleri. Burada ortaya çıkacak olan geleneksel metin sınıflandırması hakkında bilmeniz gereken en büyük kısım.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 02 (BoW + TF-IDF), Phase 2 · 14 (Naive Bayes)
 **Time:** ~75 minutes
 

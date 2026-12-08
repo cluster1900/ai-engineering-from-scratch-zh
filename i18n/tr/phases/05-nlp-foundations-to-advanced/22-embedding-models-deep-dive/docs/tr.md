@@ -3,7 +3,7 @@
 > Word2Vec için her kelime bir vektör sağlar. Modern Embedding Models için her bölüm bir vektör sağlar.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 5 · 03 (Word2Vec), Phase 5 · 14 (Information Retrieval)
 **Time:** ~60 minutes
 
