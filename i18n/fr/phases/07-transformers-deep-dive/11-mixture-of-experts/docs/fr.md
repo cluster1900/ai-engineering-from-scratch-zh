@@ -3,7 +3,7 @@
 > Un transformateur dense 70B sera utilisé pour chaque jeton  activer tous les paramètres―un 671B MoE Pour chaque jeton, il n'y a que 37B  paramètres activés, mais dans tous les indicateurs de référence, il est surmonté.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**La phase 7 · 05 (transformateur complet), la phase 7 · 07 (GPT)
 **Time:** ~45 minutes
 

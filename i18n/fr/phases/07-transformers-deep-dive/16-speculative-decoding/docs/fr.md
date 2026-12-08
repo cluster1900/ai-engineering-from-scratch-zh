@@ -3,7 +3,7 @@
 > Le décoding autorégressif est en série. Chaque jeton doit attendre le précédent jeton. Le décoding spéculatif a brisé cette chaîne: un modèle bon marché d'abord projet N 个 jeton, un modèle cher de vérifier toutes les N 个 jeton en une seule fois.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**Phase 7 · 07 (MG de causalité de la TPT), phase 7 · 12 (KV cache et attention flash)
 **Time:** ~60 minutes
 

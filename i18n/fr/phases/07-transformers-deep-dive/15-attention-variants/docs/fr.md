@@ -3,7 +3,7 @@
 > L'attention totale est un cercle. Chaque jeton peut voir chaque jeton, et la mémoire en est responsable.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**Phase 7 · 02 (auto-attention), phase 7 · 03 (multi-tête), phase 7 · 12 (KV cache / attention flash)
 **Time:** ~60 minutes
 

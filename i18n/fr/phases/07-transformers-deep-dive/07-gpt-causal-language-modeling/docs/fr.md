@@ -3,7 +3,7 @@
 > BERT 能看到两侧──GPT 只有能看到过去──三角面膜是现代AI中影响最深远的一行代码──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**La phase 7 · 02 (auto-attention), la phase 7 · 05 (transformateur complet), la phase 7 · 06 (BERT)
 **Time:** ~75 分钟
 

@@ -3,7 +3,7 @@
 > Encore une fois, le codeur est responsable de la compréhension.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**La phase 7 · 05 (transformateur complet), la phase 7 · 06 (BERT), la phase 7 · 07 (GPT)
 **Time:** ~45 minutes
 

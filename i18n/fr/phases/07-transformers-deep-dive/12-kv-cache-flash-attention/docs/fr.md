@@ -3,7 +3,7 @@
 > L'entraînement est en phase avec la limitation de FLOP.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求：**La phase 7 · 02 (auto-attention), la phase 7 · 05 (transformateur complet), la phase 7 · 07 (GPT)
 **Time:** ~75 minutes
 

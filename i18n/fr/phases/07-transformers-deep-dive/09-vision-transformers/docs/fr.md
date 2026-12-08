@@ -3,7 +3,7 @@
 > Une image est constituée de patch 组成网格── une phrase est constituée de Token 组成网格──同一个变压器都能处理──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **先修要求:**Phase 7 · 05 (transformateur complet), phase 4 · 03 (CNN), phase 4 · 14 (introduction des transformateurs de vision)
 **Time:** ~45 minutes
 
