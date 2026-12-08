@@ -3,7 +3,7 @@
 > Le cadre de préparation d'OpenAI v2(4月 du 2025) introduit les catégories de recherche: Autonomie à long terme, Sandbagging, Réplication autonome et Adaptation, Garanties de réduction, elles diffèrent des catégories suivantes. Les catégories suivantes seront incitées à publier des rapports de capacités ainsi que des rapports de garanties, et le FSF v3 du Groupe consultatif en matière de sécurité sera examiné.
 
 **Type:** Learn
-**Languages:** Python (stdlib, three-framework decision-table diff tool)
+**Languages:** Python (stdlib, three-framework decision-table diff tool), TypeScript
 **Prerequisites:** Phase 15 · 19 (Anthropic RSP)
 **Time:** ~45 minutes
 

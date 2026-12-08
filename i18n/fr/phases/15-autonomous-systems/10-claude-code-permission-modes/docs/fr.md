@@ -3,7 +3,7 @@
 > 权限阶梯 de l'examen par action à la ratification de tout 是利用 管控自主代理 无需询问就能做的方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问就能做什么方式. 无需询问的模式. 无需询问的模式. 无需询问的模式. 无需审核的模式. 无需审核方式.`auto` Le mode de contrôle est remplacé par un modèle de classification indépendant  substituant la ratification par action: il examine la mesure avant de la mettre en œuvre et empêche toute mise à niveau dépassant la portée de la demande `max_turns`et `max_budget_usd`强制执行──`auto`La disponibilité dépend du plan, de l'organisation ou de l'activation du modèle et du fournisseurAnthropique a été clairement indiqué, le classifiateur, l'utilisation unique, n'est pas suffisant.
 
 **类型：**Apprendre à apprendre
-**语言：**Python(stdlib, deux étapes de simulateur de classification)
+**语言：**Python, le simulateur de classification de deux étapes, TypeScript
 **先修要求：**Phase 15 · 01(Agent de long horizon),Phase 15 · 09(Paysage d'agent de codage)
 **时间：**Il est 45 minutes.
 

@@ -3,7 +3,7 @@
 > L'opérateur ChatGPT (en anglais) va compléter avec des recherches approfondies pour former un agent navigateur/terminal et se lancer sur BrowseComp avec 68,9% de création SOTA. OpenAI est lancé en 2025.
 
 **Type:** Learn
-**Languages:** Python (stdlib, indirect prompt-injection attack surface model)
+**Languages:** Python (stdlib, indirect prompt-injection attack surface model), TypeScript
 **先修要求：**Phase 15 · 10 (modalités d'autorisation), phase 15 · 01 (agents à long horizon)
 **Time:** ~45 minutes
 

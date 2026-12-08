@@ -3,7 +3,7 @@
 > Le dernier cycle de réforme de soi se situe à l'intérieur de la logique. Le modèle génère une chaîne de pensées, conserve les résultats obtenus avec la réponse correcte et met en place des ajustements sur ces résultats. C'est le STaR.
 
 **Type:** 学习
-**Languages:** Python (stdlib, bootstrap-loop 模拟器)
+**Languages:** Python (stdlib, bootstrap-loop 模拟器), TypeScript
 **Prerequisites:** Phase 13 · 01-03 (Reasoning and CoT), Phase 15 · 01 (long-horizon 框架)
 **Time:** ~60 分钟
 

@@ -3,7 +3,7 @@
 > CAISSI (Centre for Advancing Innovation and Standards for Super Intelligence) est un centre gouvernemental du ministère américain du Commerce, NIST, chargé d'élaborer des accords volontaires et une évaluation des capacités non impliquées avec l'IA. Avant le renom de 2026 de NIST, il s'appelait CAISI (Centre for Advancing Innovation and Innovation) et a fréquemment étudié la société CAIS (Centre for AI Safety) et l'organisation de l'AI. Ce cours définira la distinction entre les deux et comprendra leurs propres responsabilités.
 
 **类型：**Apprendre à apprendre
-**语言：**Python (stdlib, four classe de mesures de réparation et de réparation)
+**语言：**Python (stdlib, four classe et équivalent), TypeScript
 **先修要求：**La phase 15 · 19(RSP),la phase 15 · 20(PF + FSF)
 **时间：**Il est 45 minutes.
 

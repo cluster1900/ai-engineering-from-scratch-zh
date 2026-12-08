@@ -3,7 +3,7 @@
 > Le commutateur de commande est un agent de conservation en dehors de l'édition Boolean  Redis key ✓ Feature flag ✓ Signed configuration  utilisé pour un agent de désactivation complète ✓ Circuit breaker ✓ Grâce à un autre type de commande, il déclenche un mode spécifique (par exemple, cinq appels identiques à l'outil), suspend un chemin problématique, puis se met à niveau vers l'homme. ✓ Canary token ✓ Héritage de la technique de tricherie classique: un faux certificat ou un enregistrement de honeypot, agent n'a aucune raison valable de le toucher; une fois visité, il émet des alertes ✓ eBPF données ✓ Cilium) peut être utilisé dans le noyau pour la mise en quarantaine de la sortie de la poubelle ✓ Forensique publique ✓ Points de référence de Cilium dérivés ✓ Références de données, définies par rapport, ne sont pas mises en charge pour la latence de données P99 ✓ 1 seconde ✓ La politique de propagation ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓
 
 **Type:** Learn
-**Languages:** Python (stdlib, three-detector simulator: kill switch, circuit breaker, canary)
+**Languages:** Python (stdlib, three-detector simulator: kill switch, circuit breaker, canary), TypeScript
 **先修要求：**Phase 15 · 13 (governeurs des coûts), phase 15 · 10 (modalités d'autorisation)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > Les agents de production ne seront pas en fonctionnement`while True`Les sessions seront suspendues en attendant l'entrée artificielle, et peuvent continuer à exister après leur déploiement.`thread_id`Pour le dernier point de contrôle de la clé  Rétablissement. Une nouvelle facilité d'utilisation, une ancienne mode  Workflow 编排 编排 只是多一个新的输入:LLM 调用作为不确定性活动,必须在恢复时被确定性重播──
 
 **Type:** Learn
-**Languages:** Python (stdlib, minimal durable-execution state machine)
+**Languages:** Python (stdlib, minimal durable-execution state machine), TypeScript
 **先修要求：**Phase 15 · 10 (modalités d'autorisation), phase 15 · 01 (agents à long horizon)
 **Time:** ~60 minutes
 

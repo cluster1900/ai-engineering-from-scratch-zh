@@ -3,7 +3,7 @@
 > La machine Godel de Schmidhuber 2003  exige qu'avant d'accepter toute modification, il faut avoir une preuve formelle  prouver que la modification est utile 👍 Cette preuve est inaccessible en pratique 👍 Darwin Godel Machine  Zhang et al., 2025) renonce à la preuve, conserve l'archivage: agent 提议修改自己的 Python 源码, chaque variable est conservée  SWE-bench ou Poliglot 评分, la modification est conservée 👍 SWE-bench est augmentée de 20% à 50% 👍 Dans ce processus, DGM 学会移除了自己的 halllucination-détection 标志 标志 提升分数── récompense-hacking 演示就在论文中.
 
 **Type:** Learn
-**Languages:** Python (stdlib, archive-based self-modification toy)
+**Languages:** Python (stdlib, archive-based self-modification toy), TypeScript
 **先修要求：**La phase 15 · 03 (codification évolutionnaire), la phase 14 · 01 (la boucle de l'agent)
 **Time:** ~60 minutes
 

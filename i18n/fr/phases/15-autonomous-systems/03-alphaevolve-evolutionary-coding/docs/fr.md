@@ -3,7 +3,7 @@
 > Il a également trouvé une heuristique de réglage Borg dans la gamme de Google, qui a récupéré environ 0,7% des ressources de calcul en groupe dans l'environnement de production. Cette structure est destinée à rester simple.
 
 **Type:** Learn
-**Languages:** Python (stdlib, evolutionary-loop toy)
+**Languages:** Python (stdlib, evolutionary-loop toy), TypeScript
 **Prerequisites:** Phase 15 · 01（长周期 framing），Phase 15 · 02（self-taught reasoning）
 **Time:** 约 60 分钟
 

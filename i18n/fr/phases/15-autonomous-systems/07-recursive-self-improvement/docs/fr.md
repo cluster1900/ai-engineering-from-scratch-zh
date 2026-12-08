@@ -3,7 +3,7 @@
 > L'auto-amélioration récursive (RSI) n'est plus une hypothèse. Le laboratoire ICLR 2026 RSI [23 avril 27 日] définira son dérivé comme un problème d'ingénierie doté d'outils spécifiques.
 
 **Type:** Learn
-**Languages:** Python (stdlib, capability-vs-alignment race simulator)
+**Languages:** Python (stdlib, capability-vs-alignment race simulator), TypeScript
 **Prerequisites:** Phase 15 · 04 (DGM), Phase 15 · 06 (AAR)
 **Time:** ~60 分钟
 

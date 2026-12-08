@@ -3,7 +3,7 @@
 > L'analyse de l'IA de Sakana v2 (Yamada et coll., arXiv:2504.08066) 运行完整的研究循环:假设、代码、实验、图表、写作、投稿。它是第一个让生成论文通过ICLR 2025 atelier peer review的系统──独立评估 (Beel et coll.) 发现,42% des expériences因编码错误失败,literature review也经常把既有概念错误标记为小说──Sakana 自己的 docs 警告说, cette base de code 会执行 LLM 编写的代码,并建议使用Docker 隔离──这两幅图景共同构成重点──
 
 **Type:** Learn
-**Languages:** Python (stdlib, research-loop state-machine toy)
+**Languages:** Python (stdlib, research-loop state-machine toy), TypeScript
 **Prerequisites:** Phase 15 · 03 (AlphaEvolve), Phase 15 · 04 (DGM)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > Chaque fois que le graphe-état  transformation  ville sera durable. Lorsque le travailleur  effondrement, son bail  expire, un autre travailleur  prendra contact  saisir   le dernier point de contrôle  saisir   Les objets durables Cloudflare  passeront plusieurs heures ou plusieurs semaines  état de conservation     Propose-then-commit  Leçon 15) pour chaque action définir  plan  rollback                                                                                                                                                                                                                                                                                                                                                                                                                       
 
 **Type:** 学习
-**Languages:** Python（stdlib，checkpoint 与 rollback state machine）
+**Languages:** Python（stdlib，checkpoint 与 rollback state machine）, TypeScript
 **Prerequisites:** Phase 15 · 12（Durable execution），Phase 15 · 15（Propose-then-commit）
 **Time:** ~60 分钟
 

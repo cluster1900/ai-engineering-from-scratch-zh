@@ -3,7 +3,7 @@
 > METR(précurant pour ARC Evals) depuis le 12 janvier 2023 pour devenir indépendant 501 ((c) 3) 组织──他们的时间视野1.1基准(2026年1月) 将任务成功概率与 log(专家人类完成时间) 拟合为一个物流曲线;在50% 概率处交点定义为模型的时间视野──20252026年 参与集 覆盖 GPT-5.1、1GPT-5.1-Codex-Max,以及原型监控评估(监控能力是否发现侧任务;代理能否规避) 基准套件:CASH MLT180+ 个别、已设置了SWE、推理测任务; 分钟到8小时) RE-Bench 71 专家带带基线任务的 MLWA 署 AWA    记录                                                                                                                                                       
 
 **类型：**Apprenez à le faire
-**语言：**Python (stdlib, estimateur d'horizon logistique)
+**语言：**Python (stdlib, estimateur d'horizon logistique), TypeScript
 **先修：**Phase 15 · 01 (agents à long horizon), phase 15 · 19 (RSP)
 **时间：**- 60 minutes
 

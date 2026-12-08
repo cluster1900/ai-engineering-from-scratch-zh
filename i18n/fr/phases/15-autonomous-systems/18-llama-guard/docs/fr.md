@@ -3,7 +3,7 @@
 > Llama Guard 3(Meta,Llama-3.1-8B base, pour la sécurité du contenu affinée) sera selon la taxonomie de risque MLCommons 13, pour LLM 输入和输出进行分类. Une variante quantifiée 1B-INT4 peut être utilisée sur les processeurs mobiles à une vitesse supérieure à 30 jetons/seconde. Llama Guard 4 est Multimodal (image + texte), étendu à la catégorie S1S14 (incluant l'abus d'interprète de code S14), et est également le remplacement de Llama Guard 3 8B/11B.
 
 **Type:** Learn
-**Languages:** Python (stdlib, category-tagged classifier simulator)
+**Languages:** Python (stdlib, category-tagged classifier simulator), TypeScript
 **前置要求：**La phase 15 · 10 (权限模式), la phase 15 · 17 (Constitution)
 **Time:** ~45 minutes
 

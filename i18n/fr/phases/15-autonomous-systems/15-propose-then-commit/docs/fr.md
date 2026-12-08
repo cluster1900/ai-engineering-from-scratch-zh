@@ -3,7 +3,7 @@
 > 2026 ann ann annonce de l'HITL est spécifique. Il n'est pas agent 发问, utilisateur cliquez sur Approve── il est proposer-then-commit: proposée action 会连同无权关 持久化到可久存储; 意图、数据系、许可触及、爆射和滚动计划 呈现给评论家; 只有在明确确认后才 commit; 执行后再验证,确认副作用 确实发生──`interrupt()`Ajouter le point de contrôle PostgreSQL, Microsoft Agent Framework`RequestInfoEvent`, ainsi que Cloudflare `waitForApproval()`Il s'agit d'un mode d'échec typique: approuver le timbre de caoutchouc: approuver; pas de révision.
 
 **Type:** 学习
-**Languages:** Python (stdlib，带 idempotency 的 propose-then-commit state machine)
+**Languages:** Python (stdlib，带 idempotency 的 propose-then-commit state machine), TypeScript
 **前置要求：**La phase 15 · 12 (exécution durable), la phase 15 · 14 (filtre)
 **Time:** ~60 分钟
 

@@ -3,7 +3,7 @@
 > Anthropic dans sandbox indépendante并行运行多个Claude Opus 4.6 Autonomous Alignment Researchers 团队,并通过一个共享论坛 协调; le journal de ce forum se trouve hors de toute sandbox ((donc l'agent 无法删除 son propre enregistrement) ⋅ Dans le problème de la formation de faible à fort, la performance de l'AAR dépasse celle des chercheurs humains ⋅Anthropic ⋅ son résumé note que le workflow réglementaire ⋅往往会限制 AAR ⋅ flexibilité et performance de baisse ⋅ Automatisation de l'alignement de recherche ⋅ compressée ⋅ temps de réunion, et compressée ⋅ est l'expression de RSP ⋅ réellement à détecter ⋅风险
 
 **Type:** Learn
-**Languages:** Python (stdlib, parallel-research-forum simulator)
+**Languages:** Python (stdlib, parallel-research-forum simulator), TypeScript
 **前置要求：**La phase 15 · 05 (Scientiste de l'IA v2), la phase 15 · 04 (DGM)
 **Time:** ~60 minutes
 

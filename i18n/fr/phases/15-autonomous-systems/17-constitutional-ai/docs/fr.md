@@ -3,7 +3,7 @@
 > Anthropic 发表于 2026 1er 22 日 Claude Constitution 共 79 页, adopte CC0 授权. Elle passe de la réglementation à la réglementation à la réglementation à la réglementation, et établit quatre niveaux de priorité: 1) sécurité et soutien à la surveillance humaine, 2) éthique, 3) guide anthropic, 4) utilité. Le comportement est divisé en interdiction de code dur (liver les capacités de mise en valeur des armes biologiques, CSAM) et défaut de code doux: les méthodes d'exploitation et les utilisateurs ne peuvent pas être couverts, les méthodes d'exploitation des dernières peuvent être définis dans la réglementation des frontières. La version originale de 2022  Bai et al.                                                                                                                                                                      
 
 **Type:** Learn
-**Languages:** Python (stdlib, four-tier priority resolver)
+**Languages:** Python (stdlib, four-tier priority resolver), TypeScript
 **前置要求：**Phase 15 · 06 (étude d'alignement automatique), phase 15 · 10 (权限模式)
 **Time:** ~60 minutes
 

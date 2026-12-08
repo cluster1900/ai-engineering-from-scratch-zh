@@ -3,7 +3,7 @@
 > Les études ont déjà reçu quatre primitives de boucles d'auto-amélioration utilisées pour lier les éléments à l'auto-amélioration. Les invariants formels doivent être créés à chaque édition. Les ancres d'alignement doivent être modifiées. Les contraintes multi-objectives doivent être créées pour chaque dimension.
 
 **Type:** Learn
-**语言：**Python (stdlib, boucle limitée avec vérification invariante)
+**语言：**Python (stdlib, boucle délimité avec vérification invariante), TypeScript
 **Prerequisites:** Phase 15 · 07 (RSI), Phase 15 · 04 (DGM)
 **Time:** ~60 minutes
 

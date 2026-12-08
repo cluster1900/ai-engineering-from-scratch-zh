@@ -3,7 +3,7 @@
 > SWE-bench Verified dans les trois années à venir de 4%  augmenté à 80,9%  Le même Claude Sonnet 4.5 en SWE-agent v1 en hauteur de 43,2%, en Cline autonome en hauteur de 59,8%  Aujourd'hui, l'échafaudage et le modèle autour du modèle sont aussi importants que le modèle lui-même  OpenHands(précédent pour OpenDevin) est la plateforme la plus active sous licence MIT, son CodeAct loop va exécuter des actions Python directement dans la boîte à sable, et non JSON appels  头条 numérique couvre un problème de méthodologie  100 个 SWE-bench Verified 任务中有 161 个只需要1:52 行修改, alors que SWE-bench Pro10 行任务)                                                                                                                                                                
 
 **类型：**Apprendre à apprendre
-**语言：**Python(stdlib,CodeAct vs JSON outil-appel à la comparation)
+**语言：**Python(stdlib,CodeAct vs JSON outil-appel par rapport), TypeScript
 **先修要求：**Phase 14 · 07(Utilisation des outils),Phase 15 · 01(Agent à long horizon)
 **时间：**Il est 45 minutes.
 
