@@ -3,7 +3,7 @@
 > 2026 ano de geração de som quase todo são Token. EnCodec, SNAC, Mimi e DAC irá transformar a forma de onda em transformador.
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 02 (Spectrograms), Phase 10 · 11 (Quantization), Phase 5 · 19 (Subword Tokenization)
 **Time:** ~60 minutes
 

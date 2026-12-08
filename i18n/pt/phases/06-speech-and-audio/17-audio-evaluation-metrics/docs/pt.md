@@ -3,7 +3,7 @@
 > 无法衡量东西,就无法发布;;本课为每种音频任务命名 2026年的指标:ASR:ASR: WER: CER: RTFx: TTS: MOS: UTMOS: SECS: WER: WER: ASR: RUND-TRIPS: MMAU: LongAudioBench:音乐: FAD: CLAP: 
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 04, 06, 07, 09, 10; Phase 2 · 09 (Model Evaluation)
 **Time:** ~60 minutes
 

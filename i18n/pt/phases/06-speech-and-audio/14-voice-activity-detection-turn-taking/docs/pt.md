@@ -3,7 +3,7 @@
 > Cada agente de voz é bem sucedido dependendo de dois julgamentos: o usuário está agora em conversa, bem como eles estão falando concluído?
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 11（Real-Time Audio），Phase 6 · 12（Voice Assistant）
 **Time:** ~45 分钟
 

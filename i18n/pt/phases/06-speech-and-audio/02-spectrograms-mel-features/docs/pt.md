@@ -3,7 +3,7 @@
 > O gráfico de frequência de Mel é um gráfico de frequência de Mel que é usado diretamente no modelo de voz e som, mas também em parte do modelo, por isso o primeiro deve ser combinado com o modelo de onda.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 01 (Audio Fundamentals)
 **Time:** ~45 分钟
 

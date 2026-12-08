@@ -3,7 +3,7 @@
 > Os modelos de áudio-língua de 2026 podem ser analisados em relação ao som + áudio ambiental + música. Qwen2.5-Omni-7B em MMAU-Pro alcança o GPT-4o Áudio 水平──Audio Flamingo Próximo em LongAudioBench superior a Gemini 2.5 Pro── a diferença entre o código aberto e o código fechado já desapareceu, exceto para tarefas de áudio múltipla, neste tipo de tarefas todos os modelos estão perto de um nível de aceleração─
 
 **Type:** Learn
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 04 (ASR), Phase 12 · 03 (Vision-Language Models), Phase 7 · 10 (Audio Transformers)
 **Time:** ~45 分钟
 

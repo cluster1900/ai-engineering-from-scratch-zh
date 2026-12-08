@@ -3,7 +3,7 @@
 > O reconhecimento do som é realizado em cada etapa do tempo, depois de um modelo de sequência de entendendo o inglês e o silencioso ligá-los juntos.
 
 **Type:** 构建
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 02 (Spectrograms & Mel), Phase 5 · 08 (用于文本的 CNNs & RNNs), Phase 5 · 10 (Attention)
 **Time:** ~45 分钟
 

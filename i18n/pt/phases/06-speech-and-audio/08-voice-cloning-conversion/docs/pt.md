@@ -3,7 +3,7 @@
 > A clonagem de voz vai usar a voz de outra pessoa para ler o seu texto. A conversão de voz vai manter o que você diz, ao mesmo tempo em que a sua voz é transformada em voz de outra pessoa.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 6 · 06 (Speaker Recognition), Phase 6 · 07 (TTS)
 **Time:** ~75 分钟
 

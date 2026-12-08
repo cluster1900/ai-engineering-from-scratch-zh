@@ -3,7 +3,7 @@
 > ASR  pergunta  eles disseram o que?  reconhecimento de oradores  pergunta  é quem diz?  forma matemática parece ser a mesma, isto é, embutida mais cosina, mas cada decisão de produção depende de um único número EER 
 
 **类型：**Construir
-**语言：**Python
+**语言：**Python, TypeScript
 **先修要求：**Fase 6 · 02 (Espectogramas & Mel), Fase 5 · 22 (Modelos de incorporação)
 **时间：**- 45 minutos.
 

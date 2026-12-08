@@ -3,7 +3,7 @@
 > As ondas são sinal bruto. Os espectrogramas são a forma de expressão. As características do mel são adequadas à forma de ML.
 
 **类型：**- aprendizagem
-**语言：**Python
+**语言：**Python, TypeScript
 **前置要求：**Fase 1 · 06 (Vectores e Matrizes), Fase 1 · 14 (概率分布)
 **时间：**- 45 minutos.
 

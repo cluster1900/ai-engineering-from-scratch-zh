@@ -3,7 +3,7 @@
 > A velocidade de produção de clonagem de voz ultrapassou rapidamente os meios de defesa. O sistema de produção de nível de voz de 2026 precisa de duas coisas: um que irá testar o verdadeiro idioma e o falso idioma, e um que pode ser comprimido e editado.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **先修要求：**Fase 6 · 06 (Reconhecimento de alto-falantes), Fase 6 · 08 (Clonagem de voz)
 **Time:** ~75 minutes
 
