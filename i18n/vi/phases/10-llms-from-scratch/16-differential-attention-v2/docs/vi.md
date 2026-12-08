@@ -3,7 +3,7 @@
 > Softmax Attention 会在每个不匹配的代币上分散少量概率. 在 100k 个代币上,这些噪音会积累并淹没信号.  Differential Transformer(Ye et al., ICLR 2025) thông qua sẽ Attention 计算为两个 softmax 的差来解决这个问题,从而减去共享噪音的下限.
 
 **类型:**构建
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), Rust
 **前置要求:**Giai đoạn 7 · 02 (tự quan tâm), Giai đoạn 7 · 15 (những biến thể chú ý), Giai đoạn 10 · 14 (giải hành kiến trúc)
 **时间:**~ 60 phút
 

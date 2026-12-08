@@ -3,7 +3,7 @@
 > Giai đoạn 10 · Bài học 14 đặt tên cho mỗi mô hình mở đều sẽ điều chỉnh sáu cấu trúc quay──DeepSeek-V3(12月, 2024 năm, tổng số 671B, hoạt động số 37B) điều chỉnh tất cả sáu quay,并额外加入四项:Multi-Head Latent Attention、无辅助负载均衡、Multi-Token Prediction,以及DualPipe training──本课会从上下阅读DeepSeek-V3的架构,并根据发布配置已推推出每参数──毕竟,你将能够学会解释为什么671B/37B 这个是正确的押注,以及为什么MLA + MoE 组合在前沿模型中单独占用比例.
 
 **类型：**Học tập
-**语言：**Python(stdlib,参数计算器)
+**语言：**Python(stdlib,参数计算器), Rust
 **先修要求：**Giai đoạn 10 · 14(开放模型讲解) 、Giai đoạn 10 · 17(NSA) 、Giai đoạn 10 · 18(MTP) 、Giai đoạn 10 · 19(DualPipe)
 **时间：**约75分钟
 

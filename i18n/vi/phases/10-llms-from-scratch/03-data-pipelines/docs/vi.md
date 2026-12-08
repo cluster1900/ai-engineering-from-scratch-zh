@@ -3,7 +3,7 @@
 > Mô hình là một tấm gương. Nó sẽ phản ánh bất kỳ dữ liệu nào bạn cung cấp cho nó. Nó sẽ phản ánh chất rác một cách hoàn hảo.
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, Rust
 **Prerequisites:** Phase 10, Lessons 01-02 (Tokenizers, Building a Tokenizer)
 **Time:** ~90 minutes
 

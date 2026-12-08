@@ -3,7 +3,7 @@
 > Tất cả các nội dung của bài học 01 đến 12 đều là một giai đoạn của cùng một đường ống. Bài học này là chuyển các giai đoạn này thành một khung kịch bản hoạt động từ cuối đến cuối:tokenize,pre-train,scale,SFT,align,evaluate,quantize,serve. Bạn sẽ không được đào tạo trên máy tính xách tay một mô hình 70B. Bạn sẽ phát triển lớp dàn xếp,manifest,eval gate và rollback plan, đó là 2026 năm đội biên giới sử dụng để quyết định những gì có thể phát hành cơ chế đó. Đây là cột mốc của giai đoạn này.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** All Phase 10 lessons 01-12
 **Time:** ~120 minutes
 

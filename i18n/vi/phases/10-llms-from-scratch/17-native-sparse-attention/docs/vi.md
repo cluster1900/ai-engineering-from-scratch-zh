@@ -3,7 +3,7 @@
 > Trong 64k Token, Attention sẽ ngâm 70-80% decode 延迟. Mỗi mô hình mở 实验室 có các chương trình sửa chữa nó. DeepSeek của NSA (ACL 2025) là chương trình thực sự đứng vững.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 7 · 12 (KV cache, flash-attention), Phase 7 · 15 (attention variants), Phase 10 · 16 (differential attention)
 **Time:** ~60 minutes
 

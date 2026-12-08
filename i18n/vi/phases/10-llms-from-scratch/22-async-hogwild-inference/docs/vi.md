@@ -3,7 +3,7 @@
 > Việc giải mã giả định (Phase 10 · 15) sẽ diễn ra trong một chuỗi đơn lẻ trong các mã thông báo trong các khung đa đại lý sẽ diễn ra trong toàn bộ chuỗi trong các chuỗi, nhưng sẽ bắt buộc sự phối hợp rõ ràng trong việc bỏ phiếu. Inference(Rodionov et al., arXiv:2504.06261) làm một điều khác:并行运行 cùng một LLM N 个实例,并让它们共享一个关键值缓存――每个工人都能立即看到其他工人生成的代币――现代推理模型QwQ、DeepSeek-R1无需任何细节调整,就能通过这个共享缓存自我协调―― phương pháp này vẫn đang ở giai đoạn thử nghiệm, nhưng nó mở ra một chiều dài hoàn toàn mới của sự song song của suy luận, và cũng giải mã chính xác. mô phỏng,并 giải thích tại sao sự hợp tác lưu trữ chung sẽ xuất hiện từ khả năng suy luận của mô hình hiện có.
 
 **类型：**Xây dựng
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), Rust
 **先修：**Giai đoạn 10 · 12 ((những kết quả tối ưu hóa),Giai đoạn 10 · 15 ((những kết quả dự đoán)
 **时间：**~ 60 phút
 

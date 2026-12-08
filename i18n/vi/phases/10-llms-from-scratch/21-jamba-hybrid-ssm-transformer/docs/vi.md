@@ -3,7 +3,7 @@
 > Mô hình không gian nhà nước (SSM) và Transformer  muốn gì khác nhau. Transformer  thông qua Attention 换取质量, nhưng giá cả là sự phức tạp thứ hai. SSM  thông qua chuyển tiếp chuyển đổi định tuyến thời gian suy luận và lượng thường trong bộ nhớ, nhưng chất lượng落后. Jamba của AI21 (March 2024) và Jamba 1.5 (August 2024) đưa chúng vào cùng một mô hình: mỗi 7 Mamba layer配 1 layer Transformer, mỗi khối sử dụng MoE,并 cung cấp có thể hoạt động trong một đơn vị 80GB GPU trên khung hình 256k khung hình. Mamba-3 (ICLR 2026) thông qua các dự đoán không gian số và MIMO tăng cường SSM 侧.
 
 **Type:** Learn
-**Languages:** Python (stdlib, layer-mix calculator)
+**Languages:** Python (stdlib, layer-mix calculator), Rust
 **前置要求:**Giai đoạn 10 · 14 (nền kiến trúc mô hình mở), Giai đoạn 10 · 17 (tránh chú ý ít bản địa)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > Giai đoạn 7 · Bài học 16 chứng minh toán học: Leviathan  từ chối quy tắc sẽ đảm bảo phân phối của các chứng minh. Bốn bài học từ đào tạo  nhìn nhìn xem phân phối của các chứng minh. 2026 năm sản xuất cấp độ Khác định tính. EAGLE-3 sẽ dự thảo mô hình từ chi phí gần như trở thành một mạng nhỏ được thiết kế chuyên biệt, nó dựa trên các trạng thái ẩn của các chứng minh.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 7 · 16（speculative decoding math），Phase 10 · 12（inference optimization）
 **Time:** ~75 minutes
 

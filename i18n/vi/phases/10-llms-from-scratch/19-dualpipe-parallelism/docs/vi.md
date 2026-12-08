@@ -3,7 +3,7 @@
 > DeepSeek-V3 sử dụng 2.048 张 H800 GPU  đào tạo, các chuyên gia MoE phân tán trên nhiều node. Biểu tượng giao tiếp toàn cầu của chuyên gia xuyên node. Mỗi 1 giờ GPU của các chuyên gia cần 1 giờ giao tiếp GPU. Các GPU có một nửa thời gian ở trong không gian.
 
 **Type:** Learn
-**Languages:** Python (stdlib, schedule simulator)
+**Languages:** Python (stdlib, schedule simulator), Rust
 **Prerequisites:** Phase 10 · 05（distributed training、FSDP、DeepSpeed），Phase 10 · 14（open-model architectures 和 MoE）
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > Từ GPT-2 đến Llama 3, mỗi tự quay trở lại LLM ở mỗi vị trí đều dựa trên một lỗ  luyện tập: dự đoán tiếp theo Token。DeepSeek-V3 ở mỗi vị trí tăng một lỗ thứ hai: dự đoán lại sau đó Token。 thêm 14B 参数( trên mô hình 671B) thông qua dòng chảy Gradient được蒸回主模型, trong khi các đầu MTP được đào tạo tốt được sử dụng lại trong các bản thảo giải mã phỏng đoán, tỷ lệ chấp nhận vượt quá 80%。1.8× sinh lượng 吞吐量 gần như miễn phí.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 10 · 04（预训练 mini GPT）、Phase 10 · 15（speculative decoding）
 **Time:** ~60 分钟
 
