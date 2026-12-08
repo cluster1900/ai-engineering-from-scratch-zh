@@ -3,7 +3,7 @@
 > एक परिकल्पना  बहुत सस्ती  जानिए क्या किसी ने इसे साबित कर दिया है, तो महंगी बात है  निर्माण पुनः प्राप्ति परत, धावक  आरंभ सैंडबॉक्स  से पहले इस प्रश्न का उत्तर दें 
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 Track A lessons 20-29
 **Time:** ~90 分钟
 

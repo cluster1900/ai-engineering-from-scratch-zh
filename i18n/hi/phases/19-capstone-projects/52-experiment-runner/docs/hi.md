@@ -3,7 +3,7 @@
 > लूप की ईमानदारी की डिग्री इसके मापों पर निर्भर करती है।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 Track A lessons 20-29
 **Time:** ~90 分钟
 

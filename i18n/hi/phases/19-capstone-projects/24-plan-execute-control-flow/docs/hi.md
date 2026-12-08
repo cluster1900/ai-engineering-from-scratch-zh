@@ -3,7 +3,7 @@
 > 无法承受 विफलता का योजना 才是代理──先构建重新规划者──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 lessons 01-07, Phase 14 lesson 01
 **Time:** ~90 minutes
 

@@ -3,7 +3,7 @@
 > साकाना के एआई-साइंटिस्ट-v2 ने एक पूर्ण शोध प्रकाशित किया। एजेन्ट लैबोरेटरी ने प्रयोग किया। एलेन एआई ने एक ट्रैक साझा किया। 2026 के वर्ष के प्रारूप में, एक प्रयोग पर योजना-कार्य-सत्यापन पेड़ खोज, लागत के साथ बजट, साखोशीकृत कोड निष्पादन, दृष्टि-वापसी लेटेक्स लेखक, और स्वचालित न्यूरआईपीएस शैली समीक्षक समूह का आयोजन किया गया है। यह एक ऐसा सिस्टम बनाने का मुख्य पत्थर है, जो प्रत्येक लेख में $ 30 से अंत तक चलेगा, और साकाना के माध्यम से रेत-उड़ान लाल टीम को रिकॉर्ड करेगा।
 
 **Type:** Capstone
-**Languages:** Python（agent + sandbox）、LaTeX（output）
+**Languages:** Python（agent + sandbox）、LaTeX（output）, TypeScript
 **Prerequisites:** Phase 2（ML）、Phase 3（Deep Learning）、Phase 7（transformers）、Phase 10（LLMs from scratch）、Phase 14（agents）、Phase 15（autonomous）、Phase 16（multi-agent）、Phase 18（safety）
 **Phases exercised:**P0 · P2 · P3 · P7 · P10 · P14 · P15 · P16 · P18
 **Time:** 40 小时

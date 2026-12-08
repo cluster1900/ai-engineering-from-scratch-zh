@@ -3,7 +3,7 @@
 > LaTeX कंकाल एक शोधकर्ता और टाइपसेटर के बीच एक अनुबंध है। यदि अनुबंध टूट जाता है, तो दस्तावेज़ को संकलित नहीं किया जा सकता है, और विफलता बहुत स्पष्ट होगी।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 50-53
 **Time:** ~90 minutes
 

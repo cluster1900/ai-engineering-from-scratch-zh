@@ -3,7 +3,7 @@
 > हर्नेस यही एजेंट है, मॉडल ही सहसंसादक है, आप किसी भी मॉडल के लूप कॉन्ट्रैक्ट में शामिल हो सकते हैं।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 lessons 01-07, Phase 14 lesson 01
 **Time:** ~90 minutes
 

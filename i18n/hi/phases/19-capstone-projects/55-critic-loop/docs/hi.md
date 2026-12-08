@@ -3,7 +3,7 @@
 > पहली बार जब "अच्छा लग रहा है" का आलोचक लौटता है तो बुरा होता है। हमेशा "काम की जरूरत" का आलोचक लौटता है।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 lessons 50-53
 **Time:** ~90 minutes
 

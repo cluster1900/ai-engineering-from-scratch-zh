@@ -3,7 +3,7 @@
 > एक शोध एजेंट यदि एक ही प्रश्न दो बार पूछता है, तो वह एक बर्बाद टोकन में है।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 19 Track A lessons 20-29
 **Time:** ~90 分钟
 

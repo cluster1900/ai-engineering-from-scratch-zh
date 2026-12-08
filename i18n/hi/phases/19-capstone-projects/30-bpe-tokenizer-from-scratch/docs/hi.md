@@ -3,7 +3,7 @@
 > 字节进, 字节出, 字节再回到相同字节──构建每现代文本模型仍起步于此的Tokenizer──
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 04 lessons, Phase 07 transformer lessons
 **Time:** ~90 minutes
 

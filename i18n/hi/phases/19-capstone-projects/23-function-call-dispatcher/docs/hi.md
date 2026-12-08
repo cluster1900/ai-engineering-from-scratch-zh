@@ -3,7 +3,7 @@
 > डिस्पैचर एक योजना है जहां प्रत्येक प्रतिबद्धता खरीदी जा रही है।
 
 **Type:** Build
-**Languages:** Python
+**Languages:** Python, TypeScript
 **Prerequisites:** Phase 13 lessons 01-07, Phase 14 lesson 01
 **Time:** ~90 minutes
 

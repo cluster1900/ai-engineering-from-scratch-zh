@@ -3,7 +3,7 @@
 > 无可观察的代理利用是一个会花钱的黑盒──本课会手写一个跨度构造商,发发出符合OpenTelemetry GenAI的语义公约的记录,把它们写在JSON-Lines文件中,每行一个跨度,并以普罗梅蒂乌斯文本格式 暴露计和 histograms──整个实现都是Stdlib Python,并且可离线运行──
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 19 · 25 (verification gates), Phase 19 · 26 (sandbox), Phase 19 · 27 (eval harness), Phase 13 · 20 (OpenTelemetry GenAI), Phase 14 · 23 (OTel GenAI conventions)
 **Time:** ~90 minutes
 
