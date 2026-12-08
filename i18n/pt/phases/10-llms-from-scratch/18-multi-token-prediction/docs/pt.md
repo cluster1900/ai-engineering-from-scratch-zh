@@ -3,7 +3,7 @@
 > De GPT-2 a Llama 3, cada um dos LLM de regressão em cada posição é baseado em uma perda  Treinamento: pré-anúncio de um Token. DeepSeek-V3 aumentou uma segunda perda em cada posição: pré-anúncio de um outro Token.                                                                                                                                                                                                                                                                                                                                                                                                                                                           
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 10 · 04（预训练 mini GPT）、Phase 10 · 15（speculative decoding）
 **Time:** ~60 分钟
 

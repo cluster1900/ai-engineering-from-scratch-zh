@@ -3,7 +3,7 @@
 > Lições 01 a 12 são todas as matérias de um mesmo pipeline. O curso é transformar essas fases em um guião de execução de um lado para o outro: tokenize, pre-train, escala, SFT, align, evaluar, quantizar, servir. Você não vai treinar um modelo 70B no computador de computador. Você vai produzir uma camada de orquestração, manifesto, portal e plano de rollback, ou seja, uma equipe de fronteira de 2026 para decidir o que pode ser lançado.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** All Phase 10 lessons 01-12
 **Time:** ~120 minutes
 

@@ -3,7 +3,7 @@
 > Você em quarta aula construiu um modelo aberto de GPT-2 Small──2026 anos de vanguarda  pertence a mesma família, apenas há cinco e seis mudanças específicas──usando RMSNorm 取代LayerNorm──usando SwiGLU 取代GELU──usando RoPE 取代学会的位置──usando GQA或MLA 取代完整的MHA──usando MMA──大规模使用混合专家── Você já domina 95% das matemáticas.
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), Rust
 **Prerequisites:** Phase 10, Lessons 04, 05, 12 (Pre-training, Scaling, Inference)
 **Time:** ~45 minutes
 

@@ -3,7 +3,7 @@
 > A fase 10 · Lição 14  nomeou cada modelo aberto como um conjunto de seis arquiteturas ajustadas. DeepSeek-V3 🏻 12 de janeiro de 2024,                                                                                                                                                                                                                                          
 
 **类型：**- aprendizagem
-**语言：**Python(stdlib,参数计算器)
+**语言：**Python(stdlib,参数计算器), Rust
 **先修要求：**Fase 10 · 14(open model讲解) 、Fase 10 · 17(NSA) 、Fase 10 · 18(MTP) 、Fase 10 · 19(DualPipe)
 **时间：**Cerca de 75 minutos
 
