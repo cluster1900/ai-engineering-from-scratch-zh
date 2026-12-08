@@ -3,7 +3,7 @@
 > La sesión debe terminar. El trabajo todavía no ha terminado. El paquete de entrega es un artefacto, que hace que el agente trabaje durante una hora.
 
 **类型:**Construir
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), Tipo de escritura
 **先修:**Fase 14 · 34 (memoria de informes), Fase 14 · 38 (verificación), Fase 14 · 39 (revisor)
 **时间:**~ 50 minutos
 

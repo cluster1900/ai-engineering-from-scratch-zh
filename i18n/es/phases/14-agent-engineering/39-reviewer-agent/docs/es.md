@@ -3,7 +3,7 @@
 > 写代码的代理 不能给它打分──评论员是第二循环,使用不同的系统提示、不同的目标,并且对构建者 产生的所有内容只有阅读访问权限──构建者与评论员之间的间隔,是大部分可靠性所在──
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 38 (Verification Gate)
 **Time:** ~55 分钟
 

@@ -3,7 +3,7 @@
 > La capacidad de realización de códigos de la velocidad aumenta el costo de los problemas de selección errónea.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** None
 **Time:** ~60 分钟
 

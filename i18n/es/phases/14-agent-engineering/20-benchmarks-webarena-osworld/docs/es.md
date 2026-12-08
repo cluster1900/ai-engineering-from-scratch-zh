@@ -3,7 +3,7 @@
 > WebArena en cuatro aplicaciones de administración propia en Ubuntu, Windows y macOS, muestra una gran diferencia entre el agente de primera línea y el humano. La diferencia se está reduciendo; los modos de falla no han cambiado.
 
 **类型：**El aprendizaje
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), Tipo de escritura
 **先修要求：**Fase 14 · 19 (banco SWE, GAIA)
 **时间：** 60 minutos
 

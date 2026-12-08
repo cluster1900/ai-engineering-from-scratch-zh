@@ -3,7 +3,7 @@
 > El agente no puede marcar su trabajo para completarlo. La puerta de verificación Leer el alcance del contrato.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 33 (Rules), Phase 14 · 36 (Scope), Phase 14 · 37 (Feedback)
 **Time:** ~55 分钟
 

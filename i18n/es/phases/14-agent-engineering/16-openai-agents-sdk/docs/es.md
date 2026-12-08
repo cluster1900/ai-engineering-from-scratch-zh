@@ -3,7 +3,7 @@
 > OpenAI Agents SDK está basado en Respuestas API Construir un marco multi-agente de nivel ligero 五个原始人:Agent、Handoff、Guardrail、Session、Tracing。Handoff es el nombre de`transfer_to_<agent>`Las herramientas de control de seguridad se encuentran en la entrada o salida de control de control de seguridad.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 06 (Tool Use)
 **Time:** ~75 minutes
 

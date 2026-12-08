@@ -3,7 +3,7 @@
 > Greshake et al. (AISec 2023) va a Injección de Prompt indirecta                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
 
 **类型:**Construcción
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), Tipo de escritura
 **前置要求:**Fase 14 · 06 (Uso de herramientas), Fase 14 · 21 (Uso de computadoras)
 **时间:**~ 75 minutos
 

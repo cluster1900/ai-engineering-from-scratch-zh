@@ -3,7 +3,7 @@
 > Planificación simbólica  plan de tratamiento 可证明正确的场景──Evolutionary code search 处理健身功能 可由机器检查的场景──ChatHTN (2025) 和 AlphaEvolve (2025) 展示了二者与LLM 结合后分别能解锁什么能力──
 
 **类型:**Construcción
-**语言:**Python (stdlib)
+**语言:**Python (stdlib), Tipo de escritura
 **先修要求:**Fase 14 · 02 (ReWOO y planificación y ejecución)
 **时间:**~ 75 minutos
 

@@ -3,7 +3,7 @@
 > Esta mini-track es una que puedes colocar en cualquier paquete de repositorios.`cp -r`Y luego, al día siguiente, vamos a hacer que el agente haga un trabajo estable. Este es el artefacto que realmente entregó el curso.
 
 **类型：**Construir
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), Tipo de escritura
 **前置要求：**Fases 14 · 31 hasta 14 · 41
 **时间：**~ 75 minutos
 

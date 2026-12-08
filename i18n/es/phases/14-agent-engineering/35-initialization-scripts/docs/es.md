@@ -3,7 +3,7 @@
 > Cada sesión de inicio frío tiene que pagar un precio. El agente lee los mismos archivos, vuelve a intentar la misma búsqueda, y vuelve a encontrar el mismo camino.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **先修要求：**Fase 14 · 32 (minimo trabajo), Fase 14 · 34 (memoria de informes)
 **Time:** ~45 分钟
 

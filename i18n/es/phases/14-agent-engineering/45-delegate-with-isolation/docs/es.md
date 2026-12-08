@@ -3,7 +3,7 @@
 > Y los cuerpos inteligentes sólo pueden ahorrar tiempo físico cuando trabajan realmente independientemente de uno al otro. De lo contrario, sólo convertirán una tarea clara en un coste más alto de coordinación, una velocidad más rápida de fracaso y una catástrofe de coordinación.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 39 课与第 44 课
 **Time:** ~70 分钟
 

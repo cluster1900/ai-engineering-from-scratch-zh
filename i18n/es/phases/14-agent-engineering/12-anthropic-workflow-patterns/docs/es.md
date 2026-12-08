@@ -3,7 +3,7 @@
 > Schluntz y Zhang (Antropic,2024 12 月) distinguen los flujos de trabajo (predefinition pathway) y los agentes (动态工具使用) 五种工作流模式 覆盖大多数情况――从直接API calls 开始──只有当步无法预测时,才添加代理──
 
 **类型：**学习 + 构建
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), Tipo de escritura
 **先修要求：**Fase 14 · 01 (Lúpulo de agentes)
 **时间：** 60 minutos
 

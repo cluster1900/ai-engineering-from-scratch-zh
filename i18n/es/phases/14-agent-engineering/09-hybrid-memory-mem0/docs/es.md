@@ -3,7 +3,7 @@
 > Mem0 (Chhikara et al., 2025) se dividirá en tres conjuntos de almacenamiento: vector utilizado para la similaridad de idiomas, KV utilizado para la búsqueda de hechos rápidos, gráfico utilizado para la teoría de relaciones físicas.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 07 (MemGPT), Phase 14 · 08 (Letta Blocks)
 **Time:** ~75 minutes
 

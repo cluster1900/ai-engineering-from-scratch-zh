@@ -3,7 +3,7 @@
 > Los agentes de voz son una clase de producción de clase uno de 2026 años. Pipecat ofrece un pipeline basado en Python.
 
 **Type:** Learn
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 12 (Workflow Patterns)
 **Time:** ~60 minutes
 

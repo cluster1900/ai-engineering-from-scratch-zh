@@ -3,7 +3,7 @@
 > 计划绝对不是 una lista de espera más hermosa ((to-do list) ⋅ es una lista de dependencias: cada una de las modificaciones tiene un fundamento, cada punto terminal tiene una prueba de validación clara―
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 43 课
 **Time:** ~65 分钟
 

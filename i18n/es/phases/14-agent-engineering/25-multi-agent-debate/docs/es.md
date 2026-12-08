@@ -3,7 +3,7 @@
 > Du et al. ((ICML 2024,Society of Minds)运行 N 个模型实例, estos casos primero proponen independientemente las respuestas, luego se critican entre sí en R 轮中, para lograr la recepción.
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 12（Workflow Patterns），Phase 14 · 05（Self-Refine and CRITIC）
 **Time:** ~60 分钟
 

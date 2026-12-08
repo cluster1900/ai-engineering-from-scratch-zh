@@ -3,7 +3,7 @@
 > 产品路线图 (Roadmap) suele ocultar la incertidumbre en la lista de funciones; mientras que el supuesto de un mapa (Assumption Map) revela que antes de que estas funciones valgan la pena construir, se deben confirmar las condiciones previas.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 48
 **Time:** ~65 minutes
 

@@ -3,7 +3,7 @@
 >  Basado en RL de Gradiente  necesita miles de veces de experimentación y un cluster de GPU 才能修复一种失败模式──Reflexion(Shinn et al., NeurIPS 2023) con el lenguaje natural para completar este hecho: después de cada intento de fracaso, el agente 写下一段反思,将其存储在情节记忆中,并让下一次试验基于这个记忆──这是Letta's sleep-time computing、Claude Code's CLAUDE.md aprendizajes, así como la regla de aprendizaje de pro-workflow 后背模式──
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 02 (ReWOO)
 **Time:** ~60 minutes
 

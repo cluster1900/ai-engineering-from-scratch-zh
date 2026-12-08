@@ -3,7 +3,7 @@
 > El banco de trabajo más pequeño disponible  solo tiene tres archivos: un router de instrucciones raíz ▌un archivo de estado, así como una tabla de tareas ▌todo lo demás está superpuesto sobre ellos ▌.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 31（为什么强大的模型仍然失败）
 **Time:** ~45 分钟
 

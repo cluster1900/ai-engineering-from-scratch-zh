@@ -3,7 +3,7 @@
 > La publicación de código termina el ciclo de construcción de la época, al mismo tiempo que abre un ciclo de aprendizaje de larga duración.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lessons 46 and 53
 **Time:** ~75 minutes
 

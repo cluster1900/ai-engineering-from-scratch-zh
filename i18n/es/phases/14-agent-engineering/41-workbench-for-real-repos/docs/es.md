@@ -3,7 +3,7 @@
 > 十一节 sobre la superficie del escritorio de trabajo, si no puede soportar la verificación de la base de código real, es inútil.
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phases 14 · 32 to 14 · 40
 **Time:** ~60 minutes
 

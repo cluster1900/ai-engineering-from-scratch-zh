@@ -3,7 +3,7 @@
 > Self-Refine(Madaan et al., 2023) hacer que un LLM en el ciclo desempeñe tres papeles: generar feedback、refinar。 average gain: en 7 个任务绝对提升+20──CRITIC(Gou et al., 2023) a través de una prueba de la vía a través de herramientas externas para fortalecer la retroalimentación 步骤── hasta 2026 años, este modelo se utilizará como un evaluator-optimizer
 
 **Type:** Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 03 (Reflexion)
 **Time:** ~60 分钟
 

@@ -3,7 +3,7 @@
 > La guía de la antropología: desde un simple paso , comienza con una evaluación integral para optimizarlos, y sólo cuando sea necesario añade más pasos  sistemas                                                                                                                                                                                                                                            
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 全部内容。
 **Time:** ~60 分钟
 

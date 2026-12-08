@@ -3,7 +3,7 @@
 > AutoGen v0.4 (Microsoft Research, 2025) Rondando el modelo de actores 重新设计了代理配套──Asinc mensajes de intercambio、agentes impulsados por eventos、 aislamiento de errores、自然并发──El marco está ahora en modo de mantenimiento, mientras que Microsoft Agent Framework (previsión pública de octubre de 2025) está convirtiéndose en su sucesor──
 
 **类型：**学习 + 构建
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), Tipo de escritura
 **先修：**Fase 14 · 01 (localización de agentes), Fase 14 · 12 (patrones de flujo de trabajo)
 **时间：**75 minutos
 

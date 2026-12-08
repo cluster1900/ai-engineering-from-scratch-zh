@@ -3,7 +3,7 @@
 > 单条 cadena de pensamiento 没有回溯空间──ToT(Yao et al., 2023) convertirá el razonamiento 变成一棵树, y en cada nodo realizar una autoevaluación──LATS(Zhou et al., 2024)
 
 **类型：**Construir
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), Tipo de escritura
 **先修：**Fase 14 · 01 (Luz de agentes), Fase 14 · 03 (Reflexión)
 **时间：**~ 75 minutos
 

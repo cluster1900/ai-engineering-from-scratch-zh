@@ -3,7 +3,7 @@
 > OpenTelemetry's GenAI SIG(2024年4月启动) definió el esquema estándar de la telemetría de agentes. Los nombres de dominio, los atributos y las reglas de captura de contenido se encuentran entre los diferentes proveedores, por lo que los rastros de agentes en Datadog、Grafana、Jaeger y Honeycomb representan el mismo significado.
 
 **Type:** 学习 + 构建
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 · 13 (LangGraph), Phase 14 · 24 (Observability Platforms)
 **Time:** ~60 分钟
 

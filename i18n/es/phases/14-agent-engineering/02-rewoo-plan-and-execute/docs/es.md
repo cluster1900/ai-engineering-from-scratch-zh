@@ -3,7 +3,7 @@
 > ReAct en un flujo en el que se entrelazan pensamientos y acciones. ReWOO los separará: primero elaborar un plan completo, luego ejecutar.
 
 **类型：**Construcción
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), Tipo de escritura
 **先修要求：**Fase 14 · 01 (Lúpulo de agentes)
 **时间：**- 60 minutos
 

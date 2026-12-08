@@ -3,7 +3,7 @@
 > Voyager (Wang et al., TMLR 2024) va a ejecutar el código como una forma de Habilidad. Habilidad: tener características de nombre, capacidad de recogida, capacidad de combinación, y mejorar continuamente a través del ambiente. Esta es la estructura de referencia de las habilidades SDK de Claude Agent, así como de la biblioteca de habilidades de 2026 .
 
 **类型：**Construir
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), Tipo de escritura
 **先修：**Fase 14 · 07 (MemGPT), Fase 14 · 08 (Letta Blocks)
 **时间：**~ 75 minutos
 

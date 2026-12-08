@@ -3,7 +3,7 @@
 > Sólo cuando el pequeño puede demostrar un problema clave, la simplificación tiene valor. Una pequeña estructura de la decisión siguiente no puede cambiar, su cantidad es sólo una mitad de la producción.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 lesson 49
 **Time:** ~65 minutes
 

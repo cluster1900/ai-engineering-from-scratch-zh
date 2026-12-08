@@ -3,7 +3,7 @@
 > La instrucción escrita en el ensayo es voluntad. La instrucción escrita en el ensayo es prueba. La oficina de trabajo transforma cada regla en agente.
 
 **类型：**Construcción
-**语言：**Python (stdlib)
+**语言：**Python (stdlib), Tipo de escritura
 **前置要求：**Fase 14 · 32 (Punto de trabajo mínimo)
 **时间：** 50 minutos
 

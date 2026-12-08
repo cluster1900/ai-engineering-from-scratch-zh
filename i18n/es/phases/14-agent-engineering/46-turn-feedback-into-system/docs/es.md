@@ -3,7 +3,7 @@
 > Sólo quedarse en el registro de conversaciones puede solucionarse sólo en la ejecución actual, mientras que depender de la prueba, la estrategia de frontera, el ejemplo o el mecanismo de control en la herramienta, puede hacer que cada ejecución posterior sea mejor.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib)
+**Languages:** Python (stdlib), TypeScript
 **Prerequisites:** Phase 14 第 37 至 41 课
 **Time:** ~65 分钟
 
