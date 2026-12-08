@@ -3,7 +3,7 @@
 > 2023، أجب على المدونات في محادثة واحدة على سؤال. حتى 2026، نموذج الحدود عادة ما يعمل على مهام فردية من دقائق إلى ساعات. مؤشر Time Horizon 1.1 من METR ((1 يناير 2026) يظهر، أن Claude Opus 4.6 في 50% موثوقية.
 
 **Type:** Learn
-**Languages:** Python (stdlib, horizon-curve simulator)
+**Languages:** Python (stdlib, horizon-curve simulator), TypeScript
 **Prerequisites:** Phase 14 · 01 (The Agent Loop)
 **Time:** ~45 minutes
 

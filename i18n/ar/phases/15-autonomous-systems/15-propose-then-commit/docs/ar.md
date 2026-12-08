@@ -3,7 +3,7 @@
 > 2026 سنة حول HITL والإجماع هو محدد. انها ليست مُساعدة 发问,用户点击 Approve──它是 اقتراح-ثم-التزام: اقتراح-عمل سيتم ربطها بمفتاح الإعفاء 持久化 إلى متجر دائم; بإرادة DATA lineage、permissions touched、blast radius 和 rollback plan present to the reviewer; فقط في明确肯定确认后才 commit; تنفيذ بعد التحقق مرة أخرى, تأكيد الآثار الجانبية 确实发生──`interrupt()`إضافة إلى تحديد نقاط البحث PostgreSQL`RequestInfoEvent`، و Cloudflare `waitForApproval()`تم تحقيق نفس النوع من الوضع. نموذج النظام الفشل هو موافقة العلامة المطاطية: موافقة؟ 没有经过审查 就被点击──تحفيز الملفات.
 
 **Type:** 学习
-**Languages:** Python (stdlib，带 idempotency 的 propose-then-commit state machine)
+**Languages:** Python (stdlib，带 idempotency 的 propose-then-commit state machine), TypeScript
 **前置要求：**المرحلة 15 · 12 (التنفيذ المستدام) ، المرحلة 15 · 14 (الخطوط الثلاثية)
 **Time:** ~60 分钟
 

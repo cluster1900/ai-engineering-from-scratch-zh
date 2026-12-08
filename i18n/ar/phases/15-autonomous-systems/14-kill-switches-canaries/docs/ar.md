@@ -3,7 +3,7 @@
 > تغيير القضاء هو وكيل الحفاظ على وجود خارج الموقع التحرير بوليون  Redis key ✓ علامة تم التوقيع على التكوين  باستخدام وكيل التوقف الكامل.  كسركت بريكر 粒度更细: فإنه سوف يثير على وضع معين (مثل مسلسل خمس مرات نفس الاتصال بالأداة) ، إيقاف مسألة، وتحديث إلى الإنشاء.
 
 **Type:** Learn
-**Languages:** Python (stdlib, three-detector simulator: kill switch, circuit breaker, canary)
+**Languages:** Python (stdlib, three-detector simulator: kill switch, circuit breaker, canary), TypeScript
 **先修要求：**المرحلة 15 · 13 (حكام التكاليف) ، المرحلة 15 · 10 (أوضاع الإذن)
 **Time:** ~60 minutes
 

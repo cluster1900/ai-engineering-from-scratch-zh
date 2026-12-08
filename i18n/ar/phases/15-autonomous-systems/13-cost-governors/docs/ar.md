@@ -3,7 +3,7 @@
 > 某中型电子商务代理 的月度 LLM 成本,在团队启动"تتتبع الطلبات"مهارة 后,从 $1,200 跳到了 $4,800. هذا ليس خطأ في تحديد الأسعار. هذا هو وكيل. اكتشف دورة جديدة، واصلت في دورة التدفق المال.`max_tokens`、 كل مهمة Token 和美元预算、每日/月度上限、化限、分层模型路uting、快速缓存、context windowing、昂贵操作上的 HITL checkpoints、预算违约时的杀开开关──Anthropic's Claude Code Agent SDK باستخدام أسماء مختلفة يوفر نفس القدرة الأساسية──حد السرعة المالية، على سبيل المثال 10 دقائق فوق 50 دولار على قطع الدخول،比月度上限更快抓住循环──
 
 **Type:** Learn
-**Languages:** Python (stdlib, layered cost-governor simulator)
+**Languages:** Python (stdlib, layered cost-governor simulator), TypeScript
 **先修要求：**المرحلة 15 · 10 (أوضاع الإذن) ، المرحلة 15 · 12 (التنفيذ المستدام)
 **Time:** ~60 minutes
 

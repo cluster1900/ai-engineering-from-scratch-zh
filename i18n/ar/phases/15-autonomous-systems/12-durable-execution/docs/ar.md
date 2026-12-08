@@ -3,7 +3,7 @@
 > فترة الطقس الطويل للإنتاج`while True`كل مرة LLM 调用都将成为一个带有检查点、退休和重播的活动──暂时的OpenAI Agents SDK 集成已于2026 年 3 月 GA。Claude Code Routines (Anthropic) يمكن أن تعمل بشكل ثابت 调用 كلود كود، دون الحاجة إلى استمرار عملية محلية── جلسات 会在等待 إدخال اصطناعي لفترة وجيزة، يمكن أن تستمر بعد نشر،并从以`thread_id`النقطة الاختيارية الجديدة 恢复──新易用性背后,是一种模式 قديمة Workflow 编排 编排 只是多一个新输入:LLM 调用作为不确定性活动,必须在恢复时被确定性重播──
 
 **Type:** Learn
-**Languages:** Python (stdlib, minimal durable-execution state machine)
+**Languages:** Python (stdlib, minimal durable-execution state machine), TypeScript
 **先修要求：**المرحلة 15 · 10 (أوضاع الإذن) ، المرحلة 15 · 01 (مواد الأفق الطويل)
 **Time:** ~60 minutes
 

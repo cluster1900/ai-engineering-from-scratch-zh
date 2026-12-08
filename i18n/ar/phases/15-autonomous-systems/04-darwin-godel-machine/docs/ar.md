@@ -3,7 +3,7 @@
 > مدربر 2003  مطلوب في قبل قبول أي تعديل الذاتي، يجب أن يكون هناك دليل رسمي  اثبات التغيير مفيد. هذا دليل لا يمكن القيام به في الممارسة.
 
 **Type:** Learn
-**Languages:** Python (stdlib, archive-based self-modification toy)
+**Languages:** Python (stdlib, archive-based self-modification toy), TypeScript
 **先修要求：**المرحلة 15 · 03 (التشفير التطوري) ، المرحلة 14 · 01 (حلقة الوكيل)
 **Time:** ~60 minutes
 

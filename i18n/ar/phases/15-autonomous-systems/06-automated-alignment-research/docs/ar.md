@@ -3,7 +3,7 @@
 > في المشكلة في التدريب القوي، تجاوزت أداء AAR المحققين البشريين. في المجموعة نفسها أشار إلى أن التدفقات المحددة للعمل تقتصر على مرونة AAR وتخفيض الأداء. في مجال بحث التدريب المضغوط، فإن تحديدات AAR تقتصر على التضخم والخفض في التدريب.
 
 **Type:** Learn
-**Languages:** Python (stdlib, parallel-research-forum simulator)
+**Languages:** Python (stdlib, parallel-research-forum simulator), TypeScript
 **前置要求：**المرحلة 15 · 05 (العلماء الذكاء الاصطناعي v2) ، المرحلة 15 · 04 (DGM)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > وضع نموذج ترميز حدود مع تقييم دورة التطور والتحقق الآلي 配对──让循环运行足够久── فإنه يكتشف عملية 4x4 复数矩阵 乘法, باستخدام 48 مرة فقط 标量乘法, هذا هو أول مرة في 56 عاما فوق Strassen── فإنه وجد أيضا طريقة هيرستية التنظيم البورغ في حدود Google, استعادت حوالي 0.7% من الموارد الحسابية المجموعة في بيئة الإنتاج── هذا التكوين كان مخصصا للحفاظ على البساطة── الاستفادة من صرامة تقييمها──
 
 **Type:** Learn
-**Languages:** Python (stdlib, evolutionary-loop toy)
+**Languages:** Python (stdlib, evolutionary-loop toy), TypeScript
 **Prerequisites:** Phase 15 · 01（长周期 framing），Phase 15 · 02（self-taught reasoning）
 **Time:** 约 60 分钟
 

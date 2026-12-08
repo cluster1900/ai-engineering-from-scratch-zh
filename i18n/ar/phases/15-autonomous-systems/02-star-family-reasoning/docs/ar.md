@@ -3,7 +3,7 @@
 > أقصى دورة تحسين الذات تقع في المنطق 内部。 النموذج يخلق سلسلة من الأفكار، يحافظ على تلك التي حصلت على الإجابة الصحيحة، ويقوم بتحسين هذه النتائج。 هذا هو STaR。V-STaR 加入验证器, دع الانتخابات-وقت أفضل。STaR-STaR ضع المنطق أسفل الوقود إلى كل رمز。
 
 **Type:** 学习
-**Languages:** Python (stdlib, bootstrap-loop 模拟器)
+**Languages:** Python (stdlib, bootstrap-loop 模拟器), TypeScript
 **Prerequisites:** Phase 13 · 01-03 (Reasoning and CoT), Phase 15 · 01 (long-horizon 框架)
 **Time:** ~60 分钟
 

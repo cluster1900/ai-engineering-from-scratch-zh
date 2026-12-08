@@ -3,7 +3,7 @@
 > سكانا العلماء الذكاء العلماء v2 (Yamada et al., arXiv:2504.08066) 运行完整的研究循环:假设、代码、实验、图表、写作、投稿。 انها أول تحويل إلى النتائج من خلال ICLR 2025 ورشة مراجعة أقرانه نظام。 التقييم المستقل (Beel et al.) 发现,42% من التجارب بسبب فشل في إعداد الخطأ، مراجعة الأدب أيضا غالبا ما يضع بالفعل وجود مفهوم خطأ في الرواية。 سكانا 自己的 doc 警告说, هذا القاعدة التعليمية 会执行 LLM 编写的代码,并建议使用 Docker 隔离── هذه النصتان معا تشكل نقطة重点──
 
 **Type:** Learn
-**Languages:** Python (stdlib, research-loop state-machine toy)
+**Languages:** Python (stdlib, research-loop state-machine toy), TypeScript
 **Prerequisites:** Phase 15 · 03 (AlphaEvolve), Phase 15 · 04 (DGM)
 **Time:** ~60 minutes
 

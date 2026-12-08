@@ -3,7 +3,7 @@
 > لم يعد هناك تخمينات عن التحسين الذاتي المتكرر (RSI) 里约 ICLR 2026 RSI ورشة عمل (((23 مايو-27 日) سوف تحدد حددها لمشكلة هندسية ذات أدوات محددة)). دميس حسابيس في مؤتمر العالم العالمي لعام 2026 علناً طرحت ، هل يمكن إغلاق الدورة في حالة عدم وجود إنسان في الحلقة.
 
 **Type:** Learn
-**Languages:** Python (stdlib, capability-vs-alignment race simulator)
+**Languages:** Python (stdlib, capability-vs-alignment race simulator), TypeScript
 **Prerequisites:** Phase 15 · 04 (DGM), Phase 15 · 06 (AAR)
 **Time:** ~60 分钟
 
