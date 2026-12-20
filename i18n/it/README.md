@@ -6,7 +6,7 @@
 > Fork 自 [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)。
 
 <p align="center">
-  <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square&labelColor=fafaf5" alt="MIT License"></a>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.0-1a1a1a?style=flat-square&labelColor=fafaf5" alt="MITNC-1.0 License"></a>
   <a href="../../ROADMAP.md"><img src="https://img.shields.io/badge/lessons-542-3553ff?style=flat-square&labelColor=fafaf5" alt="542 节课"></a>
   <a href="#contents"><img src="https://img.shields.io/badge/phases-20-3553ff?style=flat-square&labelColor=fafaf5" alt="20 个 Phase"></a>
   <a href="https://github.com/cluster1900/ai-engineering-from-scratch-zh/stargazers"><img src="https://img.shields.io/github/stars/cluster1900/ai-engineering-from-scratch-zh?style=flat-square&labelColor=fafaf5&color=3553ff" alt="GitHub stars"></a>
@@ -1295,7 +1295,7 @@ shape、`docs/en.md` 是否存在 + H1、`code/` 是否非空、`quiz.json` sche
 
 ## Licenza
 
-MIT。按你想要的方式使用它 —— fork、教学、出售、交付都可以。欢迎署名，
+MITNC-1.0 (`LICENSE`)。按你想要的方式使用它 —— fork、教学、出售、交付都可以。欢迎署名，
 但不强制。
 
 中文版由 [cluster1900](https://github.com/cluster1900) 和贡献者维护，源自 [Rohit Ghumare](https://github.com/rohitg00) 的原始课程。
