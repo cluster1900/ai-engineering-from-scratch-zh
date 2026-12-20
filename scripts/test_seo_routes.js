@@ -1981,8 +1981,11 @@ test('the language list comes from the main files of the lessons', () => {
   assert.deepEqual(languages.map(language => language.lessons), languages.map(language => language.lessons).sort((a, b) => b - a));
   assert.equal(facts.languages, names.join(', '));
   assert.equal(facts['language-count'], 'five');
-  assert.equal(licenseName(), 'MIT');
-  assert.match(fs.readFileSync(path.join(ROOT, 'LICENSE'), 'utf8'), /^MIT License/);
+  const licenseText = fs.readFileSync(path.join(ROOT, 'LICENSE'), 'utf8');
+  assert.equal(licenseName(), 'MIT + NO CLAUDE');
+  assert.match(licenseText, /^MIT \+ NO CLAUDE License \(MITNC-1\.0\)/);
+  assert.match(licenseText, /^SPDX-License-Identifier: LicenseRef-MITNC-1\.0$/m);
+  assert.match(licenseText, /^Copyright \(c\) 2026 Hawk Wu \(cluster1900\)$/m);
   assert.equal(Number(facts.translations), automaticTranslations());
   assert.ok(automaticTranslations() > 0);
 });

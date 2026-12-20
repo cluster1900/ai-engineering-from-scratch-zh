@@ -196,7 +196,11 @@ def assert_site_skill(config: dict) -> None:
     assert re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", fields["name"]) and len(fields["name"]) <= 64
     assert fields["name"] == source.parent.name == SITE_SKILL
     assert 1 <= len(fields["description"]) <= 1024
-    assert fields["license"] == "MIT" and "MIT License" in (ROOT / "LICENSE").read_text(encoding="utf-8")
+    license_text = (ROOT / "LICENSE").read_text(encoding="utf-8")
+    assert fields["license"] == "MIT"
+    assert license_text.startswith("MIT + NO CLAUDE License (MITNC-1.0)")
+    assert "SPDX-License-Identifier: LicenseRef-MITNC-1.0" in license_text
+    assert "Copyright (c) 2026 Hawk Wu (cluster1900)" in license_text
     assert len(fields.get("compatibility", "")) <= 500
     assert (SITE / "skill.md").read_bytes() == data, "skill.md is a copy of the site skill"
     index = json.loads((SITE / "agent-skills" / "index.json").read_text(encoding="utf-8"))
