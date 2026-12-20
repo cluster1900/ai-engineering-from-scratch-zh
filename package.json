@@ -2,7 +2,7 @@
   "name": "ai-engineering-from-scratch-site",
   "private": true,
   "description": "Build tools for the AI Engineering from Scratch website.",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "engines": {
     "node": ">=20"
   },
